@@ -135,6 +135,46 @@
 beschreven in mail 3 (privacyzones gaan uit de WBSO, Mahir doet de proef); het nagaan van ONVIF als eerste route (PRO-1459:
 Dennie wil eerst de PoE-poort, daarna per merk een eigen route).
 
+### 5. Dennie een bericht sturen met vijf punten voor de tekst van de versie voor SubVice
+
+- **Wat:** een kort bericht (mail of app) aan Dennie met vijf dingen die in de versie voor SubVice aangepast moeten worden
+  voordat het document naar Thomas gaat.
+- **Waarom:** Dennie vroeg op 6 december 2026 de nieuwe PDF's na te lezen, "vooral de tekst van T4 en T5 en het stuk over
+  de box". Claude las ze die dag en vond vijf punten; ze zijn nog niet aan Dennie doorgegeven. Uit deze tekst wordt de
+  WBSO-aanvraag geschreven, dus wat erin staat, komt in de aanvraag. Taak gezet op verzoek van Losseny, 6 december 2026.
+- **Uiterlijk:** vóórdat het document naar Thomas gaat. De aanvraag moet uiterlijk vrijdag 18 december 2026 de deur uit.
+- **Om welk document het gaat:** "Neryx-Roadmap-WBSO 2027 (6 december 2026).pdf", de versie voor SubVice met vijf
+  vraagstukken. De link staat in de mail van Dennie van 6 december 2026, 10:23. De tekst staat letterlijk in de roadmap:
+  `~/Projects/roadmap/bronnen/2026-12-06-neryx-roadmap-wbso-2027-t1-t5.md` (bron B46). De bevindingen staan in
+  `~/Projects/roadmap/internal/overleg-dennie-subvice.md` §14.1.
+- **Let op de nummers:** in dit document is T4 "neemt de camera echt op" en T5 "een service die draait, werkt ook". In de
+  oudere versies waren T4 en T5 de box en het werken aan boord.
+
+**De vijf punten:**
+
+| # | Waar in het document | Wat er staat | Waarom het anders moet | Wat ik voorstel |
+|---|---|---|---|---|
+| 1 | "Wie en hoeveel" | "Het werk wordt gedaan door medewerkers in dienst", en in de tabel daaronder Jona, die officieel nog stage loopt | De zin en de tabel spreken elkaar tegen. Uren van een stagiair tellen niet voor de WBSO | Jona pas noemen vanaf het moment dat hij in dienst is, of de zin aanpassen |
+| 2 | T2 en T5, "Planning en wie" | "Losseny Diaby, vanaf Q2 met Jona" | Hetzelfde: zijn uren tellen pas na zijn stage | Erbij zetten: "zodra hij in dienst is" |
+| 3 | T3, probleemstelling | Neryx moet een bevroren beeld onderscheiden van een geminimaliseerd venster, een offline camera en een overbelaste werkplek | Er ontbreekt één geval: een camera die alleen bij beweging beeld stuurt en dus terecht stilstaat | Dat geval toevoegen |
+| 4 | T1, probleemstelling | "Voor herstel en overname is een realtime beeld nodig" | De overname door de box staat niet meer in deze aanvraag (gaat naar 2028) | "en overname" schrappen |
+| 5 | De omslag | "Technische check: Losseny Diaby, 5 december 2026" | De tekst van T4 en T5 is na die datum geschreven en heb ik zelf nog niet gelezen | Eerst zelf T4 en T5 nalezen; daarna de datum van de check aanpassen |
+
+**Eerst zelf doen, vóór het bericht:** T4 en T5 in het document lezen (punt 5). Mijn naam staat erop als technische check.
+Kijk of de tekst klopt met wat ik weet; de vijf punten hierboven zijn van Claude en door mij nog niet nagegaan.
+
+**Wat er verder klopte** (niet nodig in het bericht, wel goed om te weten): de vijf vraagstukken komen overeen met wat
+Dennie besliste; de uitgangssituatie noemt alles een prototype; mijn aanpassingen uit de mail van 6 december zijn
+verwerkt; de cijfers in T4 (88 camera's, 18 en 7) komen uit de code van neryx en niet uit de plannen van oktober, dus die
+mogen naar buiten.
+
+**Wat hiermee samenhangt:**
+
+- De mail aan Thomas staat als concept in Gmail en wacht op de bevestiging van Dennie (gevraagd in mijn mail aan Dennie van
+  6 december 2026). In die mail staat dat de roadmap "deze week" volgt.
+- In dezelfde mail aan Dennie staat mijn zorg over doorbouwen op het prototype; daar is nog geen antwoord op.
+- Punt 1 en 2 raken de vraag aan Thomas over de collega die stage loopt (vraag 4 in het concept).
+
 ## Klaar
 
 (nog niets)
