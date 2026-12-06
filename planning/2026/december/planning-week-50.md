@@ -1,0 +1,110 @@
+# Planning week 50: maandag 7 tot en met vrijdag 11 december 2026
+
+**Opgesteld door:** Claude, op verzoek van Losseny ("ik wil gelijk een duidelijke planning opstellen voor komende week"),
+6 december 2026. **Stand:** voorstel; de tijden zijn een indeling door Claude, niet besloten.
+
+**Bronnen** (allemaal in Gmail van Losseny, tenzij anders vermeld):
+- M1: Dennie, "Sherpa Paxton", 5 december 2026 ("Gaan jullie maandag sherpa oppakken? ... Belangrijk om deze goed en snel
+  op te pakken.").
+- M2: Losseny aan Dennie, "Re: Neryx-roadmap definitief: technische check vóór SubVice", 6 december 2026, 00:44.
+- M3: Losseny aan Dennie, "Neryx: zeven dingen die mogelijk fout gaan", 6 december 2026, 00:43; antwoord van Dennie,
+  6 december 2026, 08:42.
+- M4: Losseny aan Dennie, "WBSO en de Neryx-roadmap: drie dingen om samen te beslissen", 6 december 2026, 00:44; antwoord
+  van Dennie, 6 december 2026, 10:23.
+- M5: Dennie, "Monk modus en Planning", 5 december 2026 (twee blokken van minstens 4 uur per week voor Neryx).
+- M6: Losseny aan Jona, "Re: Concept voorstel Bitwarden self-hosted", 5 december 2026 ("Ik probeer je voorstel dit weekend
+  door te lezen").
+- Portaal: `mijn_werk` op 6 december 2026 (SER-849, SER-864 en de Neryx-taken).
+- Sherpa: [my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2e.
+- Gezegd door Losseny, 6 december 2026: niet naar KNHS; de Paxton-training staat los van Sherpa; de CTO zegt geen haast,
+  wel deze week afronden.
+
+## Wat vaststaat
+
+| Wat | Wanneer | Bron |
+|---|---|---|
+| Paxton-training (Net2 Lite) in Breda | donderdag 10 december, 08:15 tot 16:30 | bevestiging Paxton, 2 december 2026 |
+| Henz, SER-864 "Flapping Issues" | deadline dinsdag 8 december | portaal |
+| Sherpa: overstap op een avond, niet op vrijdag | deze week | B28; CTO via Losseny |
+| Reactie aan Dennie op de roadmaps | uiterlijk woensdag 9 december; **al verstuurd** (M2, M4) | B30 |
+| WBSO-aanvraag | laatste dag vrijdag 18 december | M4 (Dennie) |
+| Twee blokken van minstens 4 uur voor Neryx | elke week | M5 |
+| Dennie in Spanje, overdag minder bereikbaar | deze week | B28 |
+
+Tijdsverschil met de MY Sherpa: Nederland min 6 uur. Contact met de boot dus vanaf ongeveer 15:00 Nederlandse tijd.
+
+## Per dag
+
+### Maandag 7 december: WBSO, Jona, en verkennen (nog niets veranderen)
+
+| Tijd | Wat | Toezegging of vraag |
+|---|---|---|
+| 08:30 tot 09:00 | Dennie antwoorden op M1: ja, Sherpa vandaag gestart (verkenning), overstap woensdagavond als het klaar is. Teambord in het portaal aanzetten (proefweek) | M1; M4 (proefweek) |
+| 09:00 tot 11:00 | **WBSO:** de nieuwe PDF's lezen (vooral T4, T5 en de box); de branch `verwerking-dennie-6dec` in dzt-roadmap samenvoegen (als dat nog niet is gebeurd); ~~Thomas mailen met de vragen voor SubVice, Dennie in cc~~ de mail aan Thomas staat klaar ([../../../wbso/mail-4-thomas-subvice-vragen.md](../../../wbso/mail-4-thomas-subvice-vragen.md)) en ligt sinds 6 december 2026 ter bevestiging bij Dennie ([mail 5](../../../wbso/mail-5-dennie-bevestiging-mail-thomas.md)): na zijn akkoord versturen | M4 (Dennie, punt 1 tot en met 3); besluit Losseny, 6 december 2026: maandagochtend |
+| 11:00 tot 11:45 | **Jona antwoorden** op zijn voorstel voor Bitwarden; meteen vragen waar de sleutels nu horen (1Password of Bitwarden, zie "Nog op te helderen") | M6; besluit Losseny, 6 december 2026: naar maandag |
+| 11:45 tot 12:30 | **Neryx-back-up, alleen kijken:** loopt de back-up nog (laatste object in R2, datum, grootte); hoeveel schijfruimte is er nog en wanneer is die vol | M3 ("de back-up als eerste"); PRO-1405, PRO-1456 |
+| 13:00 tot 15:00 | **Sherpa-verkenning, alleen kijken:** via TeamViewer op beide NUC's; versies, licentie, IP-instellingen, welke ACU's online staan, stand van de nieuwe NUC; uitzoeken hoe Net2 een back-up maakt en terugzet; SER-849 bijwerken. **Geen back-up nodig zolang er niets verandert** (besluit Losseny, 6 december 2026) | §2e fase 0 |
+| 15:00 tot 16:30 | **De twee draft-PR's van de Server Guardian lezen** | M2: "pak ik maandag 7 december op, samen met het werk voor Sherpa" |
+| 16:30 tot 17:30 | Sherpa: de ingekorte vragen in de groep zetten en het tijdstip voor woensdag voorstellen (aan boord 10:30 tot 11:30) | §2e, vragen aan de CTO |
+
+### Dinsdag 8 december: Neryx-back-up herstellen, Henz, nieuwe NUC klaarzetten
+
+| Tijd | Wat | Toezegging of vraag |
+|---|---|---|
+| 08:30 tot 12:30 | **Monk-blok 1, Neryx-back-up:** het Cloudflare-account van Amine overzetten naar DZT, token op naam van DZT, sleutel in 1Password; één echte restore op een losse machine (niet op prod); een melding naar support@ als de back-up mislukt | M3, M4 (Dennie) |
+| 13:00 tot 15:00 | **Henz, SER-864** (deadline vandaag) | portaal |
+| 15:00 tot 18:00 | **Sherpa fase 1: eerst de back-up van Net2** op de oude NUC en een kopie ervan af, **daarna pas** Net2 op de nieuwe NUC (zelfde versie of nieuwer), nog niet verbonden met de controllers; antwoorden van de CTO verwerken | besluit Losseny, 6 december 2026: back-up vóór de eerste echte handeling; §2e |
+
+### Woensdag 9 december: testopstelling, reactie op de PR's, 's avonds de Sherpa-overstap
+
+| Tijd | Wat | Toezegging of vraag |
+|---|---|---|
+| 08:30 tot 12:30 | **Monk-blok 2:** Neryx punt 2 en 3 naspelen op de testopstelling (herstart klaarzetten met een klantaccount; uitgeschakelde gebruiker); kijken wat overlapt met DZT-30 en daar afvinken | M3; PRO-1457; DZT-30 |
+| 13:00 tot 15:30 | **Vrij blok:** de reactie op de draft-PR's van de Server Guardian uitschrijven (kan dan al vóór vrijdag naar Dennie), of uitloop van Sherpa of Henz | — |
+| 16:00 | **Sherpa: ga of geen ga** (voorwaarden in §2e) | §2e |
+| 19:00 tot 22:00 | **Sherpa-overstap**, met Jona (13:00 tot 16:00 aan boord); begint met een verse back-up | SH-02 |
+
+### Donderdag 10 december: training
+
+Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond met de overstap is dat genoeg.
+
+### Vrijdag 11 december: afronden en melden
+
+| Tijd | Wat | Toezegging of vraag |
+|---|---|---|
+| 08:30 tot 10:30 | **Sherpa afronden:** vastleggen wat er is aangetroffen, ticket SER-849 sluiten, uren boeken, Dennie op de hoogte; de oude NUC blijft ongewijzigd bewaard | §2e fase 3 |
+| 10:30 tot 12:30 | **Neryx punt 4:** nakijken hoe de shell op afstand staat op de vijf actieve sites (Putten, MY Sea Huntress, Henz, office-desktop, superyachttechhub); **alleen melden aan Dennie, niets wijzigen** | M3 (Dennie) |
+| 13:00 tot 14:00 | Neryx punt 5, 6 en 7 als dev-items in het portaal zetten | M3 (Dennie: "geen haast, wel als dev-item") |
+| 14:00 tot 15:00 | Dennie laten weten wat je van de twee draft-PR's van de Server Guardian vindt (als dat woensdag nog niet is gebeurd) | M2: "daarna laat ik je weten wat ik ervan vind" |
+| 15:00 tot 17:00 | Uren schrijven, ticketstand nalopen, de planning voor week 51 | — |
+
+## Niet deze week (tenzij er tijd over is)
+
+- PRO-1458: nakijken wat er in de productiedatabase staat over de playbooks (toegezegd in M2: "dat kijk ik na"; geen datum).
+- PRO-1459: ONVIF voor een herstart van de camera. Dennie koos in M4 voor PoE eerst, dus minder dringend.
+- Het derde idee uit M4 (bewijs over de bewaartermijn) laten toetsen voor de WBSO.
+- De overige Neryx-taken in het portaal.
+
+## Nog op te helderen
+
+1. **1Password of Bitwarden?** Dennie schrijft (M3, M4) dat de sleutels in de 1Password-vault van DZT komen, die Jona inricht.
+   Jona stelt Bitwarden self-hosted voor (M6), en in de Sherpa-notities staat Bitwarden. Waar de TeamViewer-gegevens van de
+   Sherpa en de Neryx-sleutel nu horen: vragen aan Jona op maandag.
+2. **KNHS:** Losseny gaat niet. In [knhs/knhs.md](../../../knhs/knhs.md) staan KN-03 tot en met KN-05 nog op zijn naam; weten Dennie en Mahir het?
+3. **SER-864 (Henz):** staat op naam van Losseny (portaal, aangemaakt door Dennie op 3 december 2026, deadline
+   8 december 2026, Care). Volgens de omschrijving gaat het om controles zonder configuratiewijzigingen (opnameregels en
+   post-buffer, logs van de Recording Server, opnamegaten in de Smart Client), en "goed om even te checken / in te plannen".
+   *Tegenstrijdig:* het teamoverleg van 3 december 2026 (B28) zegt "Iemand moet een check bij Hens inplannen, niet per se
+   deze week". Of de deadline van dinsdag hard is: vragen aan Dennie. Kennisartikel dat het portaal voorstelt: "Opname
+   springt steeds aan en uit bij opnemen op beweging" (Ongetest).
+4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
+
+## Logboek
+
+- **6 december 2026** (Losseny vroeg, Claude schreef): eerste versie.
+- **6 december 2026** (besluit Losseny): verplaatst naar `planning/2026/december/`.
+- **6 december 2026** (besluiten Losseny): maandag alleen verkennen, de Sherpa-back-up pas vlak vóór de eerste echte
+  handeling (dinsdag) en opnieuw bij de overstap; de WBSO-taken en het antwoord aan Jona naar maandagochtend. Woensdagmiddag
+  is daardoor vrij gekomen. SER-864 nagekeken: staat op naam van Losseny.
+- **6 december 2026** (Gevonden, Claude, bij `git init`): de mail aan Thomas is al geschreven en ligt ter bevestiging bij
+  Dennie (`wbso/mail-4` en `wbso/mail-5`); het maandagblok aangepast.

@@ -1,0 +1,127 @@
+# CLAUDE.md — dzt-personal
+
+Werkregels voor Claude in deze map. Opgesteld op 6 december 2026 op verzoek van Losseny ("ja maak ze maar, ook git init"),
+op basis van de afspraken uit de sessies van 3 tot en met 6 december 2026.
+
+## 1. Doel
+
+De eigen werkmap van Losseny bij DZ Technologies: **klantwerk, eigen taken, mail, overleg en planning**. Lokaal, met een
+git-repo **zonder remote** (sinds 6 december 2026), zodat er een geschiedenis is.
+
+**Afbakening** (besluit Losseny, 4 december 2026): de roadmap van de eigen software (Neryx, portaal, docs) en de
+WBSO-onderbouwing staan in `~/Projects/roadmap` (eigen CLAUDE.md en skills). Klantwerk en eigen taken horen hier, niet
+daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in `wbso/`.
+
+## 2. Indeling
+
+| Waar | Wat |
+|---|---|
+| `<klant>/<klant>.md` | Het dossier van de klant of klus: stand, wat gevraagd is, wat bekend is, vragen, plan, acties, logboek (voorbeeld: `my-sherpa/my-sherpa.md`) |
+| `<klant>/mail/JJJJ-MM-DD-onderwerp.md` | Een mail, letterlijk (datum = datum van de mail) |
+| `<klant>/bronnen/JJJJ-MM-DD-onderwerp.md` | Andere bronnen, letterlijk: WhatsApp, geplakte tekst, ticketopmerkingen die Losseny doorgaf |
+| `<klant>/JJJJ-MM-DD-<sleutel>-onderwerp.md` | Een ticket of projecttaak uit het portaal, letterlijk (voorbeeld: `henz/2026-12-03-ser-864-flapping-issues.md`) |
+| `intern/mail/` | Interne mail die niet bij één klant hoort |
+| `overleg/` | Verslagen van overleggen; de mail met het verslag in `overleg/mail/` |
+| `neryx/`, `wbso/` | Eigen taken en mailconcepten over Neryx en de WBSO (de analyse zelf staat in de roadmap) |
+| `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
+| `acties-klanten.md` | De open acties bij klanten, op één lijst |
+| `mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum: wat er gevraagd is en of het op Losseny staat in het portaal |
+
+Een nieuwe klant krijgt een map met een korte naam in kleine letters (`my-sherpa`, `tata-steel`). Is het onduidelijk waar
+iets hoort: vraag het, en zet het niet in de hoofdmap.
+
+## 3. De herkomstregel (altijd)
+
+Bij elk punt: **waar het vandaan komt** (bestand, mail met thread-id, ticket met sleutel), **wie** het zei, vroeg of
+besloot, en **wanneer** (absolute datum). Houd de soorten uit elkaar en schrijf erbij welke het is:
+
+- **Gezegd** (wie, waar) · **Gevraagd** (wie aan wie) · **Besluit** (wie, datum) · **Voorstel** (wie, datum), nog niet
+  besloten · **Gevonden** (Claude, datum).
+- **Een voorstel van Claude is nooit een besluit.** Pas als Losseny (of Dennie) het besluit, wordt het "besluit Losseny,
+  datum".
+- Wat Losseny in een sessie zegt, leg je vast als "gezegd door Losseny, datum", letterlijk waar het kan.
+
+## 4. Schrijfregels
+
+- Nederlands, kort en feitelijk; absolute datums ("9 december 2026"), nooit "vandaag" of "morgen".
+- **Geen emoji's.** Zekerheid met tekst: `[gecontroleerd]`, `[onbekend]`, *waarschijnlijk*. Status met woorden: "open",
+  "niet gestart", "klaar".
+- **Niets weggooien.** Fout of vervallen: ~~doorstrepen~~ met datum, wie en waarom.
+- Een dossier heeft bovenaan "Stand" en "Waarom dit bestand bestaat", en onderaan een **Logboek**.
+- Eén feit op één plek; verwijs met een relatieve link in plaats van te kopiëren.
+- Technische stappen uit algemene kennis (niet nagegaan voor deze klant) markeren als "algemene kennis, niet
+  gecontroleerd". Kennisartikelen uit het portaal met de status "Ongetest" altijd zo noemen.
+
+## 5. Bronnen letterlijk
+
+Een mail, ticket of bericht gaat **ongewijzigd** in een bestand, met bovenaan: wat het is, van / aan / cc, datum en tijd
+(Nederlandse tijd), waar het origineel staat (Gmail-onderwerp en thread-id, ticketsleutel, kanaal), bijlagen, wie het
+ophaalde of aanleverde, en waarom het hier staat. Daarna de tekst letterlijk. Ontbreekt iets: `[onbekend]`. Werkwijze:
+skill `verwerk-klantbron`.
+
+## 6. Geheimen en privacy
+
+- **Nooit** wachtwoorden, TeamViewer-ID's en -wachtwoorden, tokens, sleutels of persoonlijke links (agendalinks met token)
+  in een bestand. Schrijf alleen *waar* het staat ("in de kluis, map Sherpa"). Staat er een in een bron: vervangen door
+  `[geheim weggelaten]` en dat in de kop vermelden.
+- Welke kluis: **[onbekend]** op 6 december 2026. Dennie noemt 1Password (vault van DZT, ingericht door Jona); Jona stelde
+  Bitwarden self-hosted voor; oudere notities zeggen Bitwarden. Tot dat besloten is: "de kluis" schrijven.
+- Contactgegevens van klanten (naam, telefoon) mogen in letterlijke bronnen; niet herhalen in dossiers of planningen.
+- Persoonlijke zaken over collega's (bijvoorbeeld een beoordeling van een stagiair) niet verder verspreiden dan de bron.
+
+## 7. Waar je informatie vindt
+
+| Wat | Waar |
+|---|---|
+| Tickets en projecttaken van Losseny | DZT-portaal (connector DZT): `mijn_werk`, `werk_lezen`, `project_taken` |
+| Storingen en procedures | DZT-kennisbank: `kennis_zoeken` |
+| Mail en toezeggingen | Gmail: inbox én `in:sent` (wat Losseny zelf beloofde) |
+| Neryx, WBSO, roadmap | `~/Projects/roadmap` (alleen lezen vanuit hier) |
+
+Teams-meetings zijn niet leesbaar met deze sessie (de Meetings-koppeling mist de rechten); vraag Losseny om het verslag.
+
+## 8. Vaste gegevens
+
+- **Dennie Zaad** is directeur en opdrachtgever van het meeste werk. **Jona van der Kroon** (junior developer en support),
+  **Mahir Ezmar**, **Edwin Nieuwenhuyse** en **Jakub Wieczorek** (stagiair) zijn collega's.
+- **Monk-modus:** twee blokken van minstens 4 uur per week voor Neryx (Dennie, mail "Monk modus en Planning",
+  5 december 2026).
+- **Schepen in de VS:** aan de oostkust is het 6 uur vroeger; contact met de boot vanaf ongeveer 15:00 Nederlandse tijd.
+
+## 9. Git
+
+- Lokale repo, geen remote. Commit na een afgeronde wijziging, met een korte Nederlandse boodschap.
+- Vóór elke commit: de controles van §10, en `git diff --cached` nalopen op geheimen (§6).
+- `.idea/` en `.DS_Store` staan in `.gitignore`.
+
+## 10. Controles na elke wijziging
+
+Vanuit de hoofdmap van dzt-personal:
+
+```bash
+# links (relatieve links naar .md-bestanden)
+find . -path ./.git -prune -o -name '*.md' -print | while read f; do d=$(dirname "$f"); grep -o '](\([^)#]*\.md\)' "$f" | sed 's/](//' | while read l; do case "$l" in http*) continue;; /*) t="$l";; *) t="$d/$l";; esac; [ -f "$t" ] || echo "KAPOT: $f -> $l"; done; done; echo links-ok
+
+# emoji's
+python3 -I -c "
+import re,glob
+p=re.compile('[%s-%s%s-%s%s%s]' % tuple(chr(c) for c in (0x1F300,0x1FAFF,0x2600,0x27BF,0x2B1B,0x2B1C)))
+n={f:len(p.findall(open(f,encoding='utf-8').read())) for f in glob.glob('**/*.md',recursive=True)}
+print('emoji:', {f:c for f,c in n.items() if c})"
+```
+
+Uitzondering: letterlijke bronnen (`*/mail/`, `*/bronnen/`, ticketkopieën) worden niet aangepast; tekens daarin tellen
+niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-sherpa-opdracht.md` (lege vakjes) en
+`port-of-rotterdam/mail/2026-12-04-incident-inc0225752-laptops-verdwenen.md`.
+
+## 11. Skills
+
+| Skill | Gebruik |
+|---|---|
+| `weekplanning` | "Maak de planning voor komende week", "zet de weekplanning op" |
+| `verwerk-klantbron` | Er komt een mail, ticket of bericht over een klant of klus binnen: "verwerk dit", "ik kreeg dit van Dennie", een ticketsleutel |
+
+## Logboek
+
+- **6 december 2026** (Losseny vroeg, Claude schreef): eerste versie, met `git init` en de skills `weekplanning` en
+  `verwerk-klantbron`.

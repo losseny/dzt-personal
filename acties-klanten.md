@@ -1,0 +1,57 @@
+# Acties bij klanten (verplaatst uit de DZT-roadmap)
+
+- **Wat het is:** de acties voor klantwerk die tot 4 december 2026 in
+  `~/Projects/roadmap/04-acties-december-2026.md` stonden, ongewijzigd overgenomen (alleen de links zijn aangepast).
+- **Waarom het hier staat:** besluit van Losseny, 4 december 2026: de roadmap is niet de plek voor zijn eigen taken bij
+  klanten. Verplaatst door Claude.
+- **Let op:** de stand is die van 4 december 2026; vink hier af, niet meer in de roadmap. De verwijzingen B23 tot en met
+  B28 zijn nummers uit het bronnenregister van de roadmap.
+
+## Tata Steel
+
+| | Actie | Waarom nu | Eigenaar | Details |
+|---|---|---|---|---|
+| [ ] | **Tata Steel: datum van de upgrade bevestigen** (5 of 15 december) met Shripad; handleiding en nummer van Amine vragen | Mogelijk al op 5 december | Losseny | H-07; [internal/overdrachtsgesprek-amine.md](/Users/losseny/Projects/roadmap/internal/overdrachtsgesprek-amine.md) |
+| [ ] | **Tata Steel: bij Edwin navragen of de upgrade van rond 15 december nog klopt**, of dat het werk bij de fabrieksstop van 26 januari 2027 valt | De datum is alleen gezegd in het overdrachtsgesprek (1 december 2026). Edwin schreef Conexao op 30 november 2026 dat Tata nog niet op Milestone 2025 R1 draait en geen upgrade heeft gepland | Losseny | [mail aan Conexao](tata-steel/mail/2026-11-30-change-of-dzt-contacts-conexao.md); [mail aan Tata Steel](tata-steel/mail/2026-11-30-wijziging-contactpersonen-dzt.md) |
+| [ ] | **Tata Steel: de halfjaarlijkse upgrade installeren** rond 15 december 2026, na afstemming met hun developer (Shripad); afspraken in de ochtend plannen vanwege het tijdsverschil | Taak van Losseny uit het overdrachtsgesprek met Amine (1 december 2026); de datum is [onbekend] tot Shripad of Edwin hem bevestigt | Losseny | H-07, C-10; [internal/overdrachtsgesprek-amine.md](/Users/losseny/Projects/roadmap/internal/overdrachtsgesprek-amine.md) |
+
+**Stand op 5 december 2026:** de datum is niet bevestigd, of de handleiding (pdf) en het nummer van de developers van
+Amine zijn ontvangen is [onbekend], en in het portaal staat voor deze upgrade geen ticket op naam van Losseny.
+Contacten bij Conexao: Gautam (sales), Shripad (developer), Kamal (leidinggevende).
+
+## KNHS, MY Sherpa, Henz en Harlem
+
+**KNHS (dinsdag 8 december 2026, 09:00; mail van Dennie, B23):** zie [internal/clients/knhs.md](knhs/knhs.md).
+
+| | Actie | Waarom | Eigenaar | Details |
+|---|---|---|---|---|
+| [ ] | **KNHS: hostnaam van het certificaat bepalen en aan Martin bevestigen** (vrijdag 4 december 2026) | Taak van Dennie (B23) | Losseny, met Mahir | KN-01; [internal/clients/knhs.md](knhs/knhs.md) |
+| [ ] | **KNHS: draaiboek van Mahir meelezen** (vrijdag 4 december 2026) | Taak van Dennie (B23) | Losseny | KN-02 |
+| [ ] | **KNHS: verbinding voor dinsdag testen en afspraken over terugdraaien** (uiterlijk maandag 7 december 2026) | Losseny is dinsdag de eerste escalatie, Dennie is in Spanje | Losseny, met Mahir | KN-03, KN-04 |
+| [ ] | **KNHS: met Mahir de upgrade doornemen** (zondag 6 december 2026) | Afspraak uit het teamoverleg (B28) | Losseny, met Mahir | KN-08 |
+| [ ] | **KNHS: dinsdag op afstand meekijken, eerste escalatie** (8 december 2026, vanaf 09:00) | Taak van Dennie (B23) | Losseny | KN-05 |
+
+**MY Sherpa (bericht van Dennie, B24):** Paxton Net2 op de NUC installeren, op afstand; voorstel: Losseny, week van
+7 december 2026. Zie `~/Projects/dzt-personal/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026).
+
+| | Actie | Waarom | Eigenaar | Details |
+|---|---|---|---|---|
+| [ ] | **MY Sherpa: de ETO benaderen en voorstellen, daarna een WhatsApp-groep met Dennie; de vragen later** (B25) | Werkwijze van Dennie; nodig vóór het inplannen | Losseny | SH-01; `~/Projects/dzt-personal/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026) |
+| [ ] | **MY Sherpa: wachtwoorden uit de IT-documentatie opvragen bij Dennie** (in Bitwarden, niet in de repo) (B26) | Nodig voor de controles; de documentatie is mogelijk verouderd | Losseny | SH-03; `~/Projects/dzt-personal/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026) |
+| [ ] | **MY Sherpa: vóór het installeren controleren** wat er echt staat (Paxton-NUC op .80, controllers, VLAN 33, vrij adres, wachtwoorden) en vastleggen (B26) | Yacht Living Solutions kan niet bevestigen dat de documentatie klopt | Losseny en Jona | SH-04 |
+| [ ] | **MY Sherpa: ticketgegevens nalopen, inloggen op de NUC, gegevens verifiëren, back-up maken** ("eventueel vandaag", 3 december 2026) | Afspraak uit het teamoverleg (B28) | Losseny | SH-05 |
+| [ ] | **MY Sherpa: met de CTO afstemmen (haast? oude NUC kapot?) en documenteren in het portaal** (4 december 2026, middag) | Afspraak uit het teamoverleg (B28) | Losseny | SH-06 |
+| [ ] | **MY Sherpa: Teams-overleg met z'n vieren** (4 december 2026, rond 15:00) | Dennie plant het in (B28) | Dennie; Losseny neemt deel | SH-07 |
+| [ ] | **MY Sherpa: klus inplannen en uitvoeren**, niet op dinsdag 8 december 2026 (KNHS); volgens B28 een migratie op een avond, niet op vrijdagmiddag | Verzoek van Dennie (B24, B28) | Losseny en Jona | SH-02 |
+
+**Henz en Harlem (teamoverleg, B28):** zonder eigenaar of datum; zie [internal/clients/henz.md](henz/henz.md)
+(controle van de monitoring, HZ-01) en [internal/clients/harlem.md](harlem/harlem.md) (troubleshoot-document
+voor Jacob, HA-01).
+
+## Logboek
+
+- **4 december 2026** (besluit Losseny, uitgevoerd door Claude): verplaatst uit de roadmap.
+- **5 december 2026** (verzoek Losseny: "zet dit als taak dzt personal waar ik achter aan moet"; uitgevoerd door
+  Claude): bij Tata Steel twee opvolgacties toegevoegd (navragen bij Edwin, de upgrade installeren) en de stand
+  vastgelegd. Bron van de taak: de samenvatting van het overdrachtsgesprek met Amine (1 december 2026). De twijfel over
+  de datum komt uit de mails van Edwin van 30 november 2026.

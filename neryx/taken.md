@@ -1,0 +1,140 @@
+# Eigen taken rond Neryx
+
+- **Wat het is:** taken van Losseny rond Neryx die geen klantwerk zijn en niet in de DZT-roadmap horen (besluit van
+  Losseny, 4 december 2026: eigen taken staan in `dzt-personal`, niet in de roadmap). Taken voor klanten staan in
+  `../acties-klanten.md`.
+- **Aangemaakt:** 5 december 2026, door Claude, op verzoek van Losseny (*"belangrijk dat we hier een taak van maken om zijn
+  vraag te beantwoorden in dzt personal"*).
+
+## Open
+
+### 1. De vraag van Dennie over integrators beantwoorden (vraag 7)
+
+- **Van wie:** Dennie, mail van vrijdag 4 december 2026, 14:17 ("Neryx-roadmap definitief: technische check vóór SubVice"),
+  vraag 7: *"Hoe groot is de stap van single-tenant naar multi-tenant met org_id? En kunnen integrators dezelfde TOTP-login
+  gebruiken als de operator-app?"*
+- **Uiterlijk:** woensdag 9 december 2026 (de termijn van Dennie voor de hele reactie).
+- **Stand 6 december 2026:** beantwoord in mail 3 (`../wbso/mail-3-antwoorden-op-je-vragen.md`, vraag 7), verstuurd aan Dennie
+  op 6 december 2026. Raming 80 tot 160 uur (raming van Claude, overgenomen door Losseny). Open: het antwoord van Dennie op
+  de wedervraag wat een integrator moet kunnen (alleen meekijken, of ook ingrijpen). Dennie is op zakenreis.
+- **Waarom het een eigen taak is:** bij het bespreken van de functiekaart (punt F-10, 5 december 2026) oordeelde Losseny
+  "gewoon werk" voor de WBSO, maar wel belangrijk genoeg om er een taak van te maken. Een integrator is een
+  installatiebedrijf dat Neryx zou afnemen voor zijn eigen klanten; nu gebruikt alleen DZT het.
+- **Waar het antwoord komt:** in `../wbso/concept-reactie-dennie-roadmap-v2.md`, deel 3, vraag 7. Daar staat nog één
+  invulplek: de inschatting van de omvang.
+
+**Wat er al uit de code bekend is** (neryx `c4df0cb`; uitwerking in
+`~/Projects/roadmap/internal/neryx-functiekaart.md` §4.4; niets getest, wat in de productiedatabase staat is niet gezien):
+
+| Wat er is | Wat ontbreekt |
+|---|---|
+| De rol "integrator" bestaat | Een integrator kan niet inloggen: de rol staat op geen van de twee inlogoppervlakken (`server/auth/surfaces.py:4-7`) |
+| Organisaties van de soort "integrator", met klanten eraan gekoppeld, bestaan in de database | Ze zijn niet aan te maken of te koppelen via de API (`server/routers/organizations.py` kent geen "kind" en geen "integrator_id"); alleen rechtstreeks in de database |
+| Afscherming per organisatie werkt en sluit bij twijfel | Instellingen, AI en playbooks gelden voor de hele vloot, niet per organisatie |
+| Een integrator heeft een maandquotum voor "waarom"-vragen en kan een geval aan DZT overdragen | De rol kan niets met toegang op afstand, RDP of automatisering |
+| | De tweede factor (TOTP) geldt alleen voor admin en technicus, op het publieke operatoradres |
+| | Een integrator die de lijst van goedkeuringen opvraagt, krijgt een fout (afgeleid door een lezer, niet nagelezen) |
+
+**Wat ik zelf nog moet doen:**
+
+- [ ] De omvang inschatten. Onderdelen om te schatten: (1) inloggen voor integrators, met tweede factor; (2) organisaties
+      aanmaken en klanten koppelen in het beheer; (3) instellingen per organisatie in plaats van voor de hele vloot;
+      (4) bepalen wat een integrator mag met toegang op afstand en goedkeuringen; (5) schermen voor de integrator (de
+      operator-app staat in een andere repo en is niet bekeken).
+- [ ] Het antwoord op het tweede deel formuleren: dezelfde TOTP-login als de operator-app kan nu niet; wat is ervoor nodig.
+- [ ] De invulplek bij vraag 7 in de conceptreactie invullen.
+- [ ] Navragen bij Dennie wat een integrator moet kunnen (alleen meekijken, of ook ingrijpen); dat bepaalt de omvang.
+
+### 2. Nakijken of de back-up van Neryx loopt, en wie hem kan teruglezen
+
+- **Waarom:** bij het bespreken van de functiekaart (punt F-12, 5 december 2026) oordeelde Losseny "gewoon werk" voor de
+  WBSO, en vroeg hij dit als taak hier te zetten. Het is het dringendste punt van de reeks: als de back-up niet loopt en de
+  server uitvalt, zijn de gegevens van alle klanten weg.
+- **Uiterlijk:** de week van 7 december 2026 (voorstel van Claude, overgenomen door Losseny op 6 december 2026).
+- **In het portaal** (aangemaakt door Claude op 6 december 2026, op verzoek van Losseny: *"maak ook taken voor dinsdag"*;
+  project "DZT Intern - Neryx"; ~~deadline dinsdag 8 december 2026~~ zonder deadline, weggehaald op 6 december 2026 op
+  verzoek van Losseny, die met "dinsdag" het gedane werk van dinsdag 1 december bedoelde): PRO-1456 (deze taak, de back-up), PRO-1457 (punten 2 en
+  3 uit mail 1 naspelen), PRO-1458 (playbooks in de productiedatabase) en PRO-1459 (ONVIF-herstart per merk).
+- **Wat er uit de code en de documentatie bekend is** (neryx `c4df0cb`; uitwerking in
+  `~/Projects/roadmap/internal/neryx-functiekaart.md` §6; **niets is op de server zelf nagekeken**):
+  - Er is een back-up gebouwd: elke nacht om 03:10 een dump van de database, versleuteld, naar opslag buiten de deur,
+    8 dagen bewaard (`infra/backup/` in neryx).
+  - De README van neryx zegt dat het toegangsbewijs voor die opslag "Nog aan te maken" is (regel 86, zelf nagelezen
+    door Claude). Dan loopt de back-up *waarschijnlijk* niet.
+  - De README van de back-up zegt: "No alert when the backup fails or goes stale" (regel 27, zelf nagelezen).
+  - Volgens de README staat de sleutel om een back-up terug te lezen alleen op de Mac van Amine (gelezen door een lezer,
+    niet zelf nagelezen). Amine is sinds 30 november 2026 weg.
+  - De tien achtergrondtaken van de server draaien zonder toezicht (CC-32 in de roadmap).
+
+**Wat ik zelf moet doen:**
+
+- [ ] Op de productieserver nakijken of de back-up loopt: `systemctl list-timers db-backup`, en of er recente bestanden in
+      de opslag staan.
+- [ ] Navragen bij Dennie of het toegangsbewijs voor de opslag is aangemaakt (volgens de README ligt dat bij hem).
+- [ ] Navragen bij Amine of Dennie waar de sleutel staat om een back-up terug te lezen, en die veiligstellen (alleen
+      vastleggen wáár hij staat, nooit de sleutel zelf; zie `internal/geheimen-en-sleutels.md` in de roadmap).
+- [ ] Eén keer proberen een back-up terug te lezen op een testmachine.
+- [ ] Daarna, als werk aan Neryx: een waarschuwing als de back-up mislukt of te oud is, en toezicht op de achtergrondtaken.
+
+### 3. De twee draft-PR's van de Server Guardian lezen
+
+- **Wanneer:** maandag 7 december 2026, samen met het werk voor Sherpa (Losseny, 6 december 2026: *"ik pak het maandag op en
+  niet na maandag"*; eerder: Losseny, 6 december 2026: *"pas morgen aan naar na maandag samen
+  met sherpa"*). ~~Zondag 6 december 2026 (Losseny, 5 december 2026: *"zet dat ik de draft morgen oppak"*).~~
+- **Wat:** `milestone-toolkit` #1 (Guardian 4.4.0 / toolkit 2.4.0) en `neryx` #2 (Neryx leest de Guardian uit); mail van Dennie
+  van 2 december 2026, 14:23. Volgens die mail: beide draft, de test van de toolkit 30 van 30, de tests van Neryx nog niet
+  gedraaid, niet getest op een echte Windows-server als SYSTEM.
+- **Waar op letten:** de beveiligingsfix (scripts die alleen door beheerders te wijzigen zijn); "één hersteller per service";
+  wat de Guardian al meet voor de drie vraagstukken die eraan raken (geheugen, een service die draait maar niets doet, wie
+  mag herstellen).
+- **Nodig:** toegang tot GitHub in de terminal (`gh auth login`); in de sessie van 5 december 2026 kon Claude de PR's niet
+  inzien.
+- **Daarna:** Dennie laten weten wat je ervan vindt (staat zo in mail 3, vraag 9).
+
+### 4. Wat Dennie vraagt in zijn reacties van zondag 6 december 2026
+
+- **Bron:** twee mails van Dennie van 6 december 2026: 08:42 (antwoord op "Neryx: zeven dingen die mogelijk fout gaan") en
+  10:23 (antwoord op "WBSO en de Neryx-roadmap: drie dingen om samen te beslissen"). Gelezen door Claude op verzoek van
+  Losseny; hier alleen de taken, de inhoud komt in de roadmap zodra de branch van Dennie is opgehaald.
+- **Uiterste datum voor de WBSO:** vrijdag 18 december 2026 (Dennie, 6 december 2026).
+
+**Voor de WBSO:**
+
+- [ ] Thomas van SubVice mailen met de vragen, met Dennie in cc (de drie vragen uit mail 2: hoe controleert RVO achteraf,
+      wat als we minder uren maken dan begroot, kan er later een vraagstuk bij).
+- [ ] De branch `verwerking-dennie-6dec` in dzt-roadmap samenvoegen (bron B44 en hoofdstuk 12 van het overleg). Eerst
+      ophalen: `git fetch origin`; Claude kon dat op 6 december 2026 niet (geen toegang tot GitHub in de sessie).
+- [ ] De twee nieuwe PDF's nalezen (WBSO 2027 en intern; links in de mail), vooral de tekst van T4 en T5 en het stuk over
+      de box.
+
+**Voor de back-up** (hoort bij taak 2 en bij PRO-1405 en PRO-1456 in het portaal):
+
+- [ ] Vaststellen of de back-up de afgelopen dagen liep: laatste object in R2, datum en grootte. Het Cloudflare-account
+      stond op naam van Amine; hing het token daaraan, dan kan de back-up sinds 1 december 2026 stilliggen.
+- [ ] Het Cloudflare-account van Amine overzetten naar DZT en de back-up daarin meenemen (token op naam van DZT).
+- [ ] Bij Jona navragen of de sleutel in de DZT-vault van 1Password staat, en of de restore van 25 november 2026 met Amine
+      is gelukt. (De README van neryx noemt Bitwarden; Dennie noemt 1Password.)
+- [ ] Eén echte restore op een losse machine, niet op prod.
+- [ ] Een melding als de back-up mislukt, naar support@.
+- [ ] Meten hoeveel ruimte de schijf van de database nog heeft en wanneer die vol is.
+
+**Voor de andere punten uit mail 1:**
+
+- [ ] Punt 2 en 3 naspelen op de testopstelling (PRO-1457); kijken of het overlapt met DZT-30 en daar afvinken wat gedaan is.
+- [ ] Punt 4: nakijken hoe de shell op afstand staat op de vijf actieve sites, en het aan Dennie melden **voordat** er iets
+      bij een klant wordt gewijzigd.
+- [ ] Punt 5, 6 en 7 als dev-item in het portaal zetten.
+
+**Overig:**
+
+- [ ] Meedoen aan de proefweek van het teambord in het portaal.
+- [ ] De mail "Neryx Client Guardian 0.5.0: overzicht en voorstel om te testen" lezen (6 december 2026, 21:02, aan Losseny
+      en Jona; niet geopend door Claude).
+
+**Vervallen door zijn antwoord:** de raming voor integrators (taak 1: "we bouwen niets voor integrators"); de PGZ-spike zoals
+beschreven in mail 3 (privacyzones gaan uit de WBSO, Mahir doet de proef); het nagaan van ONVIF als eerste route (PRO-1459:
+Dennie wil eerst de PoE-poort, daarna per merk een eigen route).
+
+## Klaar
+
+(nog niets)

@@ -1,0 +1,421 @@
+# Klant MY Sherpa: Paxton Net2 installeren op de NUC (op afstand)
+
+**Stand:** 3 december 2026 · **Bron:** B24 (bericht van Dennie,
+[../bronnen/2026-12-03-bericht-sherpa-paxton.md](bronnen/2026-12-03-bericht-sherpa-paxton.md)), B02 (dzt-docs,
+`code/romea-dooralarm/architectuur.md`), B25 (instructie van Dennie over het contact,
+[../../bronnen/2026-12-03-bericht-dennie-whatsapp-eto.md](bronnen/2026-12-03-bericht-dennie-whatsapp-eto.md)), B26 (twee
+ticketopmerkingen over de IT-documentatie van het schip,
+[../../bronnen/2026-12-03-ticket-sherpa-it-documentatie.md](bronnen/2026-12-03-ticket-sherpa-it-documentatie.md)), B27 (ticketomschrijving met
+opdracht en checklist, [../../bronnen/2026-12-03-ticket-sherpa-opdracht.md](bronnen/2026-12-03-ticket-sherpa-opdracht.md)), B28 (verslag van het
+teamoverleg, [../../bronnen/2026-12-03-verslag-teamoverleg.md](../overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
+
+**Waarom dit bestand bestaat:** Dennie stelt voor dat Losseny deze klus volgende week (week van 7 december 2026) doet
+(B24). Hier staan wat er gevraagd is, wat DZT al weet over Paxton Net2, en de vragen die vóór het inplannen beantwoord moeten
+zijn. ~~**Planning:** dinsdag 8 december 2026 is Losseny de eerste escalatie bij KNHS
+([knhs.md](../knhs/knhs.md)); deze klus dus niet op dinsdag.~~ Vervallen: Losseny gaat niet naar KNHS (gezegd door
+Losseny, 6 december 2026). Planning: §2e en [planning-week-50.md](../planning/2026/december/planning-week-50.md).
+
+**WBSO:** software installeren is beheer en telt niet als S&O (Regeling art. 2 onder b en s). *Wie/wanneer:* inschatting
+Claude, 3 december 2026.
+
+## Contact met de klant
+
+**Werkwijze** (*bron:* B25, **besluit** Dennie, doorgegeven door Losseny op 3 december 2026: "je kan het beste die eto appen en dan een
+app groep opzetten met mij erbij"; **volgorde besloten door Losseny**, 3 december 2026):
+
+1. Losseny benadert de **ETO** zelf en stelt zich voor (privéappje).
+2. Daarna maakt Losseny een **WhatsApp-groep** aan ~~met de ETO, Dennie en zichzelf~~ met vier leden: de ETO, Dennie, Jona
+   en Losseny (gezegd door Losseny, 3 december 2026).
+3. **De vragen komen later** (zie §3), in de groep.
+
+**Contactpersoon:** de ETO van de MY Sherpa; naam [onbekend]. Taal: **Engels** (besluit Losseny, 3 december 2026).
+*Onduidelijk* (Gevonden, Claude, 3 december 2026): B27 noemt "CTO Yacht Sherpa plus één contact", gedeeld door Dennie in
+WhatsApp; B25 en dit bestand noemen de ETO. *Waarschijnlijk* is dezelfde persoon bedoeld (CTO als verschrijving van ETO);
+wie het tweede contact is: [onbekend]. *Aanvulling 3 december 2026:* ook B28 spreekt van "de CTO van Sherpa", met wie
+Dennie al sprak. Of CTO en ETO dezelfde persoon zijn, is daarmee nog steeds [onbekend] (vraag P-12).
+
+**Tijdsverschil** (*bron:* B27): het schip ligt in de VS; aan de oostkust is het 6 uur vroeger dan in Nederland. Volgens
+B27 werken de middag en het begin van de avond (Nederlandse tijd) het best. *Opdrachtgever:* Yacht Living Solutions
+("Project van Yacht Living Solutions", B27).
+
+**Rolverdeling** (gezegd door Losseny, 3 december 2026): **Dennie** geeft leiding en houdt het overzicht; **Jona en Losseny** voeren
+de installatie uit. De groep is vooral voor afstemming en om te zorgen dat alles goed gaat.
+
+**Stap 1, privéappje aan de ETO** (*opgesteld door Claude met Losseny; verstuurd door Losseny op 3 december 2026, zonder naam*):
+
+> Hi, this is Losseny from DZ Technologies. Dennie asked me to help you with the Paxton Net2 installation on your new
+> NUC. I'll set up a WhatsApp group with Dennie and you so we can plan it together. Speak soon!
+
+**Stap 2, intro in de groep** (*opgesteld door Claude met Losseny, 3 december 2026; alleen de intro en waar de groep voor is, zonder
+vragen (besluit Losseny); verstuurd: [onbekend], zie de tabel*):
+
+> Hi all, welcome! I've set up this group to coordinate the Paxton Net2 installation on the NUC. Dennie will oversee the
+> project, and Jona and I will carry out the installation. We'll use this group to plan and keep everyone updated.
+
+~~Eerdere concepttekst: "Hi both, here's the group for the Net2 installation on the NUC. I'll share a few questions shortly
+so we can plan the session."~~ Vervangen op 3 december 2026: de groep heeft vier leden, en de vragen komen later.
+
+Groepsnaam (voorstel): "Sherpa – Paxton Net2 (DZT)".
+
+**Concepttekst stap 3, de vragen** (*concept; bewust nog niet sturen, besluit Losseny, 3 december 2026*):
+
+> To plan it, could you let me know:
+> 1. How can I connect to the NUC remotely (e.g. TeamViewer, AnyDesk, RDP)?
+> 2. Do you already have a Net2 licence (Lite or Pro)?
+> 3. Is it just the software install, or do you also want doors, users and tags set up?
+> 4. When suits you next week? I'm flexible, except Tuesday. Afternoon or early evening Dutch time (morning or midday
+>    for you) works best for us.
+> 5. We understand the new NUC replaces the old one and takes over its IP address and the Net2 database. Is that
+>    right, and is the old NUC still working?
+
+*Vraag 5 toegevoegd* op verzoek van Losseny, 3 december 2026 (P-9, uit B26). ~~Eerste tekst: "Is the new NUC replacing
+the existing Paxton NUC (MY815-Paxton001), or will it be a second one? If it's a replacement, should we move the existing
+Net2 database over to it?"~~ Op 3 december 2026 herschreven als bevestiging (**besluit** Losseny), omdat Dennie het
+antwoord al gaf in het teamoverleg (B28, §2c); het tweede deel vraagt naar P-11 (is de oude NUC kapot?). *Tijdsvenster bij vraag 4:* ~~voorstel
+(Claude, 3 december 2026), niet besloten~~ **besluit** Losseny, 3 december 2026: toegevoegd vanwege het tijdsverschil met
+de oostkust van de VS (B27).
+
+| Stap | Verstuurd (wanneer, door wie) | Reactie |
+|---|---|---|
+| 1. Privéappje aan de ETO | 3 december 2026, Losseny | "oke copy that" (de ETO; doorgegeven door Losseny, 3 december 2026) |
+| 2. Groep aangemaakt (ETO, Dennie, Jona, Losseny) en intro gestuurd | Gestart door Losseny op 3 december 2026; [onbekend] of de intro al verstuurd is | — |
+| 3. Vragen gestuurd | Nog niet; later (besluit Losseny) | — |
+
+## 1. Wat er gevraagd is
+
+*Bron:* B24. **Gezegd** door Dennie: "Paxton net2 software installeren op de NUC die ze hebben gekocht op de MY sherpa
+(remote), kunnen jullie dit inplannen en uitvoeren? misschien wat voor Losseny volgende week?"
+
+## 2. Wat DZT al weet over Paxton Net2
+
+| Wat | Bron |
+|---|---|
+| In het project RoMEA DoorAlarm is Paxton Net2 gekoppeld aan Milestone XProtect via de ORBNET-plugin | B02 `code/romea-dooralarm/architectuur.md:28, 57` |
+| Bij Harlem (Superyacht Tech Hub) zijn Paxton-deuren met tags geïnstalleerd | B06; [overdrachtsgesprek-amine.md](/Users/losseny/Projects/roadmap/internal/overdrachtsgesprek-amine.md) |
+| Over de MY Sherpa staat nog niets in de dzt-docs of in deze roadmap | Gezocht door Claude, 3 december 2026 |
+
+*Vraag:* wie bij DZT heeft Net2 eerder geïnstalleerd (bij Harlem of RoMEA), en is daar een werkwijze van?
+
+## 2a. IT-documentatie van het schip (B26): startpunt, niet waarheid
+
+*Bron:* B26, twee ticketopmerkingen aan Losseny (schrijver en datum [onbekend]; aangeleverd door Losseny op 3 december 2026).
+Die vatten de "IT-Documentation V5.0" van MY 815 (= M/Y Sherpa) samen; **gezegd** in B26: Dennie heeft dat document gedeeld.
+Het document zelf is niet aangeleverd.
+
+**Betrouwbaarheid.** **Gezegd** (B26, tweede opmerking): Mathew van Yacht Living Solutions kan niet bevestigen dat de
+documentatie nog klopt; zij hebben de afgelopen jaren weinig aan het schip gedaan. Alles in de tabel hieronder is daarom
+`[onbekend]` tot het aan boord of op afstand is nagegaan. Niets hiervan is door Claude te controleren: het gaat om het netwerk
+van het schip, niet om code.
+
+**Wachtwoorden:** staan in het documentatiebestand bij Dennie, bewust niet in het ticket (B26). Opvragen bij Dennie en in
+Bitwarden bewaren; **niet** in deze repo (CLAUDE.md §6).
+
+| Onderdeel | Volgens de documentatie (B26) | Aangetroffen (datum, wie) |
+|---|---|---|
+| VLAN voor CCTV en security | VLAN 33, `10.1.33.0/24`, gateway `10.1.33.254` | [onbekend] |
+| Bestaande Paxton-server | NUC "MY815-Paxton001", `10.1.33.80`, switchpoort 1/0/42 op MY815_CCTV_ASW001 ("LAN NUC Paxton"), met een Net2-login | [onbekend]; Net2-versie [onbekend] |
+| Net2-controller LD Crew Entrance | `10.1.33.85`, poort 1/0/45 | [onbekend] |
+| Net2-controller MD Crew Entrance | `10.1.33.86`, poort 1/0/47 | [onbekend] |
+| Net2-controller MEC | in de lijst, maar zonder IP-adres | [onbekend]; bestaat hij? |
+| Deurintercom | Axis P8221, `10.1.33.95`; de deurtelefoon op DHCP | [onbekend] |
+| Switches | Cisco 2960-X: MY815_CCTV_ASW001 (48 poorten), ASW002 (24 poorten) | [onbekend] |
+| CCTV-NUC's | `10.1.33.70` tot `.72` | [onbekend] |
+| Milestone-server | `10.1.33.15` | [onbekend] |
+| Vrij adres voor de nieuwe NUC | in VLAN 33; `.80` is bezet | [onbekend]; nog te kiezen |
+
+**Wat dit nieuw maakt** (*Gevonden*, Claude, 3 december 2026, uit B26):
+
+1. **Er staat al een Paxton-NUC met Net2** (volgens de documentatie). B24 sprak van "de NUC die ze hebben gekocht"; dat
+   kan een **vervanger** zijn of een **tweede** machine. Dat verandert de klus: bij vervanging moet de bestaande
+   Net2-database mee (back-up vóór de start, en *waarschijnlijk* een migratie naar de nieuwe installatie). Deze vraag stelt
+   B26 zelf ("Vraag de boot dus eerst").
+2. **Er zijn controllers aan boord** (twee met een IP-adres, mogelijk een derde, MEC). Daarmee is P-4 grotendeels
+   beantwoord: het gaat *waarschijnlijk* niet alleen om software, want de controllers moeten in Net2 zichtbaar zijn.
+3. **Er draait Milestone in hetzelfde VLAN** (`10.1.33.15`). Dat maakt P-5 (koppeling met Milestone, zoals bij RoMEA)
+   relevanter; of die koppeling er nu is of gewenst is: [onbekend].
+4. **Springplank voor remote** (**voorstel** in B26): een sessie op een CCTV-NUC of de Milestone-server, die in hetzelfde
+   VLAN zitten. Dat is een mogelijk antwoord op P-1; hoe DZT op die machines komt, is nog [onbekend].
+
+**Controlelijst vóór het installeren** (*bron:* B26, gevraagd aan Losseny; kolom "Aangetroffen" hierboven invullen):
+
+| # | Controle | Uitkomst |
+|---|---|---|
+| C-1 | Bestaat de Paxton-NUC op `10.1.33.80` nog, en draait daar Net2? Welke versie? | open |
+| C-2 | Zijn de controllers op `.85` en `.86` bereikbaar? Is er een derde (MEC), en zo ja op welk adres? | open |
+| C-3 | Klopt VLAN 33 (`10.1.33.0/24`, gateway `.254`)? Welk adres is vrij voor de nieuwe NUC? | open |
+| C-4 | Werken de wachtwoorden uit de documentatie nog? | open |
+| C-5 | Vastleggen wat er is aangetroffen, zodat er na de klus een kloppende documentatie is | open |
+
+*Aanvulling* (voorstel Claude, 3 december 2026, niet besloten), algemene kennis en niet gecontroleerd voor dit schip:
+kies een vrij adres pas na een controle op het netwerk (bijvoorbeeld een ping of de ARP-tabel van de switch) én navraag,
+omdat apparaten op DHCP (zoals de deurtelefoon) niet in de lijst staan; en leg de uitkomst van C-5 vast in een
+klantdossier in dzt-docs en als bijgewerkte versie van de IT-documentatie, met de vraag aan Dennie wie die bijhoudt.
+
+## 2b. Checklist uit het ticket (B27)
+
+*Bron:* B27, ticketomschrijving (schrijver [onbekend]; vraag van Dennie, 3 december 2026). Uitvoering "het liefst volgende
+week" (week van 7 december 2026). De kolom "Hoort bij" is een koppeling door Claude (3 december 2026).
+
+| # | Punt uit de checklist | Hoort bij | Stand |
+|---|---|---|---|
+| T-1 | Contact gelegd met de boot en een moment afgesproken | Contact met de klant; SH-01 | deels: contact gelegd op 3 december 2026 (stap 1); moment nog niet afgesproken |
+| T-2 | Remote toegang tot de NUC geregeld | P-1; springplank in §2a | open |
+| T-3 | Net2-versie afgestemd (welke versie, licentie, of er al een Net2-database of ACU's zijn) | P-3, P-9; C-1, C-2 | open; volgens B26 zijn er al een Net2-installatie en controllers, nog niet nagegaan |
+| T-4 | Net2 geïnstalleerd en getest | SH-02; §4 stap 3 | niet gestart |
+| T-5 | Opgeleverd en vastgelegd in de documentatie van het project | C-5; §4 stap 4 | niet gestart |
+
+*ACU* staat *waarschijnlijk* voor access control unit, de Net2-controllers (algemene kennis Claude, niet gecontroleerd).
+
+## 2c. Stand na het teamoverleg (B28, *waarschijnlijk* 3 december 2026)
+
+*Bron:* B28, onderdeel "Sherpa: Paxton naar nieuwe NUC" en de volgende stappen. **Gezegd** in het overleg; wie wat zei
+staat erbij als de bron het noemt.
+
+**Wat de klus is** (gezegd in B28): het Paxton-systeem **met database** moet naar een **nieuwe NUC**, die het **IP-adres van
+de oude NUC** krijgt, zodat de controllers er vanzelf naartoe verbinden. Daarmee is P-9 grotendeels beantwoord: het is een
+**vervanging met migratie**, geen tweede machine. Nog niet bevestigd door de boot zelf.
+
+**Gezegd door Dennie** (B28):
+- Hij sprak de CTO al. Eerst afstemmen wat ze willen en **of er haast is** (is de oude NUC kapot?).
+- Een migratie op **vrijdagmiddag** vindt hij **gevaarlijk**: de deuren van de boot hangen eraan. Zonder haast liever een
+  plan maken en het **volgende week op een avond** uitvoeren.
+- Hij is volgende week in Spanje en overdag minder bereikbaar; dat is een goede test of toegang en gegevens voor het team
+  goed geregeld zijn.
+
+**Planning uit het overleg:**
+
+| Wanneer | Wat | Wie |
+|---|---|---|
+| 3 december 2026 ("eventueel vandaag") | Ticketgegevens nalopen, inloggen op de NUC, gegevens verifiëren en een back-up maken | Losseny |
+| 4 december 2026, middag | Met de CTO van de Sherpa afstemmen en dit documenteren in het portaal | Losseny |
+| 4 december 2026, rond 15:00 | Teams-overleg van een half uur met z'n vieren over de Sherpa | Dennie plant het in |
+| Week van 7 december 2026, op een avond | Migratie, als er geen haast is | Losseny en Jona |
+
+*Tijdsverschil* (B27): een avond in Nederland is de middag aan de oostkust van de VS; dat past bij beide kanten.
+
+**Wat dit verandert** (*Gevonden*, Claude, 3 december 2026):
+1. **C-3 (vrij adres) wordt anders:** de nieuwe NUC krijgt `.80`. Een vrij adres is alleen nodig om de nieuwe NUC vooraf
+   klaar te zetten naast de oude. *Voorstel* (Claude, niet besloten; algemene kennis): de oude NUC pas van het netwerk
+   halen of een ander adres geven vlak voordat de nieuwe `.80` krijgt, om een IP-conflict te voorkomen, en de oude NUC
+   bewaren tot de nieuwe werkt (terugvaloptie).
+2. **Vraag 5 in het concept** (stap 3) is nu deels bekend via Dennie. ~~*Voorstel* (Claude, niet besloten)~~
+   **Besluit** Losseny, 3 december 2026 (uitgevoerd): de vraag herformuleren als bevestiging ("We understand the new NUC replaces the old one and takes over its IP address and the
+   Net2 database. Is that right, and is the old NUC still working?").
+3. **Documenteren:** het overleg zegt "in het portaal"; §4 stap 4 stelde een klantdossier in dzt-docs voor. Waar het
+   komt, beslist Losseny of Dennie.
+4. **Leiding:** Dennie is volgende week overdag minder bereikbaar; de rolverdeling (Dennie leiding) blijft, maar Losseny
+   en Jona moeten de toegang en de wachtwoorden (SH-03) vóór die week hebben.
+
+## 2d. Stand op 6 december 2026
+
+*Bronnen:* mail van Dennie, 5 december 2026, 15:50, onderwerp "Sherpa Paxton" (Gmail, thread-id `1a246aff69fc75ca`;
+aan Losseny en Jona, cc Mahir en Edwin); antwoorden van Losseny in een sessie met Claude, 6 december 2026.
+
+**Gezegd door Dennie** (mail, 5 december 2026), letterlijk: "Gaan jullie maandag sherpa oppakken? Desnoods met Mahir als
+dat beter uitkomt? Belangrijk om deze goed en snel op te pakken."
+
+**Gezegd door Losseny** (6 december 2026):
+- Het gesprek met de CTO (SH-06) **heeft nog niet plaatsgevonden**. Maandag 7 december 2026 bepalen hoe de ontbrekende
+  informatie wordt opgehaald en wat aan de CTO gevraagd wordt.
+- De CTO heeft **TeamViewer-gegevens voor de oude én de nieuwe NUC** gestuurd. Daarmee is P-1 *waarschijnlijk*
+  beantwoord; of het werkt, wordt maandag nagegaan. Gegevens in Bitwarden, niet in dit bestand.
+- De stand van de nieuwe NUC (Windows, netwerk, Net2) uitzoeken via TeamViewer.
+- **Besluit** Losseny: een van de eerste stappen is **de back-up van de Net2-database, vóórdat er ook maar iets
+  verandert**.
+
+**Welke wachtwoorden nog nodig kunnen zijn** (*toelichting* Claude, 6 december 2026; uit B26, verder algemene kennis, niet
+gecontroleerd): TeamViewer geeft toegang tot het scherm, niet per se tot de programma's. Nodig kunnen zijn: (1) de
+**Net2-login** op de oude NUC (B26 noemt "met een Net2-login"), *waarschijnlijk* nodig om de back-up te maken; (2) een
+**Windows-account** als TeamViewer op een vergrendeld scherm uitkomt; (3) de **switches** (Cisco) alleen als er poorten of
+de ARP-tabel bekeken moeten worden. Welke er precies in IT-Documentation V5.0 staan: [onbekend].
+
+**Gezegd door de CTO** (doorgegeven door Losseny, 6 december 2026; kanaal en datum [onbekend]): het heeft **geen haast**.
+**Besluit** Losseny (6 december 2026): wel deze week afronden. Daarmee is P-11 beantwoord wat de haast betreft; of de oude NUC
+nog goed werkt, blijkt maandag via TeamViewer.
+
+## 2e. Plan voor de week van 7 december 2026
+
+*Opgesteld door:* Claude, op verzoek van Losseny, 6 december 2026. **Voorstel, nog niet besloten**, behalve wat er als besluit
+bij staat. Technische stappen zijn algemene kennis van Claude en **niet gecontroleerd** voor Net2 of dit schip; die staan
+als [onbekend] tot ze zijn nagegaan.
+
+**De kern van de opdracht** (*samenvatting* Claude, 6 december 2026, uit B28 en B24): de deuren van de MY Sherpa
+worden bediend door Paxton Net2, dat op een oude NUC draait. Die NUC wordt vervangen door een nieuwe. Net2 moet daarom
+**met de bestaande database** (gebruikers, tags, rechten) naar de nieuwe NUC, en de nieuwe NUC krijgt **het IP-adres van
+de oude** (`.80`), zodat de controllers hem vanzelf vinden. Dat gebeurt op afstand, met een schip in de VS. Het doel: de
+bemanning merkt er niets van. Wat het mag kosten: niets van de database, en geen deuren die niet meer bij te werken zijn.
+Daarom komt de back-up eerst en blijft de oude NUC de terugvaloptie. Het ticket zegt "installeren"; het is een
+**vervanging met migratie**. Dennie gebruikt de klus ook als test of het team het zonder hem kan (B28).
+
+**Vaste punten in de week** (bijgewerkt 6 december 2026 na correcties van Losseny: hij gaat niet naar KNHS, en de
+Paxton-training staat los van Sherpa):
+
+| Dag | Wat ligt er al | Gevolg voor Sherpa |
+|---|---|---|
+| Maandag 7 december | — | Kijken en een back-up maken; vragen aan de CTO |
+| Dinsdag 8 december | — | De nieuwe NUC klaarzetten |
+| Woensdag 9 december | — | Ga of geen ga om 16:00; 's avonds de overstap |
+| Donderdag 10 december | Paxton-training in Breda, de hele dag (los van Sherpa) | Geen Sherpa-werk |
+| Vrijdag 11 december | — | Afronden; geen overstap (Dennie, B28: niet op vrijdag) |
+
+Tijdsverschil: 's avonds 19:00 in Nederland is 13:00 aan de oostkust van de VS (B27).
+
+### Fase 0. Maandag 7 december: verkennen, niets veranderen
+
+Wie: Losseny (Jona als hij tijd heeft). Dennie lezen mee per mail.
+
+1. De TeamViewer-gegevens van de CTO in Bitwarden zetten; nagaan of de oude en de nieuwe NUC allebei bereikbaar zijn.
+2. ~~**Oude NUC, eerst de back-up**~~ **Geen back-up bij de verkenning** (besluit Losseny, 6 december 2026: zolang er
+   alleen gekeken wordt, hoeft het niet; de back-up komt vóór de eerste echte handeling, zie fase 1). Wel uitzoeken
+   **hoe** Net2 een back-up maakt en terugzet ([onbekend], in de Paxton-documentatie).
+3. **Oude NUC, alleen kijken:** Windows-versie, Net2-versie en soort (Lite of Pro), licentie, IP-instellingen (adres,
+   gateway, DNS), en in Net2 welke ACU's online staan (`.85`, `.86`, en of MEC bestaat). Uitkomst in de tabel van §2a.
+4. **Nieuwe NUC, alleen kijken:** Windows-versie en updates, schijfruimte, netwerk (welk adres, zit hij al op VLAN 33,
+   op welke switchpoort), en of Net2 er al op staat.
+5. **Wat er ontbreekt** op een rij zetten. Daaruit de vragen aan de CTO halen (zie hieronder) en ze 's middags of begin
+   van de avond in de groep zetten.
+6. Het ticket SER-849 in het portaal bijwerken (stand, uren) en Dennie op zijn mail van 5 december antwoorden: wat er
+   maandag is gedaan en het voorstel voor woensdag.
+
+### Fase 1. Dinsdag 8 december (en woensdag overdag): de nieuwe NUC klaarzetten
+
+0. **Eerst de back-up** (besluit Losseny, 6 december 2026: vóór de eerste echte handeling): een back-up van de
+   Net2-database op de oude NUC, en **een kopie van de NUC af** (naar de nieuwe NUC of een DZT-locatie). Bestandsnaam,
+   grootte en tijd noteren.
+1. Net2 op de nieuwe NUC installeren, **dezelfde versie als de oude of nieuwer** (terugzetten van een back-up lukt
+   *waarschijnlijk* niet op een oudere versie; [onbekend]).
+2. **De Net2-dienst nog niet laten praten met de controllers**: de nieuwe NUC houdt tot de overstap een ander adres, en de
+   back-up wordt pas bij de overstap teruggezet. *Waarom:* twee Net2-servers die tegelijk de ACU's aansturen moet je
+   voorkomen (zelfde principe als het kennisartikel "Management Server migreren naar nieuwe hardware": nooit A en B
+   tegelijk online; dat artikel is Ongetest en gaat over Milestone).
+3. **Ga of geen ga om 16:00**, alleen door als:
+   - er een back-up van maandag is én die van de oude NUC af staat;
+   - bekend is hoe Net2 een back-up terugzet;
+   - Net2 op de nieuwe NUC staat;
+   - iemand aan boord die avond een deur met een tag kan testen;
+   - de CTO het tijdstip heeft bevestigd.
+
+   Ontbreekt er iets, dan naar de week van 14 december (op een avond); de CTO zegt dat er geen haast is.
+
+### Fase 2. Woensdag 9 december, 's avonds: de overstap
+
+Wie: Losseny en Jona; iemand aan boord voor de test; Dennie op de hoogte. Tijd: *voorstel* 19:00 tot 22:00 in Nederland
+(13:00 tot 16:00 aan de oostkust).
+
+1. **Verse back-up** op de oude NUC, en een kopie ervan af (er kan sinds maandag iets veranderd zijn).
+2. De bemanning waarschuwen dat Net2 even niet bereikbaar is. Of de deuren dan gewoon blijven werken met wat de ACU's al
+   weten: [onbekend]. *Waarschijnlijk* wel, maar dat eerst nagaan in de documentatie van Paxton.
+3. Op de oude NUC de Net2-dienst stoppen en de NUC **van `.80` af halen** (ander adres of netwerk uit). **Niets wissen of
+   verwijderen**: dit is de terugvaloptie. Let op: valt het netwerk weg, dan valt ook TeamViewer naar deze NUC weg.
+4. De nieuwe NUC krijgt `.80`, met dezelfde gateway en DNS als de oude (uit fase 0, stap 3).
+5. De back-up terugzetten in Net2 op de nieuwe NUC en de dienst starten.
+6. **Nagaan:** staan de ACU's `.85` en `.86` (en MEC, als die bestaat) online in Net2? Zie het kennisartikel "Paxton
+   Net2: wijzigingen komen niet aan bij de deurcontrollers (ACU offline)" (Ongetest).
+7. **Testen met de boot:** één tag op één deur, en de gebeurtenis zien verschijnen in Net2. Daarna een kleine wijziging
+   (bijvoorbeeld een testtag toevoegen en weer intrekken) en kijken of die aankomt.
+8. **Terugdraaien** als de ACU's binnen een afgesproken tijd (*voorstel*: 30 minuten) niet online komen of de test
+   mislukt: de nieuwe NUC van `.80` af, de oude terug op `.80`, de dienst weer starten, en de test herhalen.
+
+### Fase 3. Vrijdag 11 december: afronden
+
+1. De oude NUC **ongewijzigd bewaren**, uit of van het netwerk, als terugvaloptie (*voorstel*: twee weken, naar het
+   Milestone-artikel); wat er daarna mee gebeurt, vragen aan de CTO.
+2. Vastleggen: wat er in fase 0 is aangetroffen (§2a, C-5), versies, licentie, accounts (wachtwoorden in Bitwarden), en
+   een bijgewerkte IT-documentatie; ticket SER-849 afvinken, uren boeken, Dennie op de hoogte brengen.
+
+### Vragen aan de CTO (concept, na fase 0 inkorten)
+
+*Opgesteld door Claude, 6 december 2026. Wat via TeamViewer al te zien is, schrappen vóór het versturen.*
+
+1. Wie is er woensdagavond (onze tijd; middag bij jullie) aan boord om met een tag een deur te testen, en eventueel een
+   kabel om te zetten?
+2. Is de nieuwe NUC al aangesloten op het netwerk van de beveiliging, en op welke poort?
+3. Past woensdag 9 december, 13:00 tot 16:00 bij jullie? Zijn er momenten waarop de deuren even niet aangepast mogen
+   worden (gasten aan boord, wissel van bemanning)?
+4. Hebben jullie licentie- of registratiegegevens van Net2 (als het Net2 Pro is)?
+5. Wordt Net2 nu gekoppeld aan Milestone (P-5)? Zo ja, dan moet die koppeling na de overstap ook werken.
+6. Wat wilt u met de oude NUC na afloop?
+7. Waarom is er een nieuwe NUC gekocht: werkt de oude niet goed meer, of is het preventief?
+
+**Open risico's** (Gevonden, Claude, 6 december 2026): hoe Net2 een back-up terugzet; of de licentie mee kan naar de nieuwe
+NUC; of een verse Net2-installatie zelf de ACU's gaat zoeken; of de deuren werken zolang er geen server is; een koppeling
+met Milestone die naar `.80` wijst. Allemaal [onbekend].
+
+## 3. Vragen vóór het inplannen
+
+*Opgesteld door:* Claude, 3 december 2026. **Voorstel, niet besloten.** Wat technisch is, is algemene kennis van Claude en
+niet gecontroleerd voor deze installatie.
+
+| # | Vraag | Waarom belangrijk | Aan wie |
+|---|---|---|---|
+| P-1 | **Hoe komen we op afstand bij de NUC?** Welke verbinding met het schip (satelliet, 4G, haven-wifi), en welk middel (RDP, Guacamole, iets anders)? | Zonder toegang geen klus; een installer van honderden MB over satelliet kan lang duren | Dennie, of de contactpersoon aan boord |
+| P-2 | **Wie is de contactpersoon aan boord**, en wie mag een herstart van de NUC goedkeuren? | Iemand aan boord moet kunnen helpen als de verbinding wegvalt | Dennie |
+| P-3 | **Welke Net2-versie en welke licentie** (bijvoorbeeld Net2 Lite of Net2 Pro)? Is de licentie al gekocht? | Bepaalt wat er geïnstalleerd wordt en wat er nodig is | Dennie |
+| P-4 | **Gaat het alleen om de software, of ook om de configuratie** (deuren, gebruikers, tags, de koppeling met bestaande Paxton-controllers aan boord)? | Een "kleine klus" kan groter worden als er geconfigureerd moet worden | Dennie |
+| P-5 | **Moet Net2 gekoppeld worden aan Milestone** (zoals bij RoMEA met de ORBNET-plugin)? | Dan is er meer nodig dan alleen installeren | Dennie |
+| P-6 | **Wat staat er op de NUC:** Windows-versie, updates, beheeraccount, schijfruimte, netwerk (zelfde netwerk als de Paxton-controllers)? | *Waarschijnlijk* heeft Net2 een database (SQL Server Express) en netwerktoegang tot de controllers nodig | Contactpersoon aan boord |
+| P-7 | **Back-up en beheer daarna:** wie doet updates en back-ups van de Net2-database, en valt dit onder een Care-contract? | Voorkomt dat het systeem na installatie niemand toebehoort | Dennie |
+| P-8 | **Kanaal en datum van het bericht** (B24) | Herkomst | Losseny |
+| P-9 | **(in het concept van stap 3 als vraag 5, 3 december 2026)** **Is de gekochte NUC een vervanger van "MY815-Paxton001" (`10.1.33.80`), of komt er een tweede bij?** Moet de bestaande Net2-database mee? (*bron:* B26, 3 december 2026) | Bepaalt of het een nieuwe installatie is of een migratie met back-up | De ETO (in de groep) of Dennie |
+| P-10 | **Wie schreef de ticketopmerkingen (B26), in welk ticketsysteem, en wanneer?** | Herkomst | Losseny |
+| P-11 | **Is er haast: is de oude NUC kapot?** (B28, vraag van Dennie, 3 december 2026) | Bepaalt of het een geplande migratie op een avond wordt of een spoedklus | De CTO, op 4 december 2026 |
+| P-12 | **Zijn de CTO en de ETO dezelfde persoon?** (B27, B28) | Wie het aanspreekpunt aan boord is | Dennie of Losseny |
+
+*P-9 grotendeels beantwoord* in B28 (3 december 2026): vervanging met migratie van de database, en de nieuwe NUC krijgt
+het IP-adres van de oude. Nog te bevestigen door de boot.
+
+*Stand na B26* (Gevonden, Claude, 3 december 2026): P-1 heeft een mogelijke route (springplank in VLAN 33, §2a); P-4 en P-5
+zijn waarschijnlijk groter dan "alleen software" (§2a punt 2 en 3); P-6 (netwerk) is deels bekend uit de documentatie, maar
+nog niet nagegaan.
+
+## 4. Voorstel voor de uitvoering
+
+*Voorstel* Claude, 3 december 2026, niet besloten:
+1. P-1 tot en met P-6 en P-9 beantwoord hebben, en de controles C-1 tot en met C-4 (§2a) gedaan.
+   *Aangevuld na B26, 3 december 2026:* bij vervanging eerst een back-up van de bestaande Net2-database.
+2. Vooraf een moment afspreken met de contactpersoon aan boord; de installer vooraf op de NUC zetten als de verbinding
+   traag is.
+3. Installeren, daarna een test met één deur en één tag als er controllers zijn.
+4. Vastleggen: versie, licentie, accounts (wachtwoorden in Bitwarden, niet in deze repo), en een klantdossier in dzt-docs
+   voor de MY Sherpa.
+
+## 5. Acties
+
+| Id | Actie | Wanneer | Eigenaar | Stand |
+|---|---|---|---|---|
+| SH-01 | ~~Bij Dennie de vragen P-1 tot en met P-5 en P-7 navragen~~ De ETO benaderen, de groep aanmaken en daarna de vragen stellen (zie "Contact met de klant") | deze week | Losseny | open |
+| SH-03 | De wachtwoorden uit de IT-documentatie opvragen bij Dennie en in Bitwarden zetten (niet in deze repo) | vóór de klus | Losseny | open |
+| SH-04 | Controles C-1 tot en met C-4 (§2a) doen vóór het installeren; uitkomst in de tabel van §2a (C-5) | vóór de klus | Losseny en Jona | open |
+| SH-05 | Ticketgegevens nalopen, inloggen op de NUC, gegevens verifiëren en een back-up maken (B28, "eventueel vandaag") | 3 december 2026 | Losseny | open |
+| SH-06 | Met de CTO afstemmen (P-11) en dit documenteren in het portaal (B28); op 6 december 2026 nog niet gebeurd (Losseny) | ~~4 december 2026, middag~~ 7 december 2026 | Losseny | open |
+| SH-08 | Via TeamViewer op de oude en de nieuwe NUC inloggen en verkennen (maandag, alleen kijken); **vóór de eerste echte handeling de back-up van de Net2-database** en een kopie van de oude NUC af (besluit Losseny, 6 december 2026) | verkennen 7 december 2026; back-up 8 december 2026 | Losseny (en Jona) | open |
+| SH-07 | Teams-overleg van een half uur met z'n vieren over de Sherpa (B28) | 4 december 2026, rond 15:00 | Dennie plant; Losseny neemt deel | open |
+| SH-02 | De klus inplannen en uitvoeren, ~~niet op dinsdag 8 december 2026 (KNHS)~~ (vervallen, 6 december 2026); volgens B28 op een **avond**, niet op een vrijdagmiddag; *voorstel* woensdag 9 december 2026 (§2e) | woensdag 9 december 2026, avond; uitwijk week van 14 december 2026 | Losseny en Jona (uitvoering), Dennie (leiding) | open |
+
+## Logboek
+
+- **3 december 2026** (Losseny leverde B24 aan; Claude analyseerde): eerste versie.
+- **3 december 2026** (Losseny): verplaatst naar `internal/clients/`; contact met de klant via de ETO en een WhatsApp-groep met
+  Dennie (B25); concepten in het Engels.
+- **3 december 2026** (Losseny): stap 1 verstuurd (reactie: "oke copy that"); groep met vier leden en rolverdeling (Dennie
+  leiding, Jona en Losseny uitvoering); intro-tekst zonder vragen; de vragen bewust later.
+- **3 december 2026** (Losseny leverde B26 aan; Claude verwerkte): §2a met de gegevens uit de IT-documentatie (als startpunt,
+  niet als waarheid) en de controlelijst; vragen P-9 en P-10; acties SH-03 en SH-04.
+- **3 december 2026** (Losseny vroeg): P-9 als vraag 5 toegevoegd aan het concept van stap 3.
+- **3 december 2026** (besluit Losseny): tijdsvenster (middag of begin van de avond, Nederlandse tijd) toegevoegd aan vraag 4.
+- **3 december 2026** (besluit Losseny, na B28): vraag 5 herschreven als bevestiging (vervanging met IP-adres en database; werkt de oude NUC nog?).
+- **3 december 2026** (Losseny leverde B27 aan; Claude verwerkte): opdrachtgever Yacht Living Solutions, tijdsverschil met de
+  VS, onduidelijkheid CTO/ETO, en de checklist uit het ticket (§2b).
+- **3 december 2026** (Losseny leverde B28 aan; Claude verwerkte): §2c (vervanging met migratie en hetzelfde IP-adres,
+  planning, avond in plaats van vrijdagmiddag), vragen P-11 en P-12, acties SH-05 tot en met SH-07, SH-02 aangepast.
+- **6 december 2026** (Claude vond de mail van Dennie van 5 december 2026; Losseny gaf de stand door): §2d (gesprek met de
+  CTO nog niet gebeurd, TeamViewer-gegevens voor beide NUC's ontvangen, back-up eerst), SH-06 verschoven naar 7 december
+  2026, actie SH-08.
+- **6 december 2026** (Losseny gaf door: de CTO zegt geen haast, wel deze week afronden; Claude stelde het plan op): §2e met
+  het plan voor de week van 7 december 2026 (maandag kijken en een back-up maken, woensdag klaarzetten en 's avonds
+  overstappen, donderdag of vrijdag afronden), de conceptvragen aan de CTO en de open risico's.
+- **6 december 2026** (correcties van Losseny: niet naar KNHS; de Paxton-training staat los van Sherpa): §2e aangepast
+  (dinsdag klaarzetten, woensdagavond overstappen, uitwijk week van 14 december), de kern van de opdracht toegevoegd,
+  verwijzingen naar KNHS en de training geschrapt.
+- **6 december 2026** (besluit Losseny): maandag alleen verkennen zonder back-up; de back-up gaat vooraf aan de eerste echte
+  handeling (fase 1, dinsdag) en wordt bij de overstap herhaald. Fase 0, fase 1 en SH-08 aangepast.
