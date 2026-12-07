@@ -61,7 +61,7 @@ gemaakt.
 |---|---|---|---|
 | TV-01 | TeamViewer op de Mac bijwerken (SER-882) | Losseny | open |
 | TV-02 | Ticket voor de MY Sherpa aanmaken, zoals de andere | [onbekend]; voorstel Losseny | open |
-| TV-03 | Bij de Sherpa: iemand aan boord laat TeamViewer op beide NUC's bijwerken (tweede ingang = iemand aan boord) | Losseny, via de groep | open |
+| TV-03 | Bij de Sherpa: iemand aan boord laat TeamViewer op beide NUC's bijwerken (tweede ingang = iemand aan boord) | Losseny, via de groep | gevraagd in de WhatsApp-groep op 7 december 2026 (Losseny; het bericht met uitleg over het lek); antwoord: [onbekend] |
 | TV-04 | Een of meer klanttickets oppakken ("Ik pak hem op") | team | open |
 
 ## Logboek
