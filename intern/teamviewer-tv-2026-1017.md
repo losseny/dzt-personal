@@ -47,6 +47,28 @@ is een interne klus die over de klanten heen gaat; de dossiers per klant verwijz
 klant, maak dan een ticket zoals de andere en zet de TeamViewer-ID in de documentatie van het project." Ticket: nog niet
 gemaakt.
 
+## 3a. Tweede ingang per klant (portaal, 7 december 2026)
+
+*Gevonden* door een agent van Claude in het portaal (tickets, projecten, logs), 7 december 2026, alleen lezen. De klantkaarten
+konden niet worden bekeken. **Bij geen enkele klant staat een geteste tweede ingang vastgelegd**; de tickets SER-873 tot en
+met SER-881 zijn lege sjablonen. Op AnyDesk en Headscale: geen treffers bij klanten.
+
+| Ticket | Klant | Tweede ingang | Contact ter plaatse (rol) | Zekerheid |
+|---|---|---|---|---|
+| SER-873 | Freire (nieuwbouwjacht) | Geen; Neryx wacht op een besluit over het air-gap-beleid (PRO-1308). Of er al TeamViewer draait: [onbekend] | Installateur aan boord; contact bij de partij van het air-gap-beleid | [onbekend] |
+| SER-874 | Evos Rotterdam | Geen; een 4G-router voor de nieuwe server is nog niet geplaatst (project "Vervanging Server bij EVOS") | Contact bij Evos; projectcontact bij de IT-partij | [onbekend] |
+| SER-875 | MY Sea Huntress | Neryx-box, maar de toegang op afstand is kapot (SER-339) | Bemanningslid via de WhatsApp-groep (SER-72) | [gecontroleerd] |
+| SER-876 | M/Y Treehouse | Geen; geen contract, en zonder toestemming van de klant geen toegang (SER-165) | Loopt via Dennie | [onbekend] |
+| SER-877 | EGD | Niets; project "Havenmeesterij" is leeg | Niets gevonden | [onbekend] |
+| SER-878 | IJzer & Schroot Putten | Neryx op server en client (PRO-40); daarnaast een RMM-agent van de IT-partij (projectlog 1 december 2026). Of Neryx/Headscale een bruikbare ingang is: niet in de tickets (PRO-1317: "nog te verifiëren") | Iemand ter plaatse (projectlog 24 november 2026); de IT-partij | [gecontroleerd] dat er iets is; bruikbaarheid [onbekend] |
+| SER-879 | Walrus (Diveboats) | Geen; eerder werk ging via de software engineer van de systeemintegrator (SER-133) | Projectmanager en software engineer van de systeemintegrator | *waarschijnlijk* |
+| SER-880 | Tata Steel | Inlogprocedure in Notion ("Tata Steel Care"), alleen Edwin heeft toegang (projectlog 30 november 2026). Updates bij voorkeur tijdens een fabrieksstop; de volgende is 26 januari 2027 | Contact bij Tata; contact bij de partner | [gecontroleerd], ongetest |
+| SER-881 | Louis Vuitton | Geen; toegangsgegevens staan in de Drive-map van de opdrachtgever (SER-281). Nooit rechtstreeks met de eindklant | Projectmanager en administratie bij de opdrachtgever | [onbekend] |
+
+**Gevolg** (*Gevonden*, Claude, 7 december 2026): volgens de werkwijze van Dennie ("Geen tweede ingang? Dan niet op afstand
+updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant direct op afstand worden bijgewerkt. Botsing:
+Tata Steel wil updates tijdens een fabrieksstop (26 januari 2027), Dennie wil het deze week.
+
 ## 4. Wat Losseny er al van merkt
 
 - **MY Sherpa:** op 7 december 2026 "toegang geblokkeerd" op beide NUC's, ook na het bijwerken van de kantoor-pc (van 15.84.6
@@ -68,3 +90,4 @@ gemaakt.
 
 - **7 december 2026** (Losseny vroeg, Claude schreef): eerste versie; de TeamViewer-tekst uit het Sherpa-dossier hierheen
   gehaald.
+- **7 december 2026** (Losseny vroeg; agent van Claude zocht in het portaal): §3a, de tweede ingang per klant.
