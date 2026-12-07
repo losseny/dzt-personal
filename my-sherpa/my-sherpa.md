@@ -272,6 +272,9 @@ Wie: Losseny (Jona als hij tijd heeft). Dennie lezen mee per mail.
    gateway, DNS), en in Net2 welke ACU's online staan (`.85`, `.86`, en of MEC bestaat). Uitkomst in de tabel van §2a.
 4. **Nieuwe NUC, alleen kijken:** Windows-versie en updates, schijfruimte, netwerk (welk adres, zit hij al op VLAN 33,
    op welke switchpoort), en of Net2 er al op staat.
+4a. **Extra na §2f** (7 december 2026), op de oude NUC in de Net2 Server Configuration Utility, alleen kijken: de tab
+   "TCP/IP Nodes" overnemen (IP-adressen, aan of uit); staat Commissioning Mode aan; zijn er automatische back-ups in
+   `C:\Net2 Access Control\Backup` en van wanneer. En: Lite of Pro, en heeft de NUC internet (voor de licentie).
 5. **Wat er ontbreekt** op een rij zetten. Daaruit de vragen aan de CTO halen (zie hieronder) en ze 's middags of begin
    van de avond in de groep zetten.
 6. Het ticket SER-849 in het portaal bijwerken (stand, uren) en Dennie op zijn mail van 5 december antwoorden: wat er
@@ -282,15 +285,17 @@ Wie: Losseny (Jona als hij tijd heeft). Dennie lezen mee per mail.
 0. **Eerst de back-up** (besluit Losseny, 6 december 2026: vóór de eerste echte handeling): een back-up van de
    Net2-database op de oude NUC, en **een kopie van de NUC af** (naar de nieuwe NUC of een DZT-locatie). Bestandsnaam,
    grootte en tijd noteren.
-1. Net2 op de nieuwe NUC installeren, **dezelfde versie als de oude of nieuwer** (terugzetten van een back-up lukt
-   *waarschijnlijk* niet op een oudere versie; [onbekend]).
+1. Net2 op de nieuwe NUC installeren, ~~dezelfde versie als de oude of nieuwer~~ **dezelfde versie als de oude**
+   (APN-1071, §2f). Eén keer starten, nog niets importeren.
 2. **De Net2-dienst nog niet laten praten met de controllers**: de nieuwe NUC houdt tot de overstap een ander adres, en de
    back-up wordt pas bij de overstap teruggezet. *Waarom:* twee Net2-servers die tegelijk de ACU's aansturen moet je
    voorkomen (zelfde principe als het kennisartikel "Management Server migreren naar nieuwe hardware": nooit A en B
    tegelijk online; dat artikel is Ongetest en gaat over Milestone).
 3. **Ga of geen ga om 16:00**, alleen door als:
    - er een back-up van maandag is én die van de oude NUC af staat;
-   - bekend is hoe Net2 een back-up terugzet;
+   - ~~bekend is hoe Net2 een back-up terugzet~~ (bekend uit APN-1071, §2f; 7 december 2026);
+   - Commissioning Mode op de oude NUC aan staat (anders eerst Paxton-support);
+   - bij Pro: de licentie geregeld is (Paxton-support of leverancier);
    - Net2 op de nieuwe NUC staat;
    - iemand aan boord die avond een deur met een tag kan testen;
    - de CTO het tijdstip heeft bevestigd.
@@ -305,16 +310,21 @@ Wie: Losseny en Jona; iemand aan boord voor de test; Dennie op de hoogte. Tijd: 
 1. **Verse back-up** op de oude NUC, en een kopie ervan af (er kan sinds maandag iets veranderd zijn).
 2. De bemanning waarschuwen dat Net2 even niet bereikbaar is. Of de deuren dan gewoon blijven werken met wat de ACU's al
    weten: [onbekend]. *Waarschijnlijk* wel, maar dat eerst nagaan in de documentatie van Paxton.
-3. Op de oude NUC de Net2-dienst stoppen en de NUC **van `.80` af halen** (ander adres of netwerk uit). **Niets wissen of
-   verwijderen**: dit is de terugvaloptie. Let op: valt het netwerk weg, dan valt ook TeamViewer naar deze NUC weg.
+3. *Aangepast naar APN-1071 (§2f), 7 december 2026:* op de oude NUC in de tab "TCP/IP Nodes" de controllers
+   **uitvinken**; daarna Net2 en de Net2-server op beide NUC's sluiten. Dan de oude NUC **van `.80` af halen** (ander adres
+   of netwerk uit). **Niets wissen of verwijderen**: dit is de terugvaloptie. Let op: valt het netwerk weg, dan valt ook
+   TeamViewer naar deze NUC weg; zet dus eerst `Net2Database.zip` over naar de nieuwe NUC.
 4. De nieuwe NUC krijgt `.80`, met dezelfde gateway en DNS als de oude (uit fase 0, stap 3).
-5. De back-up terugzetten in Net2 op de nieuwe NUC en de dienst starten.
-6. **Nagaan:** staan de ACU's `.85` en `.86` (en MEC, als die bestaat) online in Net2? Zie het kennisartikel "Paxton
-   Net2: wijzigingen komen niet aan bij de deurcontrollers (ACU offline)" (Ongetest).
+5. `Net2Database.zip` in `C:\Net2 Access Control` op de nieuwe NUC; Server Configuration Utility > Database > **Import
+   copy**; Net2 starten en nagaan of gebruikers, tags en deuren er zijn.
+6. De controllers in de tab "TCP/IP Nodes" **opnieuw toevoegen** (Detect, of Add met `.85`, `.86` en eventueel MEC) en
+   nagaan of ze online komen. Zie ook het kennisartikel "Paxton Net2: wijzigingen komen niet aan bij de deurcontrollers
+   (ACU offline)" (Ongetest). Bij Pro: nagaan of Net2 nog als Pro draait (§2f, licentie).
 7. **Testen met de boot:** één tag op één deur, en de gebeurtenis zien verschijnen in Net2. Daarna een kleine wijziging
    (bijvoorbeeld een testtag toevoegen en weer intrekken) en kijken of die aankomt.
 8. **Terugdraaien** als de ACU's binnen een afgesproken tijd (*voorstel*: 30 minuten) niet online komen of de test
-   mislukt: de nieuwe NUC van `.80` af, de oude terug op `.80`, de dienst weer starten, en de test herhalen.
+   mislukt: de nieuwe NUC van `.80` af, de oude terug op `.80`, op de oude NUC de controllers in "TCP/IP Nodes" weer
+   aanvinken, de dienst weer starten, en de test herhalen.
 
 ### Fase 3. Vrijdag 11 december: afronden
 
@@ -337,9 +347,45 @@ Wie: Losseny en Jona; iemand aan boord voor de test; Dennie op de hoogte. Tijd: 
 6. Wat wilt u met de oude NUC na afloop?
 7. Waarom is er een nieuwe NUC gekocht: werkt de oude niet goed meer, of is het preventief?
 
-**Open risico's** (Gevonden, Claude, 6 december 2026): hoe Net2 een back-up terugzet; of de licentie mee kan naar de nieuwe
-NUC; of een verse Net2-installatie zelf de ACU's gaat zoeken; of de deuren werken zolang er geen server is; een koppeling
-met Milestone die naar `.80` wijst. Allemaal [onbekend].
+**Open risico's** (Gevonden, Claude, 6 december 2026; bijgewerkt 7 december 2026 na §2f): ~~hoe Net2 een back-up
+terugzet~~ (APN-1071); of de licentie mee kan naar de nieuwe NUC (deels: bij Pro mogelijk een reset nodig); ~~of een verse
+Net2-installatie zelf de ACU's gaat zoeken~~ (bij TCP/IP is Detect handmatig, APN-1006); ~~of de deuren werken zolang er
+geen server is~~ (*waarschijnlijk* wel, APN-1006 en APN-1058); een koppeling met Milestone die naar `.80` wijst [onbekend];
+**nieuw:** Commissioning Mode uit [onbekend]; Net2 V7 zonder eigen verhuisnote [onbekend].
+
+## 2f. Wat Paxton zelf zegt over het verhuizen van Net2
+
+*Gevonden* door een agent van Claude in de documentatie van Paxton (application notes op paxton-access.com), 7 december
+2026, op verzoek van Losseny. **Niet door DZT in het veld getest.** De meeste notes zijn geschreven voor Net2 V4 tot en met
+V6; een note voor V7 (uitgebracht in februari 2026) is niet gevonden.
+
+**De officiële procedure: APN-1071 "Changing the Net2 PC"**
+(https://www.paxton-access.com/wp-content/uploads/2019/03/AN1071.pdf):
+1. "Do not move any hardware until the software has been confirmed as working correctly with all user data present."
+2. Oude pc: staat die nog op het netwerk, dan in de Server Configuration Utility, tab "TCP/IP Nodes", de controllers
+   **uitvinken**, zodat de nieuwe pc ze online kan brengen.
+3. Oude pc: Server Configuration Utility > Database > **Create copy**. Dat maakt `Net2Database.zip` en **herstart de
+   Net2-diensten** (APN-1185).
+4. Nieuwe pc: Net2 installeren in **dezelfde versie** als de oude, en één keer starten.
+5. Net2 en de Net2-server op beide pc's sluiten.
+6. `Net2Database.zip` naar `C:\Net2 Access Control` op de nieuwe pc kopiëren.
+7. Server Configuration Utility > Database > **Import copy**.
+8. Net2 starten en nagaan of alle gegevens er zijn.
+9. De controllers op TCP/IP **opnieuw zoeken** in de Server Configuration Utility: "Detect", of "Add" met het IP-adres.
+
+**Wat dit verandert aan het plan** (*Gevonden*, Claude, 7 december 2026):
+
+| Punt | Wat Paxton zegt | Gevolg |
+|---|---|---|
+| Hetzelfde IP-adres | De server houdt de IP-adressen van de controllers bij (tab "TCP/IP Nodes"); de nieuwe server krijgt ze via Detect of Add (APN-1006). Wie de verbinding begint en of de controller het IP-adres van de server onthoudt: **niet gevonden** | Hetzelfde IP-adres (`.80`) voor de nieuwe NUC schaadt niet en blijft het plan, maar is *waarschijnlijk* niet genoeg: de controllers moeten op de nieuwe server opnieuw worden toegevoegd. Het uitgangspunt uit B28 ("zodat de controllers ernaartoe verbinden") is daarmee niet bevestigd |
+| De lijst met controllers | "This information is PC specific and is not held in the Net2 database" (APN-1071) | Bij de verkenning de tab "TCP/IP Nodes" op de oude NUC **overnemen** (IP-adressen, aan of uit) |
+| Twee servers tegelijk | Paxton laat de controllers op de oude pc uitvinken voordat de nieuwe ze overneemt | Er mag maar één server tegelijk de controllers hebben; past bij "nooit A en B tegelijk online" |
+| Commissioning Mode | Staat die uit, dan zijn de controllers aan deze server **vastgezet** en zijn de opties op de tab Database grijs (APN-1166) | Bij de verkenning nagaan of Commissioning Mode aan staat. Staat hij uit: eerst Paxton-support vragen hoe je de controllers vrijgeeft (niet gedocumenteerd) |
+| De back-up | "Create copy" herstart de Net2-diensten (APN-1185). Daarnaast maakt Net2 automatische back-ups in `C:\Net2 Access Control\Backup` (System en Events als paar, APN-1070) | De back-up maken is een **handeling**, geen kijken. Het besluit van Losseny (back-up vlak vóór de eerste echte handeling) blijft; doe het op een rustig moment |
+| Versie | De nieuwe pc moet **dezelfde versie** hebben (APN-1071). Dat een import naar een nieuwere versie de database bijwerkt: niet gevonden | Op de nieuwe NUC dezelfde versie installeren, importeren, en pas daarna eventueel bijwerken |
+| Licentie | Lite is gratis. Een Pro-database die je importeert "will continue as Pro without needing to be activated" (APN-1149), maar de Zweedse APN-1071-SE zegt dat de productsleutel mogelijk eerst moet worden gereset via de leverancier. Activeren gaat via internet, anders telefonisch (APN-1150) | Bij de verkenning: Lite of Pro? Heeft de NUC internet? Bij Pro vóór de overstap Paxton-support of de leverancier bellen |
+| Deuren zonder server | Een Net2 plus kan "als standalone controller" werken (APN-1006); gebeurtenissen worden in de controller bewaard (2.454 stuks) en later opgehaald (APN-1058). Een zin dat toegang verlenen en weigeren gewoon doorgaat: alleen in een datasheet van een derde | De deuren blijven *waarschijnlijk* werken tijdens de overstap; toch een rustig moment kiezen |
+| Systeemeisen | Windows 10 22H2 (LTSC), Windows 11, Server 2016 tot 2025; 8 GB RAM, 80 GB schijf; de database moet op dezelfde pc staan (compatibiliteitspagina Paxton) | Bij de verkenning de nieuwe NUC hieraan toetsen |
 
 ## 3. Vragen vóór het inplannen
 
@@ -419,3 +465,6 @@ nog niet nagegaan.
   verwijzingen naar KNHS en de training geschrapt.
 - **6 december 2026** (besluit Losseny): maandag alleen verkennen zonder back-up; de back-up gaat vooraf aan de eerste echte
   handeling (fase 1, dinsdag) en wordt bij de overstap herhaald. Fase 0, fase 1 en SH-08 aangepast.
+- **7 december 2026** (op verzoek van Losseny, onderzoek door een agent van Claude in de documentatie van Paxton): §2f met
+  de officiële procedure APN-1071 en wat die verandert; fase 0 (stap 4a), fase 1, fase 2, de voorwaarden voor woensdag en
+  de open risico's aangepast.
