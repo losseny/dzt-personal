@@ -53,7 +53,7 @@ gemaakt.
 konden niet worden bekeken. **Bij geen enkele klant staat een geteste tweede ingang vastgelegd**; de tickets SER-873 tot en
 met SER-881 zijn lege sjablonen. Op AnyDesk en Headscale: geen treffers bij klanten.
 
-| Ticket | Klant | Tweede ingang | Contact ter plaatse (rol) | Zekerheid |
+| Ticket | Klant | Tweede ingang | Bekend contact in het portaal (rol); of die kan meekijken: niet nagevraagd | Zekerheid |
 |---|---|---|---|---|
 | SER-873 | Freire (nieuwbouwjacht) | Geen; Neryx wacht op een besluit over het air-gap-beleid (PRO-1308). Of er al TeamViewer draait: [onbekend] | Installateur aan boord; contact bij de partij van het air-gap-beleid | [onbekend] |
 | SER-874 | Evos Rotterdam | Geen; een 4G-router voor de nieuwe server is nog niet geplaatst (project "Vervanging Server bij EVOS") | Contact bij Evos; projectcontact bij de IT-partij | [onbekend] |
@@ -95,3 +95,6 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **7 december 2026** (Losseny vroeg; agent van Claude zocht in het portaal): §3a, de tweede ingang per klant.
 - **7 december 2026** (Losseny vroeg waar de punten vandaan kwamen; Claude las SER-165 en het projectlog van Tata Steel na):
   Treehouse klopt; de fabrieksstop bij Tata Steel was een fout van de agent en is doorgestreept.
+- **7 december 2026** (Losseny vroeg waar "wie kan meekijken" vandaan kwam; Claude las SER-72, SER-133, SER-281 en de
+  projecten van Putten, Evos en Freire na): de contacten kloppen, maar het zijn contacten, geen bevestigde mensen die
+  kunnen meekijken; de kolom heet nu "bekend contact". Ook in het concept aan het team aangepast.
