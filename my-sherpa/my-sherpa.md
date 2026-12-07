@@ -387,6 +387,25 @@ V6; een note voor V7 (uitgebracht in februari 2026) is niet gevonden.
 | Deuren zonder server | Een Net2 plus kan "als standalone controller" werken (APN-1006); gebeurtenissen worden in de controller bewaard (2.454 stuks) en later opgehaald (APN-1058). Een zin dat toegang verlenen en weigeren gewoon doorgaat: alleen in een datasheet van een derde | De deuren blijven *waarschijnlijk* werken tijdens de overstap; toch een rustig moment kiezen |
 | Systeemeisen | Windows 10 22H2 (LTSC), Windows 11, Server 2016 tot 2025; 8 GB RAM, 80 GB schijf; de database moet op dezelfde pc staan (compatibiliteitspagina Paxton) | Bij de verkenning de nieuwe NUC hieraan toetsen |
 
+## 2g. Stand op 7 december 2026: werkwijze en TeamViewer
+
+**Werkwijze** (*gezegd*, doorgegeven door Losseny op 7 december 2026; wie het zei: [onbekend], *waarschijnlijk* Dennie),
+letterlijk: "Makkelijkste is zelfde versie op andere pc. Database import , en daarna upgraden. , maar dat moet die claude
+maar ff verifieren."
+
+*Nagegaan* (Claude, 7 december 2026, tegen §2f): **klopt met de documentatie van Paxton.** APN-1071 eist dezelfde versie
+op de nieuwe pc; importeren en daarna pas upgraden is de veilige route (dat een import naar een nieuwere versie vanzelf
+bijwerkt, staat nergens). Voorbehouden: is de oude versie ouder dan V5, dan eerst Paxton-support (APN-1149); V6 vraagt een
+database van minstens v4.24; voor V7 is geen eigen note gevonden. Vóór het upgraden opnieuw een back-up (Create copy) op de
+nieuwe NUC.
+
+**TeamViewer** (*gezegd* door Losseny, 7 december 2026): bij het inloggen op **beide** NUC's de melding "toegang
+geblokkeerd". De verkenning (fase 0) kan daardoor niet. De precieze melding: [onbekend]. Mogelijke oorzaken
+(*Gevonden*, Claude, 7 december 2026, uit het forum van TeamViewer, geen officiële bron): een allowlist op de NUC's die
+onze TeamViewer-ID niet toelaat ("blocklisted or not allowlisted by this partner"); een tijdelijke blokkade na te veel
+verkeerde wachtwoorden (met een aftelling); of een beperking na het afbreken van verbindingen. Dat beide NUC's het doen,
+wijst *waarschijnlijk* op een instelling of beleid aan boord, niet op een tikfout.
+
 ## 3. Vragen vóór het inplannen
 
 *Opgesteld door:* Claude, 3 december 2026. **Voorstel, niet besloten.** Wat technisch is, is algemene kennis van Claude en
@@ -468,3 +487,5 @@ nog niet nagegaan.
 - **7 december 2026** (op verzoek van Losseny, onderzoek door een agent van Claude in de documentatie van Paxton): §2f met
   de officiële procedure APN-1071 en wat die verandert; fase 0 (stap 4a), fase 1, fase 2, de voorwaarden voor woensdag en
   de open risico's aangepast.
+- **7 december 2026** (Losseny gaf door): §2g, de werkwijze "zelfde versie, importeren, daarna upgraden" (nagegaan tegen
+  §2f: klopt) en de blokkade van TeamViewer op beide NUC's; de verkenning staat stil.
