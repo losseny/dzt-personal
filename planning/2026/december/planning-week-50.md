@@ -14,6 +14,14 @@
 - M5: Dennie, "Monk modus en Planning", 5 december 2026 (twee blokken van minstens 4 uur per week voor Neryx).
 - M6: Losseny aan Jona, "Re: Concept voorstel Bitwarden self-hosted", 5 december 2026 ("Ik probeer je voorstel dit weekend
   door te lezen").
+- M7: Dennie, "Re: WBSO en de Neryx-roadmap", 7 december 2026, 06:12: "Pak jij de wbso maar op, ik geloof erin dat dat
+  goed komt. Alleen bij echte twijfels, vraag maar raak.. verder gewoon regelen." En: "Ja v2.0 moet vanaf scratch met de
+  kennis van V1.0 niet V1.0 als pilaren."
+- M8: Dennie, "Neryx Client Guardian 0.5.0: overzicht en voorstel om te testen", 6 december 2026, 21:02 (aan Jona en
+  Losseny): "willen jullie bepalen of we hiermee gaan testen?" Voorstel: Jacob een week op 2 tot 3 werkplekken op kantoor.
+- M9: Dennie, "Eigen Milestone-trainingen: opzet, graag jullie op- en aanmerkingen", 7 december 2026, 07:13: "Geen haast,
+  volgende week is prima."
+- M10: Dennie, "Nieuw in het portaal: het teambord en de morning sync", 6 december 2026, 13:30.
 - Portaal: `mijn_werk` op 6 december 2026 (SER-849, SER-864 en de Neryx-taken).
 - Sherpa: [my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2e.
 - Gezegd door Losseny, 6 december 2026: niet naar KNHS; de Paxton-training staat los van Sherpa; de CTO zegt geen haast,
@@ -40,8 +48,8 @@ Tijdsverschil met de MY Sherpa: Nederland min 6 uur. Contact met de boot dus van
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
 | 08:30 tot 09:00 | Dennie antwoorden op M1: ja, Sherpa vandaag gestart (verkenning), overstap woensdagavond als het klaar is. Teambord in het portaal aanzetten (proefweek) | M1; M4 (proefweek) |
-| 09:00 tot 11:00 | **WBSO:** de nieuwe PDF's lezen (vooral T4, T5 en de box); de branch `verwerking-dennie-6dec` in dzt-roadmap samenvoegen (als dat nog niet is gebeurd); ~~Thomas mailen met de vragen voor SubVice, Dennie in cc~~ de mail aan Thomas staat klaar ([../../../wbso/mail-4-thomas-subvice-vragen.md](../../../wbso/mail-4-thomas-subvice-vragen.md)) en ligt sinds 6 december 2026 ter bevestiging bij Dennie ([mail 5](../../../wbso/mail-5-dennie-bevestiging-mail-thomas.md)): na zijn akkoord versturen | M4 (Dennie, punt 1 tot en met 3); besluit Losseny, 6 december 2026: maandagochtend |
-| 11:00 tot 11:45 | **Jona antwoorden** op zijn voorstel voor Bitwarden; meteen vragen waar de sleutels nu horen (1Password of Bitwarden, zie "Nog op te helderen") | M6; besluit Losseny, 6 december 2026: naar maandag |
+| 09:00 tot 11:00 | **WBSO:** de nieuwe PDF's lezen (vooral T4, T5 en de box); de branch `verwerking-dennie-6dec` in dzt-roadmap samenvoegen (als dat nog niet is gebeurd); ~~Thomas mailen met de vragen voor SubVice, Dennie in cc~~ de mail aan Thomas staat klaar ([../../../wbso/mail-4-thomas-subvice-vragen.md](../../../wbso/mail-4-thomas-subvice-vragen.md)); ~~na akkoord van Dennie versturen~~ **versturen**: Dennie gaf op 7 december 2026 de vrije hand (M7) | M4 (Dennie, punt 1 tot en met 3); besluit Losseny, 6 december 2026: maandagochtend |
+| 11:00 tot 11:45 | **Jona antwoorden** op zijn voorstel voor Bitwarden; meteen vragen waar de sleutels nu horen (1Password of Bitwarden, zie "Nog op te helderen"). Met Jona ook kort het voorstel van Dennie bespreken om Client Guardian 0.5.0 te testen (M8), en samen Dennie antwoorden | M6; besluit Losseny, 6 december 2026: naar maandag |
 | 11:45 tot 12:30 | **Neryx-back-up, alleen kijken:** loopt de back-up nog (laatste object in R2, datum, grootte); hoeveel schijfruimte is er nog en wanneer is die vol | M3 ("de back-up als eerste"); PRO-1405, PRO-1456 |
 | 13:00 tot 15:00 | **Sherpa-verkenning, alleen kijken:** via TeamViewer op beide NUC's; versies, licentie, IP-instellingen, welke ACU's online staan, stand van de nieuwe NUC; uitzoeken hoe Net2 een back-up maakt en terugzet; SER-849 bijwerken. **Geen back-up nodig zolang er niets verandert** (besluit Losseny, 6 december 2026) | §2e fase 0 |
 | 15:00 tot 16:30 | **De twee draft-PR's van de Server Guardian lezen** | M2: "pak ik maandag 7 december op, samen met het werk voor Sherpa" |
@@ -80,6 +88,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 ## Niet deze week (tenzij er tijd over is)
 
+- Op- en aanmerkingen op de opzet voor eigen Milestone-trainingen (M9): "volgende week is prima", dus week 51.
+
 - PRO-1458: nakijken wat er in de productiedatabase staat over de playbooks (toegezegd in M2: "dat kijk ik na"; geen datum).
 - PRO-1459: ONVIF voor een herstart van de camera. Dennie koos in M4 voor PoE eerst, dus minder dringend.
 - Het derde idee uit M4 (bewijs over de bewaartermijn) laten toetsen voor de WBSO.
@@ -106,5 +116,7 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 - **6 december 2026** (besluiten Losseny): maandag alleen verkennen, de Sherpa-back-up pas vlak vóór de eerste echte
   handeling (dinsdag) en opnieuw bij de overstap; de WBSO-taken en het antwoord aan Jona naar maandagochtend. Woensdagmiddag
   is daardoor vrij gekomen. SER-864 nagekeken: staat op naam van Losseny.
+- **7 december 2026** (nieuwe mail, Claude): M7 tot en met M10 toegevoegd; de mail aan Thomas kan weg (M7); Client
+  Guardian 0.5.0 bij het gesprek met Jona; de Milestone-trainingen naar week 51.
 - **6 december 2026** (Gevonden, Claude, bij `git init`): de mail aan Thomas is al geschreven en ligt ter bevestiging bij
   Dennie (`wbso/mail-4` en `wbso/mail-5`); het maandagblok aangepast.
