@@ -1,7 +1,7 @@
 # Mail 4 (concept): de vragen aan Thomas van SubVice
 
 - **Wat het is:** een concept voor de mail aan Thomas Boerrigter van SubVice met de vragen over de WBSO-aanvraag, met
-  Dennie in cc. **Niet verstuurd.** Geschreven door Claude in de naam van Losseny, op 6 december 2026.
+  Dennie in cc. ~~**Niet verstuurd.**~~ Verstuurd op 7 december 2026. Geschreven door Claude in de naam van Losseny, op 6 december 2026.
 - **Aanleiding:** Dennie, mail van 6 december 2026, 10:23: *"Wil je Thomas mailen met de vragen voor SubVice, met mij in
   cc?"* Losseny, 6 december 2026: *"dan moeten we nog alleen de nieuwe mail van dennie lezen en de mail opstellen"*.
 - **Waar het een antwoord op is:** de mail van Thomas van 2 december 2026 (10:58), waarin hij om de Technology Roadmap
@@ -20,7 +20,9 @@
   `r-9181053137066660949`; het oude concept is verwijderd. **Nog niet verstuurd.**
 - **Gewijzigd op 7 december 2026** (Losseny: "haal de aanspreekpunt zin maar weg"): ~~"Ik ben vanaf nu jullie
   aanspreekpunt voor de aanvraag; Dennie blijft in cc."~~ verwijderd. Nieuw Gmail-concept `r-888746584245135750`; het
-  vorige is verwijderd. **Nog niet verstuurd.**
+  vorige is verwijderd. ~~**Nog niet verstuurd.**~~
+- **Verstuurd op 7 december 2026** door Claude op verzoek van Losseny ("oke verstuur maar"), aan Thomas, cc Dennie en
+  Arjan Kroes, als antwoord in de draad met SubVice (Gmail-bericht `1a2500904278f945`).
 - ~~**Vóór het versturen zelf doen:**~~ (punten hieronder afgehandeld of vervallen op 7 december 2026)
   1. **Vraag 1 tot en met 3 komen uit je mail aan Dennie; vraag 4 tot en met 6 zijn een voorstel van Claude.** Haal weg
      wat je niet wilt vragen.
