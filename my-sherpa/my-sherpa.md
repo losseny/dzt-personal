@@ -420,7 +420,7 @@ TeamViewer op beide NUC's bijwerken voordat de verkenning kan.
 
 ## 2h. Verkenning van de oude NUC (8 december 2026)
 
-*Bron:* [bronnen/2026-12-08-verkenning-oude-nuc-my815-paxton.pdf](bronnen/2026-12-08-verkenning-oude-nuc-my815-paxton.pdf),
+*Bron:* [bronnen/2026-12-08-verkenning-oude-nuc-my815-paxton.md](bronnen/2026-12-08-verkenning-oude-nuc-my815-paxton.md),
 samengesteld door Losseny via TeamViewer (alleen gekeken, niets gewijzigd), plus zijn aanvullingen in de sessie met Claude
 op 8 december 2026. TeamViewer werkte weer nadat het aan boord was bijgewerkt (*waarschijnlijk*; zie §2g).
 
