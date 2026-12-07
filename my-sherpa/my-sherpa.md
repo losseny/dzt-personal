@@ -412,15 +412,11 @@ kantoor waarmee verbonden wordt (versie 15.84.6): na een bug zou de boot hebben 
 in de clients van TeamViewer is opgelost in **15.84.7**; TeamViewer nam ook een maatregel aan de serverkant. Dat past bij
 de verklaring van Losseny. Actie: de pc op kantoor naar 15.84.7 of nieuwer.
 
-*Aanvulling 7 december 2026, avond:* de pc op kantoor is bijgewerkt; het werkt nog steeds niet (gezegd door Losseny).
-**Verklaring** uit de mail van Dennie van 7 december 2026, 21:51
-([../intern/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md](../intern/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md)):
-"TeamViewer laat op oude versies alleen nog verbindingen toe van partners die al eerder verbonden waren." *Waarschijnlijk*
-draaien de NUC's nog een oude TeamViewer en heeft DZT (of deze pc) er nooit eerder mee verbonden. Dan helpt het bijwerken
-aan onze kant niet; de oplossing ligt aan boord: iemand die er eerder op zat, of iemand aan boord die TeamViewer op de
-NUC's bijwerkt naar 15.84.7. Dennie zelf heeft op dit moment geen TeamViewer-toegang (zelfde mail).
-**Gevonden** (Claude, portaal, 7 december 2026): er is geen TeamViewer-ticket voor de MY Sherpa; volgens de mail moet er
-dan een komen ("Mist er een klant, maak dan een ticket zoals de andere").
+*Aanvulling 7 december 2026, avond:* ook na het bijwerken van de pc op kantoor lukt het niet. *Waarschijnlijk* draaien de
+NUC's een oude TeamViewer die na het lek TV-2026-1017 alleen partners toelaat die er eerder op zaten. Dat is een interne zaak
+voor alle klanten (besluit Losseny, 7 december 2026: "dit is meer intern"); zie
+[../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md). Voor de Sherpa: iemand aan boord moet
+TeamViewer op beide NUC's bijwerken voordat de verkenning kan.
 
 ## 3. Vragen vóór het inplannen
 
