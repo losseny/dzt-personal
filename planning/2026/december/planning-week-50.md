@@ -116,6 +116,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 - **6 december 2026** (besluiten Losseny): maandag alleen verkennen, de Sherpa-back-up pas vlak vóór de eerste echte
   handeling (dinsdag) en opnieuw bij de overstap; de WBSO-taken en het antwoord aan Jona naar maandagochtend. Woensdagmiddag
   is daardoor vrij gekomen. SER-864 nagekeken: staat op naam van Losseny.
+- **7 december 2026** (verstuurd door Claude op verzoek van Losseny): antwoord aan Dennie in de WBSO-draad: "Is goed,
+  begrepen. Dan zal ik de verantwoordelijkheid voor de WBSO op me nemen: ik rond de roadmap af en stuur hem naar SubVice."
 - **7 december 2026** (nieuwe mail, Claude): M7 tot en met M10 toegevoegd; de mail aan Thomas kan weg (M7); Client
   Guardian 0.5.0 bij het gesprek met Jona; de Milestone-trainingen naar week 51.
 - **6 december 2026** (Gevonden, Claude, bij `git init`): de mail aan Thomas is al geschreven en ligt ter bevestiging bij
