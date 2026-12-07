@@ -13,7 +13,12 @@
   voordat we het versturen naar thomas"*): de vraag over het genereren van code is eruit; er zijn nu zes vragen. **De mail
   gaat pas naar Thomas nadat Dennie hem heeft bevestigd**; het concept voor Dennie staat in
   `mail-5-dennie-bevestiging-mail-thomas.md`.
-- **Vóór het versturen zelf doen:**
+- **Gewijzigd op 7 december 2026** (besluit Losseny, na het antwoord van Dennie van 7 december 2026: "Pak jij de wbso
+  maar op ... verder gewoon regelen"): de zin "Ik ben vanaf nu jullie aanspreekpunt voor de aanvraag; Dennie blijft in cc."
+  toegevoegd; "sturen we je deze week" werd "stuur ik je deze week" (Losseny: houd het op deze week; de dag hangt af van
+  de reactie van Thomas). De geciteerde draad blijft eronder (Losseny: "laat maar erin"). Nieuw Gmail-concept
+  `r-9181053137066660949`; het oude concept is verwijderd. **Nog niet verstuurd.**
+- ~~**Vóór het versturen zelf doen:**~~ (punten hieronder afgehandeld of vervallen op 7 december 2026)
   1. **Vraag 1 tot en met 3 komen uit je mail aan Dennie; vraag 4 tot en met 6 zijn een voorstel van Claude.** Haal weg
      wat je niet wilt vragen.
   2. **De roadmap zit er niet bij.** Dennie vroeg je de nieuwe PDF eerst na te lezen. In de mail staat dat hij deze week
@@ -35,6 +40,8 @@ Dank voor je mail van 2 december. Dennie en ik hebben de afgelopen dagen de tech
 en een keuze gemaakt voor 2027. Hieronder waar we staan, en een paar vragen die we graag beantwoord hebben voordat je de
 aanvraag schrijft.
 
+Ik ben vanaf nu jullie aanspreekpunt voor de aanvraag; Dennie blijft in cc.
+
 **Waar we staan**
 
 Ik heb de technische knelpunten één voor één nagelopen in de code en de documentatie, en langs de handleiding van de
@@ -48,7 +55,7 @@ WBSO gelegd. Dennie heeft daarna beslist dat we voor 2027 vijf vraagstukken aanv
 4. Aantonen dat een camera die op beweging opneemt, ook echt opneemt.
 5. Vaststellen dat een service die als draaiend wordt gemeld, ook werkelijk werkt.
 
-De Technology Roadmap voor 2027, met per vraagstuk de probleemstelling, de knelpunten en de testaanpak, sturen we je
+De Technology Roadmap voor 2027, met per vraagstuk de probleemstelling, de knelpunten en de testaanpak, stuur ik je
 deze week. Dennie heeft hem net bijgewerkt en ik lees hem nog na.
 
 Ik werk 20 uur per week aan Neryx. Onze eerste raming voor het onderzoek aan deze vijf is 720 tot 1.280 uur. Dat is een
