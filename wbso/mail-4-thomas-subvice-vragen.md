@@ -18,6 +18,9 @@
   toegevoegd; "sturen we je deze week" werd "stuur ik je deze week" (Losseny: houd het op deze week; de dag hangt af van
   de reactie van Thomas). De geciteerde draad blijft eronder (Losseny: "laat maar erin"). Nieuw Gmail-concept
   `r-9181053137066660949`; het oude concept is verwijderd. **Nog niet verstuurd.**
+- **Gewijzigd op 7 december 2026** (Losseny: "haal de aanspreekpunt zin maar weg"): ~~"Ik ben vanaf nu jullie
+  aanspreekpunt voor de aanvraag; Dennie blijft in cc."~~ verwijderd. Nieuw Gmail-concept `r-888746584245135750`; het
+  vorige is verwijderd. **Nog niet verstuurd.**
 - ~~**Vóór het versturen zelf doen:**~~ (punten hieronder afgehandeld of vervallen op 7 december 2026)
   1. **Vraag 1 tot en met 3 komen uit je mail aan Dennie; vraag 4 tot en met 6 zijn een voorstel van Claude.** Haal weg
      wat je niet wilt vragen.
@@ -39,8 +42,6 @@ Dag Thomas,
 Dank voor je mail van 2 december. Dennie en ik hebben de afgelopen dagen de technische vraagstukken voor Neryx nagelopen
 en een keuze gemaakt voor 2027. Hieronder waar we staan, en een paar vragen die we graag beantwoord hebben voordat je de
 aanvraag schrijft.
-
-Ik ben vanaf nu jullie aanspreekpunt voor de aanvraag; Dennie blijft in cc.
 
 **Waar we staan**
 
