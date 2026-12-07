@@ -412,6 +412,16 @@ kantoor waarmee verbonden wordt (versie 15.84.6): na een bug zou de boot hebben 
 in de clients van TeamViewer is opgelost in **15.84.7**; TeamViewer nam ook een maatregel aan de serverkant. Dat past bij
 de verklaring van Losseny. Actie: de pc op kantoor naar 15.84.7 of nieuwer.
 
+*Aanvulling 7 december 2026, avond:* de pc op kantoor is bijgewerkt; het werkt nog steeds niet (gezegd door Losseny).
+**Verklaring** uit de mail van Dennie van 7 december 2026, 21:51
+([../intern/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md](../intern/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md)):
+"TeamViewer laat op oude versies alleen nog verbindingen toe van partners die al eerder verbonden waren." *Waarschijnlijk*
+draaien de NUC's nog een oude TeamViewer en heeft DZT (of deze pc) er nooit eerder mee verbonden. Dan helpt het bijwerken
+aan onze kant niet; de oplossing ligt aan boord: iemand die er eerder op zat, of iemand aan boord die TeamViewer op de
+NUC's bijwerkt naar 15.84.7. Dennie zelf heeft op dit moment geen TeamViewer-toegang (zelfde mail).
+**Gevonden** (Claude, portaal, 7 december 2026): er is geen TeamViewer-ticket voor de MY Sherpa; volgens de mail moet er
+dan een komen ("Mist er een klant, maak dan een ticket zoals de andere").
+
 ## 3. Vragen vóór het inplannen
 
 *Opgesteld door:* Claude, 3 december 2026. **Voorstel, niet besloten.** Wat technisch is, is algemene kennis van Claude en
@@ -495,3 +505,5 @@ nog niet nagegaan.
   de open risico's aangepast.
 - **7 december 2026** (Losseny gaf door): §2g, de werkwijze "zelfde versie, importeren, daarna upgraden" (nagegaan tegen
   §2f: klopt) en de blokkade van TeamViewer op beide NUC's; de verkenning staat stil.
+- **7 december 2026, avond** (Claude haalde de mail van Dennie over TV-2026-1017 op): verklaring van de blokkade
+  toegevoegd aan §2g; geen ticket voor de Sherpa in de reeks SER-873 tot en met SER-882.
