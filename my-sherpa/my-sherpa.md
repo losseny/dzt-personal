@@ -418,6 +418,31 @@ voor alle klanten (besluit Losseny, 7 december 2026: "dit is meer intern"); zie
 [../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md). Voor de Sherpa: iemand aan boord moet
 TeamViewer op beide NUC's bijwerken voordat de verkenning kan.
 
+## 2h. Verkenning van de oude NUC (8 december 2026)
+
+*Bron:* [bronnen/2026-12-08-verkenning-oude-nuc-my815-paxton.pdf](bronnen/2026-12-08-verkenning-oude-nuc-my815-paxton.pdf),
+samengesteld door Losseny via TeamViewer (alleen gekeken, niets gewijzigd), plus zijn aanvullingen in de sessie met Claude
+op 8 december 2026. TeamViewer werkte weer nadat het aan boord was bijgewerkt (*waarschijnlijk*; zie §2g).
+
+| Onderdeel | Aangetroffen | Gevolg |
+|---|---|---|
+| Computernaam | `MY815-Paxton` | Klopt met de IT-documentatie |
+| Windows | Windows 11 Pro 26H2 (build 26300.9974) | De compatibiliteitspagina van Paxton (§2f) noemt 22H2 tot en met 24H2; 26H2 staat er niet op, maar Net2 draait er nu wel op |
+| Netwerk | Vast adres `10.1.33.80`/24, gateway `10.1.33.254`, DNS `10.1.12.10` en `10.1.12.11`; wifi niet verbonden | Klopt met de documentatie (C-3 voor deze NUC). De nieuwe NUC krijgt bij de overstap dezelfde instellingen |
+| Net2 | **Versie 6.00.7619.6120, Net2 Lite** | Lite: geen licentie over te zetten. V6: nieuwer dan V5, dus geen Paxton-support nodig voor de import (§2f). Op de nieuwe NUC **precies deze versie** installeren |
+| Diensten | Net2 Service, Net2 Client Service en Net2 CrewBoard Service draaien (automatisch). SQL Server (NET2) draait, maar staat op **handmatig**; SQL Server Agent (NET2) uit | Net2 werkt. Start de oude NUC opnieuw op, dan start de database niet vanzelf. Nu niets aan veranderen |
+| Gebruikers en deuren | 42 gebruikers, 2 deuren | — |
+| Controllers (TCP/IP Nodes) | 2 Net2 plus, beide aangevinkt, firmware up-to-date: `10.1.33.85` = MAC `00-0B-D6-4A-69-F6`; `10.1.33.86` = MAC `00-0B-D6-51-B4-EA` (via ping en `arp -a`, Losseny, 8 december 2026) | Klopt met de documentatie (C-2). Geen derde controller: de "MEC" bestaat *waarschijnlijk* niet |
+| Stand van de deuren in Net2 | Status en voeding (PSU) "OK"; de deuren staan op **"open"** (gezegd door Losseny, 8 december 2026) | Controllers online. Wat "open" hier precies betekent (deur open, of slot ontgrendeld door een tijdzone): [onbekend]; navragen of in Net2 nakijken |
+| Commissioning Mode | Optie niet gevonden | "Create copy" is beschikbaar; volgens APN-1166 is die grijs als het systeem is vastgezet. Dus *waarschijnlijk* niet vastgezet |
+| Automatische back-ups | Mappen in `C:\Net2 Access Control\Backup` (Net2, Net2Events, Net2Archive, Reports en de systeemdatabases), laatst 7 december 2026 02:00 | Er draait een dagelijkse back-up. Een eigen "Create copy" blijft nodig vóór de eerste handeling (besluit Losseny) |
+| Schijf | 26,9 GB vrij van 118 GB | Genoeg voor een kopie van de database |
+| Internet | Browser opent een website | — |
+| Milestone | Geen koppeling | P-5 beantwoord: geen koppeling met Milestone |
+
+**Nog niet gezien:** de TeamViewer-versie op deze NUC (voor het TeamViewer-ticket, zie
+[../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md)).
+
 ## 3. Vragen vóór het inplannen
 
 *Opgesteld door:* Claude, 3 december 2026. **Voorstel, niet besloten.** Wat technisch is, is algemene kennis van Claude en
@@ -503,3 +528,4 @@ nog niet nagegaan.
   §2f: klopt) en de blokkade van TeamViewer op beide NUC's; de verkenning staat stil.
 - **7 december 2026, avond** (Claude haalde de mail van Dennie over TV-2026-1017 op): verklaring van de blokkade
   toegevoegd aan §2g; geen ticket voor de Sherpa in de reeks SER-873 tot en met SER-882.
+- **8 december 2026** (Losseny leverde de verkenning van de oude NUC aan, met aanvullingen; Claude verwerkte): §2h; P-5 beantwoord (geen Milestone), C-2 en C-3 voor de oude NUC beantwoord, Net2 6.00 Lite.
