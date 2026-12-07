@@ -406,6 +406,12 @@ onze TeamViewer-ID niet toelaat ("blocklisted or not allowlisted by this partner
 verkeerde wachtwoorden (met een aftelling); of een beperking na het afbreken van verbindingen. Dat beide NUC's het doen,
 wijst *waarschijnlijk* op een instelling of beleid aan boord, niet op een tikfout.
 
+*Aanvulling 7 december 2026:* volgens Losseny ligt het *waarschijnlijk* aan een verouderde TeamViewer op de Windows-pc op
+kantoor waarmee verbonden wordt (versie 15.84.6): na een bug zou de boot hebben bijgewerkt en de oude versie blokkeren.
+*Gevonden* (Claude, 7 december 2026, zoekresultaten, niet op de site van TeamViewer zelf gelezen): een lek met CVSS 10.0
+in de clients van TeamViewer is opgelost in **15.84.7**; TeamViewer nam ook een maatregel aan de serverkant. Dat past bij
+de verklaring van Losseny. Actie: de pc op kantoor naar 15.84.7 of nieuwer.
+
 ## 3. Vragen vóór het inplannen
 
 *Opgesteld door:* Claude, 3 december 2026. **Voorstel, niet besloten.** Wat technisch is, is algemene kennis van Claude en
