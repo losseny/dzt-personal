@@ -138,7 +138,7 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 
 | Id | Actie | Eigenaar | Stand |
 |---|---|---|---|
-| TV-01 | TeamViewer op de Mac bijwerken (SER-882) | Losseny | open |
+| ~~TV-01~~ | ~~TeamViewer op de Mac bijwerken (SER-882)~~ | Losseny | **klaar** 8 december 2026: 15.84.7 (nagekeken op de Mac); opmerking op SER-882 |
 | ~~TV-02~~ | ~~Ticket voor de MY Sherpa aanmaken, zoals de andere, aan het project "MY Sherpa" (Yacht Living Solutions)~~ | Losseny | **klaar**: SER-887, 8 december 2026 |
 | TV-03 | Bij de Sherpa: iemand aan boord laat TeamViewer op beide NUC's bijwerken (tweede ingang = iemand aan boord) | Losseny, via de groep | gevraagd in de WhatsApp-groep op 7 december 2026 (Losseny; het bericht met uitleg over het lek); antwoord: [onbekend] |
 | ~~TV-04~~ | ~~Een of meer klanttickets oppakken ("Ik pak hem op")~~ vervallen: Losseny heeft de regie (§1a) | — | — |
@@ -169,3 +169,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **8 december 2026** (gezegd door Losseny): het bericht aan de Sea Huntress staat in de WhatsApp-groep van het schip; TV-05 klaar.
 - **8 december 2026** (besluit Losseny): TV-07 (groepen opruimen) later; aangevuld met eerst vastleggen wat erin staat en Jona vragen over de groep HVC.
 - **8 december 2026** (Claude, op verzoek van Losseny): stand in het portaal bijgewerkt (tickets op wacht of bezig, opmerkingen); aanvullingen van Dennie uit SER-872 verwerkt; TV-07 aangepast (Alfatech: apparaten naar Circet, daarna weg).
+- **8 december 2026** (Losseny): de Mac bijgewerkt naar TeamViewer 15.84.7; TV-01 klaar, opmerking op SER-882.
