@@ -130,7 +130,7 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 | ~~TV-04~~ | ~~Een of meer klanttickets oppakken ("Ik pak hem op")~~ vervallen: Losseny heeft de regie (§1a) | — | — |
 | TV-05 | De concepten nalopen en versturen (MY Helios, MY Siran, MY Whisper, MY Amara; Putten, Henz en Circet eerst ontvanger invullen via de klantkaart); de tekst in de WhatsApp-groep van de Sea Huntress zetten | Losseny | **klaar**: alle zeven mails en het WhatsApp-bericht aan de Sea Huntress verstuurd, 8 december 2026 |
 | TV-06 | Verdelen: welke tickets doet Losseny zelf, welke Jona of Mahir; in de tickets zetten | Losseny | open |
-| TV-07 | De groepen in TeamViewer opruimen (TSH, The Ocean Cleanup, Project Plus, Project Plujs, HVC; Alfatech wordt Circet) | Losseny | open |
+| TV-07 | De groepen in TeamViewer opruimen, op de kantoor-pc met het teamaccount: TSH, The Ocean Cleanup, Project Plus, Project Plujs en HVC verwijderen; Alfatech hernoemen naar Circet (Dennie, 8 december 2026). **Eerst** per groep vastleggen wat erin staat (schermafdruk), want met de groep verdwijnen meestal ook de apparaten. **Vóór HVC** Jona vragen of hij die groep nodig heeft voor SER-870 (kijkposten HVC) | Losseny; **later** (besluit Losseny, 8 december 2026) | open |
 | TV-08 | Per klant na de update: in het ticket apparaten, oude en nieuwe versie en de gebruikte ingang; ticket op klaar en Dennie melden | Losseny (regie) | open |
 
 ## Logboek
@@ -153,3 +153,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **8 december 2026** (Claude, op verzoek van Losseny): mails verstuurd aan MY Helios en MY Siran (elk met een aanvulling over oude versies), MY Whisper en MY Amara, met Dennie, Edwin, Jona en Mahir in cc; ticket SER-887 voor de MY Sherpa aangemaakt.
 - **8 december 2026** (Claude, op verzoek van Losseny): mails verstuurd aan Putten (via Hoffmans), Henz en Circet, met dezelfde cc; alle zeven mails zijn weg.
 - **8 december 2026** (gezegd door Losseny): het bericht aan de Sea Huntress staat in de WhatsApp-groep van het schip; TV-05 klaar.
+- **8 december 2026** (besluit Losseny): TV-07 (groepen opruimen) later; aangevuld met eerst vastleggen wat erin staat en Jona vragen over de groep HVC.
