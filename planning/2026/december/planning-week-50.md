@@ -111,6 +111,7 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 ## Logboek
 
+- **8 december 2026** (skill `uren-van-de-dag`, akkoord Losseny): uren van maandag 7 december 2026 in het portaal gezet, 8 regels, totaal 4:15 (WBSO 0:30, Sherpa 1:30, TeamViewer 1:00, ISO 27001 1:00, dag voorbereiden 0:15). Week nog niet ingediend.
 - **6 december 2026** (Losseny vroeg, Claude schreef): eerste versie.
 - **6 december 2026** (besluit Losseny): verplaatst naar `planning/2026/december/`.
 - **6 december 2026** (besluiten Losseny): maandag alleen verkennen, de Sherpa-back-up pas vlak vóór de eerste echte
