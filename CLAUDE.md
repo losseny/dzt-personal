@@ -120,8 +120,10 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 |---|---|
 | `weekplanning` | "Maak de planning voor komende week", "zet de weekplanning op" |
 | `verwerk-klantbron` | Er komt een mail, ticket of bericht over een klant of klus binnen: "verwerk dit", "ik kreeg dit van Dennie", een ticketsleutel |
+| `uren-van-de-dag` | "Maak mijn uren", "wat heb ik gisteren gedaan", uren voor een dag of week (bronnen: de chats met Claude, commits, verstuurde mail, het portaal, de planning) |
 
 ## Logboek
 
 - **6 december 2026** (Losseny vroeg, Claude schreef): eerste versie, met `git init` en de skills `weekplanning` en
   `verwerk-klantbron`.
+- **8 december 2026** (Losseny vroeg om een skill voor uren, met de transcripties van de chats als bron; Claude schreef): skill `uren-van-de-dag` met het script `dag-uit-transcripties.py`.
