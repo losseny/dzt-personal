@@ -82,8 +82,15 @@ Teams-meetings zijn niet leesbaar met deze sessie (de Meetings-koppeling mist de
 
 ## 8. Vaste gegevens
 
-- **Dennie Zaad** is directeur en opdrachtgever van het meeste werk. **Jona van der Kroon** (junior developer en support),
-  **Mahir Ezmar**, **Edwin Nieuwenhuyse** en **Jakub Wieczorek** (stagiair) zijn collega's.
+- **Het team en wie wat oppakt** (gezegd door Losseny, 8 december 2026). Gebruik dit bij het verdelen van werk:
+
+  | Wie | Rol | Taken toewijzen? |
+  |---|---|---|
+  | **Dennie Zaad** | Directeur; opdrachtgever van het meeste werk | Nee; alleen voor keuzes en besluiten |
+  | **Edwin Nieuwenhuyse** | Projectmanager | **Nee, pakt geen taken op**; wel vragen over zijn projecten |
+  | **Mahir Ezmar** | Interne en externe support, allround | Ja |
+  | **Jona van der Kroon** | Stagiair; support en junior developer | Ja |
+  | **Jakub Wieczorek** | Stagiair, allround | Ja |
 - **Monk-modus:** twee blokken van minstens 4 uur per week voor Neryx (Dennie, mail "Monk modus en Planning",
   5 december 2026).
 - **Schepen in de VS:** aan de oostkust is het 6 uur vroeger; contact met de boot vanaf ongeveer 15:00 Nederlandse tijd.
@@ -128,3 +135,4 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
   `verwerk-klantbron`.
 - **8 december 2026** (Losseny vroeg om een skill voor uren, met de transcripties van de chats als bron; Claude schreef): skill `uren-van-de-dag` met het script `dag-uit-transcripties.py`.
 - **8 december 2026** (besluit Losseny): dagafsluiting per dag in de weekplanning; skills `weekplanning` en `uren-van-de-dag` aangepast.
+- **8 december 2026** (gezegd door Losseny): rollen van het team in §8, met wie taken oppakt.

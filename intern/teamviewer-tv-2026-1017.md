@@ -149,3 +149,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
   Sherpa door Losseny).
 - **8 december 2026** (Claude, op verzoek van Losseny): §1a met de regie bij Losseny en de echte lijst van Dennie; §3 en §3a
   vervallen; zeven Gmail-concepten en een WhatsApp-tekst gemaakt; acties TV-05 tot en met TV-08.
+- **8 december 2026** (verstuurd door Claude op verzoek van Losseny, Gmail-bericht `1a254daf2d2d81de`): antwoord aan Dennie en Edwin (cc Mahir, Jona): Losseny neemt de regie; per klant de route uit de mail van Dennie; vandaag uitvoeren, wat niet af komt morgen (besluit Losseny).
