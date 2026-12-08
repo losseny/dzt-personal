@@ -451,14 +451,14 @@ op 8 december 2026. TeamViewer werkte weer nadat het aan boord was bijgewerkt (*
 |---|---|---|
 | TeamViewer | 15.84.7 | Al bijgewerkt (SER-887) |
 | Windows | Windows 11 Pro 24H2 (build 26100), 64-bits | Staat op de compatibiliteitslijst van Paxton (§2f); de oude NUC (26H2) niet |
-| Netwerk | IP-adres `10.1.33.120`, gateway `10.1.33.254` (VLAN 33). DHCP of vast: [onbekend]. Hostnaam: [onbekend] | In hetzelfde VLAN als de oude NUC en de controllers. Bij de overstap krijgt hij `.80` (§2c) |
+| Netwerk | IP-adres `10.1.33.120`, gateway `10.1.33.254` (VLAN 33). ~~DHCP of vast: [onbekend]~~ **vast adres**, DHCP uit (Losseny, 8 december 2026). Hostnaam: [onbekend] | In hetzelfde VLAN als de oude NUC en de controllers. Bij de overstap wordt het vaste adres handmatig `.80` (§2c) |
 | Bereikbaarheid | Ping naar `.80` (oude NUC), `.85` en `.86` (controllers) lukt | De nieuwe NUC ziet alles wat hij nodig heeft |
 | Software | Geen Net2, Paxton of SQL Server | Schone machine; Net2 6.00.7619 kan er vers op (APN-1071: dezelfde versie als de oude) |
 | Schijf | 441 GB vrij van 475 GB | Ruim voldoende |
 | Internet | Werkt | Nodig voor de download van Net2 |
 
 **Stand na beide verkenningen** (*Gevonden*, Claude, 8 december 2026): fase 0 is af, op DHCP en de hostnaam van de nieuwe NUC
-na. Volgende stap volgens §2e fase 1: de back-up van de Net2-database op de oude NUC (Create copy) en een kopie van de NUC
+na (DHCP inmiddels bekend: vast adres). Volgende stap volgens §2e fase 1: de back-up van de Net2-database op de oude NUC (Create copy) en een kopie van de NUC
 af, daarna Net2 6.00.7619 op de nieuwe NUC. De installer van precies die versie moet nog gezocht worden: [onbekend].
 
 ## 3. Vragen vóór het inplannen
@@ -551,3 +551,4 @@ nog niet nagegaan.
 - **8 december 2026** (besluit Losseny): actie SH-09, SER-849 later in het portaal aan de klant en het project "MY Sherpa" koppelen.
 - **8 december 2026** (Claude, op verzoek van Losseny): SER-849 in het portaal op bezig, met een opmerking over de verkenning van de oude NUC en de werkwijze van Paxton; SER-887 (TeamViewer) op bezig.
 - **8 december 2026** (Losseny leverde de verkenning van de nieuwe NUC aan; Claude verwerkte): §2i; opmerkingen op SER-849 en SER-887.
+- **8 december 2026** (Losseny): nieuwe NUC heeft een vast adres (DHCP uit); §2i bijgewerkt.
