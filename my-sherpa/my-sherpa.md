@@ -531,3 +531,4 @@ nog niet nagegaan.
   toegevoegd aan §2g; geen ticket voor de Sherpa in de reeks SER-873 tot en met SER-882.
 - **8 december 2026** (Losseny leverde de verkenning van de oude NUC aan, met aanvullingen; Claude verwerkte): §2h; P-5 beantwoord (geen Milestone), C-2 en C-3 voor de oude NUC beantwoord, Net2 6.00 Lite.
 - **8 december 2026** (besluit Losseny): actie SH-09, SER-849 later in het portaal aan de klant en het project "MY Sherpa" koppelen.
+- **8 december 2026** (Claude, op verzoek van Losseny): SER-849 in het portaal op bezig, met een opmerking over de verkenning van de oude NUC en de werkwijze van Paxton; SER-887 (TeamViewer) op bezig.

@@ -95,6 +95,22 @@ vrijdag), de Sherpa-back-up en Net2 op de nieuwe NUC (na de verkenning).
 | 13:00 tot 15:00 | **Henz, SER-864** (deadline vandaag) | portaal |
 | 15:00 tot 18:00 | **Sherpa fase 1: eerst de back-up van Net2** op de oude NUC en een kopie ervan af, **daarna pas** Net2 op de nieuwe NUC (zelfde versie of nieuwer), nog niet verbonden met de controllers; antwoorden van de CTO verwerken | besluit Losseny, 6 december 2026: back-up vóór de eerste echte handeling; §2e |
 
+#### Tussenstand dinsdag 8 december (rond 11:00)
+
+*Opgesteld door Claude, uit deze sessie, de verstuurde mail en het portaal. De dag is nog niet voorbij.*
+
+| Gepland (bijgesteld) | Stand | Toelichting |
+|---|---|---|
+| 1. TeamViewer: concepten versturen, verdelen | **gedaan** (versturen); verdelen nog niet nodig | Zeven mails en het WhatsApp-bericht aan de Sea Huntress verstuurd; alle tickets in het portaal op wacht (klant) met een opmerking; SER-887 voor de Sherpa aangemaakt en gekoppeld. Verdelen pas als klanten om een moment vragen |
+| 2. Sherpa: verkenning nieuwe NUC | niet gestart | Volgt |
+| 3. Henz SER-864 | niet gestart | Deadline vandaag; of die hard is: Dennie nog niet gevraagd |
+| 4. Draft-PR's Server Guardian | niet gestart | Toezegging van maandag |
+| 5. Neryx-back-up kijken | niet gestart | — |
+
+**Ongepland gedaan:** mail binnengehaald en verwerkt (antwoorden van Dennie, Edwin en Thomas); antwoord aan Dennie en Edwin
+over de regie; rollen van het team in de CLAUDE.md; de dagafsluiting in de planning en de skills ingevoerd; uren van
+7 december in het portaal gezet. **Later:** groepen in TeamViewer opruimen (TV-07); SER-849 aan het project koppelen (SH-09).
+
 ### Woensdag 9 december: testopstelling, reactie op de PR's, 's avonds de Sherpa-overstap
 
 | Tijd | Wat | Toezegging of vraag |

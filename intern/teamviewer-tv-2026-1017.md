@@ -41,7 +41,21 @@ engineer of ETO, niet de captain; aanspreken met de functie; afsluiten met "If w
 to assist."
 
 **Opruimen in TeamViewer** (Dennie): de groepen TSH, The Ocean Cleanup, Project Plus, Project Plujs en HVC; Alfatech heet nu
-Circet.
+Circet. *Preciezer in SER-872* (Dennie, 8 december 2026, 07:08): "groep Alfatech is nu Circet: de apparaten naar Circet,
+daarna Alfatech weg" (dus niet hernoemen).
+
+**Aanvullingen van Dennie in SER-872** (gelezen door Claude op 8 december 2026, 11:00):
+- Apparaten staan in TeamViewer vaak onder het **projectnummer** (bouwnummer), niet onder de naam van het schip; de
+  projectnummers staan nu als alias bij het project in het portaal, met een toegangsregel "TeamViewer".
+- **MY Amara:** de chief engineer van Amara mag in cc. *Niet gedaan* in de mail van 8 december 2026: zijn adres is
+  [onbekend].
+- Eigen apparaten (SER-882) staan in de groepen kantoor, Office, Office PC en My computers.
+- Dennie heeft al een tekst klaar voor de klantmail na afloop (NL en EN); die verstuurt hij zelf zodra een ticket op klaar
+  staat.
+
+**Stand in het portaal** (bijgewerkt door Claude op verzoek van Losseny, 8 december 2026, rond 11:00): SER-875, 876, 878,
+881, 883, 884, 885 en 886 op **wacht (klant)**, op naam van Losseny, elk met een interne opmerking wat er is verstuurd;
+SER-872 en SER-887 op **bezig**; SER-882 een opmerking (kantoor-pc bijgewerkt, Mac nog niet).
 
 **Tekst voor de WhatsApp-groep van de Sea Huntress** (concept, Claude, 8 december 2026):
 
@@ -130,7 +144,7 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 | ~~TV-04~~ | ~~Een of meer klanttickets oppakken ("Ik pak hem op")~~ vervallen: Losseny heeft de regie (§1a) | — | — |
 | TV-05 | De concepten nalopen en versturen (MY Helios, MY Siran, MY Whisper, MY Amara; Putten, Henz en Circet eerst ontvanger invullen via de klantkaart); de tekst in de WhatsApp-groep van de Sea Huntress zetten | Losseny | **klaar**: alle zeven mails en het WhatsApp-bericht aan de Sea Huntress verstuurd, 8 december 2026 |
 | TV-06 | Verdelen: welke tickets doet Losseny zelf, welke Jona of Mahir; in de tickets zetten | Losseny | open |
-| TV-07 | De groepen in TeamViewer opruimen, op de kantoor-pc met het teamaccount: TSH, The Ocean Cleanup, Project Plus, Project Plujs en HVC verwijderen; Alfatech hernoemen naar Circet (Dennie, 8 december 2026). **Eerst** per groep vastleggen wat erin staat (schermafdruk), want met de groep verdwijnen meestal ook de apparaten. **Vóór HVC** Jona vragen of hij die groep nodig heeft voor SER-870 (kijkposten HVC) | Losseny; **later** (besluit Losseny, 8 december 2026) | open |
+| TV-07 | De groepen in TeamViewer opruimen, op de kantoor-pc met het teamaccount: TSH, The Ocean Cleanup, Project Plus, Project Plujs en HVC verwijderen; ~~Alfatech hernoemen naar Circet~~ de apparaten uit Alfatech naar de groep Circet, daarna Alfatech weg (Dennie, 8 december 2026, SER-872). **Eerst** per groep vastleggen wat erin staat (schermafdruk), want met de groep verdwijnen meestal ook de apparaten. **Vóór HVC** Jona vragen of hij die groep nodig heeft voor SER-870 (kijkposten HVC) | Losseny; **later** (besluit Losseny, 8 december 2026) | open |
 | TV-08 | Per klant na de update: in het ticket apparaten, oude en nieuwe versie en de gebruikte ingang; ticket op klaar en Dennie melden | Losseny (regie) | open |
 
 ## Logboek
@@ -154,3 +168,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **8 december 2026** (Claude, op verzoek van Losseny): mails verstuurd aan Putten (via Hoffmans), Henz en Circet, met dezelfde cc; alle zeven mails zijn weg.
 - **8 december 2026** (gezegd door Losseny): het bericht aan de Sea Huntress staat in de WhatsApp-groep van het schip; TV-05 klaar.
 - **8 december 2026** (besluit Losseny): TV-07 (groepen opruimen) later; aangevuld met eerst vastleggen wat erin staat en Jona vragen over de groep HVC.
+- **8 december 2026** (Claude, op verzoek van Losseny): stand in het portaal bijgewerkt (tickets op wacht of bezig, opmerkingen); aanvullingen van Dennie uit SER-872 verwerkt; TV-07 aangepast (Alfatech: apparaten naar Circet, daarna weg).
