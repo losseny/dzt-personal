@@ -22,14 +22,14 @@ portaal onder "Inloggen op afstand"; het contact op de klantkaart.
 | Ticket | Klant | Groep in TeamViewer | Contact (Dennie) | Concept (8 december 2026) | Stand |
 |---|---|---|---|---|---|
 | SER-875 | MY Sea Huntress | MY-8655 | WhatsApp-groep van het schip (Care-contract) | Tekst voor WhatsApp, zie hieronder | open |
-| SER-876 | MY Helios (was Treehouse) | MY Helios | Chief engineer, per mail | Gmail-concept, Engels | open |
+| SER-876 | MY Helios (was Treehouse) | MY Helios | Chief engineer, per mail | Verstuurd 8 december 2026, plus aanvulling over oude versies | wacht op antwoord |
 | SER-878 | IJzer & Schroot Putten | Ijzer & schroothandel putten | IT-partner Expertize | Gmail-concept, Nederlands; **mailadres nog invullen** (klantkaart) | open |
 | SER-881 | Circet (LV Bijenkorf, LV PC Hooft, Chanel) | Circet | Klantkaart | Gmail-concept, Nederlands; **ontvanger en aanhef nog invullen** | open |
 | SER-883 | Henz | Henz Saasveld | Klantkaart | Gmail-concept, Nederlands; **ontvanger en aanhef nog invullen** | open |
-| SER-884 | MY Siran | MY643 | Chief engineer, per mail | Gmail-concept, Engels | open |
-| SER-885 | MY Whisper | MY Whisper | ETO/AVIT, per mail | Gmail-concept, Engels | open |
-| SER-886 | MY Amara | MY Amara | Via TSM, niet rechtstreeks via het schip | Gmail-concept, Engels | open |
-| (nieuw) | MY Sherpa (Yacht Living Solutions) | [onbekend] | De WhatsApp-groep (al gevraagd, TV-03) | — | ticket nog maken, aan het project "MY Sherpa" |
+| SER-884 | MY Siran | MY643 | Chief engineer, per mail | Verstuurd 8 december 2026, plus aanvulling over oude versies | wacht op antwoord |
+| SER-885 | MY Whisper | MY Whisper | ETO/AVIT, per mail | Verstuurd 8 december 2026 | wacht op antwoord |
+| SER-886 | MY Amara | MY Amara | Via TSM, niet rechtstreeks via het schip | Verstuurd 8 december 2026 (Engels; taal van het contact [onbekend]) | wacht op antwoord |
+| SER-887 | MY Sherpa (Yacht Living Solutions) | [onbekend] | De WhatsApp-groep (al gevraagd, TV-03) | — | ticket SER-887 aangemaakt 8 december 2026 (klant Yacht Living Solutions; aan het project koppelen kan alleen in het portaal) |
 
 **Gesloten** (Dennie): Freire, Evos, EGD, Walrus en Tata Steel draaien niet (meer) op TeamViewer. Edwin (8 december 2026):
 Tata Steel via hun portal en Claroty; Incognita (Freire) nog niet live, geen toegang.
@@ -125,7 +125,7 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 | Id | Actie | Eigenaar | Stand |
 |---|---|---|---|
 | TV-01 | TeamViewer op de Mac bijwerken (SER-882) | Losseny | open |
-| TV-02 | Ticket voor de MY Sherpa aanmaken, zoals de andere, aan het project "MY Sherpa" (Yacht Living Solutions) | Losseny (toegezegd in de mail aan het team, 7 december 2026) | open |
+| ~~TV-02~~ | ~~Ticket voor de MY Sherpa aanmaken, zoals de andere, aan het project "MY Sherpa" (Yacht Living Solutions)~~ | Losseny | **klaar**: SER-887, 8 december 2026 |
 | TV-03 | Bij de Sherpa: iemand aan boord laat TeamViewer op beide NUC's bijwerken (tweede ingang = iemand aan boord) | Losseny, via de groep | gevraagd in de WhatsApp-groep op 7 december 2026 (Losseny; het bericht met uitleg over het lek); antwoord: [onbekend] |
 | ~~TV-04~~ | ~~Een of meer klanttickets oppakken ("Ik pak hem op")~~ vervallen: Losseny heeft de regie (§1a) | — | — |
 | TV-05 | De concepten nalopen en versturen (MY Helios, MY Siran, MY Whisper, MY Amara; Putten, Henz en Circet eerst ontvanger invullen via de klantkaart); de tekst in de WhatsApp-groep van de Sea Huntress zetten | Losseny | concepten klaar 8 december 2026 |
@@ -150,3 +150,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **8 december 2026** (Claude, op verzoek van Losseny): §1a met de regie bij Losseny en de echte lijst van Dennie; §3 en §3a
   vervallen; zeven Gmail-concepten en een WhatsApp-tekst gemaakt; acties TV-05 tot en met TV-08.
 - **8 december 2026** (verstuurd door Claude op verzoek van Losseny, Gmail-bericht `1a254daf2d2d81de`): antwoord aan Dennie en Edwin (cc Mahir, Jona): Losseny neemt de regie; per klant de route uit de mail van Dennie; vandaag uitvoeren, wat niet af komt morgen (besluit Losseny).
+- **8 december 2026** (Claude, op verzoek van Losseny): mails verstuurd aan MY Helios en MY Siran (elk met een aanvulling over oude versies), MY Whisper en MY Amara, met Dennie, Edwin, Jona en Mahir in cc; ticket SER-887 voor de MY Sherpa aangemaakt.
