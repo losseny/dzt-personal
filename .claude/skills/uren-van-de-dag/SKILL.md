@@ -68,5 +68,9 @@ Vraag: "Klopt dit? Dan zet ik het in het portaal."
 
 ## 5. Vastleggen
 
-Een korte regel in het logboek van de weekplanning: welke dag, het totaal, en dat het in het portaal staat (niet
-ingediend). Commit met "Uren <dag>".
+- Een korte regel in het logboek van de weekplanning: welke dag, het totaal, en dat het in het portaal staat (niet
+  ingediend).
+- **De dagafsluiting** voor die dag in de weekplanning invullen of bijwerken (skill `weekplanning`, §4a): per geplande taak
+  gedaan, deels of niet gedaan, waarom niet (*voorstel* tot Losseny bevestigt), en "Ongepland gedaan" uit de urenregels die
+  niet in de planning stonden.
+- Commit met "Uren <dag>".

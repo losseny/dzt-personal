@@ -55,7 +55,39 @@ Tijdsverschil met de MY Sherpa: Nederland min 6 uur. Contact met de boot dus van
 | 15:00 tot 16:30 | **De twee draft-PR's van de Server Guardian lezen** | M2: "pak ik maandag 7 december op, samen met het werk voor Sherpa" |
 | 16:30 tot 17:30 | Sherpa: de ingekorte vragen in de groep zetten en het tijdstip voor woensdag voorstellen (aan boord 10:30 tot 11:30) | §2e, vragen aan de CTO |
 
+#### Dagafsluiting maandag 7 december
+
+*Opgesteld door Claude op 8 december 2026, uit de chats, de commits, de verstuurde mail en de uren in het portaal.
+"Waarom niet" is een **voorstel** van Claude tot Losseny het bevestigt.*
+
+| Gepland | Stand | Waarom niet / volgende stap |
+|---|---|---|
+| Dennie antwoorden over Sherpa; teambord aanzetten | niet gedaan (geen verstuurde mail aan Dennie over Sherpa); teambord [onbekend] | [onbekend]. Antwoord aan Dennie kan mee met de stand na de verkenning |
+| WBSO: pdf's, branch, mail aan Thomas | **gedaan** (mail aan Thomas 11:24; pdf's en branch al eerder verwerkt) | Thomas antwoordde 12:07 en wacht op de roadmap: deze week sturen |
+| Jona antwoorden (Bitwarden, Client Guardian 0.5.0) | niet gedaan (geen verstuurde mail) | *Voorstel:* de middag en avond gingen naar ISO 27001, de TeamViewer-blokkade en het lek. Schuift door |
+| Neryx-back-up nakijken | niet gedaan (geen spoor) | Idem. Schuift door |
+| Sherpa-verkenning | **deels**: oude NUC gedaan (23:36 tot 00:15); nieuwe NUC open | TeamViewer was 's middags geblokkeerd; pas 's avonds werkte het weer |
+| Draft-PR's Server Guardian lezen | niet gedaan | **Toezegging aan Dennie voor maandag (M2) niet gehaald.** Dennie laten weten wanneer wel |
+| Vragen aan de CTO in de groep | niet gedaan; wel de vraag om TeamViewer bij te werken (Losseny, 7 december 2026) | De vragen hangen af van de verkenning van de nieuwe NUC |
+
+**Ongepland gedaan:** ISO 27001, basis voor het onderzoek (1:00); het TeamViewer-lek TV-2026-1017 (kantoor-pc bijgewerkt,
+tweede ingang per klant uitgezocht, antwoord aan het team; 1:00). Uren in het portaal: 4:15.
+
 ### Dinsdag 8 december: Neryx-back-up herstellen, Henz, nieuwe NUC klaarzetten
+
+**Bijgesteld op 8 december 2026** (*voorstel* Claude, na de mail van Dennie van 07:25 die de regie over de
+TeamViewer-update bij Losseny legt; nog niet besloten). De tabel hieronder is het oorspronkelijke plan.
+
+| Volgorde | Wat | Waarom nu |
+|---|---|---|
+| 1 | TeamViewer: concepten nalopen en versturen, de tekst in de groep van de Sea Huntress, verdelen over Jona en Mahir (TV-05, TV-06) | Dennie wil het deze week; de schepen moeten tijd hebben om te reageren |
+| 2 | Sherpa: verkenning van de nieuwe NUC afmaken | Nodig voor alles daarna; de back-up en Net2 installeren pas daarna |
+| 3 | Henz SER-864 | Deadline vandaag; of die hard is: Dennie vragen |
+| 4 | Draft-PR's Server Guardian lezen | Toezegging van maandag, niet gehaald |
+| 5 | Neryx-back-up, alleen kijken (stap 1) | Was het monk-blok; het herstel zelf schuift |
+
+**Schuift door:** het monk-blok voor de Neryx-back-up (herstel en melding), Jona antwoorden, de roadmap naar Thomas (vóór
+vrijdag), de Sherpa-back-up en Net2 op de nieuwe NUC (na de verkenning).
 
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
@@ -111,6 +143,7 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 ## Logboek
 
+- **8 december 2026** (besluit Losseny: elke dag ook vastleggen wat er gedaan is, wat open is en waarom niet; Claude voerde uit): dagafsluiting voor maandag 7 december toegevoegd; dinsdag bijgesteld na de mail van Dennie over de TeamViewer-regie.
 - **8 december 2026** (skill `uren-van-de-dag`, akkoord Losseny): uren van maandag 7 december 2026 in het portaal gezet, 8 regels, totaal 4:15 (WBSO 0:30, Sherpa 1:30, TeamViewer 1:00, ISO 27001 1:00, dag voorbereiden 0:15). Week nog niet ingediend.
 - **6 december 2026** (Losseny vroeg, Claude schreef): eerste versie.
 - **6 december 2026** (besluit Losseny): verplaatst naar `planning/2026/december/`.

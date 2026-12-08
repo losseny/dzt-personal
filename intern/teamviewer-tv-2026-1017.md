@@ -8,6 +8,47 @@ van Losseny ("dit is meer intern aangezien het voor meerdere klanten is", 7 dece
 **Waarom dit bestand bestaat:** het lek in TeamViewer raakt alle klanten met TeamViewer en de eigen apparaten van DZT. Het
 is een interne klus die over de klanten heen gaat; de dossiers per klant verwijzen hierheen.
 
+## 1a. Stand op 8 december 2026: regie bij Losseny
+
+*Bron:* [mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md](mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md).
+
+**Besluit Dennie** (8 december 2026, 07:25): Losseny heeft de regie over deze ronde: overzicht over de tickets, verdelen wat
+hij niet zelf doet, en contact met de klanten. **SER-872 staat op naam van Losseny.** Bij Dennie alleen terug voor een
+keuze, of als een ticket op klaar staat (dan mailt Dennie de klant).
+
+**De echte lijst** (Dennie; vervangt de lijst van 7 december 2026 en §3a). De TeamViewer-groep staat per project in het
+portaal onder "Inloggen op afstand"; het contact op de klantkaart.
+
+| Ticket | Klant | Groep in TeamViewer | Contact (Dennie) | Concept (8 december 2026) | Stand |
+|---|---|---|---|---|---|
+| SER-875 | MY Sea Huntress | MY-8655 | WhatsApp-groep van het schip (Care-contract) | Tekst voor WhatsApp, zie hieronder | open |
+| SER-876 | MY Helios (was Treehouse) | MY Helios | Chief engineer, per mail | Gmail-concept, Engels | open |
+| SER-878 | IJzer & Schroot Putten | Ijzer & schroothandel putten | IT-partner Expertize | Gmail-concept, Nederlands; **mailadres nog invullen** (klantkaart) | open |
+| SER-881 | Circet (LV Bijenkorf, LV PC Hooft, Chanel) | Circet | Klantkaart | Gmail-concept, Nederlands; **ontvanger en aanhef nog invullen** | open |
+| SER-883 | Henz | Henz Saasveld | Klantkaart | Gmail-concept, Nederlands; **ontvanger en aanhef nog invullen** | open |
+| SER-884 | MY Siran | MY643 | Chief engineer, per mail | Gmail-concept, Engels | open |
+| SER-885 | MY Whisper | MY Whisper | ETO/AVIT, per mail | Gmail-concept, Engels | open |
+| SER-886 | MY Amara | MY Amara | Via TSM, niet rechtstreeks via het schip | Gmail-concept, Engels | open |
+| (nieuw) | MY Sherpa (Yacht Living Solutions) | [onbekend] | De WhatsApp-groep (al gevraagd, TV-03) | — | ticket nog maken, aan het project "MY Sherpa" |
+
+**Gesloten** (Dennie): Freire, Evos, EGD, Walrus en Tata Steel draaien niet (meer) op TeamViewer. Edwin (8 december 2026):
+Tata Steel via hun portal en Claroty; Incognita (Freire) nog niet live, geen toegang.
+
+**Werkwijze** (Dennie, 8 december 2026), vervangt deels §2: geen vaste tweede ingang per klant; alleen zorgen dat je erbij
+kunt als deze update misgaat, en in het ticket zetten wat je daarvoor gebruikte. Het makkelijkst: de chief engineer, ETO of
+IT-partij vragen TeamViewer zelf bij te werken, of om een moment waarop iemand meekijkt. Mail aan een schip: aan de chief
+engineer of ETO, niet de captain; aanspreken met de functie; afsluiten met "If we can do anything else for you, we're here
+to assist."
+
+**Opruimen in TeamViewer** (Dennie): de groepen TSH, The Ocean Cleanup, Project Plus, Project Plujs en HVC; Alfatech heet nu
+Circet.
+
+**Tekst voor de WhatsApp-groep van de Sea Huntress** (concept, Claude, 8 december 2026):
+
+> Hi, TeamViewer has announced a critical security update (TV-2026-1017), fixed in version 15.84.7. Could someone on board
+> update TeamViewer on the CCTV server and the viewing client(s) to the latest version? Or let us know a moment when someone
+> can be at the system, then we'll do it remotely while you watch. If we can do anything else for you, we're here to assist.
+
 ## 1. Wat er speelt
 
 *Gezegd* door Dennie (mail, 7 december 2026):
@@ -27,7 +68,7 @@ is een interne klus die over de klanten heen gaat; de dossiers per klant verwijz
 4. In het ticket: welke apparaten, oude en nieuwe versie, welke tweede ingang.
 5. Ticket op klaar; Dennie mailt de klant.
 
-## 3. Tickets in het portaal (7 december 2026, alle op "triage", geen eigenaar)
+## 3. Tickets in het portaal (7 december 2026, alle op "triage", geen eigenaar) ~~(vervallen 8 december 2026: zie §1a)~~
 
 | Ticket | Klant |
 |---|---|
@@ -47,7 +88,7 @@ is een interne klus die over de klanten heen gaat; de dossiers per klant verwijz
 klant, maak dan een ticket zoals de andere en zet de TeamViewer-ID in de documentatie van het project." Ticket: nog niet
 gemaakt.
 
-## 3a. Tweede ingang per klant (portaal, 7 december 2026)
+## 3a. Tweede ingang per klant (portaal, 7 december 2026) ~~(vervallen 8 december 2026: de lijst en de werkwijze van Dennie in §1a gaan voor)~~
 
 *Gevonden* door een agent van Claude in het portaal (tickets, projecten, logs), 7 december 2026, alleen lezen. De klantkaarten
 konden niet worden bekeken. **Bij geen enkele klant staat een geteste tweede ingang vastgelegd**; de tickets SER-873 tot en
@@ -84,9 +125,13 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 | Id | Actie | Eigenaar | Stand |
 |---|---|---|---|
 | TV-01 | TeamViewer op de Mac bijwerken (SER-882) | Losseny | open |
-| TV-02 | Ticket voor de MY Sherpa aanmaken, zoals de andere | Losseny (toegezegd in de mail aan het team, 7 december 2026) | open |
+| TV-02 | Ticket voor de MY Sherpa aanmaken, zoals de andere, aan het project "MY Sherpa" (Yacht Living Solutions) | Losseny (toegezegd in de mail aan het team, 7 december 2026) | open |
 | TV-03 | Bij de Sherpa: iemand aan boord laat TeamViewer op beide NUC's bijwerken (tweede ingang = iemand aan boord) | Losseny, via de groep | gevraagd in de WhatsApp-groep op 7 december 2026 (Losseny; het bericht met uitleg over het lek); antwoord: [onbekend] |
-| TV-04 | Een of meer klanttickets oppakken ("Ik pak hem op") | team | open |
+| ~~TV-04~~ | ~~Een of meer klanttickets oppakken ("Ik pak hem op")~~ vervallen: Losseny heeft de regie (§1a) | — | — |
+| TV-05 | De concepten nalopen en versturen (MY Helios, MY Siran, MY Whisper, MY Amara; Putten, Henz en Circet eerst ontvanger invullen via de klantkaart); de tekst in de WhatsApp-groep van de Sea Huntress zetten | Losseny | concepten klaar 8 december 2026 |
+| TV-06 | Verdelen: welke tickets doet Losseny zelf, welke Jona of Mahir; in de tickets zetten | Losseny | open |
+| TV-07 | De groepen in TeamViewer opruimen (TSH, The Ocean Cleanup, Project Plus, Project Plujs, HVC; Alfatech wordt Circet) | Losseny | open |
+| TV-08 | Per klant na de update: in het ticket apparaten, oude en nieuwe versie en de gebruikte ingang; ticket op klaar en Dennie melden | Losseny (regie) | open |
 
 ## Logboek
 
@@ -102,3 +147,5 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
   Dennie, cc Mahir, Jona en Edwin (Gmail-bericht `1a252a628efdd3bc`): het vooronderzoek per klant (§3a), de vraag of iemand al
   een tweede ingang kent, de kantoor-pc bijgewerkt, en drie punten (Tata Steel aan Edwin, Treehouse aan Dennie, ticket voor de
   Sherpa door Losseny).
+- **8 december 2026** (Claude, op verzoek van Losseny): §1a met de regie bij Losseny en de echte lijst van Dennie; §3 en §3a
+  vervallen; zeven Gmail-concepten en een WhatsApp-tekst gemaakt; acties TV-05 tot en met TV-08.

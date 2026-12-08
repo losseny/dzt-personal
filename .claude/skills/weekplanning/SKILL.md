@@ -58,6 +58,29 @@ andere datum voor een klus), werk dat dossier ook bij met een logboekregel.
 2. Commit: `git add` van de gewijzigde bestanden, boodschap "Planning week NN".
 3. Antwoord aan Losseny: de week als korte tabel per dag, de vragen die nog openstaan, en waar het bestand staat.
 
+## 4a. Dagafsluiting (elke werkdag)
+
+*Besluit Losseny, 8 december 2026:* "een planning maken maar dan ook bijzetten wat er die dag is gedaan zodat we weten wat
+open is en nog niet gedaan is ... en waarom niet".
+
+Onder elke dag in het weekbestand een blok **"Dagafsluiting <dag>"**:
+
+| Gepland | Stand | Waarom niet / volgende stap |
+|---|---|---|
+
+- **Stand:** `gedaan`, `deels` (met wat wel), of `niet gedaan`. Altijd met de bron: verstuurde mail (tijd), commit,
+  chat, ticket of de uren in het portaal. Geen bron: `[onbekend]`, en vragen.
+- **Waarom niet:** wat Losseny zegt, letterlijk. Leidt Claude het af (bijvoorbeeld "TeamViewer was geblokkeerd"), dan als
+  *voorstel* tot Losseny het bevestigt. Staat er een **toezegging aan iemand** achter een taak die niet is gehaald, zet dat
+  vet erbij en stel voor wie het moet weten.
+- **Volgende stap:** naar welke dag het schuift, of dat het vervalt (met waarom).
+- Daaronder **"Ongepland gedaan"**: werk dat niet in de planning stond, met de tijd uit de uren.
+
+Bijstellen van een volgende dag gebeurt boven de oorspronkelijke tabel, als blok "Bijgesteld op <datum>" (*voorstel* tot
+Losseny het besluit). De oorspronkelijke tabel blijft staan, zodat te zien is wat het plan was.
+
+De dagafsluiting kan samen met de skill `uren-van-de-dag`: die reconstrueert de dag al.
+
 ## 5. Bijwerken tijdens de week
 
 Correcties van Losseny ("dat hoeft niet maandag", "ik ga niet naar X") direct verwerken: oude tekst ~~doorstrepen~~ waar
