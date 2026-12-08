@@ -34,7 +34,12 @@ akkoord van Losseny, en het **indienen** van de week doet hij zelf in de Uren-ap
 
 ## 2. Indelen
 
-- Maak per blok één of meer **regels**: begin, eind, onderwerp. Splits een blok als het onderwerp duidelijk wisselt
+- **Alleen volwaardige taken** (besluit Losseny, 8 december 2026: "dingen zoals een merge hoeven niet. moeten
+  volwaardige taken zijn"). Een regel is een inhoudelijke taak: een klus bij een klant, een mail opstellen, een
+  onderzoek, een verkenning, een overleg. **Geen eigen regel** voor kleine handelingen zoals een merge, een commit,
+  "verstuur maar", een bestand verplaatsen, of een korte losse vraag. Hoort zo'n handeling bij een taak, dan valt de tijd
+  onder die taak; staat hij los (bijvoorbeeld een merge laat op de avond), dan valt hij weg.
+- Maak per blok één of meer **regels**: begin, eind, taak. Splits een blok als de taak duidelijk wisselt
   (bijvoorbeeld WBSO, daarna Sherpa).
 - **Koppelen:** haal met `mijn_projecten` de projecten en taken op waarop Losseny mag schrijven (met `project_id` en
   `taak_id`). Kies per regel de beste plek: een ticket (bijvoorbeeld SER-849 Sherpa), een projecttaak, of het interne
