@@ -1,0 +1,201 @@
+/* ============================================================
+   DZT Style, het DZ Technologies design-systeem
+   Eén stylesheet voor dashboards, offertes en rapporten.
+   Gebruik:  <link rel="stylesheet" href="dzt-style.css">
+   Lettertype (zet in je <head>):
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+   Donker thema:  <body class="dz-dark"> ... </body>
+   ============================================================ */
+
+/* ---------- 1. Design tokens ---------- */
+:root{
+  /* merk */
+  --dz-navy:#0f2a3d;       /* primair, koppen/zijbalk/letterhead */
+  --dz-navy-2:#13344a;
+  --dz-teal:#067e80;       /* accent (web-variant) */
+  --dz-teal-bright:#00bcbe;/* canoniek merk-teal, voor highlights */
+  --dz-ice:#cdebec;        /* zachte teal-tint (web-laag) */
+  --dz-ice-2:#e6f5f5;      /* lichtste teal-tint (eyebrow-chip/zachte sectie) */
+  --dz-ink:#16202b;        /* hoofdtekst */
+  --dz-mid:#5b6b75;        /* secundaire tekst */
+  --dz-dim:#b6c8d0;        /* secundaire tekst óp navy */
+  --dz-line:#e4ebec;       /* randen/scheidingen */
+  --dz-bg:#ffffff;         /* paginakleur */
+  --dz-panel:#f3f7f8;      /* zachte vlakken/cellen */
+  --dz-code-bg:#0f2030;    /* codeblokken */
+  /* statuskleuren */
+  --dz-ok:#1a7a43; --dz-ok-bg:#eaf6ef;
+  --dz-warn:#92600f; --dz-warn-bg:#fdf6ec;
+  --dz-bad:#b4341f; --dz-bad-bg:#fbeeec;
+  --dz-info:#0a6a8a; --dz-info-bg:#ecf6fa;
+  /* maatvoering */
+  --dz-radius:10px; --dz-radius-sm:6px;
+  --dz-gap:20px;
+  --dz-shadow:0 1px 2px rgba(15,42,61,.05), 0 6px 22px rgba(15,42,61,.06);
+  --dz-maxw:920px;
+  --dz-sidebar:300px;
+  --dz-font:'Poppins',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --dz-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+}
+body.dz-dark{
+  --dz-navy:#0a1622; --dz-navy-2:#0f2233;
+  --dz-ink:#e8eef2; --dz-mid:#9fb0bb; --dz-line:#22323f;
+  --dz-bg:#0c1925; --dz-panel:#11202d; --dz-code-bg:#0a1622;
+  --dz-shadow:0 1px 2px rgba(0,0,0,.3), 0 6px 22px rgba(0,0,0,.35);
+}
+
+/* ---------- 2. Basis ---------- */
+*{box-sizing:border-box;}
+.dz-body, body.dz{margin:0;}
+body.dz, .dz-body{
+  font-family:var(--dz-font); color:var(--dz-ink); background:var(--dz-bg);
+  font-size:15px; line-height:1.62; -webkit-font-smoothing:antialiased;
+}
+.dz h1,.dz h2,.dz h3,.dz h4,.dz-body h1,.dz-body h2,.dz-body h3,.dz-body h4{color:var(--dz-navy);line-height:1.18;margin:0;}
+.dz h1{font-size:2.4rem;font-weight:300;letter-spacing:-.01em;}
+.dz h1 b{font-weight:600;}
+.dz h2{font-size:1.6rem;font-weight:600;}
+.dz h3{font-size:1.2rem;font-weight:600;}
+.dz h4{font-size:1rem;font-weight:600;color:var(--dz-teal);}
+.dz p{margin:11px 0;}
+.dz a{color:var(--dz-teal);text-decoration:none;border-bottom:1px solid rgba(6,126,128,.3);}
+.dz-muted{color:var(--dz-mid);}
+.dz-right{text-align:right;}
+.dz-mono{font-family:var(--dz-mono);}
+
+/* ---------- 3. Layout ---------- */
+.dz-shell{display:flex;min-height:100vh;}
+.dz-sidebar{
+  width:var(--dz-sidebar);flex:none;background:var(--dz-navy);color:#cfdde6;
+  padding:30px 22px;position:sticky;top:0;align-self:flex-start;
+  height:100vh;overflow-y:auto;
+}
+.dz-sidebar .dz-brand{color:#fff;}
+.dz-main{flex:1;min-width:0;max-width:var(--dz-maxw);margin:0 auto;padding:48px 56px;width:100%;}
+.dz-wrap{max-width:var(--dz-maxw);margin:0 auto;padding:48px 32px;}
+.dz-section{padding:34px 0;border-top:1px solid var(--dz-line);}
+.dz-section:first-child{border-top:none;}
+
+/* merk-blok / logo-tekst */
+.dz-brand{font-size:1.05rem;font-weight:600;letter-spacing:.01em;}
+.dz-brand span{color:var(--dz-teal-bright);}
+.dz-kicker{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;color:var(--dz-teal);font-weight:600;}
+.dz-tagline{font-size:.66rem;letter-spacing:.26em;text-transform:uppercase;color:var(--dz-mid);}
+.dz-sidebar .dz-tagline{color:var(--dz-dim);} /* leesbaar op navy (a11y) */
+
+/* ---------- 4. Cover / letterhead ---------- */
+.dz-cover{padding:60px 0 32px;border-bottom:2px solid var(--dz-line);margin-bottom:8px;}
+.dz-cover h1{margin-top:16px;}
+.dz-cover .dz-meta{margin-top:18px;color:var(--dz-mid);font-size:.95rem;}
+/* gekleurde band-variant (dashboards/omslagen) */
+.dz-hero{background:var(--dz-navy);color:#fff;border-radius:var(--dz-radius);padding:34px 36px;}
+.dz-hero h1,.dz-hero h2{color:#fff;}
+.dz-hero .dz-kicker{color:var(--dz-teal-bright);}
+.dz-hero .dz-meta{color:#b7c8d2;}
+
+/* letterhead-rij (offerte/rapport bovenaan) */
+.dz-letterhead{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;padding-bottom:22px;border-bottom:2px solid var(--dz-navy);}
+.dz-letterhead .dz-addr{font-size:.82rem;color:var(--dz-mid);line-height:1.7;text-align:right;}
+
+/* ---------- 5. Cards & grids ---------- */
+.dz-grid{display:grid;gap:var(--dz-gap);grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.dz-grid-2{grid-template-columns:repeat(2,1fr);}
+.dz-grid-3{grid-template-columns:repeat(3,1fr);}
+.dz-grid-4{grid-template-columns:repeat(4,1fr);}
+.dz-card{background:var(--dz-bg);border:1px solid var(--dz-line);border-radius:var(--dz-radius);padding:22px 24px;box-shadow:var(--dz-shadow);}
+.dz-card.dz-flat{box-shadow:none;}
+.dz-card .dz-card-title{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dz-mid);font-weight:600;margin-bottom:10px;}
+
+/* KPI / stat-tegel (dashboards) */
+.dz-kpi{background:var(--dz-bg);border:1px solid var(--dz-line);border-radius:var(--dz-radius);padding:20px 22px;box-shadow:var(--dz-shadow);}
+.dz-kpi .dz-kpi-label{font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--dz-mid);font-weight:600;}
+.dz-kpi .dz-kpi-num{font-size:2.4rem;font-weight:300;color:var(--dz-navy);line-height:1.1;margin-top:8px;letter-spacing:-.01em;}
+.dz-kpi .dz-kpi-num b{font-weight:600;}
+.dz-kpi .dz-kpi-delta{font-size:.82rem;font-weight:500;margin-top:6px;}
+.dz-kpi .dz-kpi-delta.up{color:var(--dz-ok);}
+.dz-kpi .dz-kpi-delta.down{color:var(--dz-bad);}
+/* accent-streep links op een tegel */
+.dz-kpi.dz-accent{border-left:3px solid var(--dz-teal);}
+
+/* ---------- 6. Callouts ---------- */
+.dz-callout{background:var(--dz-panel);border-left:4px solid var(--dz-teal);padding:14px 18px;border-radius:0 var(--dz-radius-sm) var(--dz-radius-sm) 0;margin:18px 0;font-size:14px;color:var(--dz-ink);}
+.dz-callout.tip{border-left-color:var(--dz-teal-bright);background:var(--dz-info-bg);}
+.dz-callout.warn{border-left-color:var(--dz-warn);background:var(--dz-warn-bg);}
+.dz-callout.bad{border-left-color:var(--dz-bad);background:var(--dz-bad-bg);}
+.dz-callout.ok{border-left-color:var(--dz-ok);background:var(--dz-ok-bg);}
+.dz-callout strong{color:var(--dz-navy);}
+
+/* ---------- 7. Badges / status-pills ---------- */
+.dz-badge{display:inline-block;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:4px 11px;border-radius:100px;border:1px solid var(--dz-line);color:var(--dz-mid);background:var(--dz-panel);}
+.dz-badge.ok{color:var(--dz-ok);background:var(--dz-ok-bg);border-color:transparent;}
+.dz-badge.warn{color:var(--dz-warn);background:var(--dz-warn-bg);border-color:transparent;}
+.dz-badge.bad{color:var(--dz-bad);background:var(--dz-bad-bg);border-color:transparent;}
+.dz-badge.info{color:var(--dz-info);background:var(--dz-info-bg);border-color:transparent;}
+.dz-badge.solid{color:#fff;background:var(--dz-teal);border-color:transparent;}
+
+/* ---------- 8. Buttons ---------- */
+.dz-btn{display:inline-block;font-family:var(--dz-font);font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;padding:13px 26px;border-radius:var(--dz-radius-sm);border:1px solid var(--dz-teal);background:var(--dz-teal);color:#fff;cursor:pointer;text-decoration:none;transition:background .2s,color .2s;}
+.dz-btn:hover{background:var(--dz-navy);border-color:var(--dz-navy);color:#fff;}
+.dz-btn.ghost{background:transparent;color:var(--dz-teal);}
+.dz-btn.ghost:hover{background:var(--dz-teal);color:#fff;}
+
+/* ---------- 9. Tabellen ---------- */
+.dz-table{width:100%;border-collapse:collapse;margin:18px 0;font-size:14px;}
+.dz-table th{background:var(--dz-navy);color:#fff;text-align:left;padding:10px 14px;font-weight:500;font-size:12.5px;letter-spacing:.02em;}
+.dz-table td{padding:10px 14px;border-bottom:1px solid var(--dz-line);vertical-align:top;}
+.dz-table tr:nth-child(even) td{background:var(--dz-panel);}
+.dz-table.dz-lined th{background:transparent;color:var(--dz-mid);text-transform:uppercase;letter-spacing:.14em;font-size:11px;border-bottom:2px solid var(--dz-line);}
+.dz-table.dz-lined tr:nth-child(even) td{background:transparent;}
+/* offerte-regeltabel: rechts uitgelijnde bedragen + totaalrij */
+.dz-table .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;}
+.dz-table tfoot td{border-top:2px solid var(--dz-navy);border-bottom:none;font-weight:600;color:var(--dz-navy);padding-top:12px;}
+.dz-table tfoot tr.total td{font-size:1.05rem;}
+
+/* ---------- 10. Code ---------- */
+.dz pre{background:var(--dz-code-bg);border:1px solid #1c3850;border-radius:var(--dz-radius);padding:18px 20px;overflow-x:auto;margin:16px 0;}
+.dz pre code{font-family:var(--dz-mono);font-size:12.5px;line-height:1.65;color:#dce8ee;background:none;padding:0;}
+.dz :not(pre)>code{font-family:var(--dz-mono);font-size:.86em;background:var(--dz-panel);color:var(--dz-teal);padding:2px 6px;border-radius:4px;border:1px solid var(--dz-line);}
+.dz pre.ascii{background:var(--dz-panel);border-color:var(--dz-line);}
+.dz pre.ascii code{color:var(--dz-navy);}
+
+/* ---------- 11. Bars / meters (mini-grafiek) ---------- */
+.dz-meter{height:8px;background:var(--dz-panel);border-radius:100px;overflow:hidden;}
+.dz-meter > span{display:block;height:100%;background:var(--dz-teal);border-radius:100px;}
+.dz-meter.bad > span{background:var(--dz-bad);}
+.dz-meter.warn > span{background:var(--dz-warn);}
+.dz-meter.ok > span{background:var(--dz-ok);}
+/* staafjes-rij (eenvoudige bar chart) */
+.dz-bars{display:flex;flex-direction:column;gap:12px;}
+.dz-bars .row{display:grid;grid-template-columns:140px 1fr 56px;align-items:center;gap:14px;font-size:13px;}
+.dz-bars .row .lab{color:var(--dz-mid);}
+.dz-bars .row .val{text-align:right;font-variant-numeric:tabular-nums;color:var(--dz-navy);font-weight:600;}
+
+/* ---------- 12. Diversen ---------- */
+.dz-divider{height:1px;background:var(--dz-line);border:none;margin:26px 0;}
+.dz-lead{font-size:1.12rem;font-weight:300;color:var(--dz-mid);line-height:1.6;}
+.dz-footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--dz-line);font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--dz-mid);}
+/* handtekening-blok (offerte) */
+.dz-sign{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px;}
+.dz-sign .box{border-top:1px solid var(--dz-ink);padding-top:8px;font-size:.82rem;color:var(--dz-mid);}
+
+/* ---------- 13. Print (offertes & rapporten -> PDF) ---------- */
+@media print{
+  @page{size:A4;margin:16mm 15mm;}
+  body.dz,.dz-body{font-size:11px;}
+  .dz-sidebar,.dz-no-print{display:none !important;}
+  .dz-main{margin:0;max-width:100%;padding:0;}
+  .dz-card,.dz-kpi,.dz-callout,.dz-table,.dz-hero{break-inside:avoid;box-shadow:none;}
+  .dz pre{white-space:pre-wrap;word-break:break-word;}
+  .dz h2,.dz h3{break-after:avoid;}
+}
+
+/* ---------- 14. Responsive ---------- */
+@media(max-width:900px){
+  .dz-shell{flex-direction:column;}
+  .dz-sidebar{width:100%;height:auto;position:static;}
+  .dz-main{padding:28px 22px;}
+  .dz-grid-2,.dz-grid-3,.dz-grid-4{grid-template-columns:1fr;}
+  .dz-letterhead{flex-direction:column;}
+  .dz-letterhead .dz-addr{text-align:left;}
+  .dz-sign{grid-template-columns:1fr;}
+}

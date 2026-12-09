@@ -192,6 +192,12 @@ mogen naar buiten.
   van het document in `~/Projects/roadmap/bronnen/2026-12-06-neryx-roadmap-wbso-2027-t1-t5.md` (bron B46); de antwoorden
   van Thomas in `~/Projects/roadmap/bronnen/2026-12-09-mail-subvice-antwoorden-thomas.md` (bron B52).
 
+**Stand 9 december 2026** (Claude, nadat Losseny vroeg wat de volgende stap was): de tekst is bijgewerkt en staat als
+pagina klaar in [../wbso/roadmap-wbso-2027/README.md](../wbso/roadmap-wbso-2027/README.md), met de acht wijzigingen ten
+opzichte van de versie van Dennie. Lokaal gemaakt met de huisstijl; niet via het portaal (dat weigerde het document, en
+Losseny vroeg waarom het daar moest). De pdf is nog niet gemaakt: Chrome stopte met een fout in de sessie van Claude. De
+eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen door Losseny.
+
 **Wat er moet gebeuren:**
 
 - [ ] De tekst bijwerken met de vijf punten (de tabel bij taak 5): Jona niet als medewerker in dienst noemen (Thomas:
