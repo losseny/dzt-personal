@@ -18,6 +18,7 @@ vroeg waarom het in het portaal moest. Daarom lokaal, met de huisstijl uit de re
 | `maak.py` | Maakt van `inhoud.json` de pagina `roadmap-wbso-2027.html` |
 | `roadmap-wbso-2027.html` | De pagina (gemaakt door `maak.py`; niet met de hand aanpassen) |
 | `dzt-style.css`, `logo-icon.png` | Kopie uit de repo `dzt-style` |
+| `Neryx-Roadmap-WBSO-2027-zelfstandig.html` | Dezelfde pagina met de stijl en het logo erin, als één bestand. Gemaakt op 9 december 2026 om naar Losseny te sturen, omdat een pdf maken in de sessie van Claude niet lukte (ook niet met het commando hieronder, en niet met de webweergave van macOS: de sessie heeft geen scherm). Open het in een browser en sla op als pdf. Na een wijziging in `inhoud.json` klopt dit bestand niet meer |
 
 ## Zo maak je de pdf
 
