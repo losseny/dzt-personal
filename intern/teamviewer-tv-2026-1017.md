@@ -21,14 +21,14 @@ portaal onder "Inloggen op afstand"; het contact op de klantkaart.
 
 | Ticket | Klant | Groep in TeamViewer | Contact (Dennie) | Concept (8 december 2026) | Stand |
 |---|---|---|---|---|---|
-| SER-875 | MY Sea Huntress | MY-8655 | WhatsApp-groep van het schip (Care-contract) | Verstuurd in de WhatsApp-groep 8 december 2026 (Losseny), tekst met de oude versies | wacht op antwoord |
+| SER-875 | MY Sea Huntress | MY-8655 | WhatsApp-groep van het schip (Care-contract) | Verstuurd in de WhatsApp-groep 8 december 2026 (Losseny), tekst met de oude versies | ~~wacht op antwoord~~ toestemming om zelf in te loggen en bij te werken (WhatsApp, 8 december 2026); geen tweede ingang, de bemanning herstart zo nodig; **nog uitvoeren** (stand 9 december 2026) |
 | SER-876 | MY Helios (was Treehouse) | MY Helios | Chief engineer, per mail | Verstuurd 8 december 2026, plus aanvulling over oude versies | wacht op antwoord |
-| SER-878 | IJzer & Schroot Putten | Ijzer & schroothandel putten | ~~IT-partner Expertize~~ Contact loopt altijd via de installateur Hoffmans Beveiligings- en Elektrotechniek (gezegd door Losseny, 8 december 2026; wijkt af van Dennie) | Verstuurd 8 december 2026, Nederlands | wacht op antwoord |
+| SER-878 | IJzer & Schroot Putten | Ijzer & schroothandel putten | ~~IT-partner Expertize~~ Contact loopt altijd via de installateur Hoffmans Beveiligings- en Elektrotechniek (gezegd door Losseny, 8 december 2026; wijkt af van Dennie) | Verstuurd 8 december 2026, Nederlands | ~~wacht op antwoord~~ **klaar** 9 december 2026: Expertize werkte server en client bij naar 15.84.7 (8 december 2026, 14:13); Losseny verbond daarna via TeamViewer [gecontroleerd] |
 | SER-881 | Circet (LV Bijenkorf, LV PC Hooft, Chanel) | Circet | Primair contact bij Circet, partner (klantkaart, doorgegeven door Losseny) | Verstuurd 8 december 2026, Nederlands | wacht op antwoord |
-| SER-883 | Henz | Henz Saasveld | Primair contact, algemeen directeur van de eindklant (klantkaart, doorgegeven door Losseny) | Verstuurd 8 december 2026, Nederlands | wacht op antwoord |
+| SER-883 | Henz | Henz Saasveld | Primair contact, algemeen directeur van de eindklant (klantkaart, doorgegeven door Losseny) | Verstuurd 8 december 2026, Nederlands | ~~wacht op antwoord~~ **klaar** 8 december 2026: zelf bijgewerkt door Losseny (zie logboek); vervolgvraag van Gert-Jan Lesscher over Borne beantwoord 9 december 2026 |
 | SER-884 | MY Siran | MY643 | Chief engineer, per mail | Verstuurd 8 december 2026, plus aanvulling over oude versies | wacht op antwoord |
 | SER-885 | MY Whisper | MY Whisper | ETO/AVIT, per mail | Verstuurd 8 december 2026 | wacht op antwoord |
-| SER-886 | MY Amara | MY Amara | Via TSM, niet rechtstreeks via het schip | Verstuurd 8 december 2026 (Engels; taal van het contact [onbekend]) | wacht op antwoord |
+| SER-886 | MY Amara | MY Amara | Via TSM, niet rechtstreeks via het schip | Verstuurd 8 december 2026 (Engels; taal van het contact [onbekend]) | ~~wacht op antwoord~~ **wacht** tot er iemand aan boord is (besluit Losseny, 9 december 2026), of tot iemand ter plaatse het zelf bijwerkt met de stappen die Losseny stuurde (9 december 2026, 14:20) |
 | SER-887 | MY Sherpa (Yacht Living Solutions) | [onbekend] | De WhatsApp-groep (al gevraagd, TV-03) | — | ticket SER-887 aangemaakt 8 december 2026 (klant Yacht Living Solutions; aan het project koppelen kan alleen in het portaal) |
 
 **Gesloten** (Dennie): Freire, Evos, EGD, Walrus en Tata Steel draaien niet (meer) op TeamViewer. Edwin (8 december 2026):
@@ -62,6 +62,24 @@ SER-872 en SER-887 op **bezig**; SER-882 een opmerking (kantoor-pc bijgewerkt, M
 > Hi, TeamViewer has announced a critical security update (TV-2026-1017), fixed in version 15.84.7. Could someone on board
 > update TeamViewer on the CCTV server and the viewing client(s) to the latest version? Or let us know a moment when someone
 > can be at the system, then we'll do it remotely while you watch. If we can do anything else for you, we're here to assist.
+
+## 1b. Stand op 9 december 2026
+
+*Bron:* [mail/2026-12-09-teamviewer-antwoorden-putten-henz-amara.md](mail/2026-12-09-teamviewer-antwoorden-putten-henz-amara.md),
+de opmerkingen op de tickets, en wat Losseny in de sessie zei.
+
+| Ticket | Klant | Stand 9 december 2026 |
+|---|---|---|
+| SER-883 | Henz | **klaar** (8 december 2026) |
+| SER-878 | Putten | **klaar** (9 december 2026) |
+| SER-886 | MY Amara | wacht op iemand aan boord, of op Scott die het zelf laat doen |
+| SER-875 | MY Sea Huntress | toestemming gegeven; nog zelf uitvoeren |
+| SER-876, 884, 885 | MY Helios, MY Siran, MY Whisper | wacht op antwoord |
+| SER-881 | Circet | wacht op antwoord |
+| SER-887 | MY Sherpa | de NUC's zijn offline (zie [../my-sherpa/my-sherpa.md](../my-sherpa/my-sherpa.md)) |
+
+**Nog te doen voor Dennie** (werkwijze §1a: Dennie mailt de klant als een ticket op klaar staat): melden dat SER-878
+(Putten) op klaar staat. Voor Henz heeft Losseny Hans zelf gemaild (8 december 2026). *Voorstel* van Claude, niet gedaan.
 
 ## 1. Wat er speelt
 
@@ -170,3 +188,22 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **8 december 2026** (besluit Losseny): TV-07 (groepen opruimen) later; aangevuld met eerst vastleggen wat erin staat en Jona vragen over de groep HVC.
 - **8 december 2026** (Claude, op verzoek van Losseny): stand in het portaal bijgewerkt (tickets op wacht of bezig, opmerkingen); aanvullingen van Dennie uit SER-872 verwerkt; TV-07 aangepast (Alfatech: apparaten naar Circet, daarna weg).
 - **8 december 2026** (Losseny): de Mac bijgewerkt naar TeamViewer 15.84.7; TV-01 klaar, opmerking op SER-882.
+- **8 december 2026** (Losseny voerde uit, Claude hielp; vastgelegd op 9 december 2026): **Henz bijgewerkt (SER-883 klaar).**
+  Vanaf de Henz-client via RDP naar de server en andersom (de tweede ingang, Dennie: "we kunnen RDP"); op beide TeamViewer
+  bijgewerkt (op de client staat TeamViewer Host; de besproken werkwijze was de Host-installer, eerst de service stoppen;
+  of dat op beide precies zo ging: [onbekend]). De `henz-ai-server` (Ubuntu) van 15.67.4 naar
+  15.84.7 met `apt install --only-upgrade teamviewer`, via een tijdelijk aangezette SSH; SSH daarna weer gestopt
+  (`ssh` en `ssh.socket`, stond en staat op disabled). Daarna `ssh-keygen -R` voor de oude sleutels. In het ticket alleen
+  "bijgewerkt" bij de AI-server (besluit Losseny). Hans gemaild dat het klaar is (8 december 2026, 15:10).
+- **8 december 2026** (gezegd door Losseny): de Sea Huntress gaf in de WhatsApp-groep toestemming om in te loggen en bij te
+  werken; tekst daarna in de groep: "Thanks! We'll do the update remotely. In case the connection doesn't come back
+  afterwards, I'll need someone on board who can restart TeamViewer or the PC. I'll let you know if that's the case."
+- **8 december 2026** (mail): Scott (TSM, MY Amara) bood aan "tomorrow morning local time" aan boord te zijn.
+- **9 december 2026** (Claude, op verzoek van Losseny): Scott voorgesteld 10:00 zijn tijd (16:00 CET); Scott antwoordde dat
+  hij misschien niet aan boord is maar dat het "fine to proceed" is; **besluit Losseny: wachten** tot er iemand aan boord is;
+  Scott daarna de stappen gestuurd om het ter plaatse zelf te doen (ook voor TeamViewer Host). Opmerkingen op SER-886.
+- **9 december 2026** (gezegd door Losseny: "putten werkt via teamviewer, zet op klaar"): SER-878 op klaar, met opmerking.
+- **9 december 2026** (Claude, op verzoek van Losseny): vraag van Gert-Jan Lesscher (Henz) over een cameraserver in Borne
+  beantwoord met hoe hij zelf de versie nakijkt; geen hulp aangeboden (besluit Losseny); cc Dennie en Jona. Of Borne een
+  systeem van DZT is: [onbekend]. Opmerking op SER-883.
+- **9 december 2026** (Claude): §1b met de stand per ticket.

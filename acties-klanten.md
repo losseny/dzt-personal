@@ -49,6 +49,12 @@ Contacten bij Conexao: Gautam (sales), Shripad (developer), Kamal (leidinggevend
 (controle van de monitoring, HZ-01) en [internal/clients/harlem.md](harlem/harlem.md) (troubleshoot-document
 voor Jacob, HA-01).
 
+## Evos
+
+| | Actie | Waarom | Eigenaar | Details |
+|---|---|---|---|---|
+| [x] | **Evos CAM14: het groene 48VDC-aansluitblokje zoeken** (Dennie aan Jakub en Losseny, 9 december 2026) | Evos kan de camera anders niet aansluiten | Losseny en Jakub | Gevonden, 9 december 2026 ("We hebben hem."); Edwin regelt de levering. [evos/evos.md](evos/evos.md) |
+
 ## Logboek
 
 - **4 december 2026** (besluit Losseny, uitgevoerd door Claude): verplaatst uit de roadmap.
@@ -58,3 +64,4 @@ voor Jacob, HA-01).
   de datum komt uit de mails van Edwin van 30 november 2026.
 - **8 december 2026** (verstuurd door Claude op verzoek van Losseny): vraag aan Edwin of de Tata-upgrade van rond 15 december klopt en of iemand er al mee bezig is.
 - **8 december 2026** (antwoord Edwin, verwerkt door Claude): geen updatewerk bij Tata Steel rond 15 december; twee acties vervallen; nieuwe actie: wachten op de logins voor Losseny en Jona.
+- **9 december 2026** (Claude, op verzoek van Losseny): Evos toegevoegd (aansluitblokje CAM14, gevonden).

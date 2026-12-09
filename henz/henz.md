@@ -53,3 +53,6 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
 ## Logboek
 
 - **3 december 2026** (Losseny leverde B28 aan; Claude verwerkte): eerste versie.
+- **8 en 9 december 2026** (Claude, op verzoek van Losseny): TeamViewer bij Henz bijgewerkt voor het lek TV-2026-1017
+  (SER-883, klaar op 8 december 2026); vervolgvraag van Gert-Jan Lesscher over een cameraserver in Borne beantwoord op
+  9 december 2026. Alles in [../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md).

@@ -120,6 +120,26 @@ over de regie; rollen van het team in de CLAUDE.md; de dagafsluiting in de plann
 | 16:00 | **Sherpa: ga of geen ga** (voorwaarden in §2e) | §2e |
 | 19:00 tot 22:00 | **Sherpa-overstap**, met Jona (13:00 tot 16:00 aan boord); begint met een verse back-up | SH-02 |
 
+#### Dagafsluiting woensdag 9 december
+
+*Opgesteld door Claude op 9 december 2026, uit de chat, de verstuurde mail, het portaal en de commits in dzt-personal.
+"Waarom niet" is een **voorstel** van Claude tot Losseny het bevestigt.*
+
+| Gepland | Stand | Waarom niet / volgende stap |
+|---|---|---|
+| Monk-blok 2: Neryx punt 2 en 3 naspelen op de testopstelling (PRO-1457) | niet gedaan | *Voorstel:* de ochtend ging naar de mail, de TeamViewer-ronde en de back-up van Neryx (dringender). Schuift naar week 51 |
+| Reactie op de draft-PR's van de Server Guardian | niet gedaan | **Toezegging aan Dennie (M2) nog steeds open.** Dennie laten weten wanneer wel |
+| 16:00 Sherpa: ga of geen ga; 19:00 de overstap | niet gedaan | Beide NUC's zijn offline (8 december 2026); open punten O-1 tot en met O-4 in het Sherpa-dossier. Nieuwe datum [onbekend] |
+
+**Ongepland gedaan** (tijden uit de verstuurde mail en de commits):
+- **Neryx-back-up** (stond op dinsdag): eigen SSH-sleutel op prod, die van Amine eraf; vastgesteld dat de nachtelijke
+  back-up nooit draaide; handmatige versleutelde back-up naar de Mac (13:18) en een geslaagde hersteltest; uitkomst gemaild
+  aan Dennie; opmerking op PRO-1456. Zie [../../../neryx/2026-12-09-back-up-controle.md](../../../neryx/2026-12-09-back-up-controle.md).
+- **TeamViewer-ronde:** Putten op klaar (SER-878); Gert-Jan van Henz geantwoord (12:31); MY Amara met Scott afgestemd
+  (12:24, 14:20), besluit om te wachten.
+- **Evos CAM14:** het 48VDC-aansluitblokje gevonden (mail aan Dennie 13:00); Edwin regelt de levering. Zie
+  [../../../evos/evos.md](../../../evos/evos.md).
+
 ### Donderdag 10 december: training
 
 Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond met de overstap is dat genoeg.
@@ -158,6 +178,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
 
 ## Logboek
+
+- **9 december 2026** (Losseny vroeg alles vast te leggen; Claude schreef): dagafsluiting voor woensdag 9 december.
 
 - **8 december 2026** (besluit Losseny: elke dag ook vastleggen wat er gedaan is, wat open is en waarom niet; Claude voerde uit): dagafsluiting voor maandag 7 december toegevoegd; dinsdag bijgesteld na de mail van Dennie over de TeamViewer-regie.
 - **8 december 2026** (skill `uren-van-de-dag`, akkoord Losseny): uren van maandag 7 december 2026 in het portaal gezet, 8 regels, totaal 4:15 (WBSO 0:30, Sherpa 1:30, TeamViewer 1:00, ISO 27001 1:00, dag voorbereiden 0:15). Week nog niet ingediend.
