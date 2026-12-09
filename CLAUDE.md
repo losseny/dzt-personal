@@ -23,6 +23,7 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `intern/mail/` | Interne mail die niet bij één klant hoort |
 | `overleg/` | Verslagen van overleggen; de mail met het verslag in `overleg/mail/` |
 | `neryx/`, `wbso/` | Eigen taken en mailconcepten over Neryx en de WBSO (de analyse zelf staat in de roadmap) |
+| `stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
 | `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
 | `acties-klanten.md` | De open acties bij klanten, op één lijst |
 | `mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum: wat er gevraagd is en of het op Losseny staat in het portaal |
@@ -136,3 +137,4 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 - **8 december 2026** (Losseny vroeg om een skill voor uren, met de transcripties van de chats als bron; Claude schreef): skill `uren-van-de-dag` met het script `dag-uit-transcripties.py`.
 - **8 december 2026** (besluit Losseny): dagafsluiting per dag in de weekplanning; skills `weekplanning` en `uren-van-de-dag` aangepast.
 - **8 december 2026** (gezegd door Losseny): rollen van het team in §8, met wie taken oppakt.
+- **9 december 2026** (Losseny vroeg om een map `stage` met een map `jakub`; Claude schreef): `stage/<naam>/` toegevoegd aan de indeling in §2.
