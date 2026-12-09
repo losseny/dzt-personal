@@ -464,6 +464,91 @@ op 8 december 2026. TeamViewer werkte weer nadat het aan boord was bijgewerkt (*
 na (DHCP inmiddels bekend: vast adres). Volgende stap volgens §2e fase 1: de back-up van de Net2-database op de oude NUC (Create copy) en een kopie van de NUC
 af, daarna Net2 6.00.7619 op de nieuwe NUC. De installer van precies die versie moet nog gezocht worden: [onbekend].
 
+## 2l. Plan van aanpak: van verkennen tot configureren (9 december 2026)
+
+*Opgesteld door Claude op verzoek van Losseny ("laten we nu een duidelijk plan maken. van het verkennen tot het installen
+tot het configeren"), 9 december 2026.* Volgt het runbook van Dennie (§2k,
+[bronnen/2026-12-09-runbook-net2-migratie-nieuwe-nuc.md](bronnen/2026-12-09-runbook-net2-migratie-nieuwe-nuc.md); de
+fasenummers van het runbook staan tussen haakjes). **Voorstel; de datums zijn een voorstel tot Losseny en de boot ze
+vastleggen.** Het runbook en de scripts zijn nog niet in het veld getest (Dennie).
+
+**Al gedaan:** verkenning oude NUC (7 december 2026, §2h), verkenning nieuwe NUC (8 december 2026, §2i), TeamViewer-map
+MY-815-SHERPA (9 december 2026), runbook en scripts ontvangen en de scripts gelezen (9 december 2026).
+
+### Fase A: verkennen en nulmeting (alleen kijken; 9 en 11 december 2026)
+| # | Waar | Wat | Klaar als |
+|---|---|---|---|
+| A1 | Oude NUC | Diensten nakijken (alles Running, ook SQL Server (NET2)); daarna `DZT-Net2Migrate -Phase Inventory -Label OUD` en `DZT-Net2UserExport -AsSystem -OutFolder C:\DZT\Net2Migrate` (runbook 1.1, 1.2) | `inventory-OUD.json` en het log; 42 gebruikers, 2 ACU's |
+| A2 | | Uitvoer van Inventory naar Dennie; hij loopt hem na (zijn verzoek) | akkoord Dennie |
+| A3 | Oude NUC | Schermafdrukken: alle tabbladen Server Configuration Utility, Help > About, per deur (instellingen, open tijd, rooster, status "open"), toegangsniveaus, tijdzones, afdelingen, operators, controllers met serienummers (runbook 1.3) | map `C:\DZT\Net2Migrate\screenshots` compleet |
+| A4 | Oude NUC | O-1: installatiebestand Net2 6.00.7619.6120 zoeken; TeamViewer-versie (SER-887) | gevonden, of niet |
+| A5 | Nieuwe NUC | Hostnaam (O-4); switchpoort [onbekend]; Windows-updates en tijdzone | vastgelegd |
+
+**Aandachtspunten uit het lezen van de scripts** (Gevonden, Claude, 9 december 2026, commit `a3c825e`):
+- `DZT-Net2UserExport` schrijft standaard naar `C:\Backup`; het runbook en de fase Package verwachten `C:\DZT\Net2Migrate`.
+  Daarom `-OutFolder C:\DZT\Net2Migrate` opgeven.
+- *Waarschijnlijk* (niet getest): Inventory kan stoppen bij de export van de registersleutel `HKLM\SOFTWARE\Paxton Access`
+  (bestaat *waarschijnlijk* niet op 64-bits Windows) door `2>$null` met `$ErrorActionPreference = 'Stop'` in Windows
+  PowerShell 5.1. Die stap komt vóór het wegschrijven van de JSON. Herkenbaar aan `FOUT:` in het log; dan het log naar
+  Dennie.
+- De gebruikersexport bevat namen en kaartnummers: op de NUC laten, niet rondsturen.
+
+### Fase B: afstemmen en beslissen (10 tot en met 11 december 2026)
+| # | Met wie | Wat |
+|---|---|---|
+| B1 | Paxton (training 10 december 2026) | O-1: waar is 6.00.7619 te krijgen; O-2: draait 6.00 op Windows 11 24H2; blijft Lite Lite onder v7; kan 6.00 direct naar 7.0 |
+| B2 | Dennie | Lukt O-1 niet: kiezen uit de drie opties van het runbook (Paxton levert; eerst in-place upgraden; schoon installeren en de 42 gebruikers opnieuw invoeren) |
+| B3 | De boot (WhatsApp-groep) | Wat betekent "deuren op open" (O-3), gewenste toestand na de overstap; bestaat controller MEC (type, adres); andere werkplekken met de Net2-client; bevestigen dat de nieuwe NUC de oude vervangt; een **avond** in week 51 met iemand aan boord bij de deuren en bij de NUC of switch |
+| B4 | Jona | Dezelfde avond beschikbaar |
+
+**Poort A/B:** alleen verder als Dennie de inventaris goedkeurt, de installatieroute vaststaat en er een avond is afgesproken.
+
+### Fase C: installeren op de nieuwe NUC (overdag vóór de avond; geen invloed op de deuren)
+| # | Wat | Klaar als |
+|---|---|---|
+| C1 | Net2 6.00.7619.6120 Lite installeren als Administrator, SQL Express met instance NET2 (runbook 2.1). **Geen** TCP/IP-nodes detecteren | Help > About toont 6.00.7619.6120 Lite |
+| C2 | SQL en de Net2-diensten op automatisch met herstelacties, Defender-uitzonderingen, slaapstand uit (runbook 2.2) | diensten draaien na een herstart vanzelf |
+| C3 | Scripts in `C:\DZT\` | aanwezig |
+
+### Fase D: de overstap (de afgesproken avond, met Jona en iemand aan boord)
+| # | Waar | Wat (runbook) |
+|---|---|---|
+| D1 | | Bevriezen: vanaf nu geen wijzigingen in Net2; TeamViewer naar beide NUC's open (4.0) |
+| D2 | Oude NUC | Net2-clients sluiten; **Create copy**; daarna direct nakijken dat SQL en Net2 weer draaien, anders starten; een event zien binnenkomen (1.4) |
+| D3 | Oude NUC | `-Phase Package` eerst zonder, dan met `-Execute`; pakket naar de nieuwe NUC en een kopie buiten het schip (1.5) |
+| D4 | Nieuwe NUC | Import copy; controleren: 42 gebruikers, 2 deuren, toegangsniveaus, tijdzones, operators (2.3) |
+| D5 | Nieuwe NUC | `-Phase Inventory -Label NIEUW` en `-Phase Compare`: **GO of NO-GO** (3). Bij NO-GO stoppen; de oude NUC draait gewoon door |
+| D6 | Oude NUC | TCP/IP-nodes uitvinken, Net2-diensten stoppen en op Disabled, adres naar `.81` (eerst pingen dat het vrij is) (4.1) |
+| D7 | Nieuwe NUC | Adres naar `10.1.33.80`, DNS van de oude NUC overnemen (4.2) |
+
+### Fase E: configureren en testen (dezelfde avond)
+| # | Wat (runbook) |
+|---|---|
+| E1 | TCP/IP-nodes detecteren, `.85` en `.86` aanvinken; ACU's in een ander subnet en Wiegand overnemen van de schermafdrukken; Net2-server herstarten; `-Phase PingAcus` (4.3) |
+| E2 | Per deur met de bemanning: bekende kaart opent en geeft een event; kaart zonder rechten wordt geweigerd; exit-knop en deurcontact; testgebruiker aanmaken, testen, verwijderen; deurstatus zoals afgesproken in B3 (5) |
+| E3 | Gecontroleerde herstart van de nieuwe NUC: SQL, Net2 en de controllers komen vanzelf terug (5) |
+| E4 | Automatische back-up van Net2 instellen (dagelijks, `C:\Net2 Access Control\Backup`), eerste back-up handmatig; tijd en tijdzone; andere Net2-clients naar `.80` (5) |
+
+**Terugvallen** (binnen 15 minuten, tot de vrijgave): als een controller niet online komt, een deurtest faalt of Compare
+NO-GO geeft. Stappen in het runbook, "Terugvalplan".
+
+### Fase F: vrijgeven en opleveren (de werkdag erna)
+- Vrijgave melden aan de boot; oude NUC uit of op `.81` zonder Net2-diensten, **niet wissen** (minstens 2 weken).
+- Opleveringsdossier in SER-849: inventarissen, Compare, PingAcus, schermafdrukken, testresultaten per deur (de
+  gebruikersexport niet in het ticket). Netwerkgegevens bijwerken. Uren boeken. Dennie op de hoogte.
+- Afwijkingen van het runbook en problemen met de scripts aan Dennie melden; werkte het, dan het kennisartikel op getest.
+
+### Fase G: later, apart
+Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fase 6). Daarna pas de oude NUC afvoeren.
+
+### Wie doet wat
+| Wie | Rol |
+|---|---|
+| Losseny | Regie; fase A; afstemmen met de boot en Paxton; oude NUC op de avond |
+| Jona | Nieuwe NUC: installatie, import, adres, controllers |
+| Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
+| Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
+
 ## 2k. Het runbook en de scripts van Dennie (9 december 2026) gaan voor
 
 *Bronnen:* de mail van Dennie van 9 december 2026, 15:35
@@ -663,3 +748,4 @@ nog niet nagegaan.
 - **8 december 2026** (Losseny vroeg om een volledig plan; Claude schreef): §2j, draaiboek voor de overstap (voorstel); §2e vervangen.
 - **9 december 2026** (Losseny; Claude in het portaal): TeamViewer-map MY-815-SHERPA aangemaakt; aliassen MY815 en MY-815-SHERPA bij het project MY Sherpa en een logregel; actie SH-10 (toegangsregel) voor later.
 - **9 december 2026** (Losseny vroeg de mail van Dennie en het runbook uit Downloads binnen te halen; Claude): beide als bron opgeslagen; §2k: het runbook en de scripts van Dennie gaan voor §2j. De NUC's zijn weer online.
+- **9 december 2026** (Losseny vroeg om een duidelijk plan; Claude schreef): §2l, plan van aanpak in fasen A tot en met G, met de aandachtspunten uit het lezen van de scripts.
