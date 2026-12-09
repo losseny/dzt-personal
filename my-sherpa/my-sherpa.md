@@ -582,6 +582,7 @@ nog niet nagegaan.
 | SH-06 | Met de CTO afstemmen (P-11) en dit documenteren in het portaal (B28); op 6 december 2026 nog niet gebeurd (Losseny) | ~~4 december 2026, middag~~ 7 december 2026 | Losseny | open |
 | SH-08 | Via TeamViewer op de oude en de nieuwe NUC inloggen en verkennen (maandag, alleen kijken); **vóór de eerste echte handeling de back-up van de Net2-database** en een kopie van de oude NUC af (besluit Losseny, 6 december 2026) | verkennen 7 december 2026; back-up 8 december 2026 | Losseny (en Jona) | open |
 | SH-09 | Ticket SER-849 in het portaal koppelen aan de klant en het project "MY Sherpa" (zoals SER-887 op 8 december 2026), zodat de uren van de Net2-klus op het project komen. Via Claude kan dat niet; zelf in het portaal | later (besluit Losseny, 8 december 2026) | Losseny | open |
+| SH-10 | In het portaal bij het project "MY Sherpa" de toegangsregel "TeamViewer" met de map **MY-815-SHERPA** toevoegen (zoals Dennie bij de andere schepen deed). De plek in het portaal is niet gevonden; kijken bij MY Siran of Henz, of Dennie vragen. Al gedaan op 9 december 2026: aliassen MY815 en MY-815-SHERPA bij het project, en een regel in het projectlog | later (besluit Losseny, 9 december 2026) | Losseny | open |
 | SH-07 | Teams-overleg van een half uur met z'n vieren over de Sherpa (B28) | 4 december 2026, rond 15:00 | Dennie plant; Losseny neemt deel | open |
 | SH-02 | De klus inplannen en uitvoeren, ~~niet op dinsdag 8 december 2026 (KNHS)~~ (vervallen, 6 december 2026); volgens B28 op een **avond**, niet op een vrijdagmiddag; *voorstel* woensdag 9 december 2026 (§2e) | woensdag 9 december 2026, avond; uitwijk week van 14 december 2026 | Losseny en Jona (uitvoering), Dennie (leiding) | open |
 
@@ -625,3 +626,4 @@ nog niet nagegaan.
 - **8 december 2026** (Losseny leverde de verkenning van de nieuwe NUC aan; Claude verwerkte): §2i; opmerkingen op SER-849 en SER-887.
 - **8 december 2026** (Losseny): nieuwe NUC heeft een vast adres (DHCP uit); §2i bijgewerkt.
 - **8 december 2026** (Losseny vroeg om een volledig plan; Claude schreef): §2j, draaiboek voor de overstap (voorstel); §2e vervangen.
+- **9 december 2026** (Losseny; Claude in het portaal): TeamViewer-map MY-815-SHERPA aangemaakt; aliassen MY815 en MY-815-SHERPA bij het project MY Sherpa en een logregel; actie SH-10 (toegangsregel) voor later.
