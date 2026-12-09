@@ -1,7 +1,8 @@
 # De roadmap voor SubVice, versie van 9 december 2026
 
-**Stand:** 9 december 2026: de tekst en de pagina zijn gemaakt; **de pdf is nog niet gemaakt en nog niet nagekeken; niets
-is verstuurd.** Losseny heeft de tekst nog niet nagelezen.
+**Stand:** 9 december 2026: ~~de tekst en de pagina zijn gemaakt; de pdf is nog niet gemaakt en nog niet nagekeken~~ de
+pdf is gemaakt (`Neryx-Roadmap-WBSO-2027.pdf`, versie 4) en de opmaak is in orde. **Niets is verstuurd.** Losseny heeft de
+tekst van T4 en T5, de tijdlijn en de twee nieuwe zinnen nog niet bevestigd.
 
 **Waarom deze map bestaat:** Dennie legde de WBSO op 7 december 2026 bij Losseny; Losseny rondt de Technology Roadmap voor
 2027 af en stuurt hem naar Thomas van SubVice (taak 6 in [../../neryx/taken.md](../../neryx/taken.md)). Het bronbestand
@@ -17,6 +18,7 @@ vroeg waarom het in het portaal moest. Daarom lokaal, met de huisstijl uit de re
 | `inhoud.json` | De tekst van het document. **Alleen hier aanpassen** |
 | `maak.py` | Maakt van `inhoud.json` de pagina `roadmap-wbso-2027.html` |
 | `roadmap-wbso-2027.html` | De pagina (gemaakt door `maak.py`; niet met de hand aanpassen) |
+| `Neryx-Roadmap-WBSO-2027.pdf` | **De pdf van versie 4**, door Losseny opgeslagen op 9 december 2026 om 10:40 en door Claude bekeken: negen pagina's, de opmaak is in orde. Dit is het bestand dat naar Thomas kan, zodra Losseny T4, T5 en de tijdlijn heeft bevestigd. Dezelfde pdf staat in de roadmap als bron B53 |
 | `dzt-style.css`, `logo-icon.png` | Kopie uit de repo `dzt-style` |
 | `Neryx-Roadmap-WBSO-2027-zelfstandig.html` | Dezelfde pagina met de stijl en het logo erin, als één bestand. Gemaakt op 9 december 2026 om naar Losseny te sturen, omdat een pdf maken in de sessie van Claude niet lukte (ook niet met het commando hieronder, en niet met de webweergave van macOS: de sessie heeft geen scherm). Open het in een browser en sla op als pdf. Na een wijziging in `inhoud.json` klopt dit bestand niet meer |
 
@@ -79,4 +81,8 @@ is woordelijk overgenomen.
   tekst klopt op alle negen pagina's. Nog drie schoonheidsfouten: de tabel "Wie en hoeveel" brak nog af (het veld
   `bijeen` werkte daar niet in Chrome); het logo en de regel ernaast stonden onder elkaar; het woord in de vierde tegel
   stak buiten de rand. Hersteld: "Wie en hoeveel" begint nu op een nieuwe pagina, het briefhoofd staat vast naast elkaar,
-  en het lange woord heeft een afbreekpunt. **Deze versie (4) is nog niet als pdf bekeken.**
+  en het lange woord heeft een afbreekpunt. ~~**Deze versie (4) is nog niet als pdf bekeken.**~~
+- **9 december 2026, 10:40** (Losseny sloeg versie 4 op als pdf; Claude bekeek hem): de opmaak is in orde op alle negen
+  pagina's. Op verzoek van Losseny (*"move hem naar dzt roadmap en personal"*) staat de pdf nu hier
+  (`Neryx-Roadmap-WBSO-2027.pdf`) en in de roadmap (bron B53); uit Downloads is hij weggehaald. **Nog niet verstuurd.**
+  Nog te bevestigen door Losseny: de tekst van T4 en T5, de tijdlijn, en de twee nieuwe zinnen onder "Uitgangssituatie".
