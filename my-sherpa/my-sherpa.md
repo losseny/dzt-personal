@@ -464,6 +464,41 @@ op 8 december 2026. TeamViewer werkte weer nadat het aan boord was bijgewerkt (*
 na (DHCP inmiddels bekend: vast adres). Volgende stap volgens §2e fase 1: de back-up van de Net2-database op de oude NUC (Create copy) en een kopie van de NUC
 af, daarna Net2 6.00.7619 op de nieuwe NUC. De installer van precies die versie moet nog gezocht worden: [onbekend].
 
+## 2k. Het runbook en de scripts van Dennie (9 december 2026) gaan voor
+
+*Bronnen:* de mail van Dennie van 9 december 2026, 15:35
+([mail/2026-12-09-net2-migratie-runbook-scripts-volgorde-dennie.md](mail/2026-12-09-net2-migratie-runbook-scripts-volgorde-dennie.md)),
+en het runbook voor de Sherpa
+([bronnen/2026-12-09-runbook-net2-migratie-nieuwe-nuc.md](bronnen/2026-12-09-runbook-net2-migratie-nieuwe-nuc.md)),
+binnengehaald op verzoek van Losseny, 9 december 2026.
+
+- **Werkwijze:** het runbook van 9 december 2026 (fase 0 tot en met 6, terugvalplan, oplevering) **vervangt het eigen
+  draaiboek in §2j** (Gevonden, Claude, 9 december 2026: zelfde kern, maar uitgebreider). §2j blijft staan voor de
+  geschiedenis.
+- **Scripts:** `DZT-Net2Migrate-v1.0.ps1` (fasen Inventory, Package, Compare, PingAcus) en `DZT-Net2UserExport-v1.1.ps1`,
+  in `dz-technologies-dev/milestone-toolkit`, map `engines/Access Control/` (PR #3, branch `feature/access-control-engine`,
+  nog niet samengevoegd). **Nog niet in het veld getest**; de Sherpa is de eerste toepassing (Dennie). Dennie wil de
+  uitvoer van Inventory op de oude NUC eerst zelf zien.
+- **Kennisbank** (alle drie **Ongetest**): "Paxton Net2-server verhuizen naar nieuwe hardware", "Paxton Net2 upgraden naar
+  v7", "Net2 Create copy stopt SQL en de Net2-services".
+- **Nieuw ten opzichte van §2j:** inventaris en gebruikersexport vooraf; schermafdrukken van alle tabbladen van de Server
+  Configuration Utility (gaan niet mee); na Create copy nakijken of SQL en Net2 weer draaien (bij Alaiya niet); Compare
+  met GO of NO-GO; PingAcus; SQL en de diensten op de nieuwe NUC op automatisch met herstelacties; Defender-uitzonderingen;
+  slaapstand uit; drie opties als 6.00.7619 niet te krijgen is (Paxton support, eerst in-place upgraden, of schoon
+  installeren en de 42 gebruikers opnieuw invoeren).
+- **Nieuwe gegevens uit het runbook** (niet zelf nagekeken):
+  - Hostnaam oude NUC: `MY815-Paxton001` (in §2h stond `MY815-Paxton`; [onbekend] welke klopt; nakijken met `hostname`).
+  - Switchpoorten: oude NUC 1/0/42, controllers 1/0/45 (LD Crew Entrance, `.85`) en 1/0/47 (MD Crew Entrance, `.86`), op
+    `MY815_CCTV_ASW001`.
+  - Een mogelijke derde controller **MEC**, zonder bekend adres; bestaan nog te bevestigen bij de boot.
+  - Een Axis P8221-deurintercom op `.95`, niet gekoppeld aan Net2.
+  - De Milestone-server (`.15`) en de CCTV-NUC's (`.70` tot `.72`) in hetzelfde VLAN, als springplank.
+- **Open (fase 0 van het runbook):** installatiebestand 6.00.7619.6120 (O-1), Net2 6.00 op Windows 11 24H2 (O-2),
+  "deuren op open" (O-3), MEC, operator met System Engineer- of Supervisor-rechten, lokaal beheeraccount, scripts naar
+  `C:\DZT\` op beide NUC's, overdrachtsmap, hostname en switchpoort nieuwe NUC, avond en iemand aan boord.
+- **Stand 9 december 2026:** de NUC's waren 's ochtends offline; 's middags weer online, Losseny kan op beide (gezegd door
+  Losseny, 9 december 2026). Het runbook noemt nog "offline".
+
 ## 2j. Draaiboek overstap Net2 naar de nieuwe NUC (stand 8 december 2026)
 
 *Opgesteld door Claude op verzoek van Losseny ("ik wil nu een volledig plan opstellen"), 8 december 2026.* Gebaseerd op de
@@ -627,3 +662,4 @@ nog niet nagegaan.
 - **8 december 2026** (Losseny): nieuwe NUC heeft een vast adres (DHCP uit); §2i bijgewerkt.
 - **8 december 2026** (Losseny vroeg om een volledig plan; Claude schreef): §2j, draaiboek voor de overstap (voorstel); §2e vervangen.
 - **9 december 2026** (Losseny; Claude in het portaal): TeamViewer-map MY-815-SHERPA aangemaakt; aliassen MY815 en MY-815-SHERPA bij het project MY Sherpa en een logregel; actie SH-10 (toegangsregel) voor later.
+- **9 december 2026** (Losseny vroeg de mail van Dennie en het runbook uit Downloads binnen te halen; Claude): beide als bron opgeslagen; §2k: het runbook en de scripts van Dennie gaan voor §2j. De NUC's zijn weer online.
