@@ -30,7 +30,9 @@ python3 -I maak.py
   --print-to-pdf="$PWD/Neryx-Roadmap-WBSO-2027.pdf" "file://$PWD/roadmap-wbso-2027.html"
 ```
 
-Of: open `roadmap-wbso-2027.html` in Chrome, Cmd+P, "Opslaan als pdf", marges "Geen", achtergrondafbeeldingen aan.
+Of: open `Neryx-Roadmap-WBSO-2027-zelfstandig.html` in Chrome, Cmd+P, "Opslaan als pdf", marges "Standaard",
+achtergrondafbeeldingen aan, en **"Kop- en voetteksten" uit**. Staat dat laatste aan, dan komt op elke pagina de datum en
+het adres van de pagina te staan; dat hoort niet in een stuk voor een derde.
 In de sessie van Claude van 9 december 2026 stopte Chrome met een fout; de pdf is daardoor niet gemaakt en niet gezien.
 
 ## Wat er anders is dan in de versie van Dennie van 6 december 2026
@@ -61,3 +63,8 @@ is woordelijk overgenomen.
 
 - **9 december 2026** (Losseny vroeg wat de volgende stap was; Claude maakte de map): eerste versie van de tekst en de
   pagina. De pdf is niet gemaakt (Chrome stopte met een fout in de sessie van Claude).
+- **9 december 2026, later** (Losseny maakte zelf een pdf, `~/Documents/Neryx-platform 2027 · DZ Technologies.pdf`, 09:32;
+  Claude bekeek hem): de tekst klopte, de opmaak niet. Gevonden: op elke pagina de kop- en voettekst van de browser met
+  het adres `http://localhost:63342/…`; een lege pagina 6 tussen T2 en T3; vier tegels van ongelijke breedte; tabeltekst
+  groter dan de gewone tekst en tussenkopjes zonder witruimte. Hersteld in `maak.py`; `maak.py` maakt nu ook de
+  zelfstandige pagina. **De herstelde versie is nog niet als pdf bekeken.** De pdf van 09:32 niet versturen.
