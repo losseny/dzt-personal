@@ -509,6 +509,7 @@ Gevonden door Claude uit de uitvoer die Losseny plakte.
   database een gebruiker mee die de client niet toont; nagaan met de gebruikersexport.
 - **ACU's via TCP/IP: 2.** SQL Server 2012 Express (11.0.7507.2). Databases klein (Net2 17 MB, Net2Events 202 MB); de map
   `C:\Net2 Access Control` is 2,6 GB.
+- ~~Zie de correctie in "Zijstap C1": Milestone komt *waarschijnlijk* mee met de installer van Net2.~~ (9 december 2026, Claude)
 - **Milestone-software op de NUC:** XProtect Management Client 2022 R3, de Mobile Administrator Plug-in en "Milestone SDK
   3.5 Redistributable Paxton". *Waarschijnlijk* een koppeling tussen Milestone en Net2 (Paxton-plug-in); in §2h stond "geen
   Milestone-koppeling". **Nagaan** in Milestone (server `.15`) of daar een Net2-koppeling naar `.80` staat. Blijft de nieuwe
@@ -527,6 +528,28 @@ Gevonden door Claude uit de uitvoer die Losseny plakte.
   Nederland 16:54 was). De nieuwe NUC moet dezelfde tijdzone krijgen (E4).
 - **De koppelingen (Milestone, CrewBoard) zijn nieuw voor het plan:** ze horen bij punt 3 van de lijst van Dennie
   ("integraties op de server"). Toevoegen aan fase B (navragen), C (installeren) en E (testen).
+
+### Zijstap C1 op 9 december 2026: installatie op de nieuwe NUC mislukt (O-2)
+
+*Bron:* de logs van de installer die Losseny naar zijn Mac haalde (`Net2_Access_Control_20261209115336.log`) en de
+samenvatting van de SQL-installatie (`Summary.txt`), geplakt in de sessie. Gevonden door Claude, 9 december 2026.
+
+- **O-1 opgelost:** het installatiebestand van Net2 6.00.7619.6120 stond op de oude NUC (`C:\Net2V6007619\...`; gezegd door
+  Losseny). Gekopieerd naar de nieuwe NUC; de SHA256-hash klopt (Losseny).
+- **O-4 opgelost:** de hostnaam van de nieuwe NUC is `PAXTON-SERVER`. De regio staat op **Australia** (letten op tijdzone
+  en datumnotatie, E4).
+- **O-2: Net2 6.00 installeert niet op Windows 11 24H2.** De installer begint aan SQL Server 2012 Express SP4 (32-bits);
+  die stopt met `0x85940001`: *"Error while enabling Windows feature : MicrosoftWindowsPowerShellV2, Error Code :
+  -2146498548"*. *Waarschijnlijk* bestaat PowerShell 2.0 niet meer in 24H2 (algemene kennis, niet nagekeken). De installer
+  draaide alles terug: **Net2 en SQL staan er niet op**; alleen de Visual C++-runtime en de Log Collector bleven achter.
+- **Correctie:** de installer van Net2 installeert standaard ook onderdelen voor **Milestone en Pelco**. "Milestone SDK
+  3.5 Redistributable Paxton" op de oude NUC komt dus *waarschijnlijk* van de installatie van Net2, niet van een echte
+  koppeling met Milestone. Nakijken op de Milestone-server blijft nuttig, maar minder dringend.
+- **Opties** (*voorstel* Claude; besluit bij Dennie, eventueel na advies van Paxton): **A** eerst een nieuwere SQL Server
+  Express (bijvoorbeeld 2019) met instance NET2, daarna Net2 6.00.7619 (zelfde versie; of Net2 6.00 met een nieuwere SQL
+  werkt: [onbekend], vragen aan Paxton); **B** direct Net2 v7 met SQL 2022 en de V6-back-up importeren (werkt CrewBoard uit
+  2018 met v7? [onbekend]); **C** eerst de oude NUC upgraden (runbook optie 2); **D** de nieuwe NUC met een oudere Windows.
+  Voorkeur Claude: A, als Paxton het bevestigt. **Tot het besluit niets meer installeren.**
 
 ### Fase B: afstemmen en beslissen (10 tot en met 11 december 2026)
 | # | Met wie | Wat |
@@ -786,3 +809,4 @@ nog niet nagegaan.
 - **9 december 2026** (Losseny vroeg om een duidelijk plan; Claude schreef): §2l, plan van aanpak in fasen A tot en met G, met de aandachtspunten uit het lezen van de scripts.
 - **9 december 2026** (Losseny draaide Inventory op de oude NUC; Claude verwerkte): uitkomst A1; Windows 10 in plaats van 11 gecorrigeerd; nieuwe koppelingen Milestone en Net2 CrewBoard (IntoAccess); Inventory gestopt bij de registerexport.
 - **9 december 2026** (Losseny draaide de gebruikersexport): A1 klaar, behalve `inventory-OUD.json` (script stopt bij de registerexport).
+- **9 december 2026** (zijstap C1, Losseny installeerde; Claude las de logs): O-1 en O-4 opgelost; O-2: SQL Server 2012 installeert niet op Windows 11 24H2 (PowerShell 2.0); opties A tot en met D, besluit bij Dennie.
