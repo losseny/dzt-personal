@@ -519,6 +519,12 @@ Gevonden door Claude uit de uitvoer die Losseny plakte.
   (aan- en afmelden van de bemanning); niet nagekeken. **Moet mee naar de nieuwe NUC** (map, dienst, configuratie), of
   opnieuw worden geïnstalleerd. Wie IntoAccess is en of er een installatiebestand is: [onbekend]. Vragen aan de boot en
   Dennie.
+- **Gebruikersexport** gelukt: 49 rijen in `dbo.Users` (export telt alle rijen; Inventory alleen `UserID > 0`: 43; de
+  client toonde 42), 39 met een kaart, 31 met een event in de laatste 90 dagen, 13 al meer dan 12 maanden niets of nooit
+  (opruimen kan later, niet nu). *Waarschijnlijk* zijn de extra rijen systeemgebruikers. Compare gebruikt op beide NUC's
+  hetzelfde script, dus de aantallen blijven vergelijkbaar. De CSV blijft op de NUC.
+- **De klok van de oude NUC staat op de Amerikaanse oostkust** (het schema-bestand heet `...-1054` terwijl het in
+  Nederland 16:54 was). De nieuwe NUC moet dezelfde tijdzone krijgen (E4).
 - **De koppelingen (Milestone, CrewBoard) zijn nieuw voor het plan:** ze horen bij punt 3 van de lijst van Dennie
   ("integraties op de server"). Toevoegen aan fase B (navragen), C (installeren) en E (testen).
 
@@ -779,3 +785,4 @@ nog niet nagegaan.
 - **9 december 2026** (Losseny vroeg de mail van Dennie en het runbook uit Downloads binnen te halen; Claude): beide als bron opgeslagen; §2k: het runbook en de scripts van Dennie gaan voor §2j. De NUC's zijn weer online.
 - **9 december 2026** (Losseny vroeg om een duidelijk plan; Claude schreef): §2l, plan van aanpak in fasen A tot en met G, met de aandachtspunten uit het lezen van de scripts.
 - **9 december 2026** (Losseny draaide Inventory op de oude NUC; Claude verwerkte): uitkomst A1; Windows 10 in plaats van 11 gecorrigeerd; nieuwe koppelingen Milestone en Net2 CrewBoard (IntoAccess); Inventory gestopt bij de registerexport.
+- **9 december 2026** (Losseny draaide de gebruikersexport): A1 klaar, behalve `inventory-OUD.json` (script stopt bij de registerexport).

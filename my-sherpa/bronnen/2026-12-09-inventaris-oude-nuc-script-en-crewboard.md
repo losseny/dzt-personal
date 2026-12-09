@@ -93,3 +93,22 @@ Paxton.Net2.Utils.dll                       177664 23/02/2017 05:10:02
 Paxton.Remoting.Channel.dll                 65536  23/02/2017 05:10:02
 Paxton.Remoting.RemotingLayerInterfaces.dll 15872  23/02/2017 05:10:02
 ```
+
+## 4. DZT-Net2UserExport -AsSystem -OutFolder C:\DZT\Net2Migrate
+
+(De CSV zelf, met namen en kaartnummers, blijft op de NUC.)
+
+```
+Export draait als SYSTEM. Bij 4 miljoen events kan dit een paar minuten duren...
+Draait als: NT AUTHORITY\SYSTEM
+Databases op .\NET2: Net2, Net2Events, Net2Archive
+Net2-database: Net2
+Schema van de relevante tabellen: C:\DZT\Net2Migrate\net2-schema-20261209-1054.txt
+Gebruikers: dbo.Users
+Gebruikers gevonden: 49. Extra kolommen: ExpiryDate, ActivateDate, Active
+Kaarten: dbo.Cards, kolom CardNo
+Events: Net2Events.dbo.Events, gebruiker UserID, datum EventTime, rijen ca. 491535
+Export: C:\DZT\Net2Migrate\net2-users.csv
+Totaal 49 | met kaart 39 | event in laatste 90 dagen 31 | laatste event ouder dan 12 maanden of nooit 13
+Kolommen: UserID;Naam;Kaarten;LaatsteEvent;Events90d;ExpiryDate;ActivateDate;Active
+```
