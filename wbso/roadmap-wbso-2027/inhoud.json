@@ -9,7 +9,7 @@
     {"label": "Technische vraagstukken", "waarde": "5", "toelichting": "T1 tot en met T5"},
     {"label": "Looptijd", "waarde": "1 jaar", "toelichting": "2027"},
     {"label": "Start", "waarde": "1 januari", "toelichting": "2027"},
-    {"label": "Uitgangssituatie", "waarde": "Prototype", "toelichting": "haalbaarheidsonderzoek"}
+    {"label": "Uitgangssituatie", "waarde": "Prototype", "toelichting": "haalbaarheids\u00adonderzoek"}
   ],
   "voettekst": "DZ Technologies B.V. · Energieweg 14G, Alphen aan den Rijn · Concept 9 december 2026 · Securing what matters. By design.",
   "secties": [
@@ -32,7 +32,7 @@
       ]}},
       {"tekst": "Deze aanvraag gaat over vijf technische vraagstukken in 2027. De vraagstukken gaan over de techniek die op de box draait. De box zelf (hardware kiezen en inrichten) en de rest van het platform (de koppeling met het portaal, apps, uitrol bij klanten) zijn gewoon ontwikkelwerk en vallen erbuiten. Een box die de opname overneemt als een server uitvalt, staat niet in deze aanvraag."}
     ]},
-    {"kop": "Wie en hoeveel", "bijeen": true, "blokken": [
+    {"kop": "Wie en hoeveel", "nieuwe_pagina": true, "blokken": [
       {"tekst": "Het werk wordt gedaan door medewerkers in dienst van DZ Technologies; per vraagstuk leggen we vast wie welk knelpunt zelf oplost, en we houden vanaf 1 januari 2027 per project de uren bij."},
       {"tabel": {"kolommen": ["Wie", "Rol", "Inzet 2027"], "rijen": [
         ["Losseny Diaby", "Eigenaar van Neryx en hoofdontwikkelaar; ontwerpt en voert de proeven uit", "20 uur per week, het hele jaar"],

@@ -73,4 +73,10 @@ is woordelijk overgenomen.
   afdrukvenster moet uit; de instelling in de pagina houdt het niet tegen); de tabel "Wie en hoeveel" brak af over twee
   pagina's; het kopje "Uitgangssituatie" stond los onderaan pagina 1; de tekst in de vierde tegel stak buiten de rand.
   De laatste drie hersteld in `maak.py` (een tussenkop blijft bij zijn tekst; de secties "Het platform in onderdelen" en
-  "Wie en hoeveel" blijven elk bij elkaar, veld `bijeen` in `inhoud.json`). **Deze versie is nog niet als pdf bekeken.**
+  "Wie en hoeveel" blijven elk bij elkaar, veld `bijeen` in `inhoud.json`). ~~**Deze versie is nog niet als pdf bekeken.**~~
+- **9 december 2026, 10:27** (Losseny maakte de pdf met Chrome, `~/Downloads/Neryx-platform 2027 · DZ Technologies.pdf`;
+  Claude bekeek hem): de kop- en voettekst van de browser is weg, geen lege pagina, de tussenkop staat bij zijn tekst, de
+  tekst klopt op alle negen pagina's. Nog drie schoonheidsfouten: de tabel "Wie en hoeveel" brak nog af (het veld
+  `bijeen` werkte daar niet in Chrome); het logo en de regel ernaast stonden onder elkaar; het woord in de vierde tegel
+  stak buiten de rand. Hersteld: "Wie en hoeveel" begint nu op een nieuwe pagina, het briefhoofd staat vast naast elkaar,
+  en het lange woord heeft een afbreekpunt. **Deze versie (4) is nog niet als pdf bekeken.**

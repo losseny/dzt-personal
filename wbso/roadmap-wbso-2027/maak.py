@@ -69,7 +69,10 @@ pagina = f"""<!doctype html>
 <style>
   /* vier gelijke tegels, ook als de inhoud breed is */
   .dz-grid-4 {{ grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 12px !important; }}
-  .dz-letterhead {{ display: flex !important; justify-content: space-between; align-items: center; }}
+  /* logo links, soort stuk rechts, ook op een smal blad (de huisstijl zet ze daar onder elkaar) */
+  .dz-letterhead {{ display: flex !important; flex-direction: row !important; justify-content: space-between !important; align-items: center !important; text-align: left; }}
+  .dz-letterhead .dz-right {{ text-align: right; }}
+  .dz-kpi {{ min-width: 0; overflow: hidden; }}
   .dz-kpi {{ padding: 14px 14px; }}
   .dz-kpi .dz-kpi-label {{ font-size: .58rem; letter-spacing: .08em; min-height: 2.4em; }}
   .dz-kpi .dz-kpi-num {{ font-size: 1.25rem; font-weight: 500; white-space: nowrap; margin-top: 4px; }}
