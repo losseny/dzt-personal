@@ -135,7 +135,11 @@
 beschreven in mail 3 (privacyzones gaan uit de WBSO, Mahir doet de proef); het nagaan van ONVIF als eerste route (PRO-1459:
 Dennie wil eerst de PoE-poort, daarna per merk een eigen route).
 
-### 5. Dennie een bericht sturen met vijf punten voor de tekst van de versie voor SubVice
+### 5. ~~Dennie een bericht sturen met vijf punten voor de tekst van de versie voor SubVice~~
+
+- **Vervallen op 9 december 2026** (vastgelegd door Claude, op verzoek van Losseny): Dennie legde de WBSO op 7 december
+  2026 bij Losseny ("Pak jij de wbso maar op"). Losseny rondt de tekst nu zelf af; de vijf punten hoeven niet meer naar
+  Dennie. Ze zijn verhuisd naar taak 6. De tabel hieronder blijft staan als naslag.
 
 - **Wat:** een kort bericht (mail of app) aan Dennie met vijf dingen die in de versie voor SubVice aangepast moeten worden
   voordat het document naar Thomas gaat.
@@ -175,6 +179,48 @@ mogen naar buiten.
 - In dezelfde mail aan Dennie staat mijn zorg over doorbouwen op het prototype; daar is nog geen antwoord op.
 - Punt 1 en 2 raken de vraag aan Thomas over de collega die stage loopt (vraag 4 in het concept).
 
+### 6. De roadmap voor SubVice afmaken en naar Thomas sturen
+
+- **Wat:** de Technology Roadmap voor 2027 (de versie voor SubVice, vijf vraagstukken) afmaken en naar Thomas Boerrigter
+  van SubVice sturen, met Dennie in cc. Dit is de enige stap waar de WBSO-aanvraag nog op wacht.
+- **Waarom bij mij:** Besluit (Dennie, mail van 7 december 2026, 06:12): "Pak jij de wbso maar op […] Alleen bij echte
+  twijfels, vraag maar raak.. verder gewoon regelen." Ik antwoordde dezelfde dag dat ik de roadmap afrond en naar SubVice
+  stuur.
+- **Uiterlijk:** vrijdag 11 december 2026. In mijn mail aan Thomas van 7 december 2026 staat "deze week". Thomas schrijft
+  daarna de aanvraag; die moet uiterlijk vrijdag 18 december 2026 de deur uit.
+- **Waar alles staat:** de stand en de volgorde in `~/Projects/roadmap/internal/overleg-dennie-subvice.md` §15; de tekst
+  van het document in `~/Projects/roadmap/bronnen/2026-12-06-neryx-roadmap-wbso-2027-t1-t5.md` (bron B46); de antwoorden
+  van Thomas in `~/Projects/roadmap/bronnen/2026-12-09-mail-subvice-antwoorden-thomas.md` (bron B52).
+
+**Wat er moet gebeuren:**
+
+- [ ] De tekst bijwerken met de vijf punten (de tabel bij taak 5): Jona niet als medewerker in dienst noemen (Thomas:
+      stage-uren niet meenemen); bij bevroren beeld het geval toevoegen van een camera die alleen bij beweging beeld
+      stuurt; "en overname" uit T1; de datum van de technische check.
+- [ ] Eén zin toevoegen dat Neryx voor dit onderzoek opnieuw wordt opgezet met de kennis van het prototype (Besluit
+      Dennie, 7 december 2026: "v2.0 moet vanaf scratch met de kennis van V1.0").
+- [ ] Zelf T4 ("neemt de camera echt op") en T5 ("een service die draait, werkt ook") nalezen; mijn naam staat erop als
+      technische check.
+- [ ] Beslissen hoe het document wordt gemaakt: het bronbestand staat bij Dennie; Claude stelde op 9 december 2026 voor een
+      nieuwe versie te maken via het portaal, in de huisstijl (voorstel, niet besloten).
+- [ ] Versturen aan Thomas, met Dennie in cc (Arjan Kroes stond ook in cc van de vorige mail).
+
+**Daarna:**
+
+- [ ] Met Thomas bepalen hoeveel uur er wordt begroot. Thomas: minder maken dan begroot heeft geen gevolgen; later bijvragen
+      kan, met meer controle. Ik heb bij 20 uur per week ongeveer 920 uur per jaar, en niet alles daarvan is onderzoek.
+- [ ] Vóór 1 januari 2027: de urenadministratie (per dag, per project, per medewerker) en de projectadministratie
+      (commits, testverslagen, ontwerpen) inrichten. Thomas helpt daar in januari mee. Het wordt één WBSO-project.
+
 ## Klaar
+
+- **Thomas van SubVice gemaild met de vragen** (onderdeel van taak 4): verstuurd op mijn verzoek op 7 december 2026, 11:24;
+  beantwoord door Thomas om 12:07 (één project, geen starter, stage-uren niet meenemen).
+- **De branch `verwerking-dennie-6dec` samengevoegd** (onderdeel van taak 4): gedaan op 6 december 2026.
+- **De nieuwe PDF's gelezen** (onderdeel van taak 4): door Claude op 6 december 2026; zelf nalezen van T4 en T5 staat bij
+  taak 6.
+- **De mail over de Client Guardian 0.5.0 gelezen** (onderdeel van taak 4): door Claude op 6 december 2026; of er getest
+  gaat worden, is nog niet besloten.
+
 
 (nog niets)
