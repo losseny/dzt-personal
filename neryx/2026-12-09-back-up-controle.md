@@ -102,3 +102,6 @@ herstel hieronder liep zonder fouten.
   verklaring voor `raid_snapshots` uit de code.
 - **9 december 2026** (Losseny vroeg het voorbehoud na te gaan): de opruimregel voor `raid_snapshots` staat ook in de code
   die op prod draait (`live-server-1`), en de oudste snapshot is 7 dagen en 16 minuten oud; voorbehoud vervallen.
+- **9 december 2026** (besluit Losseny: "verstuur"): de uitkomst gemaild aan Dennie, als antwoord in de draad "Neryx: zeven
+  dingen die mogelijk fout gaan" (thread `1a2488fcc75f078f`), met de vraag om een R2-bucket en token op het
+  Cloudflare-account van DZT. Wacht op Dennie.
