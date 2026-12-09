@@ -87,7 +87,8 @@ herstel hieronder liep zonder fouten.
 
 ## Wat nog moet
 
-- [ ] Opruimen op de Mac: de testcontainer `neryx-hersteltest`, het image `timescale/timescaledb:2.25.2-pg16` en
+- [x] Opruimen op de Mac (gedaan door Losseny op 9 december 2026; nagekeken door Claude: container, image en
+      foutenbestand weg, dump op `-rw-------`): de testcontainer `neryx-hersteltest`, het image `timescale/timescaledb:2.25.2-pg16` en
       `~/hersteltest-fouten.txt`. **De dump `~/neryx-db-2026-12-09.dump.age` bewaren**, en `chmod 600` erop.
 - [ ] Met Dennie: een R2-bucket en een token op het Cloudflare-account van DZT; daarna de back-up installeren volgens
       `infra/backup/README.md` in neryx (timer erop, eerste run met de hand, kijken of het object in R2 staat).
@@ -105,3 +106,5 @@ herstel hieronder liep zonder fouten.
 - **9 december 2026** (besluit Losseny: "verstuur"): de uitkomst gemaild aan Dennie, als antwoord in de draad "Neryx: zeven
   dingen die mogelijk fout gaan" (thread `1a2488fcc75f078f`), met de vraag om een R2-bucket en token op het
   Cloudflare-account van DZT. Wacht op Dennie.
+- **9 december 2026** (gezegd door Losseny: *"mac ook opgeruimd"*): testcontainer, image en foutenbestand weg; de dump
+  staat op `600` en blijft bewaard.
