@@ -493,6 +493,35 @@ MY-815-SHERPA (9 december 2026), runbook en scripts ontvangen en de scripts gele
   Dennie.
 - De gebruikersexport bevat namen en kaartnummers: op de NUC laten, niet rondsturen.
 
+### Uitkomst A1 (9 december 2026, rond 16:45)
+
+*Bron:* [bronnen/2026-12-09-inventaris-oude-nuc-script-en-crewboard.md](bronnen/2026-12-09-inventaris-oude-nuc-script-en-crewboard.md).
+Gevonden door Claude uit de uitvoer die Losseny plakte.
+
+- **Inventory is gestopt bij de registerexport** (`FOUT: ERROR: The system was unable to find the specified registry key
+  or value.`), zoals verwacht; **`inventory-OUD.json` is daardoor niet geschreven.** Het log zelf is compleet tot die
+  stap. Melden aan Dennie, met een voorstel voor de fix (de registerexport alleen doen als de sleutel bestaat, of de
+  melding van `reg.exe` niet als fout laten tellen).
+- **Windows 10 Pro 22H2** (build 19045), niet Windows 11 26H2 zoals in §2h stond. ~~Windows 11 Pro 26H2~~ (gecorrigeerd
+  9 december 2026, Claude, uit de inventaris; build 19045 is Windows 10).
+- **Hostnaam `MY815-PAXTON`** [gecontroleerd]; het runbook noemde `MY815-Paxton001`.
+- **Gebruikers 43 (alle actief), kaarten 41** volgens de database; in de Net2-client 42 (§2h). *Waarschijnlijk* telt de
+  database een gebruiker mee die de client niet toont; nagaan met de gebruikersexport.
+- **ACU's via TCP/IP: 2.** SQL Server 2012 Express (11.0.7507.2). Databases klein (Net2 17 MB, Net2Events 202 MB); de map
+  `C:\Net2 Access Control` is 2,6 GB.
+- **Milestone-software op de NUC:** XProtect Management Client 2022 R3, de Mobile Administrator Plug-in en "Milestone SDK
+  3.5 Redistributable Paxton". *Waarschijnlijk* een koppeling tussen Milestone en Net2 (Paxton-plug-in); in §2h stond "geen
+  Milestone-koppeling". **Nagaan** in Milestone (server `.15`) of daar een Net2-koppeling naar `.80` staat. Blijft de nieuwe
+  NUC op `.80`, dan werkt die *waarschijnlijk* door.
+- **Net2 CrewBoard Service** (`C:\Program Files (x86)\IntoAccess\Net2CrewBoard\`, product "Net2YachtCloud" 1.0.2.0,
+  bestanden van 2018, configuratie gewijzigd 30 maart 2023): een koppeling van IntoAccess die via de OEM-bibliotheek van
+  Paxton met Net2 praat ("Crewboard caller"). *Waarschijnlijk* stuurt hij gegevens uit Net2 naar CrewBoard van YachtCloud
+  (aan- en afmelden van de bemanning); niet nagekeken. **Moet mee naar de nieuwe NUC** (map, dienst, configuratie), of
+  opnieuw worden geïnstalleerd. Wie IntoAccess is en of er een installatiebestand is: [onbekend]. Vragen aan de boot en
+  Dennie.
+- **De koppelingen (Milestone, CrewBoard) zijn nieuw voor het plan:** ze horen bij punt 3 van de lijst van Dennie
+  ("integraties op de server"). Toevoegen aan fase B (navragen), C (installeren) en E (testen).
+
 ### Fase B: afstemmen en beslissen (10 tot en met 11 december 2026)
 | # | Met wie | Wat |
 |---|---|---|
@@ -749,3 +778,4 @@ nog niet nagegaan.
 - **9 december 2026** (Losseny; Claude in het portaal): TeamViewer-map MY-815-SHERPA aangemaakt; aliassen MY815 en MY-815-SHERPA bij het project MY Sherpa en een logregel; actie SH-10 (toegangsregel) voor later.
 - **9 december 2026** (Losseny vroeg de mail van Dennie en het runbook uit Downloads binnen te halen; Claude): beide als bron opgeslagen; §2k: het runbook en de scripts van Dennie gaan voor §2j. De NUC's zijn weer online.
 - **9 december 2026** (Losseny vroeg om een duidelijk plan; Claude schreef): §2l, plan van aanpak in fasen A tot en met G, met de aandachtspunten uit het lezen van de scripts.
+- **9 december 2026** (Losseny draaide Inventory op de oude NUC; Claude verwerkte): uitkomst A1; Windows 10 in plaats van 11 gecorrigeerd; nieuwe koppelingen Milestone en Net2 CrewBoard (IntoAccess); Inventory gestopt bij de registerexport.
