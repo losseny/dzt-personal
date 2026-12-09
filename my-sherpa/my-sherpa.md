@@ -550,11 +550,22 @@ samenvatting van de SQL-installatie (`Summary.txt`), geplakt in de sessie. Gevon
   werkt: [onbekend], vragen aan Paxton); **B** direct Net2 v7 met SQL 2022 en de V6-back-up importeren (werkt CrewBoard uit
   2018 met v7? [onbekend]); **C** eerst de oude NUC upgraden (runbook optie 2); **D** de nieuwe NUC met een oudere Windows.
   Voorkeur Claude: A, als Paxton het bevestigt. **Tot het besluit niets meer installeren.**
-- **Besluit Losseny, 9 december 2026: route A** ("laten we A doen"), nog zonder bevestiging van Paxton of Dennie. Laag
+- **Besluit Dennie, 9 december 2026 (WhatsApp aan Losseny, letterlijk doorgegeven door Losseny):** *"Tja kijken of je
+  dan maar de settings enzo kan overnemen + export data En import Op nieuwe versie Dan zet je die oude ff uit (Wanneer je
+  dingen gaat omzetten en toevoegen)"*. Gelezen door Claude als: op de nieuwe NUC **meteen Net2 v7**, instellingen met de
+  hand overnemen van de schermafdrukken, gegevens exporteren en in v7 importeren, de oude NUC uitzetten bij het omzetten.
+  **Route A vervalt** (SQL 2019 was nog niet geïnstalleerd). Of "export data" de database (Create copy) of de CSV
+  bedoelt: [onbekend]; *voorstel* Claude: eerst Import copy in v7 proberen, anders de gebruikers via de CSV.
+  Aandachtspunten: werkt CrewBoard (IntoAccess, 2018) met v7 [onbekend, grootste risico]; blijft Lite gratis in v7
+  [onbekend]; de geschiedenis van de events gaat bij de CSV-route niet mee; Compare werkt maar half (versies verschillen
+  bewust). Nieuwe volgorde (*voorstel*): A3 afmaken; Net2 v7 op de nieuwe NUC (geen nodes, diensten op Handmatig);
+  vragen aan Paxton op 10 december 2026; op de overstapavond import, instellingen, CrewBoard opnieuw, oude NUC uit,
+  controllers koppelen, per deur testen.
+- ~~**Besluit Losseny, 9 december 2026: route A** ("laten we A doen"), nog zonder bevestiging van Paxton of Dennie. Laag
   risico: de nieuwe NUC draait nog niets. Aandachtspunt (Gevonden, Claude, uit het log): de installer van Net2 is 32-bits en
   zoekt de SQL-instance in `SOFTWARE\Microsoft\Microsoft SQL Server\Instance Names\SQL`, *waarschijnlijk* in het 32-bits
   deel van het register; een 64-bits SQL 2019 staat daar *waarschijnlijk* niet. Dan met de hand een sleutel in
-  `WOW6432Node` toevoegen. Eerst gewoon proberen.
+  `WOW6432Node` toevoegen. Eerst gewoon proberen.~~ (vervallen 9 december 2026: besluit Dennie hierboven)
 
 ### Fase B: afstemmen en beslissen (10 tot en met 11 december 2026)
 | # | Met wie | Wat |
@@ -816,3 +827,4 @@ nog niet nagegaan.
 - **9 december 2026** (Losseny draaide de gebruikersexport): A1 klaar, behalve `inventory-OUD.json` (script stopt bij de registerexport).
 - **9 december 2026** (zijstap C1, Losseny installeerde; Claude las de logs): O-1 en O-4 opgelost; O-2: SQL Server 2012 installeert niet op Windows 11 24H2 (PowerShell 2.0); opties A tot en met D, besluit bij Dennie.
 - **9 december 2026** (besluit Losseny): route A, eerst SQL Server 2019 Express met instance NET2 op de nieuwe NUC.
+- **9 december 2026** (besluit Dennie, via Losseny): meteen Net2 v7 op de nieuwe NUC, instellingen met de hand, gegevens exporteren en importeren; route A vervalt.
