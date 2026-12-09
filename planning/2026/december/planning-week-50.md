@@ -179,6 +179,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 ## Logboek
 
+- **9 december 2026** (skill `uren-van-de-dag`, akkoord Losseny: "ja zet maar in"): uren van dinsdag 8 december (6:15, 7 regels) en woensdag 9 december tot 14:30 (6:15, 7 regels) in het portaal gezet. Henz op "Support with contract" en de TeamViewer-ronde op "DZ Technologies internal · Admin" (keuze Claude, niet bevestigd). Week nog niet ingediend; weektotaal 16:45.
+
 - **9 december 2026** (Losseny vroeg alles vast te leggen; Claude schreef): dagafsluiting voor woensdag 9 december.
 
 - **8 december 2026** (besluit Losseny: elke dag ook vastleggen wat er gedaan is, wat open is en waarom niet; Claude voerde uit): dagafsluiting voor maandag 7 december toegevoegd; dinsdag bijgesteld na de mail van Dennie over de TeamViewer-regie.
