@@ -67,4 +67,10 @@ is woordelijk overgenomen.
   Claude bekeek hem): de tekst klopte, de opmaak niet. Gevonden: op elke pagina de kop- en voettekst van de browser met
   het adres `http://localhost:63342/…`; een lege pagina 6 tussen T2 en T3; vier tegels van ongelijke breedte; tabeltekst
   groter dan de gewone tekst en tussenkopjes zonder witruimte. Hersteld in `maak.py`; `maak.py` maakt nu ook de
-  zelfstandige pagina. **De herstelde versie is nog niet als pdf bekeken.** De pdf van 09:32 niet versturen.
+  zelfstandige pagina. ~~**De herstelde versie is nog niet als pdf bekeken.**~~ De pdf van 09:32 niet versturen.
+- **9 december 2026, 09:54** (Losseny maakte de pdf opnieuw; Claude bekeek hem): de lege pagina is weg en de tegels,
+  tabellen en kopjes zijn goed. Nog niet goed: de kop- en voettekst van de browser staat er nog (het vinkje in het
+  afdrukvenster moet uit; de instelling in de pagina houdt het niet tegen); de tabel "Wie en hoeveel" brak af over twee
+  pagina's; het kopje "Uitgangssituatie" stond los onderaan pagina 1; de tekst in de vierde tegel stak buiten de rand.
+  De laatste drie hersteld in `maak.py` (een tussenkop blijft bij zijn tekst; de secties "Het platform in onderdelen" en
+  "Wie en hoeveel" blijven elk bij elkaar, veld `bijeen` in `inhoud.json`). **Deze versie is nog niet als pdf bekeken.**

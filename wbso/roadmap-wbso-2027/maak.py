@@ -33,9 +33,30 @@ kpis = "".join(
     f'<div class="dz-kpi{" dz-accent" if i == 0 else ""}"><div class="dz-kpi-label">{e(c["label"])}</div>'
     f'<div class="dz-kpi-num">{e(c["waarde"])}</div><div class="dz-kpi-delta">{e(c.get("toelichting", ""))}</div></div>'
     for i, c in enumerate(d["cijfers"]))
+def groepen(blokken):
+    """Een tussenkop en wat eronder hoort blijven op één pagina bij elkaar."""
+    uit, groep = [], []
+    for b in blokken:
+        if "subkop" in b and groep:
+            uit.append(groep)
+            groep = []
+        groep.append(b)
+    if groep:
+        uit.append(groep)
+    return "".join('<div class="groep">' + "".join(blok(b) for b in g) + "</div>" for g in uit)
+
+
+def klassen(s):
+    k = "dz-section"
+    if s.get("nieuwe_pagina"):
+        k += " nieuw"
+    if s.get("bijeen"):
+        k += " bijeen"
+    return k
+
+
 secties = "".join(
-    f'<section class="dz-section{" nieuw" if s.get("nieuwe_pagina") else ""}"><h2>{e(s["kop"])}</h2>'
-    + "".join(blok(b) for b in s["blokken"]) + "</section>"
+    f'<section class="{klassen(s)}"><h2>{e(s["kop"])}</h2>' + groepen(s["blokken"]) + "</section>"
     for s in d["secties"])
 
 pagina = f"""<!doctype html>
@@ -52,7 +73,10 @@ pagina = f"""<!doctype html>
   .dz-kpi {{ padding: 14px 14px; }}
   .dz-kpi .dz-kpi-label {{ font-size: .58rem; letter-spacing: .08em; min-height: 2.4em; }}
   .dz-kpi .dz-kpi-num {{ font-size: 1.25rem; font-weight: 500; white-space: nowrap; margin-top: 4px; }}
-  .dz-kpi .dz-kpi-delta {{ font-size: .72rem; font-weight: 400; margin-top: 4px; color: var(--dz-mid); }}
+  .dz-kpi .dz-kpi-delta {{ font-size: .62rem; font-weight: 400; margin-top: 4px; color: var(--dz-mid); overflow-wrap: anywhere; }}
+  .dz-grid-4 {{ margin-bottom: 14px; }}
+  /* bij elkaar houden: een tussenkop met zijn tekst, en een korte sectie met zijn tabel */
+  .groep, .dz-section.bijeen {{ break-inside: avoid; page-break-inside: avoid; }}
   /* koppen: lucht onder de titel en boven en onder een tussenkop */
   .dz h2 {{ margin: 0 0 14px; }}
   .dz h3 {{ font-size: 1.05rem; margin: 16px 0 6px; }}

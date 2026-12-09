@@ -22,7 +22,7 @@
       {"tekst": "Wat er tot nu toe is gebouwd, is een prototype en haalbaarheidsonderzoek: losse onderdelen die laten zien dat er een route naar de oplossing is. Het werkingsprincipe van de vraagstukken hieronder is daarmee niet aangetoond. Zo is een mechanisme voor automatisch herstel opgezet, maar het staat standaard uit en is nooit in het veld gedraaid. Gebeurtenissen worden periodiek opgehaald in plaats van realtime en verliesvrij. Herstarten via de camera zelf bestaat alleen voor één cameramerk, en het schakelen van een PoE-poort bestaat alleen voor één switchfamilie en is niet in het veld beproefd."},
       {"tekst": "Het prototype is niet de basis waarop wordt voortgebouwd. Voor het werk in 2027 wordt het platform opnieuw opgezet, met de kennis uit het prototype."}
     ]},
-    {"kop": "Het platform in onderdelen", "blokken": [
+    {"kop": "Het platform in onderdelen", "bijeen": true, "blokken": [
       {"tabel": {"kolommen": ["Onderdeel", "Wat het doet"], "rijen": [
         ["Neryx-box", "Het startpunt: een kastje met twee netwerkpoorten bij de klant (of een virtuele machine) waarop Neryx lokaal draait. Hier lopen de metingen en het herstel hieronder, zonder dat er een verbinding met DZT nodig is"],
         ["Server Guardian", "Bewaakt recording servers en de management server: CPU, geheugen, GPU, schijven, services, de Event Server, de SQL-database, Windows-logs, verbindingen en de status van camera's"],
@@ -32,7 +32,7 @@
       ]}},
       {"tekst": "Deze aanvraag gaat over vijf technische vraagstukken in 2027. De vraagstukken gaan over de techniek die op de box draait. De box zelf (hardware kiezen en inrichten) en de rest van het platform (de koppeling met het portaal, apps, uitrol bij klanten) zijn gewoon ontwikkelwerk en vallen erbuiten. Een box die de opname overneemt als een server uitvalt, staat niet in deze aanvraag."}
     ]},
-    {"kop": "Wie en hoeveel", "blokken": [
+    {"kop": "Wie en hoeveel", "bijeen": true, "blokken": [
       {"tekst": "Het werk wordt gedaan door medewerkers in dienst van DZ Technologies; per vraagstuk leggen we vast wie welk knelpunt zelf oplost, en we houden vanaf 1 januari 2027 per project de uren bij."},
       {"tabel": {"kolommen": ["Wie", "Rol", "Inzet 2027"], "rijen": [
         ["Losseny Diaby", "Eigenaar van Neryx en hoofdontwikkelaar; ontwerpt en voert de proeven uit", "20 uur per week, het hele jaar"],
