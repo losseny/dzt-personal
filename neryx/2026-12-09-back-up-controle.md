@@ -71,11 +71,17 @@ herstel hieronder liep zonder fouten.
 | agent_events | 97.976 | 98.474 | +498 |
 | raid_snapshots | 21.830 | 21.755 | **-75** |
 
-- **Waarom `raid_snapshots` op prod kleiner is** (Gevonden, Claude, 9 december 2026, in de code; niet op prod nagekeken):
+- **Waarom `raid_snapshots` op prod kleiner is** (Gevonden, Claude, 9 december 2026) [gecontroleerd op prod]:
   `server/tasks/background.py` regel 280, in `ai_analysis_sweep`, verwijdert elk uur de snapshots ouder dan 7 dagen
   (`delete(RaidSnapshot).where(RaidSnapshot.collected_at < now - timedelta(days=7))`). Tussen de dump en de telling viel
-  daar een ronde tussen die meer oude rijen weghaalde dan er nieuw bijkwamen. Gelezen in de lokale kopie van neryx
-  (laatste wijziging van dat bestand: `d237e50`, 29 oktober 2026); of prod precies die versie draait: [onbekend].
+  daar een ronde tussen die meer oude rijen weghaalde dan er nieuw bijkwamen.
+  - Eerst gelezen in de lokale kopie van neryx (laatste wijziging van dat bestand: `d237e50`, 29 oktober 2026).
+  - Daarna op prod nagekeken (Losseny voerde uit, 9 december 2026): de container `live-server-1` (image `live-server`,
+    "Up 12 days") heeft dezelfde regel op regel 280-281 van `/app/server/tasks/background.py`.
+  - De data klopt ermee: de oudste RAID-snapshot op prod was op dat moment 7 dagen en 16 minuten oud (2 december 2026,
+    12:38 UTC); de nieuwste van 9 december 2026, 12:55 UTC. Iets boven de 7 dagen past bij een ronde die elk uur loopt.
+  - Bijvangst: de testomgeving `sim-server-1` ("Up 4 months") heeft dezelfde regel, op regel 114-115 (oudere versie van
+    het bestand).
 - **De dump is 492 MB, de dumps van augustus 2026 waren ruim 1 GB;** door het herstel staat vast dat er geen data
   ontbreekt.
 
@@ -94,3 +100,5 @@ herstel hieronder liep zonder fouten.
 
 - **9 december 2026** (Losseny voerde uit, Claude schreef): controle op prod, handmatige back-up, hersteltest geslaagd;
   verklaring voor `raid_snapshots` uit de code.
+- **9 december 2026** (Losseny vroeg het voorbehoud na te gaan): de opruimregel voor `raid_snapshots` staat ook in de code
+  die op prod draait (`live-server-1`), en de oudste snapshot is 7 dagen en 16 minuten oud; voorbehoud vervallen.
