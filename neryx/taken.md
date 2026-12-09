@@ -66,14 +66,19 @@
     niet zelf nagelezen). Amine is sinds 30 november 2026 weg.
   - De tien achtergrondtaken van de server draaien zonder toezicht (CC-32 in de roadmap).
 
+- **Stand 9 december 2026** [gecontroleerd op de server]: de nachtelijke back-up naar R2 **heeft nooit gedraaid** (geen
+  timer, geen token). Een handmatige back-up van 9 december 2026 staat versleuteld op de Mac van Losseny en is **met succes
+  hersteld** op een testcontainer. Alles in [2026-12-09-back-up-controle.md](2026-12-09-back-up-controle.md).
+
 **Wat ik zelf moet doen:**
 
-- [ ] Op de productieserver nakijken of de back-up loopt: `systemctl list-timers db-backup`, en of er recente bestanden in
-      de opslag staan.
-- [ ] Navragen bij Dennie of het toegangsbewijs voor de opslag is aangemaakt (volgens de README ligt dat bij hem).
-- [ ] Navragen bij Amine of Dennie waar de sleutel staat om een back-up terug te lezen, en die veiligstellen (alleen
-      vastleggen wáár hij staat, nooit de sleutel zelf; zie `internal/geheimen-en-sleutels.md` in de roadmap).
-- [ ] Eén keer proberen een back-up terug te lezen op een testmachine.
+- [x] Op de productieserver nakijken of de back-up loopt: gedaan op 9 december 2026; hij loopt niet.
+- [ ] Navragen bij Dennie of het toegangsbewijs voor de opslag is aangemaakt (volgens de README ligt dat bij hem). Op
+      9 december 2026 nagekeken: er staat geen `r2.env` op de server.
+- [x] ~~Navragen bij Amine of Dennie waar de sleutel staat om een back-up terug te lezen~~: hij staat op de Mac van Losseny
+      (`~/.config/neryx-backup.key`); het herstel van 9 december 2026 is ermee gelukt. Nog open: een tweede kopie in de
+      kluis.
+- [x] Eén keer proberen een back-up terug te lezen op een testmachine: gelukt op 9 december 2026 (0 fouten, 66 tabellen).
 - [ ] Daarna, als werk aan Neryx: een waarschuwing als de back-up mislukt of te oud is, en toezicht op de achtergrondtaken.
 
 ### 3. De twee draft-PR's van de Server Guardian lezen
@@ -109,14 +114,16 @@
 
 **Voor de back-up** (hoort bij taak 2 en bij PRO-1405 en PRO-1456 in het portaal):
 
-- [ ] Vaststellen of de back-up de afgelopen dagen liep: laatste object in R2, datum en grootte. Het Cloudflare-account
-      stond op naam van Amine; hing het token daaraan, dan kan de back-up sinds 1 december 2026 stilliggen.
+- [x] Vaststellen of de back-up de afgelopen dagen liep: **nee**, hij heeft nooit gedraaid (geen timer, geen token op de
+      server; nagekeken op 9 december 2026). ~~Hing het token aan het account van Amine, dan kan de back-up sinds
+      1 december 2026 stilliggen~~ (vervallen op 9 december 2026, Claude: er was nooit een token).
 - [ ] Het Cloudflare-account van Amine overzetten naar DZT en de back-up daarin meenemen (token op naam van DZT).
 - [ ] Bij Jona navragen of de sleutel in de DZT-vault van 1Password staat, en of de restore van 25 november 2026 met Amine
       is gelukt. (De README van neryx noemt Bitwarden; Dennie noemt 1Password.)
-- [ ] Eén echte restore op een losse machine, niet op prod.
+- [x] Eén echte restore op een losse machine, niet op prod: gelukt op 9 december 2026, op de Mac van Losseny.
 - [ ] Een melding als de back-up mislukt, naar support@.
-- [ ] Meten hoeveel ruimte de schijf van de database nog heeft en wanneer die vol is.
+- [x] Meten hoeveel ruimte de schijf van de database nog heeft: 82% vol, 11 GB vrij op 9 december 2026; ongeveer 34 GB
+      Docker-cache is op te ruimen. Wanneer de schijf vol is: nog niet berekend.
 
 **Voor de andere punten uit mail 1:**
 
