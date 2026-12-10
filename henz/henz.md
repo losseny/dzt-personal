@@ -48,7 +48,7 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
 
 | Id | Actie | Wanneer | Eigenaar | Stand |
 |---|---|---|---|---|
-| HZ-02 | Uitzoeken hoe de drempels (thresholds) van Neryx aangepast kunnen worden, na een ORANGE-melding "RAM at 76.6%" op 9 december 2026 ([mail](mail/2026-12-09-ram-drempel-neryx-dennie.md)) | [onbekend]; geen termijn genoemd | Losseny (gevraagd door Dennie, aan Losseny en Jona) | ~~open~~ uitgezocht in de code op 10 december 2026, zie §5. Nog open: in productie nakijken of de waarde voor Henz er staat, en Dennie antwoorden |
+| HZ-02 | Uitzoeken hoe de drempels (thresholds) van Neryx aangepast kunnen worden, na een ORANGE-melding "RAM at 76.6%" op 9 december 2026 ([mail](mail/2026-12-09-ram-drempel-neryx-dennie.md)) | [onbekend]; geen termijn genoemd | Losseny (gevraagd door Dennie, aan Losseny en Jona) | ~~open~~ uitgezocht in de code op 10 december 2026, zie §5. Nog open: in productie nakijken of de waarde voor Henz er staat, en ~~Dennie antwoorden~~ het antwoord aan Dennie staat als concept in Gmail, verzending gepland op 11 december 2026 rond 07:59 ([concept](mail/2026-12-11-antwoord-drempels-neryx-concept.md)); nog niet verstuurd |
 | HZ-01 | Controle van de monitoring bij Henz inplannen (agent-parameters, restricties, ruis) | "niet per se deze week" (B28) | [onbekend]; "iemand" (B28) | open |
 
 ## 5. Drempels van Neryx: hoe ze werken en hoe je ze aanpast (HZ-02)
@@ -115,3 +115,4 @@ Drie mogelijke oorzaken, geen ervan nagegaan (inschatting Claude, 10 december 20
   9 december 2026. Alles in [../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md).
 - **10 december 2026** (mail van Dennie, 9 december 2026, verwerkt door Claude): actie HZ-02, drempels van Neryx aanpassen.
 - **10 december 2026** (Losseny vroeg: *"ja zoek de drempels op en leg beide mails vast"*; Claude schreef): §5, hoe de drempels van Neryx werken en per site worden aangepast, en waarom de melding van 9 december 2026 toch kwam. De twee mails stonden al vast (commit `579f23e`); niets dubbel opgeslagen.
+- **10 december 2026** (Losseny vroeg: *"schrijf een antwoord aan dennie over de drempels"*, daarna *"ja zet het als concept in gmail dat 8 uur morgen automatisch verstuurd mag worden"* en *"leg dit vast in dzt personal"*; Claude schreef): het antwoord aan Dennie als concept in Gmail, met Jona in cc, en de verzending ingepland op 11 december 2026 rond 07:59 via een taak in de sessie van Claude ([concept](mail/2026-12-11-antwoord-drempels-neryx-concept.md)). Nog niet verstuurd.
