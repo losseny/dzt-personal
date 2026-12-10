@@ -240,6 +240,23 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - [ ] Dennie laten weten wanneer stap 3 past.
 - [ ] De code lezen (`agent/collectors/switch.py`, `runbook/context.py`, `_poe_action`, `set_poe`) en de gaten dichten op een branch.
 
+## Ideeën voor later (geen taak)
+
+### Monitoring van andere beveiligingsplatformen, niet alleen Milestone (toekomstbeeld)
+
+- **Wat:** Neryx breder inzetten dan Milestone XProtect: ook andere beveiligingsplatformen bewaken en herstellen, zoals
+  toegangscontrole (bijvoorbeeld Paxton Net2) of een ander VMS.
+- **Van wie en wanneer:** idee van Losseny, 10 december 2026, bij de laatste controle van de roadmap voor SubVice: *"miss dys
+  monitiring voor security platform ipv alleen milestone"*. **Besluit Losseny, 10 december 2026:** niet in de roadmap voor
+  de WBSO 2027 en niet in de mail aan Thomas; wel vastleggen als mogelijk toekomstbeeld.
+- **Waarom nu niet** (advies Claude, 10 december 2026, door Losseny overgenomen): de vijf vraagstukken zijn sterk omdat ze
+  concreet over Milestone gaan; voor andere platformen zijn er nog geen eigen metingen of knelpunten; en volgens Thomas
+  (SubVice, 7 december 2026) kan er later in 2027 een vraagstuk worden bijgevraagd, met meer controle.
+- **Wat het kan onderbouwen:** de ervaring met de Net2-overstap bij de MY Sherpa (december 2026: diensten, koppelingen
+  zoals CrewBoard, back-up en terugzetten, firmware). Zie [../my-sherpa/my-sherpa.md](../my-sherpa/my-sherpa.md).
+- **Nog doen:** in een sessie in `~/Projects/roadmap` opnemen als toekomstbeeld (met herkomst per item), en in 2027 bekijken
+  of er genoeg knelpunten zijn voor een extra WBSO-vraagstuk.
+
 ## Klaar
 
 - **Thomas van SubVice gemaild met de vragen** (onderdeel van taak 4): verstuurd op mijn verzoek op 7 december 2026, 11:24;
