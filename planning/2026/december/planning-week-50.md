@@ -146,6 +146,19 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 ### Vrijdag 11 december: afronden en melden
 
+**Bijgesteld op 10 december 2026** (besluit Losseny: "morgen toch updaten"; uitwerking Claude, zie
+[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2n):
+
+| Tijd | Wat | Toezegging of vraag |
+|---|---|---|
+| 08:30 tot 10:00 | Paxton-support nakijken (anders om 10:00 bellen); installatiebestanden downloaden; bericht aan de boot (moment, iemand aan boord, "degraded") | Sherpa §2n G1 tot G4 |
+| 10:00 tot 12:00 | **Roadmap naar Thomas van SubVice** (uiterlijk vandaag) | Neryx-taak 6 |
+| 12:30 tot 14:00 | Sherpa voorbereiden: Triggers and Actions vastleggen (SH-11), rest van A3, Entry en disarming (SH-12) | SH-11, SH-12 |
+| 14:00 | **Ga of geen ga** voor de update | §2n |
+| 15:00 tot 19:00 | **Update van de oude NUC naar v7** (U1 tot U7), met iemand aan boord | §2n |
+| daarna | Vastleggen, uren, Dennie melden | — |
+
+
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
 | 08:30 tot 10:30 | **Sherpa afronden:** vastleggen wat er is aangetroffen, ticket SER-849 sluiten, uren boeken, Dennie op de hoogte; de oude NUC blijft ongewijzigd bewaard | §2e fase 3 |
@@ -178,6 +191,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
 
 ## Logboek
+
+- **10 december 2026** (besluit Losseny): vrijdag bijgesteld voor de update van de Sherpa naar v7 op de oude NUC.
 
 - **9 december 2026** (skill `uren-van-de-dag`, akkoord Losseny: "ja zet maar in"): uren van dinsdag 8 december (6:15, 7 regels) en woensdag 9 december tot 14:30 (6:15, 7 regels) in het portaal gezet. Henz op "Support with contract" en de TeamViewer-ronde op "DZ Technologies internal · Admin" (keuze Claude, niet bevestigd). Week nog niet ingediend; weektotaal 16:45.
 
