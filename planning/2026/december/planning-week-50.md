@@ -146,14 +146,14 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 ### Vrijdag 11 december: afronden en melden
 
-**Bijgesteld op 10 december 2026** (besluit Losseny: "morgen toch updaten"; uitwerking Claude, zie
+**Bijgesteld op 10 december 2026** (besluit Losseny: "morgen toch updaten"; strakker gemaakt op aanwijzing van Losseny:
+"een bericht versturen gaat niet 1 uur lang duren"; de roadmap voor SubVice is al op 10 december 2026 verstuurd; uitwerking Claude, zie
 [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2n):
 
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
-| 08:30 tot 10:00 | Paxton-support nakijken (anders om 10:00 bellen); installatiebestanden downloaden; bericht aan de boot (moment, iemand aan boord, "degraded") | Sherpa §2n G1 tot G4 |
-| 10:00 tot 12:00 | **Roadmap naar Thomas van SubVice** (uiterlijk vandaag) | Neryx-taak 6 |
-| 12:30 tot 14:00 | Sherpa voorbereiden: Triggers and Actions vastleggen (SH-11), rest van A3, Entry en disarming (SH-12) | SH-11, SH-12 |
+| 08:30 | Paxton-support nakijken en het bericht aan de boot sturen (moment, iemand aan boord, "degraded"); een paar minuten | Sherpa §2n G1, G3, G4 |
+| 08:45 tot 14:00 | Sherpa voorbereiden op de oude NUC: Triggers and Actions vastleggen (SH-11), rest van A3, Entry en disarming (SH-12). Tussendoor: om 10:00 Paxton bellen als er nog niets is; zodra het updatepad er is, de bestanden downloaden | SH-11, SH-12, §2n G2 |
 | 14:00 | **Ga of geen ga** voor de update | §2n |
 | 15:00 tot 19:00 | **Update van de oude NUC naar v7** (U1 tot U7), met iemand aan boord | §2n |
 | daarna | Vastleggen, uren, Dennie melden | — |
