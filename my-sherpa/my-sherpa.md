@@ -665,6 +665,18 @@ uitvinken zodat de firmware niet meteen wordt verstuurd; updaten over de bestaan
 (voor de Sherpa: IntoAccess) en de applicatie vóór de update afsluiten. SQL gaat mee naar 2017 en daarna 2022 Express.
 Support: `support@paxton-benelux.com`. Nog navragen: v7 op Windows 11 24H2 (de tabel noemt bij v7 alleen Windows 10).
 
+**Bericht van Dennie aan Losseny, 9 december 2026** (vóór de training; doorgegeven door Losseny op 10 december 2026, letterlijk):
+> okay, we managed to get an older backup imported into our Lab pc with all the doors in it. We could do this in the new
+> system. (making a good backup from the old system) , remove the doors from the old system, let the new system detect
+> them. and then we make sure the final changes are mirrored. , however this is not something we can test in the office so
+> we will have a recovery plan in hand. , for the Paxton Entry, we need to code. In the documentation, we have it says
+> only 0. Maybe you have something else somewhere? Tomorrow we will talk to paxton to verify this method.
+
+*Gelezen door Claude:* een oudere back-up is in het lab in een nieuw systeem geïmporteerd (welke versie: [onbekend]; de
+trainer zei dat dit vanaf 6.09 zonder tussenstap kan, vanaf 6.00 niet). Voor wie het bericht oorspronkelijk was (Engels;
+de boot?): [onbekend]. **De "engineer code" gaat over Paxton Entry**; op de training is de vraag beantwoord als het
+wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat dus nog open (vraag 7 aan support).
+
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
 - De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
   Dan gaat **alles** mee in de database (gebruikers, kaarten, Triggers and Actions, instellingen), en hoeft er niets met de
@@ -886,3 +898,4 @@ nog niet nagegaan.
 - **10 december 2026** (Losseny plakte de transcriptie van de training; Claude verwerkte): §2m, de antwoorden van de trainer; voorstel: upgraden op de oude NUC met tussenstappen, eerst Paxton-support mailen.
 - **10 december 2026** (Losseny plakte de automatische samenvatting): als bijlage bij de bron; geen tegenstrijdigheden, twee kleine aanvullingen.
 - **10 december 2026** (Losseny gaf de supportpagina van Paxton; Claude las de PDF): officieel stappenplan als bron; e-mailadres support.
+- **10 december 2026** (Losseny gaf het bericht van Dennie van 9 december 2026 door): de engineer code gaat over Entry, niet over Net2; mail aan Dennie aangepast, vraag 7 toegevoegd aan de mail voor support.
