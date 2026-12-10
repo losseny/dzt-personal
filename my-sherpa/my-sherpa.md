@@ -678,6 +678,31 @@ trainer zei dat dit vanaf 6.09 zonder tussenstap kan, vanaf 6.00 niet). Het beri
 het 6.00 was en de lab-pc v7 draaide, spreekt dat de trainer tegen). **De "engineer code" gaat over Paxton Entry**; op de training is de vraag beantwoord als het
 wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat dus nog open (vraag 7 aan support).
 
+**Antwoord van Dennie, 10 december 2026, 19:49** (Gmail, "Re: Vragen voor de Paxton-training morgen", thread
+`1a25d0800e7e3af5`, bericht `1a26149ece1e24e0`; tussen de tekst, letterlijk):
+- Route: *"denk het wel, jullie hebben de training gedaan dus :)"* → **akkoord Dennie** (voorzichtig) met eerst de oude NUC
+  naar v7 en dan verhuizen.
+- Labtest: *"6 naar 7."* (welke 6-versie: [onbekend]).
+- Create copy: *"We laten ze weten dat het systeem af en toe even "degraded" is."*
+- `.BAK`: *"Kan , maar van zelfde versie."*
+- Deuren: *"Das mooi, dus als we de config backup doen, dan schieten de readers niet meteen naar de nieuwe? Er zijn maar 2
+  deuren, het gaat vooral om de rules en actions (die moeten jullie goed aanklikken en doorklikken en nabouwen)"*.
+- Dubbele records: *"Potdomme nouw."*
+- Entry 1: *"oke code hebben jullie"* (betekenis [onbekend]: hebben Losseny en Jona de engineer code al?).
+- Entry 2: *"top volgens mij doen ze wel iets met disarming vanaf dat systeem maar dat moeten jullie morgen even checken."*
+- Triggers and Actions: *"top, misschien kan je hem wel uit de database halen met een script."*
+- Actions pending: *"Ja vandaag ook gezien, er was een offline controller die niet verwerkt kon worden."*
+- Local API: *"Okay , dan kunnen we lekker gaan bouwen :)"*.
+- Installatiebestand: *"wel versie 6 installatie bestand dus hebben."* (hebben we: O-1).
+
+**Nieuwe taken** (uit het antwoord van Dennie):
+| # | Taak | Wanneer | Wie |
+|---|---|---|---|
+| SH-11 | De Triggers and Actions van de Sherpa vastleggen: elke regel openklikken en een schermafdruk maken (bij A3); eventueel een script dat ze uit de database leest (zoals de gebruikersexport) | vóór de update | Losseny (en Jona) |
+| SH-12 | Nagaan of Net2 Entry aan boord iets doet met disarming (*waarschijnlijk* een alarm) | 11 december 2026 (Dennie: "morgen") | Losseny en Jona |
+| SH-13 | De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
+| SH-14 | Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
+
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
 - De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
   Dan gaat **alles** mee in de database (gebruikers, kaarten, Triggers and Actions, instellingen), en hoeft er niets met de
@@ -902,3 +927,4 @@ nog niet nagegaan.
 - **10 december 2026** (Losseny gaf het bericht van Dennie van 9 december 2026 door): de engineer code gaat over Entry, niet over Net2; mail aan Dennie aangepast, vraag 7 toegevoegd aan de mail voor support.
 - **10 december 2026** (gezegd door Losseny): het bericht van Dennie van 9 december 2026 ging over de Sherpa; beide mails aangepast.
 - **10 december 2026** (verstuurd door Claude op verzoek van Losseny, "verstuur beide"): mail aan Paxton-support (support@paxton-benelux.com, cc Dennie en Jona) met zeven vragen, en het antwoord aan Dennie (cc Jona) met de antwoorden van de training en de voorgestelde route; opmerking op SER-849. Wacht op Paxton en op akkoord Dennie.
+- **10 december 2026** (antwoord van Dennie, 19:49, verwerkt door Claude): akkoord met de route (voorzichtig); taken SH-11 tot en met SH-14; Paxton-support stuurde een automatisch antwoord (kantoor dicht, vanaf 08:30 weer open).
