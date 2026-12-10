@@ -110,3 +110,11 @@ is woordelijk overgenomen.
 Gecontroleerd in `inhoud.json` en in beide pagina's: "prototype" komt niet meer voor, ", en" ook niet. De pdf moet nog door Losseny
 worden gemaakt; daarna de pdf zelf nog doorzoeken. Let bij de pdf op de tegel "Niet aangetoond": de waarde staat op één regel
 en kan in een smalle tegel worden afgekapt.
+
+**10 december 2026, avond** (Losseny controleerde de pdf met Claude; besluiten Losseny "a en ja"):
+| # | Waar | Was | Is nu |
+|---|---|---|---|
+| 13 | Omslag, tegel | Niet aangetoond · werkingsprincipe nog open (werd in de pdf afgekapt tot "Niet aangeto") | Open · werkingsprincipe niet aangetoond |
+| 14 | Kop, voettekst, technische check | 9 december 2026; technische check zonder datum | 11 december 2026; "Technische check: Losseny Diaby, 11 december 2026" (Losseny heeft T4 en T5 gelezen) |
+
+De pdf van 20:57 is daarmee verouderd; Losseny maakt hem opnieuw.

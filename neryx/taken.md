@@ -214,8 +214,8 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
       Dennie, 7 december 2026: "v2.0 moet vanaf scratch met de kennis van V1.0").~~ Vervallen op 10 december 2026 (besluit
       Losseny: "je hoeft nergens bij te zetten dat we de kennis gaan gebruiken van de prototype. we gaan het gewoon goed en
       beter onderzoeken, zoals de wbso van ons vraagt"); de zinnen zijn uit de tekst gehaald. De pdf moet opnieuw.
-- [ ] Zelf T4 ("neemt de camera echt op") en T5 ("een service die draait, werkt ook") nalezen; mijn naam staat erop als
-      technische check.
+- [x] Zelf T4 ("neemt de camera echt op") en T5 ("een service die draait, werkt ook") nalezen; mijn naam staat erop als
+      technische check. Gedaan op 10 december 2026; datum van de check op de omslag: 11 december 2026.
 - [ ] Beslissen hoe het document wordt gemaakt: het bronbestand staat bij Dennie; Claude stelde op 9 december 2026 voor een
       nieuwe versie te maken via het portaal, in de huisstijl (voorstel, niet besloten).
 - [ ] Versturen aan Thomas, met Dennie in cc (Arjan Kroes stond ook in cc van de vorige mail).

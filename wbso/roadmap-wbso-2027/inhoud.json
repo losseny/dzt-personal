@@ -3,15 +3,15 @@
   "titel": "Neryx-platform 2027",
   "lead": "Bewaking en zelfstandig herstel van Milestone XProtect-videosystemen. Per technisch vraagstuk: het probleem, de knelpunten, wat er nieuw aan is, de oplossingsrichting, de onzekerheden, de testaanpak, de planning en wie het werk doet.",
   "versie": "concept voor SubVice",
-  "datum": "9 december 2026",
-  "meta": "DZ Technologies B.V. · Contact: Dennie Zaad, Losseny Diaby · Vervangt de versies van 2, 4 en 6 december 2026 · Technische check: Losseny Diaby",
+  "datum": "11 december 2026",
+  "meta": "DZ Technologies B.V. · Contact: Dennie Zaad, Losseny Diaby · Vervangt de versies van 2, 4 en 6 december 2026 · Technische check: Losseny Diaby, 11 december 2026",
   "cijfers": [
     {"label": "Technische vraagstukken", "waarde": "5", "toelichting": "T1 tot en met T5"},
     {"label": "Looptijd", "waarde": "1 jaar", "toelichting": "2027"},
     {"label": "Start", "waarde": "1 januari", "toelichting": "2027"},
-    {"label": "Uitgangssituatie", "waarde": "Niet aangetoond", "toelichting": "werkingsprincipe nog open"}
+    {"label": "Uitgangssituatie", "waarde": "Open", "toelichting": "werkingsprincipe niet aangetoond"}
   ],
-  "voettekst": "DZ Technologies B.V. · Energieweg 14G, Alphen aan den Rijn · Concept 9 december 2026 · Securing what matters. By design.",
+  "voettekst": "DZ Technologies B.V. · Energieweg 14G, Alphen aan den Rijn · Concept 11 december 2026 · Securing what matters. By design.",
   "secties": [
     {"kop": "Wat Neryx moet oplossen", "blokken": [
       {"tekst": "DZ Technologies beheert videobewakingssystemen op Milestone XProtect, voor industriële klanten en aan boord van jachten en schepen. Storingen worden vaak pas laat gezien en voor veel storingen moet een monteur ter plaatse komen."},
