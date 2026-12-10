@@ -153,7 +153,7 @@
     ]},
     {"kop": "Tijdlijn 2027", "nieuwe_pagina": true, "blokken": [
       {"tabel": {"kolommen": ["Vraagstuk", "Q1", "Q2", "Q3", "Q4"], "rijen": [
-        ["Testopstelling en melding aan het portaal", "ontwikkelwerk", "", "", ""],
+        ["Testopstelling en melding aan het portaal", "ontwikkelwerk", "ontwikkelwerk", "", ""],
         ["T1 Gebeurtenissen zonder verlies", "onderzoek", "onderzoek", "onderzoek", ""],
         ["T3 Bevroren beeld", "onderzoek", "onderzoek", "onderzoek", ""],
         ["T4 Neemt de camera echt op", "onderzoek", "onderzoek", "onderzoek", ""],

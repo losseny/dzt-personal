@@ -118,3 +118,8 @@ en kan in een smalle tegel worden afgekapt.
 | 14 | Kop, voettekst, technische check | 9 december 2026; technische check zonder datum | 11 december 2026; "Technische check: Losseny Diaby, 11 december 2026" (Losseny heeft T4 en T5 gelezen) |
 
 De pdf van 20:57 is daarmee verouderd; Losseny maakt hem opnieuw.
+
+**10 december 2026, avond:** wijziging 7 nagekeken in Dennie's pdf van 6 december 2026 (Google Drive,
+"Neryx-Roadmap-WBSO 2027 (6 december 2026).pdf"): de lichte balk van "Testopstelling en melding aan het portaal" loopt over
+**Q1 en Q2**, niet alleen Q1. Verbeterd. De andere rijen kloppen (T1, T3, T4: Q1 tot en met Q3; T5, T2: Q2 tot en met Q4).
+De pdf van 21:01 is daarmee verouderd; Losseny maakt hem opnieuw.
