@@ -901,3 +901,4 @@ nog niet nagegaan.
 - **10 december 2026** (Losseny gaf de supportpagina van Paxton; Claude las de PDF): officieel stappenplan als bron; e-mailadres support.
 - **10 december 2026** (Losseny gaf het bericht van Dennie van 9 december 2026 door): de engineer code gaat over Entry, niet over Net2; mail aan Dennie aangepast, vraag 7 toegevoegd aan de mail voor support.
 - **10 december 2026** (gezegd door Losseny): het bericht van Dennie van 9 december 2026 ging over de Sherpa; beide mails aangepast.
+- **10 december 2026** (verstuurd door Claude op verzoek van Losseny, "verstuur beide"): mail aan Paxton-support (support@paxton-benelux.com, cc Dennie en Jona) met zeven vragen, en het antwoord aan Dennie (cc Jona) met de antwoorden van de training en de voorgestelde route; opmerking op SER-849. Wacht op Paxton en op akkoord Dennie.
