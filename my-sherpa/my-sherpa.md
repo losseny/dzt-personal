@@ -658,6 +658,13 @@ note**. Samengevat door Claude, 10 december 2026, per vraag uit de mail van Denn
 - Nachtelijke back-up om 02:00 op de schijf waar Net2 staat, de laatste **5 dagen**. De events worden standaard voor altijd
   bewaard; in de opties kun je een termijn instellen (wat ouder is, gaat weg).
 
+**Officieel stappenplan van Paxton** ([bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md](bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md)):
+past bij het advies van de trainer. Bij een update ter plaatse eerst Create copy; bij een fout niet verder; de controllers
+uitvinken zodat de firmware niet meteen wordt verstuurd; updaten over de bestaande versie; daarna de controllers weer aan
+(de deuren zijn dan even buiten gebruik); de firmware-update nooit onderbreken. Integraties: eerst de leverancier vragen
+(voor de Sherpa: IntoAccess) en de applicatie vóór de update afsluiten. SQL gaat mee naar 2017 en daarna 2022 Express.
+Support: `support@paxton-benelux.com`. Nog navragen: v7 op Windows 11 24H2 (de tabel noemt bij v7 alleen Windows 10).
+
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
 - De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
   Dan gaat **alles** mee in de database (gebruikers, kaarten, Triggers and Actions, instellingen), en hoeft er niets met de
@@ -878,3 +885,4 @@ nog niet nagegaan.
 - **10 december 2026** (mail van Dennie, 9 december 2026, 23:58, verwerkt door Claude): vragen voor de Paxton-training ([mail](mail/2026-12-09-vragen-paxton-training-dennie.md)); aanvulling van Claude voor de Sherpa: werkt een OEM-koppeling zoals CrewBoard met v7, blijft Lite gratis in v7, installeert 6.00 niet op Windows 11 24H2 (SQL 2012 en PowerShell 2.0). Dennie vroeg ook (9 december 2026, 17:28): "Okay en staat nu de nieuwe software erop?"; Losseny stuurde daarna het korte bericht over het probleem en de oplossing (route A, inmiddels vervallen).
 - **10 december 2026** (Losseny plakte de transcriptie van de training; Claude verwerkte): §2m, de antwoorden van de trainer; voorstel: upgraden op de oude NUC met tussenstappen, eerst Paxton-support mailen.
 - **10 december 2026** (Losseny plakte de automatische samenvatting): als bijlage bij de bron; geen tegenstrijdigheden, twee kleine aanvullingen.
+- **10 december 2026** (Losseny gaf de supportpagina van Paxton; Claude las de PDF): officieel stappenplan als bron; e-mailadres support.
