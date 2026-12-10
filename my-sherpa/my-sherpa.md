@@ -753,7 +753,7 @@ wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat 
 |---|---|---|---|
 | SH-11 | De Triggers and Actions van de Sherpa vastleggen: elke regel openklikken en een schermafdruk maken (bij A3); eventueel een script dat ze uit de database leest (zoals de gebruikersexport) | vóór de update | Losseny (en Jona) |
 | SH-12 | Nagaan of Net2 Entry aan boord iets doet met disarming (*waarschijnlijk* een alarm) | 11 december 2026 (Dennie: "morgen") | Losseny en Jona |
-| SH-13 | De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
+| ~~SH-13~~ | **Klaar** 10 december 2026 ([bericht](bronnen/2026-12-10-whatsapp-aankondiging-update.md)). De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
 | ~~SH-14~~ | **Klaar** 10 december 2026 (mail verstuurd, cc Jona; de zin over de "0" weggelaten, besluit Losseny). Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
 
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
@@ -984,3 +984,4 @@ nog niet nagegaan.
 - **10 december 2026** (verstuurd door Claude op verzoek van Losseny): antwoord aan Dennie (SH-14); de "0" in vraag 7 aan Paxton-support zo nodig corrigeren na de uitleg van Dennie.
 - **10 december 2026** (mail van Dennie, 20:14, bericht `1a26160fb02cf527`): *"Yes check the sherpa app maar. suc6 morgen met de migratie!"* Gelezen door Claude: de engineer code van Entry staat *waarschijnlijk* in de WhatsApp-groep van de Sherpa (in de kluis zetten, niet hier); Dennie verwacht de migratie op 11 december 2026, terwijl het antwoord van Paxton (tussenversies), SH-11, SH-12 en een avond met iemand aan boord nog open staan.
 - **10 december 2026** (besluit Losseny: morgen toch updaten): §2n, plan voor 11 december 2026; voorstel Claude: alleen de update op de oude NUC, de verhuizing later.
+- **10 december 2026** (gezegd door Losseny): de aankondiging van de update voor 11 december 2026 staat in de WhatsApp-groep van de Sherpa (om 09:00 lokale tijd iemand bij beide deuren); SH-13 klaar. Antwoord van de boot: [onbekend].
