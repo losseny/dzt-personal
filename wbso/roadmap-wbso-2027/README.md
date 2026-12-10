@@ -123,3 +123,11 @@ De pdf van 20:57 is daarmee verouderd; Losseny maakt hem opnieuw.
 "Neryx-Roadmap-WBSO 2027 (6 december 2026).pdf"): de lichte balk van "Testopstelling en melding aan het portaal" loopt over
 **Q1 en Q2**, niet alleen Q1. Verbeterd. De andere rijen kloppen (T1, T3, T4: Q1 tot en met Q3; T5, T2: Q2 tot en met Q4).
 De pdf van 21:01 is daarmee verouderd; Losseny maakt hem opnieuw.
+
+**10 december 2026, laatste controle** (besluiten Losseny: "a, voer 2 en 3 door en haal gewoon weg"):
+- De uren van Mahir blijven "in te vullen met SubVice" (zoals bij Dennie; bewust open voor het gesprek met Thomas).
+- "stilte-drempel" wordt "stiltedrempel" (T5).
+- Twee lange zinnen gesplitst: T2, knelpunt 3 ("... meer stilleggen dan bedoeld. Een apparaat met meerdere kanalen ...")
+  en T3, knelpunt 2 ("... op het scherm ziet. Het is nooit getest met echt camerabeeld.").
+- "gewoon" weg op pagina 2 ("zijn ontwikkelwerk") en in T2 ("is ontwikkelwerk").
+De pdf van 21:03 is daarmee verouderd; Losseny maakt hem opnieuw.

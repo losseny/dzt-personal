@@ -29,7 +29,7 @@
         ["Eerste lijn", "Probeert zelf te herstellen: eerst de PoE-poort uit en aan, waar nodig een herstart via de camera met een route per merk, met nameting en terugdraaien"],
         ["Melding en ticket", "Lukt herstel niet, dan een ticket in het DZT-portaal met wat er geprobeerd is"]
       ]}},
-      {"tekst": "Deze aanvraag gaat over vijf technische vraagstukken in 2027. De vraagstukken gaan over de techniek die op de box draait. De box zelf (hardware kiezen en inrichten) en de rest van het platform (de koppeling met het portaal, apps, uitrol bij klanten) zijn gewoon ontwikkelwerk en vallen erbuiten. Een box die de opname overneemt als een server uitvalt, staat niet in deze aanvraag."}
+      {"tekst": "Deze aanvraag gaat over vijf technische vraagstukken in 2027. De vraagstukken gaan over de techniek die op de box draait. De box zelf (hardware kiezen en inrichten) en de rest van het platform (de koppeling met het portaal, apps, uitrol bij klanten) zijn ontwikkelwerk en vallen erbuiten. Een box die de opname overneemt als een server uitvalt, staat niet in deze aanvraag."}
     ]},
     {"kop": "Wie en hoeveel", "nieuwe_pagina": true, "blokken": [
       {"tekst": "Het werk wordt gedaan door medewerkers in dienst van DZ Technologies; per vraagstuk leggen we vast wie welk knelpunt zelf oplost en we houden vanaf 1 januari 2027 per project de uren bij."},
@@ -71,7 +71,7 @@
       {"lijst": [
         "Elk cameramerk herstart anders (eigen HTTP- of TCP-opdrachten); switches van verschillende merken hebben elk hun eigen beheer.",
         "\"De opdracht gaf geen fout\" bewijst niet dat de storing weg is; per soort storing is niet vanzelfsprekend wat een onafhankelijke nameting is.",
-        "Vooraf is niet vanzelf duidelijk wat een actie raakt: een camera-item in Milestone uit- en aanzetten, een poort in een stapel switches of een uplink kan meer stilleggen dan bedoeld en een apparaat met meerdere kanalen is niet per se de camera met de storing.",
+        "Vooraf is niet vanzelf duidelijk wat een actie raakt: een camera-item in Milestone uit- en aanzetten, een poort in een stapel switches of een uplink kan meer stilleggen dan bedoeld. Een apparaat met meerdere kanalen is niet per se de camera met de storing.",
         "Een herstart kan goed werkende camera's raken en op dezelfde machine kunnen andere watchdogs tegelijk ingrijpen.",
         "Een herstart via de camera zelf werkt nu voor één merk en het schakelen van een PoE-poort voor één switchfamilie. Geen van beide is in het veld beproefd."
       ]},
@@ -86,7 +86,7 @@
       {"subkop": "Technische onzekerheid"},
       {"tekst": "Of er voor elke soort storing een betrouwbare onafhankelijke nameting bestaat; wat terugdraaien betekent na een herstart; hoe de schade te begrenzen is als de diagnose fout is."},
       {"subkop": "Testaanpak"},
-      {"tekst": "Eerst op de testopstelling op kantoor met gericht opgewekte storingen (camera's loskoppelen, beeld laten bevriezen, schijven uit een RAID 5), per test vastleggen wat de actie raakte en of de nameting het herstel bevestigde. Het project eindigt als het werkingsprincipe is aangetoond; uitrollen per klantlocatie is gewoon ontwikkelwerk."},
+      {"tekst": "Eerst op de testopstelling op kantoor met gericht opgewekte storingen (camera's loskoppelen, beeld laten bevriezen, schijven uit een RAID 5), per test vastleggen wat de actie raakte en of de nameting het herstel bevestigde. Het project eindigt als het werkingsprincipe is aangetoond; uitrollen per klantlocatie is ontwikkelwerk."},
       {"subkop": "Planning en wie"},
       {"tekst": "Q2 tot en met Q4 2027; bouwt op T1, T3, T4 en T5 · Losseny Diaby en de tweede ontwikkelaar zodra hij in dienst is; uren: zie Wie en hoeveel."}
     ]},
@@ -96,7 +96,7 @@
       {"subkop": "Technische knelpunten"},
       {"lijst": [
         "De status van Milestone en de netwerkbereikbaarheid zijn allebei \"goed\".",
-        "Een eerste poging in de Client Guardian meet per tegel of er een nieuw beeld binnenkomt, maar dat is wat de Smart Client aangeleverd krijgt, niet wat de operator op het scherm ziet en het is nooit getest met echt camerabeeld.",
+        "Een eerste poging in de Client Guardian meet per tegel of er een nieuw beeld binnenkomt, maar dat is wat de Smart Client aangeleverd krijgt, niet wat de operator op het scherm ziet. Het is nooit getest met echt camerabeeld.",
         "Een meting op de werkplek mag de Smart Client en de werkplek niet extra belasten; een meting op de server mag de recording server niet belasten."
       ]},
       {"subkop": "Wat er nieuw is"},
@@ -141,7 +141,7 @@
         "Niet elke server logt dat een service herstart; dat is soms alleen af te leiden uit starttijden van processen."
       ]},
       {"subkop": "Wat er nieuw is"},
-      {"tekst": "Per onderdeel van Milestone een bewijs van werking vinden dat een vastgelopen service onderscheidt van een rustige, zonder vals alarm in rustige uren. Een vaste stilte-drempel per onderdeel is een vuistregel en geen doel."},
+      {"tekst": "Per onderdeel van Milestone een bewijs van werking vinden dat een vastgelopen service onderscheidt van een rustige, zonder vals alarm in rustige uren. Een vaste stiltedrempel per onderdeel is een vuistregel en geen doel."},
       {"subkop": "Oplossingsrichting"},
       {"tekst": "Per service een activiteitsmeting die niet van het log alleen afhangt (verwerkte gebeurtenissen, geschreven opnames, antwoord op een eigen testverzoek), naast de belasting van de server en de tijd van de dag."},
       {"subkop": "Technische onzekerheid"},
