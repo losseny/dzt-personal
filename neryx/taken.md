@@ -218,7 +218,9 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
       technische check. Gedaan op 10 december 2026; datum van de check op de omslag: 11 december 2026.
 - [ ] Beslissen hoe het document wordt gemaakt: het bronbestand staat bij Dennie; Claude stelde op 9 december 2026 voor een
       nieuwe versie te maken via het portaal, in de huisstijl (voorstel, niet besloten).
-- [ ] Versturen aan Thomas, met Dennie in cc (Arjan Kroes stond ook in cc van de vorige mail).
+- [x] Versturen aan Thomas, met Dennie in cc (Arjan Kroes stond ook in cc van de vorige mail). **Verstuurd op 10 december
+      2026, rond 21:20**, als antwoord in de draad "Arjan / Dennie (+ Amine voor Dev) (Subsidie)" (Gmail-bericht
+      `1a261a2678205506`), cc Dennie en Arjan Kroes, met de pdf van 21:12 als bijlage (`wbso/roadmap-wbso-2027/`, commit `870c8de`).
 
 **Daarna:**
 

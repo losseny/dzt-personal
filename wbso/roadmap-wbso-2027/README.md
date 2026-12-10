@@ -131,3 +131,5 @@ De pdf van 21:01 is daarmee verouderd; Losseny maakt hem opnieuw.
   en T3, knelpunt 2 ("... op het scherm ziet. Het is nooit getest met echt camerabeeld.").
 - "gewoon" weg op pagina 2 ("zijn ontwikkelwerk") en in T2 ("is ontwikkelwerk").
 De pdf van 21:03 is daarmee verouderd; Losseny maakt hem opnieuw.
+
+**10 december 2026, rond 21:20:** verstuurd aan Thomas Boerrigter (SubVice), cc Dennie en Arjan Kroes, met de pdf van 21:12 (commit `870c8de`). Wacht op Thomas.
