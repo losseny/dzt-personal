@@ -81,6 +81,23 @@ de opmerkingen op de tickets, en wat Losseny in de sessie zei.
 **Nog te doen voor Dennie** (werkwijze §1a: Dennie mailt de klant als een ticket op klaar staat): melden dat SER-878
 (Putten) op klaar staat. Voor Henz heeft Losseny Hans zelf gemaild (8 december 2026). *Voorstel* van Claude, niet gedaan.
 
+## 1c. Stand op 10 december 2026: Mahir pakt drie updates op
+
+*Bron:* gezegd door Losseny in de sessie met Claude, 10 december 2026: *"ik heb mahir gevraagd de update van de
+teamvieuwe van sea huntres op te pakken. ik wil hier ook scott en sanne bij doen."*
+
+| Ticket | Klant | Wat Mahir doet | Stand |
+|---|---|---|---|
+| SER-875 | MY Sea Huntress | Zelf inloggen en TeamViewer bijwerken naar 15.84.7 of nieuwer. Toestemming is er (WhatsApp-groep, 8 december 2026); er is geen tweede ingang, de bemanning herstart zo nodig | **Gevraagd** aan Mahir door Losseny (10 december 2026); of Mahir het heeft aangenomen: [onbekend] |
+| SER-886 | MY Amara (via Scott Galloway van TSM) | Bijwerken zodra er iemand aan boord is, of nagaan of iemand ter plaatse het zelf deed met de stappen van 9 december 2026 | **Voornemen** van Losseny (10 december 2026) om dit ook bij Mahir te leggen; nog niet aan Mahir gevraagd |
+| SER-881 | Circet (LV Bijenkorf, LV PC Hooft, Chanel; contact Sanne Meijer) | Per winkel bijwerken op het moment dat de winkel opgeeft, met iemand in de winkel die de pc kan herstarten | **Voornemen** van Losseny (10 december 2026); nog niet aan Mahir gevraagd. Antwoord aan Sanne staat als concept in Gmail ([concept](mail/2026-12-10-teamviewer-circet-antwoord-aan-sanne-concept.md)), niet verstuurd |
+
+- **De regie blijft bij Losseny** (besluit Dennie, 8 december 2026, §1a). Mahir voert uit en zet in het ticket welke
+  apparaten, de oude en nieuwe versie en wat er als vangnet was; daarna het ticket op klaar.
+- **In het portaal** staan de drie tickets op 10 december 2026 nog op naam van Losseny. Overzetten naar Mahir: niet
+  gedaan, niet gevraagd.
+- **Bericht aan Mahir** (WhatsApp): tekst geschreven door Claude op 10 december 2026; Losseny verstuurt het zelf.
+
 ## 1. Wat er speelt
 
 *Gezegd* door Dennie (mail, 7 december 2026):
@@ -161,7 +178,7 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 | TV-03 | Bij de Sherpa: iemand aan boord laat TeamViewer op beide NUC's bijwerken (tweede ingang = iemand aan boord) | Losseny, via de groep | gevraagd in de WhatsApp-groep op 7 december 2026 (Losseny; het bericht met uitleg over het lek); antwoord: [onbekend] |
 | ~~TV-04~~ | ~~Een of meer klanttickets oppakken ("Ik pak hem op")~~ vervallen: Losseny heeft de regie (§1a) | — | — |
 | TV-05 | De concepten nalopen en versturen (MY Helios, MY Siran, MY Whisper, MY Amara; Putten, Henz en Circet eerst ontvanger invullen via de klantkaart); de tekst in de WhatsApp-groep van de Sea Huntress zetten | Losseny | **klaar**: alle zeven mails en het WhatsApp-bericht aan de Sea Huntress verstuurd, 8 december 2026 |
-| TV-06 | Verdelen: welke tickets doet Losseny zelf, welke Jona of Mahir; in de tickets zetten | Losseny | open |
+| TV-06 | Verdelen: welke tickets doet Losseny zelf, welke Jona of Mahir; in de tickets zetten | Losseny | ~~open~~ deels gedaan op 10 december 2026: Mahir is gevraagd voor SER-875; SER-886 en SER-881 wil Losseny ook bij hem leggen (zie §1c). De overige tickets: nog open |
 | TV-07 | De groepen in TeamViewer opruimen, op de kantoor-pc met het teamaccount: TSH, The Ocean Cleanup, Project Plus, Project Plujs en HVC verwijderen; ~~Alfatech hernoemen naar Circet~~ de apparaten uit Alfatech naar de groep Circet, daarna Alfatech weg (Dennie, 8 december 2026, SER-872). **Eerst** per groep vastleggen wat erin staat (schermafdruk), want met de groep verdwijnen meestal ook de apparaten. **Vóór HVC** Jona vragen of hij die groep nodig heeft voor SER-870 (kijkposten HVC) | Losseny; **later** (besluit Losseny, 8 december 2026) | open |
 | TV-08 | Per klant na de update: in het ticket apparaten, oude en nieuwe versie en de gebruikte ingang; ticket op klaar en Dennie melden | Losseny (regie) | open |
 
@@ -208,3 +225,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
   systeem van DZT is: [onbekend]. Opmerking op SER-883.
 - **9 december 2026** (Claude): §1b met de stand per ticket.
 - **10 december 2026** (mail van Sanne Meijer, verwerkt door Claude): Circet kan niet ter plaatse zijn, wel aanmelden bij de winkels; keuze open.
+- **10 december 2026** (gezegd door Losseny; Claude schreef): §1c, Mahir is gevraagd de update bij de Sea Huntress op te pakken en Losseny wil MY Amara (Scott) en Circet (Sanne) daar ook bij doen. Antwoord aan Sanne als concept in Gmail, niet verstuurd; tekst voor een WhatsApp-bericht aan Mahir geschreven.
