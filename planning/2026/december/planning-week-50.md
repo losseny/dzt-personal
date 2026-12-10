@@ -152,10 +152,12 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
-| 08:30 | Paxton-support nakijken en het bericht aan de boot sturen (moment, iemand aan boord, "degraded"); een paar minuten | Sherpa §2n G1, G3, G4 |
-| 08:45 tot 14:00 | Sherpa voorbereiden op de oude NUC: Triggers and Actions vastleggen (SH-11), rest van A3, Entry en disarming (SH-12). Tussendoor: om 10:00 Paxton bellen als er nog niets is; zodra het updatepad er is, de bestanden downloaden | SH-11, SH-12, §2n G2 |
-| 14:00 | **Ga of geen ga** voor de update | §2n |
-| 15:00 tot 19:00 | **Update van de oude NUC naar v7** (U1 tot U7), met iemand aan boord | §2n |
+| 08:30 | Paxton-support nakijken en het bericht aan de boot sturen (update vandaag; deuren werken door; om 15:00 iemand bij de deuren) | Sherpa §2n |
+| 08:45 tot 10:00 | Vastleggen op de oude NUC: Triggers and Actions (SH-11), rest van A3, Entry en disarming (SH-12) | SH-11, SH-12 |
+| 10:00 | Nog geen antwoord van Paxton: bellen; daarna de bestanden downloaden | §2n G1, G2 |
+| doel 11:00 | **Ga of geen ga** voor U1 tot en met U4 (de deuren worden niet geraakt) | §2n |
+| 11:00 tot 15:00 | **U1 tot en met U4** op de oude NUC: CrewBoard stoppen en Create copy; controllers uitvinken; tussenversies; v7 | §2n |
+| 15:00 | **U5 tot en met U7** met de bemanning bij de deuren: deuren één voor één aanvinken (firmware), testen, CrewBoard, afronden | §2n |
 | daarna | Vastleggen, uren, Dennie melden | — |
 
 
@@ -191,6 +193,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
 
 ## Logboek
+
+- **10 december 2026** (Losseny: "ik wil de update morgen echt gedaan hebben"): U1 tot en met U4 naar de ochtend; alleen U5 tot en met U7 om 15:00 met de bemanning.
 
 - **10 december 2026** (besluit Losseny): vrijdag bijgesteld voor de update van de Sherpa naar v7 op de oude NUC.
 

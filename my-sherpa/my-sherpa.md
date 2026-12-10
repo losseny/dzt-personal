@@ -649,7 +649,13 @@ NUC, met CrewBoard op zijn plek.
 3. Op de oude NUC: de Triggers and Actions per regel openklikken en vastleggen (SH-11); de rest van A3 (About, deuren,
    toegangsniveaus, tijdzones, operators, controllers, CrewBoard Manager); in Entry kijken of er iets met disarming is (SH-12).
 
-### Middag: de update op de oude NUC (vanaf ongeveer 15:00)
+### De update op de oude NUC
+
+*Bijgesteld op 10 december 2026* (Losseny: "ik wil de update morgen echt gedaan hebben"): **U1 tot en met U4 al vanaf
+ongeveer 11:00**, zodra het updatepad en de bestanden er zijn; die stappen raken de deuren niet (controllers uitgevinkt,
+deuren werken offline door; wel geen events en CrewBoard staat stil, "degraded"). Alleen **U5 tot en met U7 om 15:00**
+(09:00 aan boord), met de bemanning bij de deuren. Terugvallen tijdens U3 of U4 kan zonder iemand aan boord.
+
 | Stap | Wat | Klaar als |
 |---|---|---|
 | U1 | **De dienst Net2 CrewBoard stoppen.** Dan **Create copy** (6.00). Daarna nakijken dat SQL Server (NET2) en de Net2-diensten weer draaien (SQL staat op handmatig: zo nodig zelf starten). De zip en `C:\DZT\Net2Migrate` naar de kantoorserver kopiëren | de kopie staat ook buiten het schip. **Mislukt de kopie: stoppen** (Paxton) |
