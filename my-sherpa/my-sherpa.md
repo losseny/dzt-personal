@@ -673,8 +673,9 @@ Support: `support@paxton-benelux.com`. Nog navragen: v7 op Windows 11 24H2 (de t
 > only 0. Maybe you have something else somewhere? Tomorrow we will talk to paxton to verify this method.
 
 *Gelezen door Claude:* een oudere back-up is in het lab in een nieuw systeem geïmporteerd (welke versie: [onbekend]; de
-trainer zei dat dit vanaf 6.09 zonder tussenstap kan, vanaf 6.00 niet). Voor wie het bericht oorspronkelijk was (Engels;
-de boot?): [onbekend]. **De "engineer code" gaat over Paxton Entry**; op de training is de vraag beantwoord als het
+trainer zei dat dit vanaf 6.09 zonder tussenstap kan, vanaf 6.00 niet). Het bericht ging over de **Sherpa** (gezegd door Losseny, 10 december 2026). Dus:
+*waarschijnlijk* is er Net2 Entry aan boord, en de geïmporteerde back-up was van de Sherpa (versie en datum: [onbekend]; als
+het 6.00 was en de lab-pc v7 draaide, spreekt dat de trainer tegen). **De "engineer code" gaat over Paxton Entry**; op de training is de vraag beantwoord als het
 wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat dus nog open (vraag 7 aan support).
 
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
@@ -899,3 +900,4 @@ nog niet nagegaan.
 - **10 december 2026** (Losseny plakte de automatische samenvatting): als bijlage bij de bron; geen tegenstrijdigheden, twee kleine aanvullingen.
 - **10 december 2026** (Losseny gaf de supportpagina van Paxton; Claude las de PDF): officieel stappenplan als bron; e-mailadres support.
 - **10 december 2026** (Losseny gaf het bericht van Dennie van 9 december 2026 door): de engineer code gaat over Entry, niet over Net2; mail aan Dennie aangepast, vraag 7 toegevoegd aan de mail voor support.
+- **10 december 2026** (gezegd door Losseny): het bericht van Dennie van 9 december 2026 ging over de Sherpa; beide mails aangepast.
