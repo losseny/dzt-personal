@@ -623,6 +623,53 @@ Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fa
 | Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
 | Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
 
+## 2m. Antwoorden van de trainer van Paxton (training 10 december 2026)
+
+*Bron:* [bronnen/2026-12-10-paxton-training-antwoorden-trainer.md](bronnen/2026-12-10-paxton-training-antwoorden-trainer.md)
+(transcriptie, geplakt door Losseny). Gezegd door de trainer van Paxton (naam [onbekend]); **mondeling, geen application
+note**. Samengevat door Claude, 10 december 2026, per vraag uit de mail van Dennie.
+
+**De overstap van 6.00 naar v7 op een nieuwe pc**
+| Vraag | Antwoord trainer |
+|---|---|
+| 1. v7 rechtstreeks uit 6.00? | **Nee, vanaf 6.00 zijn tussenstappen nodig** (vanaf 6.09 niet). "Uit mijn hoofd": eerst naar 6.05, dan 6.07, dan in één keer naar 7. **Officieel: Paxton-support mailen** met de exacte versie; zij sturen de stappen met de links naar de software. Op de site van Paxton staat bij support ook een pagina "software update" met een stappenplan |
+| Route | **Of op de oude pc bijwerken tot de versie waar je heen wilt, of op de nieuwe pc de oude versie zetten en dan bijwerken.** Niet in één keer van 6.00 naar v7 op een andere pc: dan weet je niet of het misgaat in Windows of in Net2. v7 werkt op Windows 10 en 11. Dus voor de Sherpa: **op de oude NUC (Windows 10) bijwerken naar v7, back-up, dan overzetten** |
+| 2. Create copy faalt / stopt diensten | Create copy stopt altijd de Net2-service en SQL. **Een actieve integratie kan dat tegenhouden**, en dan komt er geen kopie. **Eerst de integratie stoppen**, dan de kopie, dan de integratie weer aan. Voor de Sherpa: **eerst de dienst Net2 CrewBoard stoppen** |
+| 3. Nachtelijke `.BAK` terugzetten in v7? | Niet beantwoord |
+| 4. Firmware en terugvallen | Een controller praat met **één server tegelijk**. Werkwijze: op de oude server alle controllers uitvinken en de server liefst uitzetten; de nieuwe aanzetten, de kopie importeren en eerst nakijken of alles erin staat (deuren werken intussen offline door); **dan één onbelangrijke deur online brengen** (deur even open), en als die goed is de rest, bij veel deuren in stapjes. Of firmware terug kan: niet beantwoord |
+| 5. Dubbele records bij Detect | Niet beantwoord |
+| 6. Pro-licentie | **Zit in de database**; gaat mee met de kopie (bij de Sherpa Lite, dus niet van belang) |
+
+**Net2 Entry** (bij de Sherpa staat de Entry Configuration Utility; of Entry in gebruik is: [onbekend])
+- Na een serverwissel hoeft niets opnieuw gekoppeld te worden, maar **soms moet Entry eerst worden bijgewerkt** voordat
+  Net2 naar v7 kan. De versie van Entry meesturen in de vraag aan support.
+- Bellen van buitenpost naar binnenpost werkt **zonder Net2-server**; alleen voor het openen van een deur moet de
+  deurcontroller in hetzelfde netwerk zitten.
+- De Entry Configuration Utility slaat niets op; geen export. Het blijft gewoon werken.
+- Onbekend wachtwoord van de systeembeheerder in Net2: Paxton bellen, DZT mailt, de eindklant mailt ook, met de
+  locatie-ID; anders doet Paxton niets.
+
+**Overig**
+- Triggers and Actions: **geen export**, maar ze gaan mee in de database ("al of niks").
+- Net2-client op een andere pc: dezelfde versie, hetzelfde netwerk, vindt de server zelf; installeren als "Net2 client".
+- "Actions pending": berichten die nog naar of van een controller moeten; bij een online controller hoort het weg te gaan,
+  anders een hapering in het netwerk. Per controller zichtbaar in de client.
+- Local API: aanvragen via een formulier, beoordeling, training, dan de licentie.
+- Nachtelijke back-up om 02:00 op de schijf waar Net2 staat, de laatste **5 dagen**. De events worden standaard voor altijd
+  bewaard; in de opties kun je een termijn instellen (wat ouder is, gaat weg).
+
+**Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
+- De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
+  Dan gaat **alles** mee in de database (gebruikers, kaarten, Triggers and Actions, instellingen), en hoeft er niets met de
+  hand over. Dat wijkt af van het bericht van Dennie van 9 december 2026 (instellingen met de hand, gegevens exporteren).
+- Terugvallen wordt dan: v7 eraf en 6.00 terug op de oude NUC, met een Create copy van 6.00 die we vóór de upgrade maken
+  (6.00 installeert op Windows 10). Kost meer tijd dan de oude route, maar kan.
+- **Eerst Paxton-support mailen** met: Net2 6.00.7619.6120 Lite, oude pc Windows 10 Pro 22H2, nieuwe pc Windows 11 24H2,
+  Entry-versie [nog nakijken], de CrewBoard-koppeling (OEM), en de vraag naar de stappen naar v7, of Lite gratis blijft in
+  v7 en of OEM-koppelingen in v7 werken.
+- **Nog open, niet gevraagd of niet beantwoord:** CrewBoard met v7; Lite in v7; firmware terugzetten; `.BAK`; dubbele
+  records bij Detect.
+
 ## 2k. Het runbook en de scripts van Dennie (9 december 2026) gaan voor
 
 *Bronnen:* de mail van Dennie van 9 december 2026, 15:35
@@ -829,3 +876,4 @@ nog niet nagegaan.
 - **9 december 2026** (besluit Losseny): route A, eerst SQL Server 2019 Express met instance NET2 op de nieuwe NUC.
 - **9 december 2026** (besluit Dennie, via Losseny): meteen Net2 v7 op de nieuwe NUC, instellingen met de hand, gegevens exporteren en importeren; route A vervalt.
 - **10 december 2026** (mail van Dennie, 9 december 2026, 23:58, verwerkt door Claude): vragen voor de Paxton-training ([mail](mail/2026-12-09-vragen-paxton-training-dennie.md)); aanvulling van Claude voor de Sherpa: werkt een OEM-koppeling zoals CrewBoard met v7, blijft Lite gratis in v7, installeert 6.00 niet op Windows 11 24H2 (SQL 2012 en PowerShell 2.0). Dennie vroeg ook (9 december 2026, 17:28): "Okay en staat nu de nieuwe software erop?"; Losseny stuurde daarna het korte bericht over het probleem en de oplossing (route A, inmiddels vervallen).
+- **10 december 2026** (Losseny plakte de transcriptie van de training; Claude verwerkte): §2m, de antwoorden van de trainer; voorstel: upgraden op de oude NUC met tussenstappen, eerst Paxton-support mailen.
