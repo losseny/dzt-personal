@@ -701,7 +701,7 @@ wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat 
 | SH-11 | De Triggers and Actions van de Sherpa vastleggen: elke regel openklikken en een schermafdruk maken (bij A3); eventueel een script dat ze uit de database leest (zoals de gebruikersexport) | vóór de update | Losseny (en Jona) |
 | SH-12 | Nagaan of Net2 Entry aan boord iets doet met disarming (*waarschijnlijk* een alarm) | 11 december 2026 (Dennie: "morgen") | Losseny en Jona |
 | SH-13 | De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
-| SH-14 | Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
+| ~~SH-14~~ | **Klaar** 10 december 2026 (mail verstuurd, cc Jona; de zin over de "0" weggelaten, besluit Losseny). Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
 
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
 - De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
@@ -928,3 +928,4 @@ nog niet nagegaan.
 - **10 december 2026** (gezegd door Losseny): het bericht van Dennie van 9 december 2026 ging over de Sherpa; beide mails aangepast.
 - **10 december 2026** (verstuurd door Claude op verzoek van Losseny, "verstuur beide"): mail aan Paxton-support (support@paxton-benelux.com, cc Dennie en Jona) met zeven vragen, en het antwoord aan Dennie (cc Jona) met de antwoorden van de training en de voorgestelde route; opmerking op SER-849. Wacht op Paxton en op akkoord Dennie.
 - **10 december 2026** (antwoord van Dennie, 19:49, verwerkt door Claude): akkoord met de route (voorzichtig); taken SH-11 tot en met SH-14; Paxton-support stuurde een automatisch antwoord (kantoor dicht, vanaf 08:30 weer open).
+- **10 december 2026** (verstuurd door Claude op verzoek van Losseny): antwoord aan Dennie (SH-14); de "0" in vraag 7 aan Paxton-support zo nodig corrigeren na de uitleg van Dennie.
