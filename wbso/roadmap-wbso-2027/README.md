@@ -97,3 +97,16 @@ is woordelijk overgenomen.
   vóór deze wijzigingen) is uit de map gehaald om te voorkomen dat hij per ongeluk wordt verstuurd; hij staat nog in git.
   Nieuwe pdf: `Neryx-Roadmap-WBSO-2027-zelfstandig.html` in Chrome openen, Cmd+P, "Opslaan als pdf", marges "Standaard",
   "Kop- en voetteksten" uit, opslaan als `Neryx-Roadmap-WBSO-2027.pdf` in deze map.
+
+**10 december 2026, later** (besluiten Losseny: "ik denk niet dat we prototype uberhaupt moeten vermelden"; voorstellen 1 en 3
+"zijn goed"; de Uitgangssituatie zonder losse onderdelen, "doe b"). Claude paste aan:
+| # | Waar | Was | Is nu |
+|---|---|---|---|
+| 9 | Omslag, tegel | Uitgangssituatie · Prototype · haalbaarheidsonderzoek | Uitgangssituatie · Niet aangetoond · werkingsprincipe nog open |
+| 10 | Uitgangssituatie | De alinea over het prototype en de losse onderdelen (herstelmechanisme dat uit staat, periodiek ophalen, één cameramerk, één switchfamilie) | "Voor de vraagstukken hieronder bestaat nog geen werkende oplossing. Per vraagstuk staat beschreven wat er nu wel en niet kan en waar de technische onzekerheid zit." |
+| 11 | T2, technische knelpunten | (niet aanwezig; stond in de Uitgangssituatie) | Nieuw punt: "Een herstart via de camera zelf werkt nu voor één merk en het schakelen van een PoE-poort voor één switchfamilie. Geen van beide is in het veld beproefd." |
+| 12 | T4, probleemstelling | "In het prototype meldden 88 camera's ..." | "In de praktijk zagen we 88 camera's die ... meldden ..." |
+
+Gecontroleerd in `inhoud.json` en in beide pagina's: "prototype" komt niet meer voor, ", en" ook niet. De pdf moet nog door Losseny
+worden gemaakt; daarna de pdf zelf nog doorzoeken. Let bij de pdf op de tegel "Niet aangetoond": de waarde staat op één regel
+en kan in een smalle tegel worden afgekapt.

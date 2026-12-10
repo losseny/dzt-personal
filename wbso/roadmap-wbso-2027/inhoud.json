@@ -9,7 +9,7 @@
     {"label": "Technische vraagstukken", "waarde": "5", "toelichting": "T1 tot en met T5"},
     {"label": "Looptijd", "waarde": "1 jaar", "toelichting": "2027"},
     {"label": "Start", "waarde": "1 januari", "toelichting": "2027"},
-    {"label": "Uitgangssituatie", "waarde": "Prototype", "toelichting": "haalbaarheids\u00adonderzoek"}
+    {"label": "Uitgangssituatie", "waarde": "Niet aangetoond", "toelichting": "werkingsprincipe nog open"}
   ],
   "voettekst": "DZ Technologies B.V. · Energieweg 14G, Alphen aan den Rijn · Concept 9 december 2026 · Securing what matters. By design.",
   "secties": [
@@ -19,7 +19,7 @@
       {"tekst": "Neryx is het platform dat dit moet oplossen. Het ziet storingen zelf en probeert ze waar mogelijk zelf te herstellen, met een meting die aantoont of het herstel gelukt is. Lukt dat niet, dan maakt het een melding met wat er al geprobeerd is en wat ter plaatse nodig is."},
       {"tekst": "Neryx draait lokaal bij de klant, op een eigen box in het netwerk van de installatie (of als virtuele machine). Daar wordt een storing gezien en opgelost, ook als de verbinding met internet wegvalt. Het doel is dat een storing ter plaatse wordt opgelost voordat er een serviceverzoek of een rit van een monteur nodig is."},
       {"subkop": "Uitgangssituatie"},
-      {"tekst": "Wat er tot nu toe is gebouwd, is een prototype en haalbaarheidsonderzoek: losse onderdelen die laten zien dat er een route naar de oplossing is. Het werkingsprincipe van de vraagstukken hieronder is daarmee niet aangetoond. Zo is een mechanisme voor automatisch herstel opgezet, maar het staat standaard uit en is nooit in het veld gedraaid. Gebeurtenissen worden periodiek opgehaald in plaats van realtime en verliesvrij. Herstarten via de camera zelf bestaat alleen voor één cameramerk en het schakelen van een PoE-poort bestaat alleen voor één switchfamilie en is niet in het veld beproefd."}
+      {"tekst": "Voor de vraagstukken hieronder bestaat nog geen werkende oplossing. Per vraagstuk staat beschreven wat er nu wel en niet kan en waar de technische onzekerheid zit."}
     ]},
     {"kop": "Het platform in onderdelen", "bijeen": true, "blokken": [
       {"tabel": {"kolommen": ["Onderdeel", "Wat het doet"], "rijen": [
@@ -72,7 +72,8 @@
         "Elk cameramerk herstart anders (eigen HTTP- of TCP-opdrachten); switches van verschillende merken hebben elk hun eigen beheer.",
         "\"De opdracht gaf geen fout\" bewijst niet dat de storing weg is; per soort storing is niet vanzelfsprekend wat een onafhankelijke nameting is.",
         "Vooraf is niet vanzelf duidelijk wat een actie raakt: een camera-item in Milestone uit- en aanzetten, een poort in een stapel switches of een uplink kan meer stilleggen dan bedoeld en een apparaat met meerdere kanalen is niet per se de camera met de storing.",
-        "Een herstart kan goed werkende camera's raken en op dezelfde machine kunnen andere watchdogs tegelijk ingrijpen."
+        "Een herstart kan goed werkende camera's raken en op dezelfde machine kunnen andere watchdogs tegelijk ingrijpen.",
+        "Een herstart via de camera zelf werkt nu voor één merk en het schakelen van een PoE-poort voor één switchfamilie. Geen van beide is in het veld beproefd."
       ]},
       {"subkop": "Wat er nieuw is"},
       {"tekst": "Het nog niet aangetoonde werkingsprincipe \"herstel met bewijs\" op een gemengde vloot: per stap vooraf bepalen wat de actie raakt, dan een voorwaarde, een actie, een nameting via een ander kanaal en een terugweg. Een budget voor herstarts is een bekende techniek en geen doel. De bestaande opzet van playbooks afbouwen of uitrollen is geen doel."},
@@ -111,7 +112,7 @@
     ]},
     {"kop": "T4 · Aantonen dat een camera die op beweging opneemt, ook echt opneemt", "nieuwe_pagina": true, "blokken": [
       {"subkop": "Probleemstelling"},
-      {"tekst": "Of een camera \"goed\" is, hangt af van wat hij volgens de regels in Milestone moet doen: altijd opnemen, alleen bij beweging, of alleen binnen een tijdprofiel. Een camera die op beweging opneemt en niets wegschrijft, kan in orde zijn (er bewoog niets) of kapot (er bewoog wel iets). Van buitenaf zien die twee er hetzelfde uit. In het prototype meldden 88 camera's \"online en neemt op\" volgens alles wat Milestone zelf aanbiedt, terwijl er 18 al 25 uur tot 5,2 dagen niets hadden weggeschreven en 7 nog nooit iets."},
+      {"tekst": "Of een camera \"goed\" is, hangt af van wat hij volgens de regels in Milestone moet doen: altijd opnemen, alleen bij beweging, of alleen binnen een tijdprofiel. Een camera die op beweging opneemt en niets wegschrijft, kan in orde zijn (er bewoog niets) of kapot (er bewoog wel iets). Van buitenaf zien die twee er hetzelfde uit. In de praktijk zagen we 88 camera's die \"online en neemt op\" meldden volgens alles wat Milestone zelf aanbiedt, terwijl er 18 al 25 uur tot 5,2 dagen niets hadden weggeschreven en 7 nog nooit iets."},
       {"subkop": "Technische knelpunten"},
       {"lijst": [
         "\"Neemt op\" betekent nu: de camera reageert en opname staat aan in de configuratie. Een echte opname wordt niet waargenomen.",
