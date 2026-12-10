@@ -48,6 +48,7 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
 
 | Id | Actie | Wanneer | Eigenaar | Stand |
 |---|---|---|---|---|
+| HZ-02 | Uitzoeken hoe de drempels (thresholds) van Neryx aangepast kunnen worden, na een ORANGE-melding "RAM at 76.6%" op 9 december 2026 ([mail](mail/2026-12-09-ram-drempel-neryx-dennie.md)) | [onbekend]; geen termijn genoemd | Losseny (gevraagd door Dennie, aan Losseny en Jona) | open |
 | HZ-01 | Controle van de monitoring bij Henz inplannen (agent-parameters, restricties, ruis) | "niet per se deze week" (B28) | [onbekend]; "iemand" (B28) | open |
 
 ## Logboek
@@ -56,3 +57,4 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
 - **8 en 9 december 2026** (Claude, op verzoek van Losseny): TeamViewer bij Henz bijgewerkt voor het lek TV-2026-1017
   (SER-883, klaar op 8 december 2026); vervolgvraag van Gert-Jan Lesscher over een cameraserver in Borne beantwoord op
   9 december 2026. Alles in [../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md).
+- **10 december 2026** (mail van Dennie, 9 december 2026, verwerkt door Claude): actie HZ-02, drempels van Neryx aanpassen.

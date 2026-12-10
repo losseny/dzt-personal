@@ -225,6 +225,19 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - [ ] Vóór 1 januari 2027: de urenadministratie (per dag, per project, per medewerker) en de projectadministratie
       (commits, testverslagen, ontwerpen) inrichten. Thomas helpt daar in januari mee. Het wordt één WBSO-project.
 
+### 7. PoE-reboot van een camera via de switch: de gaten dichten (pilot Sea Huntress)
+
+- **Van wie:** Dennie, mail van 10 december 2026, 14:14 ([mail](mail/2026-12-10-poe-reboot-camera-pilot-sea-huntress.md)).
+- **Mijn deel (stap 3):** op een branch, met tests: de inloggegevens van de switch bij de PoE-actie krijgen (de agent vult
+  ze uit zijn eigen `cctv_switch`-config, plus `cctv_switch_host_key`); de poortnaam uit de MAC-tabel gebruiken (nu
+  `gi{port}`, fout op Catalyst); uplinks nooit cyclen en een allowlist per site; een teller per camera met cooldown.
+  Daarna (stap 5) go/no-go door mij na twee weken met goedkeuring per actie.
+- **Jona:** stap 1 en 2 (inventarisatie switch, `cctv_switch` aan, topologie nakijken). **Dennie:** akkoord van de boot.
+- **Gevraagd:** wanneer stap 1 en 3 passen. **Nog niet beantwoord** (10 december 2026).
+
+- [ ] Dennie laten weten wanneer stap 3 past.
+- [ ] De code lezen (`agent/collectors/switch.py`, `runbook/context.py`, `_poe_action`, `set_poe`) en de gaten dichten op een branch.
+
 ## Klaar
 
 - **Thomas van SubVice gemaild met de vragen** (onderdeel van taak 4): verstuurd op mijn verzoek op 7 december 2026, 11:24;
@@ -237,3 +250,4 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 
 
 (nog niets)
+- **10 december 2026** (mail van Dennie, verwerkt door Claude): taak 7, PoE-reboot via de switch, pilot Sea Huntress.

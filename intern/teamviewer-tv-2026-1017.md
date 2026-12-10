@@ -75,7 +75,7 @@ de opmerkingen op de tickets, en wat Losseny in de sessie zei.
 | SER-886 | MY Amara | wacht op iemand aan boord, of op Scott die het zelf laat doen |
 | SER-875 | MY Sea Huntress | toestemming gegeven; nog zelf uitvoeren |
 | SER-876, 884, 885 | MY Helios, MY Siran, MY Whisper | wacht op antwoord |
-| SER-881 | Circet | wacht op antwoord |
+| SER-881 | Circet | ~~wacht op antwoord~~ Circet kan niemand ter plaatse leveren, maar wil DZT aanmelden bij de winkels (Sanne, 10 december 2026, [mail](mail/2026-12-10-teamviewer-circet-antwoord-sanne.md)). **Keuze Losseny open:** laten aanmelden en met iemand van de winkel doen, of op afstand zonder vangnet |
 | SER-887 | MY Sherpa | de NUC's zijn offline (zie [../my-sherpa/my-sherpa.md](../my-sherpa/my-sherpa.md)) |
 
 **Nog te doen voor Dennie** (werkwijze §1a: Dennie mailt de klant als een ticket op klaar staat): melden dat SER-878
@@ -207,3 +207,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
   beantwoord met hoe hij zelf de versie nakijkt; geen hulp aangeboden (besluit Losseny); cc Dennie en Jona. Of Borne een
   systeem van DZT is: [onbekend]. Opmerking op SER-883.
 - **9 december 2026** (Claude): §1b met de stand per ticket.
+- **10 december 2026** (mail van Sanne Meijer, verwerkt door Claude): Circet kan niet ter plaatse zijn, wel aanmelden bij de winkels; keuze open.
