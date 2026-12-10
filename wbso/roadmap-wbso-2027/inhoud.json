@@ -14,12 +14,12 @@
   "voettekst": "DZ Technologies B.V. · Energieweg 14G, Alphen aan den Rijn · Concept 9 december 2026 · Securing what matters. By design.",
   "secties": [
     {"kop": "Wat Neryx moet oplossen", "blokken": [
-      {"tekst": "DZ Technologies beheert videobewakingssystemen op Milestone XProtect, voor industriële klanten en aan boord van jachten en schepen. Storingen worden vaak pas laat gezien, en voor veel storingen moet een monteur ter plaatse komen."},
+      {"tekst": "DZ Technologies beheert videobewakingssystemen op Milestone XProtect, voor industriële klanten en aan boord van jachten en schepen. Storingen worden vaak pas laat gezien en voor veel storingen moet een monteur ter plaatse komen."},
       {"tekst": "Voorbeelden zijn een camera die nog online is maar een bevroren beeld levert, een camera die \"neemt op\" meldt maar niets wegschrijft, of een recording server die draait maar niets meer verwerkt. Vaak blijkt ter plaatse dat een herstart genoeg was."},
       {"tekst": "Neryx is het platform dat dit moet oplossen. Het ziet storingen zelf en probeert ze waar mogelijk zelf te herstellen, met een meting die aantoont of het herstel gelukt is. Lukt dat niet, dan maakt het een melding met wat er al geprobeerd is en wat ter plaatse nodig is."},
       {"tekst": "Neryx draait lokaal bij de klant, op een eigen box in het netwerk van de installatie (of als virtuele machine). Daar wordt een storing gezien en opgelost, ook als de verbinding met internet wegvalt. Het doel is dat een storing ter plaatse wordt opgelost voordat er een serviceverzoek of een rit van een monteur nodig is."},
       {"subkop": "Uitgangssituatie"},
-      {"tekst": "Wat er tot nu toe is gebouwd, is een prototype en haalbaarheidsonderzoek: losse onderdelen die laten zien dat er een route naar de oplossing is. Het werkingsprincipe van de vraagstukken hieronder is daarmee niet aangetoond. Zo is een mechanisme voor automatisch herstel opgezet, maar het staat standaard uit en is nooit in het veld gedraaid. Gebeurtenissen worden periodiek opgehaald in plaats van realtime en verliesvrij. Herstarten via de camera zelf bestaat alleen voor één cameramerk, en het schakelen van een PoE-poort bestaat alleen voor één switchfamilie en is niet in het veld beproefd."}
+      {"tekst": "Wat er tot nu toe is gebouwd, is een prototype en haalbaarheidsonderzoek: losse onderdelen die laten zien dat er een route naar de oplossing is. Het werkingsprincipe van de vraagstukken hieronder is daarmee niet aangetoond. Zo is een mechanisme voor automatisch herstel opgezet, maar het staat standaard uit en is nooit in het veld gedraaid. Gebeurtenissen worden periodiek opgehaald in plaats van realtime en verliesvrij. Herstarten via de camera zelf bestaat alleen voor één cameramerk en het schakelen van een PoE-poort bestaat alleen voor één switchfamilie en is niet in het veld beproefd."}
     ]},
     {"kop": "Het platform in onderdelen", "bijeen": true, "blokken": [
       {"tabel": {"kolommen": ["Onderdeel", "Wat het doet"], "rijen": [
@@ -32,7 +32,7 @@
       {"tekst": "Deze aanvraag gaat over vijf technische vraagstukken in 2027. De vraagstukken gaan over de techniek die op de box draait. De box zelf (hardware kiezen en inrichten) en de rest van het platform (de koppeling met het portaal, apps, uitrol bij klanten) zijn gewoon ontwikkelwerk en vallen erbuiten. Een box die de opname overneemt als een server uitvalt, staat niet in deze aanvraag."}
     ]},
     {"kop": "Wie en hoeveel", "nieuwe_pagina": true, "blokken": [
-      {"tekst": "Het werk wordt gedaan door medewerkers in dienst van DZ Technologies; per vraagstuk leggen we vast wie welk knelpunt zelf oplost, en we houden vanaf 1 januari 2027 per project de uren bij."},
+      {"tekst": "Het werk wordt gedaan door medewerkers in dienst van DZ Technologies; per vraagstuk leggen we vast wie welk knelpunt zelf oplost en we houden vanaf 1 januari 2027 per project de uren bij."},
       {"tabel": {"kolommen": ["Wie", "Rol", "Inzet 2027"], "rijen": [
         ["Losseny Diaby", "Eigenaar van Neryx en hoofdontwikkelaar; ontwerpt en voert de proeven uit", "20 uur per week, het hele jaar"],
         ["Mahir Ezmar", "Bouwt kleinere onderdelen en valideert op de testopstelling en in het veld", "Een deel van zijn week; uren in te vullen met SubVice"],
@@ -47,7 +47,7 @@
         "Vanaf XProtect 2023 R3 hervat Milestone een onderbroken verbinding met de Event Server zelf, als dat binnen 30 seconden gebeurt. Bij een langere onderbreking of een herstart van de Event Server is er geen melding van wat er gemist is en zijn er geen volgnummers.",
         "Milestone geeft de actuele toestand alleen terug voor gebeurtenissen die een toestand hebben. Een melding zonder toestand, zoals sabotage, is na een langere onderbreking niet terug te halen.",
         "Gebeurtenissen kunnen dubbel of in een andere volgorde binnenkomen; de toestand die eruit volgt, kan tegenstrijdig zijn met de peiling.",
-        "Het gedrag verschilt tussen XProtect-versies vanaf 2020, en de stroom mag een drukke Event Server niet merkbaar belasten."
+        "Het gedrag verschilt tussen XProtect-versies vanaf 2020 en de stroom mag een drukke Event Server niet merkbaar belasten."
       ]},
       {"subkop": "Wat er nieuw is"},
       {"tekst": "Een methode die verlies in de gebeurtenisstroom herkent en aanvult door de stroom te vergelijken met de opgevraagde toestand, met ontdubbelen en ordenen over versies heen. Gebeurtenissen ophalen via de MIP SDK zelf is bekend en geen doel."},
@@ -60,19 +60,19 @@
       {"subkop": "Technische onzekerheid"},
       {"tekst": "Of na een herverbinding zonder historie van de VMS betrouwbaar is vast te stellen welke gebeurtenissen ontbreken; welke gebeurtenissen per versie beschikbaar zijn; of de belasting binnen de grenzen blijft."},
       {"subkop": "Testaanpak"},
-      {"tekst": "Een testopstelling met meerdere XProtect-versies en de edities die bij onze klanten draaien (Express+, Professional+, Expert en Corporate). Verbindingen en de Event Server gericht onderbreken tijdens opgewekte storingen, en per test tellen hoeveel gebeurtenissen Neryx mist of dubbel ziet ten opzichte van wat er werkelijk gebeurde."},
+      {"tekst": "Een testopstelling met meerdere XProtect-versies en de edities die bij onze klanten draaien (Express+, Professional+, Expert en Corporate). Verbindingen en de Event Server gericht onderbreken tijdens opgewekte storingen en per test tellen hoeveel gebeurtenissen Neryx mist of dubbel ziet ten opzichte van wat er werkelijk gebeurde."},
       {"subkop": "Planning en wie"},
       {"tekst": "Q1 tot en met Q3 2027 · Losseny Diaby; uren: zie Wie en hoeveel."}
     ]},
     {"kop": "T2 · Zelfstandig herstellen en zelf aantonen dat het gelukt is", "nieuwe_pagina": true, "blokken": [
       {"subkop": "Probleemstelling"},
-      {"tekst": "Bij een storing moet Neryx zelf ingrijpen op een draaiend productiesysteem: eerst de PoE-poort uit en aan, omdat dat voor elk merk werkt, en waar nodig een herstart via de camera zelf, met een eigen route per merk. Vóór de actie moet Neryx bepalen wat die actie raakt. Daarna moet Neryx met een onafhankelijke meting aantonen dat het probleem echt weg is, en terugdraaien als een reeks stappen half lukt."},
+      {"tekst": "Bij een storing moet Neryx zelf ingrijpen op een draaiend productiesysteem. Eerst gaat de PoE-poort uit en aan, omdat dat voor elk merk werkt. Waar nodig volgt een herstart via de camera zelf, met een eigen route per merk. Vóór de actie moet Neryx bepalen wat die actie raakt. Daarna moet Neryx met een onafhankelijke meting aantonen dat het probleem echt weg is en terugdraaien als een reeks stappen half lukt."},
       {"subkop": "Technische knelpunten"},
       {"lijst": [
         "Elk cameramerk herstart anders (eigen HTTP- of TCP-opdrachten); switches van verschillende merken hebben elk hun eigen beheer.",
         "\"De opdracht gaf geen fout\" bewijst niet dat de storing weg is; per soort storing is niet vanzelfsprekend wat een onafhankelijke nameting is.",
-        "Vooraf is niet vanzelf duidelijk wat een actie raakt: een camera-item in Milestone uit- en aanzetten, een poort in een stapel switches of een uplink kan meer stilleggen dan bedoeld, en een apparaat met meerdere kanalen is niet per se de camera met de storing.",
-        "Een herstart kan goed werkende camera's raken, en op dezelfde machine kunnen andere watchdogs tegelijk ingrijpen."
+        "Vooraf is niet vanzelf duidelijk wat een actie raakt: een camera-item in Milestone uit- en aanzetten, een poort in een stapel switches of een uplink kan meer stilleggen dan bedoeld en een apparaat met meerdere kanalen is niet per se de camera met de storing.",
+        "Een herstart kan goed werkende camera's raken en op dezelfde machine kunnen andere watchdogs tegelijk ingrijpen."
       ]},
       {"subkop": "Wat er nieuw is"},
       {"tekst": "Het nog niet aangetoonde werkingsprincipe \"herstel met bewijs\" op een gemengde vloot: per stap vooraf bepalen wat de actie raakt, dan een voorwaarde, een actie, een nameting via een ander kanaal en een terugweg. Een budget voor herstarts is een bekende techniek en geen doel. De bestaande opzet van playbooks afbouwen of uitrollen is geen doel."},
@@ -80,14 +80,14 @@
       {"lijst": [
         "Herstel als toestandsmachine; vóór elke wijzigende stap de oude toestand vastleggen.",
         "Een abstractielaag per cameramerk en per switchmerk met een gemeenschappelijke interface.",
-        "Nameting via een ander kanaal dan de actie, bijvoorbeeld nieuwe frames in Milestone na het uit en aan zetten van de PoE-poort, en of de camera weer opneemt (T4) en de services weer verwerken (T5); een herstartbudget per dag."
+        "Nameting via een ander kanaal dan de actie, bijvoorbeeld nieuwe frames in Milestone na het uit- en aanzetten van de PoE-poort, of de camera weer opneemt (T4) en of de services weer verwerken (T5); een herstartbudget per dag."
       ]},
       {"subkop": "Technische onzekerheid"},
       {"tekst": "Of er voor elke soort storing een betrouwbare onafhankelijke nameting bestaat; wat terugdraaien betekent na een herstart; hoe de schade te begrenzen is als de diagnose fout is."},
       {"subkop": "Testaanpak"},
       {"tekst": "Eerst op de testopstelling op kantoor met gericht opgewekte storingen (camera's loskoppelen, beeld laten bevriezen, schijven uit een RAID 5), per test vastleggen wat de actie raakte en of de nameting het herstel bevestigde. Het project eindigt als het werkingsprincipe is aangetoond; uitrollen per klantlocatie is gewoon ontwikkelwerk."},
       {"subkop": "Planning en wie"},
-      {"tekst": "Q2 tot en met Q4 2027; bouwt op T1, T3, T4 en T5 · Losseny Diaby, en de tweede ontwikkelaar zodra hij in dienst is; uren: zie Wie en hoeveel."}
+      {"tekst": "Q2 tot en met Q4 2027; bouwt op T1, T3, T4 en T5 · Losseny Diaby en de tweede ontwikkelaar zodra hij in dienst is; uren: zie Wie en hoeveel."}
     ]},
     {"kop": "T3 · Bevroren beeld herkennen bij een camera die online lijkt", "nieuwe_pagina": true, "blokken": [
       {"subkop": "Probleemstelling"},
@@ -95,11 +95,11 @@
       {"subkop": "Technische knelpunten"},
       {"lijst": [
         "De status van Milestone en de netwerkbereikbaarheid zijn allebei \"goed\".",
-        "Een eerste poging in de Client Guardian meet per tegel of er een nieuw beeld binnenkomt, maar dat is wat de Smart Client aangeleverd krijgt, niet wat de operator op het scherm ziet, en het is nooit getest met echt camerabeeld.",
+        "Een eerste poging in de Client Guardian meet per tegel of er een nieuw beeld binnenkomt, maar dat is wat de Smart Client aangeleverd krijgt, niet wat de operator op het scherm ziet en het is nooit getest met echt camerabeeld.",
         "Een meting op de werkplek mag de Smart Client en de werkplek niet extra belasten; een meting op de server mag de recording server niet belasten."
       ]},
       {"subkop": "Wat er nieuw is"},
-      {"tekst": "Een eigen meetprincipe in twee helften: aan de serverkant vaststellen dat er nieuwe beelden van de camera binnenkomen, en op de werkplek vaststellen dat de operator een lopend beeld ziet, gecombineerd met de toestand van het venster en de belasting van de werkplek."},
+      {"tekst": "Een eigen meetprincipe in twee helften: aan de serverkant vaststellen dat er nieuwe beelden van de camera binnenkomen en op de werkplek vaststellen dat de operator een lopend beeld ziet, gecombineerd met de toestand van het venster en de belasting van de werkplek."},
       {"subkop": "Oplossingsrichting"},
       {"tekst": "Signalen combineren: tijdstempels van frames in Milestone, gebeurtenissen uit de Smart Client, decodeerstatistieken en prestaties van de werkplek, met een drempel per camera."},
       {"subkop": "Technische onzekerheid"},
@@ -120,7 +120,7 @@
         "Vaststellen wat er op schijf staat, mag de recording server niet belasten."
       ]},
       {"subkop": "Wat er nieuw is"},
-      {"tekst": "Een methode die per camera afleidt wat hij volgens de regels moet opnemen, en met een onafhankelijke bron aantoont dat hij dat ook doet, juist bij opname op beweging of op een gebeurtenis. Voor camera's die continu opnemen is de leeftijd van de laatste opname al bekend; dat is de uitgangssituatie en geen doel."},
+      {"tekst": "Een methode die per camera afleidt wat hij volgens de regels moet opnemen en met een onafhankelijke bron aantoont dat hij dat ook doet, juist bij opname op beweging of op een gebeurtenis. Voor camera's die continu opnemen is de leeftijd van de laatste opname al bekend; dat is de uitgangssituatie en geen doel."},
       {"subkop": "Oplossingsrichting"},
       {"tekst": "De regels per camera afleiden uit de configuratie; per camera de oudste en nieuwste opname op schijf vaststellen zonder de VMS te belasten; beweging uit een tweede bron (bewegingsgebeurtenissen of een naburige camera) naast de opname leggen. \"Onbekend\" is een geldige uitkomst."},
       {"subkop": "Technische onzekerheid"},
@@ -132,7 +132,7 @@
     ]},
     {"kop": "T5 · Vaststellen dat een Milestone-service die draait, ook werkt", "nieuwe_pagina": true, "blokken": [
       {"subkop": "Probleemstelling"},
-      {"tekst": "Windows zegt van een service alleen of hij draait. Een Recording Server, Event Server of LPR-service kan \"Running\" melden en toch niets meer verwerken. Milestone geeft daar zelf geen signaal voor. Zonder dat signaal kan Neryx een vastgelopen service niet zien, en na een herstel niet aantonen dat de service weer werkt."},
+      {"tekst": "Windows zegt van een service alleen of hij draait. Een Recording Server, Event Server of LPR-service kan \"Running\" melden en toch niets meer verwerken. Milestone geeft daar zelf geen signaal voor. Zonder dat signaal kan Neryx een vastgelopen service niet zien en na een herstel niet aantonen dat de service weer werkt."},
       {"subkop": "Technische knelpunten"},
       {"lijst": [
         "Stilte in het log betekent per onderdeel iets anders: voor LPR is een uur stilte verdacht, voor de Management Server is twee dagen normaal.",
@@ -146,9 +146,9 @@
       {"subkop": "Technische onzekerheid"},
       {"tekst": "Of er per onderdeel een signaal bestaat dat vastgelopen betrouwbaar onderscheidt van rustig; hoe snel dat te zien is zonder vals alarm."},
       {"subkop": "Testaanpak"},
-      {"tekst": "Op de testopstelling een service gericht laten vastlopen (het proces bevriezen) naast perioden zonder activiteit, en meten wat gevonden wordt, hoe snel, en hoeveel vals alarm er komt."},
+      {"tekst": "Op de testopstelling een service gericht laten vastlopen (het proces bevriezen) naast perioden zonder activiteit. Daarna meten wat gevonden wordt, hoe snel en hoeveel vals alarm er komt."},
       {"subkop": "Planning en wie"},
-      {"tekst": "Q2 tot en met Q4 2027 · Losseny Diaby, en de tweede ontwikkelaar zodra hij in dienst is; uren: zie Wie en hoeveel."}
+      {"tekst": "Q2 tot en met Q4 2027 · Losseny Diaby en de tweede ontwikkelaar zodra hij in dienst is; uren: zie Wie en hoeveel."}
     ]},
     {"kop": "Tijdlijn 2027", "nieuwe_pagina": true, "blokken": [
       {"tabel": {"kolommen": ["Vraagstuk", "Q1", "Q2", "Q3", "Q4"], "rijen": [

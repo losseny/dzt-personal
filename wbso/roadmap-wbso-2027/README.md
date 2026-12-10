@@ -86,3 +86,14 @@ is woordelijk overgenomen.
   pagina's. Op verzoek van Losseny (*"move hem naar dzt roadmap en personal"*) staat de pdf nu hier
   (`Neryx-Roadmap-WBSO-2027.pdf`) en in de roadmap (bron B53); uit Downloads is hij weggehaald. **Nog niet verstuurd.**
   Nog te bevestigen door Losseny: de tekst van T4 en T5, de tijdlijn, en de twee nieuwe zinnen onder "Uitgangssituatie".
+
+**10 december 2026** (Losseny vroeg om de komma's voor "en" te verbeteren en de pdf opnieuw te maken; Claude):
+- Alle komma's voor "en" weg (17). Drie zinnen anders opgebouwd: T2 Oplossingsrichting (eerst de PoE-poort, dan waar nodig
+  een herstart), T2 nameting ("uit- en aanzetten", "of de camera ... en of de services ..."), T5 Testaanpak (twee zinnen).
+- Doorzocht op de zin over het prototype en varianten ("opnieuw opgezet", "kennis uit het prototype", "vanaf scratch",
+  "voortgebouwd"): **niet meer aanwezig**. Het woord "prototype" staat nog drie keer als beschrijving van wat er nu is
+  (tegel op de omslag, Uitgangssituatie, voorbeeld in T4); Losseny beslist of dat zo blijft.
+- De pagina's opnieuw gemaakt. **De pdf kon Claude niet maken** (Chrome stopt in de sessie, exitcode 134). De oude pdf (van
+  vóór deze wijzigingen) is uit de map gehaald om te voorkomen dat hij per ongeluk wordt verstuurd; hij staat nog in git.
+  Nieuwe pdf: `Neryx-Roadmap-WBSO-2027-zelfstandig.html` in Chrome openen, Cmd+P, "Opslaan als pdf", marges "Standaard",
+  "Kop- en voetteksten" uit, opslaan als `Neryx-Roadmap-WBSO-2027.pdf` in deze map.
