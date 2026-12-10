@@ -564,3 +564,59 @@ Na het vragenblok (26:08 tot 26:43), letterlijk: de trainer: "stuur even een mai
 over de vraag aan support: "Nee, maar in principe als jij dat vandaag, eh, stuurt, dan heb jij." / "20 minuten." / "Ligt
 eraan." / "Ja, eh, of dat voor vijf uur te snel is, heb je een oplossing voor een bericht erop." / "Oké, top." / "Dus, eh,
 heb je ook gelijk alle linkjes erbij."
+
+---
+
+## Bijlage: automatische samenvatting van hetzelfde gesprek (Engels)
+
+*Geplakt door Losseny op 10 december 2026 ("misschien staat hier ook wat wat je hebt gemist"). Gemaakt door de
+transcriptie-app [onbekend welke], niet door de trainer. Ongewijzigd.* Vergeleken door Claude met de transcriptie hierboven:
+geen tegenstrijdigheden; aanvullingen zijn de groepjes van 10 tot 20 deuren en de vervolgstap "Email which projects exactly
+are involved, today".
+
+```
+Net2 6.0.0 likely needs intermediate updates (possibly 6.0.5, then 6.0.7) before 7; recommended path is backup, upgrade to 7 on the old Windows 10 NUC, then migrate to the Windows 11 NUC.
+Upgrade path from 6 to 7
+•    Migration is from an old NUC (Windows 10, Net2 version 6) to a new NUC (Windows 11) for a customer's urgent yacht project.
+•    Version 6 cannot be installed on Windows 11 because PowerShell 2.0 is missing there, so the data must go to version 7.
+•    From 6.0.9 you can go straight to 7; the installed version is 6.0.0, which needs one or possibly two intermediate steps.
+•    Suggested from memory, still to confirm: 6.0.0 to 6.0.5, then 6.0.7, then directly to 7.
+•    Support replies to an email with the exact version with a step list and software links; the support site also has a full software update step plan.
+•    Version 7 is compatible with both Windows 10 and Windows 11.
+•    Best practice: update on the same PC first so a failure is isolated, rather than combining a version jump with a new machine. The backup then serves as fallback.
+Moving door controllers to the new server
+•    A door controller can connect to only one server at a time.
+•    Procedure after upgrading the old server to 7:
+•    Set all door controllers offline (untick) on the old PC, then shut the old server down
+•    Start the new server, import the copy and check users and doors are all there
+•    Doors keep working offline at the door itself
+•    Bring one unimportant door online first, propped open, and confirm events come in.
+•    Then bring the rest online in batches of about 10 to 20, not all at once, to avoid flooding the network.
+License, triggers and backups of configuration
+•    The Net2 Pro license is stored in the database and moves with the copy; no reactivation needed.
+•    Triggers and actions cannot be exported, but they live in the database and migrate with the full copy (all or nothing import).
+•    The Entry configuration utility stores nothing, so there is nothing to export; Entry keeps working.
+Net2 Entry
+•    Panels and monitors do not need re-pairing after a server change.
+•    Entry firmware often must be updated before Net2 can go to 7; include the Entry version in the support request.
+•    Panel to monitor calls work without a Net2 server, even on a dumb switch; opening a door needs a Net2 door controller on the same network.
+Lost engineer code / admin password
+•    Reset of the Net2 software admin password requires all three: a phone call, an email from the installer, and an email from the end customer approving it.
+•    The installer must also provide the location ID; this paper trail prevents disputes between installers.
+Client, pending actions and Local API
+•    A client on another PC needs the same Net2 version and the same network; it finds the server automatically. Install the Net2 client option, not Net2 Lite.
+•    "Actions pending" means messages to or from a controller still need processing; normal when offline, should clear when online, else likely a network hiccup.
+•    Pending actions are shown per controller in the software.
+•    Local API license: submit the request form, it is assessed, then a training must be followed before the license is issued; handled by another colleague.
+•    Training slides will be shared as a PDF.
+Nightly backups, retention and create copy
+•    Net2 makes a backup every night at 2:00 on the drive where Net2 is installed (usually C); the last five days are kept, so the folder does not fill up.
+•    Events are kept forever by default; a retention limit (e.g. 60 days) can be set in options, after which older events are deleted permanently.
+•    Create copy stops SQL and Net2 services; an active integration can block this, which likely explains services not restarting for them.
+•    Fix: stop the integration (anything keeping it running), make the copy, then restart the integration.
+Volgende stappen
+•    (Speaker 1) Confirm the exact Net2 and Entry versions on the old server
+•    (Speaker 1) Email support with the versions to get the upgrade step plan and software links
+•    (Speaker 1) Make a backup, update to version 7 on the Windows 10 NUC, then migrate to the new NUC
+•    (Speaker 1) Email which projects exactly are involved, today
+```
