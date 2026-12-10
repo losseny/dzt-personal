@@ -210,8 +210,10 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - [ ] De tekst bijwerken met de vijf punten (de tabel bij taak 5): Jona niet als medewerker in dienst noemen (Thomas:
       stage-uren niet meenemen); bij bevroren beeld het geval toevoegen van een camera die alleen bij beweging beeld
       stuurt; "en overname" uit T1; de datum van de technische check.
-- [ ] Eén zin toevoegen dat Neryx voor dit onderzoek opnieuw wordt opgezet met de kennis van het prototype (Besluit
-      Dennie, 7 december 2026: "v2.0 moet vanaf scratch met de kennis van V1.0").
+- [x] ~~Eén zin toevoegen dat Neryx voor dit onderzoek opnieuw wordt opgezet met de kennis van het prototype (Besluit
+      Dennie, 7 december 2026: "v2.0 moet vanaf scratch met de kennis van V1.0").~~ Vervallen op 10 december 2026 (besluit
+      Losseny: "je hoeft nergens bij te zetten dat we de kennis gaan gebruiken van de prototype. we gaan het gewoon goed en
+      beter onderzoeken, zoals de wbso van ons vraagt"); de zinnen zijn uit de tekst gehaald. De pdf moet opnieuw.
 - [ ] Zelf T4 ("neemt de camera echt op") en T5 ("een service die draait, werkt ook") nalezen; mijn naam staat erop als
       technische check.
 - [ ] Beslissen hoe het document wordt gemaakt: het bronbestand staat bij Dennie; Claude stelde op 9 december 2026 voor een
