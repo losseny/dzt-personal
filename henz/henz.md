@@ -48,8 +48,64 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
 
 | Id | Actie | Wanneer | Eigenaar | Stand |
 |---|---|---|---|---|
-| HZ-02 | Uitzoeken hoe de drempels (thresholds) van Neryx aangepast kunnen worden, na een ORANGE-melding "RAM at 76.6%" op 9 december 2026 ([mail](mail/2026-12-09-ram-drempel-neryx-dennie.md)) | [onbekend]; geen termijn genoemd | Losseny (gevraagd door Dennie, aan Losseny en Jona) | open |
+| HZ-02 | Uitzoeken hoe de drempels (thresholds) van Neryx aangepast kunnen worden, na een ORANGE-melding "RAM at 76.6%" op 9 december 2026 ([mail](mail/2026-12-09-ram-drempel-neryx-dennie.md)) | [onbekend]; geen termijn genoemd | Losseny (gevraagd door Dennie, aan Losseny en Jona) | ~~open~~ uitgezocht in de code op 10 december 2026, zie §5. Nog open: in productie nakijken of de waarde voor Henz er staat, en Dennie antwoorden |
 | HZ-01 | Controle van de monitoring bij Henz inplannen (agent-parameters, restricties, ruis) | "niet per se deze week" (B28) | [onbekend]; "iemand" (B28) | open |
+
+## 5. Drempels van Neryx: hoe ze werken en hoe je ze aanpast (HZ-02)
+
+*Gevonden door Claude op 10 december 2026, op verzoek van Losseny ("ja zoek de drempels op"). Gelezen in de code van
+neryx op commit `c4df0cb` (27 november 2026). **Alleen de code gelezen; niet gekeken in de database van productie en
+niets getest.***
+
+### 5.1 De standaardwaarden
+
+`server/services/severity.py`, regel 1 tot en met 5. Gelden voor elke site zonder eigen instelling.
+
+| Meting | Oranje | Rood |
+|---|---|---|
+| CPU | vanaf 70% | vanaf 90% |
+| RAM | vanaf 75% | vanaf 90% |
+| Vrije schijfruimte | onder 20% | onder 10% |
+
+De melding van 9 december 2026 (RAM 76,6%, oranje) past precies bij de standaard van 75%.
+
+### 5.2 Aanpassen per site
+
+Dit bestaat al sinds commit `7b3530d` (23 november 2026, Amine via Claude: "Per-site metric thresholds; Henz RAM
+90/95"), gemaakt op het verzoek van Dennie van 19 november 2026.
+
+- **Waar:** het veld `metric_thresholds` van een site (`server/models/site.py:134`, migratie `079`).
+- **Hoe:** `PATCH /api/sites/{id}` met bijvoorbeeld `{"metric_thresholds": {"ram": {"orange": 90, "red": 95}}}`
+  (`server/routers/sites.py:586` en `:628`). Met `{}` gaat de site terug naar de standaard.
+- **Wie mag het:** de rollen admin en technician (`server/routers/sites.py`, `update_site`).
+- **Welke metingen:** alleen `cpu`, `ram` en `disk_free_pct`, elk met `orange` en `red`.
+- **Een scherm ervoor is er niet:** in het dashboard en de app komt het veld niet voor (gezocht in `dashboard/` en
+  `app/`). Het kan alleen met een aanroep van de API.
+- Beschreven in `docs/ARCHITECTURE.md`, regel 232.
+
+### 5.3 Waarom de melding toch kwam
+
+De documentatie zegt dat Henz op 90/95 staat, en toch kwam er een oranje melding bij 76,6%. Wat de code laat zien:
+
+- **De migratie voegt alleen de kolom toe.** Migratie `079` zet geen waarde voor Henz. De waarde moet per site apart
+  worden gezet met de aanroep hierboven. Of dat ooit in productie is gedaan: **[onbekend]**.
+- De melding gedraagt zich alsof er voor Henz geen eigen waarde staat.
+
+Drie mogelijke oorzaken, geen ervan nagegaan (inschatting Claude, 10 december 2026):
+
+1. de waarde is voor Henz nooit gezet in productie;
+2. de waarde is gezet en later verloren gegaan (bijvoorbeeld bij het terugzetten van een back-up);
+3. de versie met deze wijziging draait niet in productie.
+
+**Te controleren in productie:** staat `metric_thresholds` bij de site Henz gevuld, en is migratie `079` gedraaid?
+
+### 5.4 Wat er nog meer speelt
+
+- **De gezondheidsscore gebruikt eigen, vaste grenzen** (`server/services/health_score.py:187`: RAM 70 en 90). De
+  instelling per site verandert de meldingen, niet de score. Henz verliest dus punten op RAM, ook met 90/95.
+- **Een derde plek met vaste grenzen** staat in `server/routers/debug.py:118` (RAM 70 en 90).
+- De tekst van de mail ("Restart Milestone services to release memory") past niet bij een server die bewust rond 83%
+  draait (dzt-docs, zie §2).
 
 ## Logboek
 
@@ -58,3 +114,4 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
   (SER-883, klaar op 8 december 2026); vervolgvraag van Gert-Jan Lesscher over een cameraserver in Borne beantwoord op
   9 december 2026. Alles in [../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md).
 - **10 december 2026** (mail van Dennie, 9 december 2026, verwerkt door Claude): actie HZ-02, drempels van Neryx aanpassen.
+- **10 december 2026** (Losseny vroeg: *"ja zoek de drempels op en leg beide mails vast"*; Claude schreef): §5, hoe de drempels van Neryx werken en per site worden aangepast, en waarom de melding van 9 december 2026 toch kwam. De twee mails stonden al vast (commit `579f23e`); niets dubbel opgeslagen.
