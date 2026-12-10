@@ -89,11 +89,12 @@ teamvieuwe van sea huntres op te pakken. ik wil hier ook scott en sanne bij doen
 | Ticket | Klant | Wat Mahir doet | Stand |
 |---|---|---|---|
 | SER-875 | MY Sea Huntress | Zelf inloggen en TeamViewer bijwerken naar 15.84.7 of nieuwer. Toestemming is er (WhatsApp-groep, 8 december 2026); er is geen tweede ingang, de bemanning herstart zo nodig | **Gevraagd** aan Mahir door Losseny (10 december 2026); of Mahir het heeft aangenomen: [onbekend] |
-| SER-886 | MY Amara (via Scott Galloway van TSM) | Bijwerken zodra er iemand aan boord is, of nagaan of iemand ter plaatse het zelf deed met de stappen van 9 december 2026 | **Voornemen** van Losseny (10 december 2026) om dit ook bij Mahir te leggen; nog niet aan Mahir gevraagd |
-| SER-881 | Circet (LV Bijenkorf, LV PC Hooft, Chanel; contact Sanne Meijer) | Per winkel bijwerken op het moment dat de winkel opgeeft, met iemand in de winkel die de pc kan herstarten | **Voornemen** van Losseny (10 december 2026); nog niet aan Mahir gevraagd. Antwoord aan Sanne staat als concept in Gmail ([concept](mail/2026-12-10-teamviewer-circet-antwoord-aan-sanne-concept.md)), niet verstuurd |
+| SER-886 | MY Amara (via Scott Galloway van TSM) | ~~Bijwerken zodra er iemand aan boord is, of nagaan of iemand ter plaatse het zelf deed met de stappen van 9 december 2026~~ (vervallen 10 december 2026, Losseny) Zelf inloggen en bijwerken **zonder iemand aan boord**, net als bij de Sea Huntress (**besluit Losseny**, 10 december 2026: *"ook gaan we update van my amara doen zonder iemand, hetzzelfde als met sea huntress"*). Dit vervangt zijn besluit van 9 december 2026 om te wachten; aan Scott is op 9 december 2026 nog gemaild dat DZT wacht, en of hij van de wijziging weet: [onbekend] | **Voornemen** van Losseny (10 december 2026) om dit bij Mahir te leggen; staat in het bericht aan Mahir |
+| SER-881 | Circet (LV Bijenkorf, LV PC Hooft, Chanel; contact Sanne Meijer) | ~~Per winkel bijwerken op het moment dat de winkel opgeeft, met iemand in de winkel die de pc kan herstarten~~ (aangepast 10 december 2026, Losseny) Wachten tot Sanne toegang geeft; daarna meteen bijwerken (gezegd door Losseny, 10 december 2026) | **Voornemen** van Losseny (10 december 2026); staat in het bericht aan Mahir. Antwoord aan Sanne staat als concept in Gmail ([concept](mail/2026-12-10-teamviewer-circet-antwoord-aan-sanne-concept.md)), niet verstuurd |
 
 - **De regie blijft bij Losseny** (besluit Dennie, 8 december 2026, §1a). Mahir voert uit en zet in het ticket welke
-  apparaten, de oude en nieuwe versie en wat er als vangnet was; daarna het ticket op klaar.
+  apparaten en de oude en nieuwe versie; daarna het ticket op klaar. In het bericht aan Mahir staat de regie niet
+  (verzoek Losseny, 10 december 2026).
 - **In het portaal** staan de drie tickets op 10 december 2026 nog op naam van Losseny. Overzetten naar Mahir: niet
   gedaan, niet gevraagd.
 - **Bericht aan Mahir** (WhatsApp): tekst geschreven door Claude op 10 december 2026; Losseny verstuurt het zelf.
@@ -226,3 +227,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **9 december 2026** (Claude): §1b met de stand per ticket.
 - **10 december 2026** (mail van Sanne Meijer, verwerkt door Claude): Circet kan niet ter plaatse zijn, wel aanmelden bij de winkels; keuze open.
 - **10 december 2026** (gezegd door Losseny; Claude schreef): §1c, Mahir is gevraagd de update bij de Sea Huntress op te pakken en Losseny wil MY Amara (Scott) en Circet (Sanne) daar ook bij doen. Antwoord aan Sanne als concept in Gmail, niet verstuurd; tekst voor een WhatsApp-bericht aan Mahir geschreven.
+- **10 december 2026** (Losseny corrigeerde; Claude schreef): in §1c MY Amara zonder iemand aan boord bijwerken, net als de Sea Huntress (besluit Losseny; vervangt het wachten van 9 december 2026), en bij Circet wachten tot Sanne toegang geeft. Het bericht aan Mahir informeler en zonder de regie.
