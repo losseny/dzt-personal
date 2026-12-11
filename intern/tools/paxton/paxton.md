@@ -64,8 +64,8 @@ de boot, mails van Dennie over een klus). Dat blijft bij de klant, bijvoorbeeld
 
 | # | Vraag | Aan wie |
 |---|---|---|
-| PX-1 | Op welke Net2-versies draait Windows 11 24H2 (compatibiliteitsschema)? Belangrijk voor 6.09 op de nieuwe NUC van de Sherpa | zelf nakijken |
-| PX-2 | Geldt de eis "Entry minimaal 3.0 SR4" ook voor Net2 6.09, of alleen voor v7? | Paxton-support |
+| PX-1 | Op welke Net2-versies draait Windows 11 24H2? Belangrijk voor 6.09 op de nieuwe NUC van de Sherpa. Nagekeken door Claude op 11 december 2026: de Nederlandse compatibiliteitspagina noemt 6.09 niet en spreekt zichzelf tegen (tabel: v7 alleen Windows 10; tekst: "de huidige versie" ook Windows 11); de Engelse pagina noemt Windows 11 23H2 en 25H2 zonder Net2-versie, 24H2 niet. *Waarschijnlijk* wel, omdat Net2 vanaf 6.7 SR4 SQL 2022 gebruikt (de oorzaak van de mislukte installatie van 6.00 was SQL 2012) | gevraagd aan Paxton-support, 11 december 2026, 10:50 |
+| PX-2 | Geldt de eis "Entry minimaal 3.0 SR4" ook voor Net2 6.09, of alleen voor v7? | gevraagd aan Paxton-support, 11 december 2026, 10:50 (antwoord gevraagd vóór 12:00) |
 | PX-3 | Hoe verhoudt de "OEM SDK" in het artikel van Dennie over v7 zich tot "de SDK vervalt vanaf v7" van Paxton-support? | het artikel lezen; anders Dennie |
 | PX-4 | De Net2 Pro Training volgen? | Losseny, eventueel met Dennie |
 
@@ -75,3 +75,4 @@ de boot, mails van Dennie over een klus). Dat blijft bij de klant, bijvoorbeeld
   Paxton-support, de herinnering, "training voltooid" en de kennisdeling van Dennie vastgelegd; de bevestiging van de
   training, de antwoorden van de trainer en het stappenplan (md en PDF) hierheen verplaatst met `git mv`, links in
   `my-sherpa/my-sherpa.md` en `mail-overzicht-2026-12-04.md` aangepast.
+- **11 december 2026** (Claude): de compatibiliteitspagina's nagekeken voor PX-1 (geen uitsluitsel); vervolgvragen aan Paxton-support verstuurd (10:50), zie de [mail](mail/2026-12-10-updatepad-net2-vraag-en-antwoord-support.md) §3.

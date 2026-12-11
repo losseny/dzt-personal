@@ -179,7 +179,31 @@
 > Paxton Benelux
 > Korte Huifakkerstraat 34 | 4815 PS Breda | Nederland
 
-## 3. Wat erin staat (samenvatting Claude, 11 december 2026)
+## 3. Vervolgvragen van Losseny (11 december 2026, 10:50)
+
+Van Losseny aan support@paxton-benelux.com, cc Dennie en Jona; bericht `1a26482da34209eb` (09:50 UTC). Geschreven door
+Claude, op verzoek van Losseny ("laten we eerst een mail sturen naar paxton en kijken of ze op tijd reageren"; de termijn
+"voor 12" van Losseny); verstuurd na "verstuur maar". Losseny belde bewust nog niet.
+
+> Beste Jordi,
+>
+> Dank voor je snelle en uitgebreide antwoord. We volgen je advies en gaan naar 6.09 in plaats van v7, via 6.07.13622. We willen de update vandaag uitvoeren. Daarvoor hebben we nog een paar korte vragen:
+>
+> 1. Je schrijft dat Entry minimaal op firmware 3.0 SR4 moet zitten bij de nieuwste Net2-versies. Geldt dat ook voor 6.09, of alleen voor v7? En waar lezen we de firmwareversie op de Entry-apparaten af? (De 2.18 uit onze vorige mail is de versie van de Entry Configuration Utility op de server, niet per se die van de apparaten.)
+> 2. Zet de installer de database vanzelf over van SQL Server 2012 Express (6.00) via 2017 (6.07) naar 2022 (6.09), of moeten we daar zelf iets voor doen?
+> 3. Werkt de OEM Client Library van 6.00 nog met 6.09, of heeft de integratie een nieuwere versie van die bibliotheek nodig?
+> 4. Draait 6.09 op Windows 11 Pro 24H2? Die versie staat niet op de compatibiliteitspagina.
+> 5. Wat vervangt de SDK in v7, zodat we de leverancier van de integratie kunnen vragen naar een versie voor v7?
+>
+> Vraag 1 is voor ons het belangrijkst: daarvan hangt af of we vandaag kunnen beginnen. Als het lukt om vóór 12:00 te reageren, zou dat heel fijn zijn.
+>
+> Met vriendelijke groet,
+> Losseny Diaby
+> DZ Technologies
+
+Antwoord van Paxton: [onbekend] op 11 december 2026, 10:50.
+
+## 4. Wat erin staat (samenvatting Claude, 11 december 2026)
 
 | # | Wat Paxton zegt | Gevolg (voorstel Claude, nog geen besluit) |
 |---|---|---|
