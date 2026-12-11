@@ -39,4 +39,26 @@
 
 ---
 
-**Gevraagd:** akkoord van Dennie op 6.09 voor 11 december 2026. Antwoord: [onbekend] op 11 december 2026, 10:50.
+**Gevraagd:** akkoord van Dennie op 6.09 voor 11 december 2026.
+
+## Dennie, 11 december 2026, 10:51 (bericht `1a26483f8cd8af2f`, aan Losseny, cc Jona)
+
+> Hebben we crewboard nodig?
+
+(Handtekening en citaat weggelaten.) Geen akkoord en geen afwijzing; eerst de vraag of CrewBoard nodig is.
+
+## Losseny, 11 december 2026, 11:17 (bericht `1a2649bb7cd5fed5`, aan Dennie, cc Jona)
+
+Geschreven door Claude als concept; Losseny liet de zin over Entry herschrijven ("ook moeten we entry gaan updaten en dan
+de context erbij") en de slotzin "Dus vandaag 6.09, of vandaag niet updaten." weghalen; verstuurd na "verstuur maar".
+
+> Hoi Dennie,
+>
+> Dat weet ik nog niet. De dienst Net2 CrewBoard draait op de oude NUC en start automatisch, maar of de bemanning CrewBoard echt gebruikt, kan alleen de boot zeggen. Ik vraag het aan de ETO in de groep.
+>
+> Ook moeten we voor v7 Entry gaan updaten. Volgens Paxton moet de firmware van Entry bij de nieuwste Net2-versies minimaal op 3.0 SR4 zitten. Welke firmware er nu in de apparaten zit, weten we nog niet. Op de server staat de Entry Configuration Utility 2.18, en Paxton noemt dat "een hele oude firmware versie". Updaten gaat in vaste stappen die je niet mag overslaan (2.19, 2.21, 3.0 SR5, 3.1 SR1, dan de nieuwste). Bij elke stap kan een apparaat defect raken, en Paxton raadt aan het ter plaatse te doen. Of dit ook voor 6.09 geldt, heb ik Paxton gevraagd.
+>
+> Groet,
+> Losseny
+
+**Toezegging Losseny:** de ETO in de WhatsApp-groep vragen of de bemanning CrewBoard gebruikt (SH-19).

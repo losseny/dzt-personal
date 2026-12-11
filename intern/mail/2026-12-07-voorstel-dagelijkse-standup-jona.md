@@ -53,4 +53,13 @@
 
 **Toezegging Losseny (11 december 2026):** op ochtenden met een monk-blok begint dat blok na de stand-up. In de planning van
 week 50 staan de monk-blokken nog van 08:30 tot 12:30; vanaf week 51 rekening mee houden. De afspraken over de invulling
-volgen nog (Jona). Reacties van de anderen: [onbekend] op 11 december 2026, 10:23.
+volgen nog (Jona). Reacties van de anderen: zie hieronder.
+
+## Dennie, 11 december 2026, 10:52 (bericht `1a26484f09169749`, aan Losseny, cc Jona, Mahir en Jakub)
+
+> Top nodig mij ook uit, ik sluit aan wanneer ik kan.
+> Zolang jullie t noteren in het portaal of ff met mij delen dan ben ik op de
+> hoogte
+
+(Handtekening en citaat weggelaten.) Akkoord van Dennie; hij wil een uitnodiging. Wie die stuurt: niet gezegd,
+*waarschijnlijk* Jona (die stelde de stand-up voor).
