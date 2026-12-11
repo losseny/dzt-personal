@@ -346,7 +346,34 @@ goed" bleek daarna te kloppen (Losseny: "is bijgewerkt kwam gewoon later aan").
 > Losseny Diaby
 > DZ Technologies
 
-Antwoord: [onbekend] op 11 december 2026, 16:35.
+## 3h. Antwoord van Paxton-support (Jordi Snijders, 11 december 2026, 16:42)
+
+Bericht `1a265c589e4ddbe1` (15:42 UTC), aan Losseny, geen cc. Handtekening en citaten weggelaten. Geen reactie nodig.
+
+> Beste Losseny,
+>
+> Onze vragen:
+> 1. Hoe werken we het reservepaneel bij vanaf 2.18, nu op de Net2-server al een nieuwere Entry Configuration Utility staat? Kunnen we de oudere utility (2.19) opnieuw installeren, en moeten we de nieuwere daarvoor eerst verwijderen?
+> Dan moet je toch weer de huidige Entry versie deinstalleren en de oude 2.19 opnieuw installeren.
+>
+> 2. Mogen we het reservepaneel in plaats daarvan bijwerken vanaf een andere pc in hetzelfde VLAN (Windows 11, nog zonder Entry-software), door daar stap voor stap 2.19, 2.21, 3.0 SR5, 3.1 SR1 en de nieuwste te installeren?
+> Dit zou wel moeten kunnen als het binnen hetzelfde Vlan betreft.
+> Echter kan er maar 1 pc tegelijk met de Entry software op een netwerk tegelijk ingelogd zijn.
+>
+> 3. Ziet een oudere utility ook het paneel dat al op de nieuwste versie staat, en kan die daar iets mee doen? We zouden bij de firmware-update steeds alleen het reservepaneel aanvinken.
+> Als het goed is ziet men wel alle Entry modules in de software maar is het heel belangrijk om alleen de juiste paneel aan te vinken hierin.
+> Het updaten van een paneel met een hele nieuwe versie naar een hele oude versie (grote downgrade) kan er voor zorgen dat een Entry paneel stuk gaat.
+> Dus nooit downgraden van de Entry modules.
+>
+> 4. Kan het reservepaneel na de update weer hetzelfde vaste IP-adres en dezelfde instellingen krijgen als het paneel in gebruik, zodat het een reserve blijft die we bij een storing direct kunnen wisselen?
+> In principe heeft het Entry systeem alleen IPV6 adressen nodig om te kunnen functioneren.
+> Moeten de Entry panelen niet alleen naar onze monitoren bellen maar ook na onze Entry App of SIP bellen dan moet IPV4 ook aanstaan.
+> Het is belangrijk om te weten dat meerdere toestellen niet hetzelfde IPV4 adres krijgen om een IP conflict te voorkomen.
+>
+> Met vriendelijke groet,
+>
+> Jordi Snijders
+> Technical and Sales Support Benelux
 
 ## 4. Wat erin staat (samenvatting Claude, 11 december 2026)
 

@@ -646,6 +646,24 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
 | [ ] | K8 | Kopiëren van de NUC naar kantoor | open |
 | [ ] | Dennie | Laten weten dat het v7 wordt (zijn akkoord van 11:56 was op 6.09) | open |
 
+**Stand van fase A, 11 december 2026, rond 16:50** (lijst van Claude; gezegd door Losseny: "misschien is klaarzetten nog niet
+helemaal klaar"):
+
+| | Stap | Stand |
+|---|---|---|
+| [x] | K1, bericht aan de boot | gedaan |
+| [x] | Code van Entry | werkt (de code van zes cijfers) |
+| [x] | Downloads en overzetten | gedaan; alles Valid, Redist goed |
+| [x] | E0 en B0 | gedaan |
+| [ ] | **K3, wachtwoord Net2-operator "System engineer"** | **[onbekend]**; nodig voor K5, U3 en U4 |
+| [ ] | K4, nulmeting | niet gemeld |
+| [ ] | K5, schermafdrukken Triggers and Actions en Server Configuration Utility | niet gemeld |
+| [ ] | K6, CrewBoard | dienst stoppen vóór U1; uitschakelen of niet: niet besloten |
+| [ ] | K7, Entry en disarming | niet nagekeken |
+| [ ] | K8, kopiëren naar kantoor | niet gemeld |
+| [ ] | Dennie laten weten dat het v7 wordt | niet gemeld |
+| [ ] | De CTO vragen hoe lang hij beschikbaar is (voor U5) | niet gevraagd |
+
 ### Fase B: Entry bijwerken (zodra de code werkt, met de CTO bij de toestellen)
 
 1. Per toestel de firmware weten: dat bepaalt bij welke stap je begint. **Paneel in gebruik: 2.18.6912**, dus vijf stappen:
@@ -655,7 +673,7 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
    paneel in gebruik bevestigd op 10.1.33.122, SIP registered. Manier voor het reservepaneel nog te kiezen. Na elke
    stap nakijken: SIP-status "registered" en bellen werkt.
 2. De instellingen van elk toestel vastleggen. **Paneel in gebruik: gedaan** (B0, rond 15:35; [bron](bronnen/2026-12-11-entry-instellingen-voor.md)): ingelogd in de utility 2.18 (site "Default", de code van zes cijfers; die van vier cijfers werkt niet), paneel SHERPA [7356108] zichtbaar, zeven tabbladen vastgelegd, niets gewijzigd. Open: welke SIP-server het paneel gebruikt; welke controller bij "Control unit serial number" hoort; het bestand van het welkomstbeeld.
-   **Stand:** B1 (2.18 naar 2.19) **gelukt** om 15:53 ([bron](bronnen/2026-12-11-entry-b1.md)): paneel op 2.19.8012, 10.1.33.122, SIP registered. ~~Open voor B1: test oproep en tag, instellingen vergelijken met B0.~~ Gedaan en klopt (Losseny); **B1 klaar**. **B2 (2.21), B3 (3.0 SR5) en B4 (3.1 SR1) klaar** ([bron](bronnen/2026-12-11-entry-b2-b4.md)); bij B4 kwam de melding pas later binnen; instellingen kloppen (Losseny). ~~Volgende: B5, de nieuwste (4.3).~~ **B5 (4.3) uitgevoerd** (Losseny, rond 16:45); controle open ("about", oproep, tag, logo en namenlijst; utility vergelijken met B0). Daarmee voldoet het paneel in gebruik aan de eis van Paxton (minimaal 3.0 SR4). **Volgende: fase C (Net2).** Mogelijk blokkerend: het wachtwoord van de Net2-operator "System engineer" (K3), [onbekend]. **Reservepaneel:** blijft los tot Paxton antwoordt (PX-7, gevraagd 16:19); het paneel in gebruik blijft in dienst (vraag van de CTO, rond 16:00). SIP-server op siteniveau: 10.1.44.20:5060 ([B0](bronnen/2026-12-11-entry-instellingen-voor.md)).
+   **Stand:** B1 (2.18 naar 2.19) **gelukt** om 15:53 ([bron](bronnen/2026-12-11-entry-b1.md)): paneel op 2.19.8012, 10.1.33.122, SIP registered. ~~Open voor B1: test oproep en tag, instellingen vergelijken met B0.~~ Gedaan en klopt (Losseny); **B1 klaar**. **B2 (2.21), B3 (3.0 SR5) en B4 (3.1 SR1) klaar** ([bron](bronnen/2026-12-11-entry-b2-b4.md)); bij B4 kwam de melding pas later binnen; instellingen kloppen (Losseny). ~~Volgende: B5, de nieuwste (4.3).~~ **B5 (4.3) klaar**: paneel op 4.02.16916, SIP registered, utility "All devices are up to date", de CTO: alles werkt. Daarmee voldoet het paneel in gebruik aan de eis van Paxton (minimaal 3.0 SR4). **Volgende: fase C (Net2).** Mogelijk blokkerend: het wachtwoord van de Net2-operator "System engineer" (K3), [onbekend]. **Reservepaneel:** Paxton antwoordde om 16:42 (PX-7): bijwerken vanaf de **nieuwe NUC** kan (hetzelfde VLAN), met de utility op de oude NUC dicht (één pc tegelijk ingelogd); bij Details... **alleen het reservepaneel (7540789) aanvinken, nooit SHERPA [7356108]** (downgrade kan het paneel kapotmaken); tijdens de update IPv4 op het reservepaneel uit of een ander vrij adres (nooit twee keer 10.1.33.122); daarna terug op .122 en los als reserve (voorstel Claude). Nog niet gepland; het paneel in gebruik blijft in dienst (vraag van de CTO, rond 16:00). SIP-server op siteniveau: 10.1.44.20:5060 ([B0](bronnen/2026-12-11-entry-instellingen-voor.md)).
 3. Per stap: de utility van die versie installeren op de oude NUC, inloggen met de code, alle toestellen bijwerken (één
    tegelijk, de CTO kijkt na), dan pas de volgende stap. Pad: 2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste (Paxton, 09:36 en 13:19).
 4. Mislukt een toestel: opnieuw proberen; anders een factory reset en opnieuw instellen (Paxton, 12:06).
@@ -1239,3 +1257,4 @@ nog niet nagegaan.
 - **11 december 2026** (Losseny, middag): B2 tot en met B4 klaar, paneel in gebruik op 3.1 SR1, instellingen kloppen; reservepaneel wacht op Paxton (mail 16:19); het paneel in gebruik blijft in dienst.
 - **11 december 2026** (Losseny, rond 16:45): B5, Entry-paneel in gebruik bijgewerkt naar 4.3; controle nog open. Volgende: fase C; K3 (wachtwoord System engineer) onbekend.
 - **11 december 2026** (na 16:45): controleverzoek voor 4.3 aan de CTO verstuurd; de CTO vroeg wat de namenlijst is (uitleg opgesteld). Uitslag nog open.
+- **11 december 2026** (16:42 tot 16:50): B5 klaar (Entry 4.02.16916, alles werkt); Paxton beantwoordde PX-7 (reservepaneel vanaf de nieuwe NUC, nooit downgraden); stand van fase A vastgelegd, K3 nog onbekend.
