@@ -660,7 +660,14 @@ Gevraagd aan de CTO (WhatsApp, opgesteld door Claude; of verstuurd: [onbekend]):
 
 > Thanks a lot for your help today! The intercom update is done and everything works. Would you be okay with us doing the door software (Net2) update on Monday instead of today? Then we have enough time if something comes up.
 
-Antwoord van de CTO: [onbekend]. Tot maandag: Entry op 4.02.16916 met Net2 6.00 (de CTO: alles werkt); reservepaneel los;
+**Antwoord van de CTO** (WhatsApp, geplakt door Losseny): *"Sure yeah no worries. same time in the morning?"* **Besluit:**
+fase C op **maandag 14 december 2026, de CTO aan boord om 07:30 hun tijd = 13:30 Nederlandse tijd** (zelfde tijd als 11 december).
+Antwoord van Losseny (opgesteld door Claude, met de weekendwens van Losseny; verstuurd: [onbekend]):
+
+> Yes, same time works great. Thanks, and have a great weekend!
+
+**Voor maandag** (voorstel Claude): vóór 13:30 wat zonder de CTO kan (fase A, U1 tot en met U4); om 13:30 U5 en U6 met de CTO
+bij de deuren; daarna U7. Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend] (duur niet gemeten). Tot maandag: Entry op 4.02.16916 met Net2 6.00 (de CTO: alles werkt); reservepaneel los;
 installatiebestanden staan klaar. K5, K7, K8 en K6 kunnen zonder risico vóór maandag.
 
 | Stap | Wat je doet | Klaar als |
@@ -1332,3 +1339,4 @@ nog niet nagegaan.
 - **11 december 2026** (Losseny): inventory-VOOR-V7.json ontbreekt; acus-VOOR-V7.csv en net2-users.csv bestaan. K4 klaar; volgende K5.
 - **11 december 2026** (Losseny: "ja zet het in het dossier en merge maar"): §2s, het geldende plan rond 17:15; §2r gemarkeerd als vervangen.
 - **11 december 2026** (Losseny, vrijdagavond): voorstel Net2-update op maandag 14 december 2026; akkoord van de CTO gevraagd.
+- **11 december 2026** (de CTO): akkoord met maandag 14 december 2026, zelfde tijd (07:30 hun tijd, 13:30 Nederlandse tijd).
