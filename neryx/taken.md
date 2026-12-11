@@ -244,6 +244,21 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 
 ## Ideeën voor later (geen taak)
 
+### Neryx bewaakt of de toegang op afstand (TeamViewer) werkt
+
+- **Wat:** Neryx meldt wanneer TeamViewer op een bewaakte computer niet meer draait of niet bereikbaar is, zodat DZT het weet
+  vóórdat er iemand bij moet, en iemand ter plaatse het nog op tijd kan herstarten.
+- **Van wie en wanneer:** idee van Claude, 11 december 2026, op de vraag van Losseny of er betere oplossingen zijn voor het
+  steeds wegvallen van TeamViewer. **Gezegd door Losseny, 11 december 2026:** *"leg 4 sowieso vast"*. Vastgelegd als idee; geen
+  besluit om het te bouwen.
+- **Aanleiding** (gezegd door Losseny, 11 december 2026): TeamViewer valt vaker weg, ook bij de Sherpa (op 11 december 2026 geen
+  toegang tot de oude NUC tot de CTO aan boord is); de oorzaak is nooit onderzocht. Eerdere voorvallen: 7 december 2026
+  "toegang geblokkeerd" op beide NUC's van de Sherpa ([../my-sherpa/my-sherpa.md](../my-sherpa/my-sherpa.md) §2g); de
+  ronde TV-2026-1017 ([../intern/teamviewer-tv-2026-1017.md](../intern/teamviewer-tv-2026-1017.md)).
+- **Past bij:** "Monitoring van andere beveiligingsplatformen, niet alleen Milestone" hieronder.
+- **Nog uit te zoeken:** wat Neryx precies zou meten (draait de dienst, is het apparaat online in TeamViewer) en of dat kan
+  zonder de TeamViewer-API; [onbekend].
+
 ### Monitoring van andere beveiligingsplatformen, niet alleen Milestone (toekomstbeeld)
 
 - **Wat:** Neryx breder inzetten dan Milestone XProtect: ook andere beveiligingsplatformen bewaken en herstellen, zoals
