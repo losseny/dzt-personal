@@ -661,13 +661,25 @@ het concept voor paxton" na het voorstel van Claude):
 | 1b. Lager | Vandaag geen update van Net2. Met de CTO een call over de Entry-update: risico, factory reset, wie er heen moet als het misgaat (Dennie, 11:39). Eerst Entry in stappen bijwerken, dan Net2 | een besluit met de klant |
 
 
-### Fase 2: voorbereiden (raakt de deuren niet; nu beginnen)
+### Fase 2: klaarzetten (raakt de deuren niet; nu tot ongeveer 13:00)
 
-1. De installatiebestanden van 6.07.13622 en 6.09 downloaden (links in de mail van Paxton, niet hier: ze bevatten een sleutel).
-2. Op de oude NUC: de Triggers and Actions per regel vastleggen met een schermafdruk (SH-11); in Entry kijken wat er met
-   disarming gebeurt (SH-12); de firmwareversie van Entry zoeken (SH-16).
+*Lijst opgesteld door Claude, 11 december 2026, rond 12:00, uit dit plan en het runbook van Dennie (fase 0 en fase 6:
+nulmeting, operatorrechten); op verzoek van Losseny ("laten we beginnen met alles klaar zetten", "ja zet het in het dossier").
+Alles op de oude NUC via TeamViewer, behalve K1. Afvinken door Losseny.*
 
-Dit levert ook iets op als de update vandaag niet doorgaat.
+| | Stap | Wat je doet | Wat je bereikt |
+|---|---|---|---|
+| [ ] | K1 | Het WhatsApp-bericht aan de bemanning sturen: om 07:30 hun tijd (13:30 Nederlandse tijd) de firmware van elke Entry-buitenpost aflezen (twee keer sterretje, installateurscode, belknop, Info) en vragen of ze de installateurscode hebben | de bemanning heeft tijd om de code te zoeken; zonder aflezing geen besluit |
+| [ ] | K2 | De installatiebestanden van 6.07.13622 en 6.09 downloaden op de oude NUC, bijvoorbeeld naar `C:\DZT\Net2Install\` (links in de mail van Paxton van 09:36, niet hier); nakijken dat de downloads compleet zijn | de bestanden staan klaar |
+| [ ] | K3 | Nakijken of je in Net2 kunt inloggen met een operator met System Engineer- of Supervisor-rechten (de installer vraagt dat bij een upgrade vanaf een versie onder 6.9, runbook fase 6) | de installer loopt niet vast op een login |
+| [ ] | K4 | Nulmeting: `.\DZT-Net2Migrate-v1.0.ps1 -Phase Inventory -Label VOOR-609` en `.\DZT-Net2UserExport-v1.1.ps1 -AsSystem` (als SYSTEM; uitvoer in `C:\DZT\Net2Migrate`) | een stand om na de update mee te vergelijken (Compare) |
+| [ ] | K5 | Schermafdrukken: elke regel van Triggers and Actions (SH-11) en de tabbladen van de Server Configuration Utility (rest van A3), in `C:\DZT\Net2Migrate\screenshots` | wat niet in de kopie zit, ligt vast |
+| [ ] | K6 | *Voorstel Claude:* CrewBoard veiligstellen: de map `C:\Program Files (x86)\IntoAccess\Net2CrewBoard\` kopiëren naar `C:\DZT\`, met een schermafdruk van de dienst (eigenschappen, account) | de oude configuratie is er als CrewBoard na de update niet start |
+| [ ] | K7 | Entry en disarming (SH-12): in Net2 en de Entry Configuration Utility kijken of er iets met disarming of een alarm is ingesteld | je weet wat je na de update moet testen |
+| [ ] | K8 | Nakijken dat je van de NUC naar de kantoorserver kunt kopiëren (de weg van U1) | bij U1 staat de back-up meteen buiten het schip |
+
+**Bewust nog niet:** Create copy (U1) en controllers uitvinken (U2). Create copy stopt SQL en de Net2-diensten even; beide
+pas bij "ga" na 13:30. **Volgorde:** K1 eerst; K2 en K4 kunnen lopen terwijl je K5 tot en met K7 doet.
 
 ### Fase 3: de update op de oude NUC (alleen bij "ga")
 
@@ -1094,3 +1106,4 @@ nog niet nagegaan.
 - **11 december 2026** (gezegd door Losseny: "heb hem gestuurd in de groep"): de vraag of de bemanning CrewBoard gebruikt staat in de WhatsApp-groep (SH-19).
 - **11 december 2026** (Losseny: "ja zet het in het dossier"; gezegd door Losseny: voorbereiding nog niet gedaan, iemand aan boord om 07:30 EST): §2p, het plan voor 11 december 2026 bijgesteld naar 6.09; U5 en U6 om 13:30 in plaats van 15:00; ga of geen ga rond 12:00. §2n gemarkeerd als vervangen.
 - **11 december 2026** (Paxton 11:33, Dennie 11:39, Losseny 11:50): de Entry-eis van 3.0 SR4 geldt ook voor 6.09; de update kan vandaag alleen door als Entry al zo hoog staat (om 13:30 aflezen, SH-16). Dennie wil een mislukte Entry-update laten definiëren en de risico's met de CTO bespreken, eventueel in een call; Paxton gevraagd naar herstel (PX-5). §2p bijgesteld.
+- **11 december 2026** (Losseny: "ja zet het in het dossier"): fase 2 van §2p vervangen door de lijst K1 tot en met K8 om de update klaar te zetten (afvinklijst).
