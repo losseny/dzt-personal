@@ -623,9 +623,63 @@ Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fa
 | Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
 | Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
 
+## 2r. Het geldende plan voor 11 december 2026 (v7, eerst Entry), stand rond 13:50
+
+*Opgesteld door Claude op verzoek van Losseny ("laten we weer kijken naar de hele plan", "ja zet het in het dossier").
+**Dit is het geldende plan**; §2p en §2q blijven staan als geschiedenis en als bron. Bronnen: §2q (besluit v7, de CTO,
+Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
+
+### Fase A: klaarzetten
+
+| | Stap | Wat je doet | Stand |
+|---|---|---|---|
+| [x] | K1 | Bericht aan de boot | verstuurd; de CTO kan aanwezig zijn |
+| [ ] | Code | De CTO test de code op een Entry-buitenpost en leest per toestel de firmware af (buiten- en binnenposten) | loopt; zonder werkende code geen Entry en dus geen Net2 |
+| [ ] | Downloads | Net2 v7 (www.paxton.info/1438) en de Entry-utilities 2.19, 2.21, 3.0 SR5, 3.1 SR1 en de nieuwste (links in de mail van Paxton van 09:36) | open; Net2 6.07.13622 staat op de Mac (gedeelde map); 6.09 niet meer nodig |
+| [ ] | Overzetten | De bestanden via TeamViewer naar de oude NUC, bijvoorbeeld `C:\DZT\Net2Install\` | open |
+| [ ] | E0 | Op de oude NUC: welke apparaten via IPv6; hoeveel Entry-toestellen. Inloggen in de utility pas met de code | open; toegang tot beide NUC's is er weer |
+| [ ] | K3 | Operator voor Net2 met System Engineer- of Supervisor-rechten | open; de CTO: "unsure about the net2 software inside the server" |
+| [ ] | K4 | Nulmeting (Inventory, gebruikersexport) | open |
+| [ ] | K5 | Schermafdrukken: Triggers and Actions, Configuration Utility | open |
+| [ ] | K6 | CrewBoard | opnieuw bekijken: niet in gebruik (de CTO) en werkt niet met v7; wat er met de dienst gebeurt: niet besloten |
+| [ ] | K7 | Entry en disarming nakijken | open |
+| [ ] | K8 | Kopiëren van de NUC naar kantoor | open |
+| [ ] | Dennie | Laten weten dat het v7 wordt (zijn akkoord van 11:56 was op 6.09) | open |
+
+### Fase B: Entry bijwerken (zodra de code werkt, met de CTO bij de toestellen)
+
+1. Per toestel de firmware weten: dat bepaalt bij welke stap je begint.
+2. De instellingen van elk toestel vastleggen.
+3. Per stap: de utility van die versie installeren op de oude NUC, inloggen met de code, alle toestellen bijwerken (één
+   tegelijk, de CTO kijkt na), dan pas de volgende stap. Pad: 2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste (Paxton, 09:36 en 13:19).
+4. Mislukt een toestel: opnieuw proberen; anders een factory reset en opnieuw instellen (Paxton, 12:06).
+
+### Fase C: Net2 bijwerken (na fase B)
+
+| Stap | Wat je doet |
+|---|---|
+| U1 | Create copy (6.00), nakijken dat SQL en Net2 weer draaien, de kopie van het schip af |
+| U2 | De twee deuren (`.85`, `.86`) uitvinken in de Configuration Utility |
+| U3 | 6.07.13622 installeren, nakijken (gebruikers, deuren) |
+| U4 | **v7** installeren (de installer vraagt om de operator en herstarts; SQL naar 2022) |
+| U5 | Met de CTO de deuren één voor één weer aanvinken (nieuwe firmware, niet onderbreken) |
+| U6 | Per deur een tag testen (CrewBoard testen hoeft niet meer) |
+| U7 | SQL op automatisch; nieuwe Create copy van v7 |
+
+**Terugvallen:** mislukt U3 of U4, dan 6.00 terugzetten met de kopie van U1.
+
+### Risico's
+- TeamViewer valt weg, vooral bij de herstarts in U4 en bij de Entry-updates. Of de nieuwe NUC als springplank kan (Remote
+  Desktop naar de oude): niet nagekeken.
+- De code werkt niet: dan eerst Paxton vragen of een reset met het zwarte knopje de instellingen laat staan.
+
+### Nog onbekend
+Of de code werkt en welke firmware elk toestel heeft; hoeveel Entry-toestellen er zijn; de operator voor Net2 (K3); wat er
+met de CrewBoard-dienst gebeurt; hoe lang de CTO beschikbaar is.
+
 ## 2q. Stand op 11 december 2026, rond 13:40: v7, CrewBoard niet in gebruik, de installateurscode
 
-*Vastgelegd door Claude op verzoek van Losseny ("leg dit vast en merge maar"). Gaat voor §2p waar ze verschillen.*
+*Vastgelegd door Claude op verzoek van Losseny ("leg dit vast en merge maar"). Gaat voor §2p waar ze verschillen. Het geldende plan staat sinds 13:50 in §2r.*
 
 **Besluit Losseny, 11 december 2026:** *"oke dan gaan we gewoon voor v7 gelijk"*. Aanleiding: de CTO zegt dat de bemanning
 CrewBoard niet gebruikt ([bron](bronnen/2026-12-11-whatsapp-cto-crewboard-code-en-test.md)); Paxton raadde 6.09 alleen aan
@@ -663,6 +717,8 @@ per stap; downloaden nu (voorstel Claude: dan geen wachttijd tussen de stappen t
 | 4 | Werkt een reset met het zwarte knopje zonder dat de instellingen verloren gaan? (alleen als de code niet werkt) | Paxton |
 
 ## 2p. Plan voor vrijdag 11 december 2026, bijgesteld naar 6.09 (geldt vanaf 11 december 2026, rond 11:30)
+
+**Vervangen op 11 december 2026, rond 13:50, door §2r** (v7, eerst Entry). Hieronder de geschiedenis.
 
 *Opgesteld door Claude, 11 december 2026, op verzoek van Losseny ("laten we de plan van sherpa nog eens bekijken", daarna
 "ja zet het in het dossier"). Vervangt §2n voor deze dag; §2n blijft staan als geschiedenis.* Bronnen: het antwoord van
@@ -1166,3 +1222,4 @@ nog niet nagegaan.
 - **11 december 2026** (Dennie 11:56 akkoord; besluit Losseny rond 12:15: vandaag zoveel mogelijk bijwerken, ook Entry; Paxton 12:06; vraag Losseny 12:21): stappen E0 tot en met E2 in fase 2 van §2p; SH-15 klaar (akkoord Dennie).
 - **11 december 2026** (gezegd door Losseny: "heb het bericht in de groep gestuurd"): het bericht over Entry en Net2 vandaag staat in de WhatsApp-groep; K1 afgevinkt.
 - **11 december 2026** (besluit Losseny: v7; de CTO: CrewBoard niet in gebruik, aanwezig, code onbekend; bericht van de CTO van 9 december 2026 met een mogelijke code, weggelaten; Paxton 13:19): §2q.
+- **11 december 2026** (Losseny: "ja zet het in het dossier en merge maar"): §2r, het geldende plan (v7, eerst Entry); §2p gemarkeerd als vervangen.
