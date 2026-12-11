@@ -790,7 +790,7 @@ wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat 
 | SH-16 | De firmwareversie van de Entry-apparaten aan boord nakijken (niet de Configuration Utility) | vóór U4 | Losseny en Jona |
 | SH-17 | In het compatibiliteitsschema van Paxton nakijken of 6.09 op Windows 11 24H2 draait (voor de nieuwe NUC) | vóór de verhuizing | Losseny |
 | SH-18 | IntoAccess vragen of er een versie van CrewBoard is die met v7 werkt (WebAPI), zodat later toch v7 kan | later | [onbekend]; voorstel Losseny of Dennie |
-| SH-19 | De ETO in de WhatsApp-groep vragen of de bemanning CrewBoard gebruikt. Bepaalt of v7 later kan zonder CrewBoard (vraag van Dennie, 11 december 2026, 10:51) | 11 december 2026 | Losseny |
+| SH-19 | De ETO in de WhatsApp-groep vragen of de bemanning CrewBoard gebruikt. Bepaalt of v7 later kan zonder CrewBoard (vraag van Dennie, 11 december 2026, 10:51). **Gevraagd** in de groep, 11 december 2026 ([bericht](bronnen/2026-12-11-whatsapp-vraag-crewboard.md)); wacht op antwoord | 11 december 2026 | Losseny |
 
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
 - De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
@@ -1025,3 +1025,4 @@ nog niet nagegaan.
 - **11 december 2026** (uitnodiging van Dennie, 10 december 2026, 23:09): agenda-afspraak "Sherpa paxton upgrade" op 11 december 2026 van 12:00 tot 18:30, voor Losseny en Jona (de Meet-link staat in de uitnodiging, niet hier).
 - **11 december 2026** (verstuurd door Claude op verzoek van Losseny): 10:48 mail aan Dennie (cc Jona) met de route naar 6.09 en de vraag om akkoord (SH-15); 10:50 vervolgvragen aan Paxton-support (cc Dennie en Jona) over Entry bij 6.09, de SQL-overgang, de OEM Client Library, Windows 11 en de vervanger van de SDK; antwoord gevraagd vóór 12:00. Losseny belt Paxton bewust nog niet (gezegd door Losseny, 11 december 2026).
 - **11 december 2026** (Dennie 10:51, Losseny 11:17, verstuurd door Claude): Dennie vraagt of CrewBoard nodig is; antwoord: onbekend, Losseny vraagt het aan boord (SH-19); voor v7 moet ook Entry in stappen omhoog. Nog geen akkoord op 6.09.
+- **11 december 2026** (gezegd door Losseny: "heb hem gestuurd in de groep"): de vraag of de bemanning CrewBoard gebruikt staat in de WhatsApp-groep (SH-19).
