@@ -324,6 +324,30 @@ vragen beantwoord; Claude, 11 december 2026).
 > Jordi Snijders
 > Technical and Sales Support Benelux
 
+## 3g. Vraag van Losseny over het reservepaneel (11 december 2026, 16:19)
+
+Bericht `1a265b042e1c7494` (15:19 UTC), aan support@paxton-benelux.com, cc Dennie en Jona. Geschreven door Claude als concept,
+verstuurd na "verstuur maar". Let op: verstuurd terwijl de melding van 3.1 SR1 nog niet binnen was; de zin "Elke stap ging
+goed" bleek daarna te kloppen (Losseny: "is bijgewerkt kwam gewoon later aan").
+
+> Beste Jordi,
+>
+> Dank voor je hulp vandaag. Het Entry-paneel dat in gebruik is, hebben we vanaf de Net2-server stap voor stap bijgewerkt: 2.18 > 2.19 > 2.21 > 3.0 SR5 > 3.1 SR1. Elke stap ging goed. De laatste stap naar de nieuwste versie doen we nu.
+>
+> Aan boord is ook een reservepaneel van hetzelfde type (touchscreen). Dat staat nog op 2.18.6912 en heeft hetzelfde vaste IP-adres als het paneel in gebruik. We geven het tijdelijk een ander adres, zodat beide panelen op het netwerk kunnen.
+>
+> Onze vragen:
+> 1. Hoe werken we het reservepaneel bij vanaf 2.18, nu op de Net2-server al een nieuwere Entry Configuration Utility staat? Kunnen we de oudere utility (2.19) opnieuw installeren, en moeten we de nieuwere daarvoor eerst verwijderen?
+> 2. Mogen we het reservepaneel in plaats daarvan bijwerken vanaf een andere pc in hetzelfde VLAN (Windows 11, nog zonder Entry-software), door daar stap voor stap 2.19, 2.21, 3.0 SR5, 3.1 SR1 en de nieuwste te installeren?
+> 3. Ziet een oudere utility ook het paneel dat al op de nieuwste versie staat, en kan die daar iets mee doen? We zouden bij de firmware-update steeds alleen het reservepaneel aanvinken.
+> 4. Kan het reservepaneel na de update weer hetzelfde vaste IP-adres en dezelfde instellingen krijgen als het paneel in gebruik, zodat het een reserve blijft die we bij een storing direct kunnen wisselen?
+>
+> Met vriendelijke groet,
+> Losseny Diaby
+> DZ Technologies
+
+Antwoord: [onbekend] op 11 december 2026, 16:35.
+
 ## 4. Wat erin staat (samenvatting Claude, 11 december 2026)
 
 | # | Wat Paxton zegt | Gevolg (voorstel Claude, nog geen besluit) |
