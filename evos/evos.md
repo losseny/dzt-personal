@@ -26,7 +26,15 @@ Evos verhoogde de PO (1 december 2026); de SFP is binnen (Dennie, 3 december 202
 
 - [mail/2026-12-09-cam14-48vdc-aansluitblokje.md](mail/2026-12-09-cam14-48vdc-aansluitblokje.md)
 
+## Licentie (11 december 2026)
+
+Dennie vraagt Jona, Mahir en Losseny in het portaal na te kijken of de Milestone-licentie (SLC) van Evos al op het account van
+DZT staat; zonder die licentie kan de extra device license voor CAM14 niet besteld worden en is de inbedrijfstelling op
+15 december 2026 "voor niks" ([mail](mail/2026-12-11-milestone-licentie-slc-dennie.md)). Dennie vroeg Milestone om een
+bevestiging uiterlijk maandagochtend 14 december 2026. Wie het nakijkt: niet verdeeld. Stand: [onbekend].
+
 ## Logboek
 
 - **9 december 2026** (Losseny vroeg alles vast te leggen; Claude schreef): eerste versie, na de mail van Dennie over het
   aansluitblokje.
+- **11 december 2026** (mail van Dennie, 13:31): licentie nakijken in het portaal vóór 15 december 2026.

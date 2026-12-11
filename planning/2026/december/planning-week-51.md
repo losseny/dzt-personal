@@ -11,6 +11,18 @@ vaste afspraken**; de volledige weekplanning nog maken (skill `weekplanning`).
 | Dagelijkse stand-up | werkdagen 09:30 tot 09:45 | uitnodiging van Jona, 11 december 2026 |
 | WBSO-aanvraag: concept van SubVice nalezen | als het binnenkomt; deadline aanvraag vrijdag 18 december 2026 | mail van Thomas, 11 december 2026 |
 
+## Nieuw op 11 december 2026 (mails, nog in te plannen)
+
+| Wat | Termijn | Bron |
+|---|---|---|
+| **WBSO: het concept van SubVice kritisch lezen en feedback geven** (aantal medewerkers p. 1, 1.200 uren, uren voor Mahir, tweede ontwikkelaar later) | SubVice wil uiterlijk **17 december 2026** indienen | [../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md](../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md) |
+| Evos: in het portaal nakijken of de licentie al op DZT staat | vóór dinsdag 15 december 2026 | [../../../evos/mail/2026-12-11-milestone-licentie-slc-dennie.md](../../../evos/mail/2026-12-11-milestone-licentie-slc-dennie.md) |
+| Monitoringmeldingen: de werkwijze opzetten (akkoord Dennie) en Dennie laten weten wat je van hem verwacht | niet genoemd | [../../../intern/mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md](../../../intern/mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md) |
+| Neryx: back-up naar R2 (na de bucket van Jona) | niet genoemd | [../../../neryx/taken.md](../../../neryx/taken.md) taak 8 |
+| Circet: onderhoud LV PC Hooftstraat in januari inplannen met Barry Möller | datum vóór januari | [../../../circet/circet.md](../../../circet/circet.md) |
+| Dennie antwoorden over de klantdocumentatie in Drive | niet genoemd | [../../../intern/mail/2026-12-11-klantdocumentatie-drive-dennie.md](../../../intern/mail/2026-12-11-klantdocumentatie-drive-dennie.md) |
+| Jona reageren op het voorstel om tickets te sluiten met een opmerking | niet genoemd | [../../../intern/mail/2026-12-11-voorstel-tickets-sluiten-jona.md](../../../intern/mail/2026-12-11-voorstel-tickets-sluiten-jona.md) |
+
 ## Maandag 14 december: de Sherpa
 
 *Voorstel Claude; volgorde uit §2s.*
@@ -26,3 +38,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 ## Logboek
 
 - **11 december 2026** (Losseny: "leg het vast en merge maar"; Claude schreef): eerste versie met de vaste afspraken.
+- **11 december 2026** (Claude, na het ophalen van de mail): nieuwe punten uit de mails van 11 december 2026 toegevoegd.

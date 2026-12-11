@@ -46,3 +46,21 @@
 - Jona heeft geantwoord: voorkeur voor optie 3, met een idee voor een stand-up met transcriber en een stand-up-skill. Dat is een voorstel van Jona, geen besluit.
 - In de thread staat geen antwoord van Losseny of van Mahir.
 - De zes tickets (SER-858 tot en met SER-863) hebben volgens de mail geen eigenaar; de mail wijst ze aan niemand toe.
+
+## Aanvulling 11 december 2026 (opgehaald door Claude)
+
+**Losseny aan Dennie, cc Jona en Mahir, 6 december 2026, 10:28** (bericht `1a24aae829af1b74`; kern): voorkeur voor een
+combinatie van optie 2 en 3: per dag of week één verantwoordelijke die de meldingen in de gaten houdt en toewijst, tijdens de
+stand-up en in het portaal; escalatie na bijvoorbeeld 4 uur zonder eigenaar (mail, duidelijk op de homepage van het portaal,
+periodiek terug); een ticket met een eigenaar kan een ander niet meer oppakken. Volledige tekst in Gmail.
+
+**Dennie aan Losseny, cc Jona en Mahir, 11 december 2026, 13:12** (bericht `1a26505855ad563d`; letterlijk, handtekening en citaat
+weggelaten):
+
+> Hoi Losseny,
+>
+> Ok zet het maar op en laat mij maar weten wat je van mij verwacht.
+
+**Besluit Dennie, 11 december 2026:** akkoord met het voorstel van Losseny. **Gevraagd** (Dennie aan Losseny): het opzetten, en
+Dennie laten weten wat Losseny van hem verwacht. Termijn: niet genoemd.
+

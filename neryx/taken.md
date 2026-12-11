@@ -242,6 +242,15 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - [ ] Dennie laten weten wanneer stap 3 past.
 - [ ] De code lezen (`agent/collectors/switch.py`, `runbook/context.py`, `_poe_action`, `set_poe`) en de gaten dichten op een branch.
 
+### 8. Nachtelijke databaseback-up naar DZT-opslag (R2): eerste upload, hersteltest, melding
+
+- **Van wie:** Dennie, mail van 11 december 2026, 13:16 ([mail](mail/2026-12-11-nachtelijke-databaseback-up-dennie.md)).
+- **Eerst Jona:** een privé-R2-bucket in het DZT-account, met een token alleen voor die bucket; token en herstelsleutel in
+  1Password.
+- **Daarna Losseny:** de eerste upload; de kopie uit R2 terugzetten in een aparte testdatabase; Dennie melden zodra de eerste
+  geplande nachtelijke run is gelukt én getest is dat een mislukte of gemiste run een melding naar support@dztechnologies.nl stuurt.
+- **Stand 11 december 2026:** wacht op Jona (bucket en token). Termijn: niet genoemd.
+
 ## Ideeën voor later (geen taak)
 
 ### Neryx bewaakt of de toegang op afstand (TeamViewer) werkt
