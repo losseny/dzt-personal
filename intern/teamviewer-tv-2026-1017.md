@@ -99,6 +99,18 @@ teamvieuwe van sea huntres op te pakken. ik wil hier ook scott en sanne bij doen
   gedaan, niet gevraagd.
 - **Bericht aan Mahir** (WhatsApp): tekst geschreven door Claude op 10 december 2026; Losseny verstuurt het zelf.
 
+## 1d. Stand op 11 december 2026: Circet nu bijwerken (besluit Dennie)
+
+*Bron:* [mail/2026-12-11-teamviewer-circet-volgende-actie-en-besluit-dennie.md](mail/2026-12-11-teamviewer-circet-volgende-actie-en-besluit-dennie.md).
+
+- **Besluit Dennie, 11 december 2026, 08:44** (aan Sanne): *"We updaten hem nu. Komt die online, dat is top. Komt die niet
+  online (server blijft gewoon lokaal draaien) , dan gaan we ernaartoe zodra we een service contract hebben afgesproken."*
+  Het servicecontract is gedeeld met "Remon" (wie dat is: [onbekend]; *waarschijnlijk* Circet).
+- Dat vervangt het wachten op toegang of een aanmelding bij de winkels (§1c). De mail van Losseny van 08:41 (aanmelden, per
+  winkel dag, tijd en contact) kruiste met de vraag van Sanne en is door het besluit van Dennie ingehaald.
+- **Uitvoering:** volgens §1c bij Mahir; of Mahir nu begint of Losseny het zelf doet: [onbekend] (vraag aan Losseny,
+  11 december 2026).
+
 ## 1. Wat er speelt
 
 *Gezegd* door Dennie (mail, 7 december 2026):
@@ -228,3 +240,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **10 december 2026** (mail van Sanne Meijer, verwerkt door Claude): Circet kan niet ter plaatse zijn, wel aanmelden bij de winkels; keuze open.
 - **10 december 2026** (gezegd door Losseny; Claude schreef): §1c, Mahir is gevraagd de update bij de Sea Huntress op te pakken en Losseny wil MY Amara (Scott) en Circet (Sanne) daar ook bij doen. Antwoord aan Sanne als concept in Gmail, niet verstuurd; tekst voor een WhatsApp-bericht aan Mahir geschreven.
 - **10 december 2026** (Losseny corrigeerde; Claude schreef): in §1c MY Amara zonder iemand aan boord bijwerken, net als de Sea Huntress (besluit Losseny; vervangt het wachten van 9 december 2026), en bij Circet wachten tot Sanne toegang geeft. Het bericht aan Mahir informeler en zonder de regie.
+- **11 december 2026** (mails van Sanne en Dennie, verwerkt door Claude): §1d, Circet nu op afstand bijwerken (besluit Dennie); ter plaatse pas met een servicecontract.
