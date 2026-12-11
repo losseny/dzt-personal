@@ -656,7 +656,7 @@ helemaal klaar"):
 | [x] | Downloads en overzetten | gedaan; alles Valid, Redist goed |
 | [x] | E0 en B0 | gedaan |
 | [x] | K3, wachtwoord Net2-operator "System engineer" | **gedaan** (gezegd door Losseny: "ik heb de wachtwoord al"); in de kluis, niet hier |
-| [x] | K4, nulmeting | **gedaan** ([bron](bronnen/2026-12-11-nulmeting-voor-v7.md)): 44 gebruikers, 42 kaarten, 2 ACU's; zelfde registerfout als 9 december; JSON voor Compare: [onbekend]; execution policy weer standaard |
+| [x] | K4, nulmeting | **gedaan** ([bron](bronnen/2026-12-11-nulmeting-voor-v7.md)): 44 gebruikers, 42 kaarten, 2 ACU's; zelfde registerfout als 9 december; **JSON voor Compare ontbreekt** (Test-Path False), CSV's van ACU's en gebruikers er wel: na v7 met de hand vergelijken; execution policy weer standaard. Voor later: de registerfout melden aan Dennie (stond al open sinds 9 december; of gemeld: [onbekend]) |
 | [ ] | K5, schermafdrukken Triggers and Actions en Server Configuration Utility | niet gemeld |
 | [ ] | K6, CrewBoard | dienst stoppen vóór U1; uitschakelen of niet: niet besloten |
 | [ ] | K7, Entry en disarming | niet nagekeken |
@@ -1259,3 +1259,4 @@ nog niet nagegaan.
 - **11 december 2026** (na 16:45): controleverzoek voor 4.3 aan de CTO verstuurd; de CTO vroeg wat de namenlijst is (uitleg opgesteld). Uitslag nog open.
 - **11 december 2026** (16:42 tot 16:50): B5 klaar (Entry 4.02.16916, alles werkt); Paxton beantwoordde PX-7 (reservepaneel vanaf de nieuwe NUC, nooit downgraden); stand van fase A vastgelegd, K3 nog onbekend.
 - **11 december 2026** (Losseny, rond 17:00): K3 (wachtwoord System engineer, niet vastgelegd) en K4 (nulmeting VOOR-V7) gedaan; één gebruiker met kaart bij sinds 9 december.
+- **11 december 2026** (Losseny): inventory-VOOR-V7.json ontbreekt; acus-VOOR-V7.csv en net2-users.csv bestaan. K4 klaar; volgende K5.

@@ -79,6 +79,6 @@ Windows PowerShell transcript end
 
 **Vergeleken met 9 december 2026** (Claude): gebruikers (Inventory) 43 naar 44, kaarten 41 naar 42; export 49 naar 50 rijen, met
 kaart 39 naar 40; event in 90 dagen 31 naar 30; geen event in 12 maanden of nooit 13 naar 15. Er is dus één gebruiker met kaart
-bijgekomen. ACU's 2, versies en diensten gelijk. **Dezelfde fout als op 9 december** bij de registerexport; of
-`inventory-VOOR-V7.json` is geschreven: [onbekend] (nakijken met `Test-Path`). Zonder dat bestand werkt Compare na v7 niet en
-vergelijk je met de hand.
+bijgekomen. ACU's 2, versies en diensten gelijk. **Dezelfde fout als op 9 december** bij de registerexport. **Nagekeken door Losseny** (11 december 2026):
+`Test-Path C:\DZT\Net2Migrate\inventory-VOOR-V7.json` geeft **False**; `acus-VOOR-V7.csv` en `C:\Backup\net2-users.csv`
+geven **True**. Compare na v7 werkt dus niet; na v7 met de hand vergelijken (deze uitvoer, de twee CSV's, de schermafdrukken van K5).
