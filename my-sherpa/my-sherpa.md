@@ -655,7 +655,7 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
    paneel in gebruik bevestigd op 10.1.33.122, SIP registered. Manier voor het reservepaneel nog te kiezen. Na elke
    stap nakijken: SIP-status "registered" en bellen werkt.
 2. De instellingen van elk toestel vastleggen. **Paneel in gebruik: gedaan** (B0, rond 15:35; [bron](bronnen/2026-12-11-entry-instellingen-voor.md)): ingelogd in de utility 2.18 (site "Default", de code van zes cijfers; die van vier cijfers werkt niet), paneel SHERPA [7356108] zichtbaar, zeven tabbladen vastgelegd, niets gewijzigd. Open: welke SIP-server het paneel gebruikt; welke controller bij "Control unit serial number" hoort; het bestand van het welkomstbeeld.
-   **Stand:** B1 (2.18 naar 2.19) **gelukt** om 15:53 ([bron](bronnen/2026-12-11-entry-b1.md)): paneel op 2.19.8012, 10.1.33.122, SIP registered. Open voor B1: test oproep en tag, instellingen vergelijken met B0. Volgende: B2 (2.21). SIP-server op siteniveau: 10.1.44.20:5060 ([B0](bronnen/2026-12-11-entry-instellingen-voor.md)).
+   **Stand:** B1 (2.18 naar 2.19) **gelukt** om 15:53 ([bron](bronnen/2026-12-11-entry-b1.md)): paneel op 2.19.8012, 10.1.33.122, SIP registered. ~~Open voor B1: test oproep en tag, instellingen vergelijken met B0.~~ Gedaan en klopt (Losseny); **B1 klaar**. Volgende: B2 (2.21). SIP-server op siteniveau: 10.1.44.20:5060 ([B0](bronnen/2026-12-11-entry-instellingen-voor.md)).
 3. Per stap: de utility van die versie installeren op de oude NUC, inloggen met de code, alle toestellen bijwerken (één
    tegelijk, de CTO kijkt na), dan pas de volgende stap. Pad: 2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste (Paxton, 09:36 en 13:19).
 4. Mislukt een toestel: opnieuw proberen; anders een factory reset en opnieuw instellen (Paxton, 12:06).
@@ -1235,3 +1235,4 @@ nog niet nagegaan.
 - **11 december 2026** (de CTO, na 14:31): reservepaneel losgekoppeld; paneel in gebruik op 10.1.33.122, SIP registered.
 - **11 december 2026** (Losseny, rond 15:35): B0 voor het paneel in gebruik: ingelogd in de Entry-utility 2.18 (site Default; de code van zes cijfers werkt, die van vier niet; codes weggelaten), instellingen van zeven tabbladen vastgelegd met foto's.
 - **11 december 2026** (Losseny, 15:43 tot 15:56): B1, Entry-paneel SHERPA van 2.18.6912 naar 2.19.8012, "Completed successfully"; SIP registered, adres ongewijzigd. Site-instellingen (Security, SIP Account 10.1.44.20:5060, adresboek 557) aan B0 toegevoegd.
+- **11 december 2026** (gezegd door Losseny: "allemaal gedaan en klopt"): B1 klaar; oproep en tag werken, instellingen gelijk aan B0, SIP Advanced vastgelegd, adresboek geëxporteerd.
