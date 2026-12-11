@@ -623,6 +623,61 @@ Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fa
 | Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
 | Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
 
+## 2p. Plan voor vrijdag 11 december 2026, bijgesteld naar 6.09 (geldt vanaf 11 december 2026, rond 11:30)
+
+*Opgesteld door Claude, 11 december 2026, op verzoek van Losseny ("laten we de plan van sherpa nog eens bekijken", daarna
+"ja zet het in het dossier"). Vervangt §2n voor deze dag; §2n blijft staan als geschiedenis.* Bronnen: het antwoord van
+Paxton-support (§2o), de mails aan Dennie (10:48, 11:17) en Paxton (10:50), het WhatsApp-bericht over CrewBoard (SH-19).
+
+**Gezegd door Losseny, 11 december 2026:**
+- de voorbereiding (SH-11, SH-12, SH-16) is nog niet gedaan;
+- *"er is iemand om 0730 est op de boot"*: dat is **13:30 Nederlandse tijd** (niet 15:00 zoals in §2n en het WhatsApp-bericht
+  van 10 december 2026, dat "09:00 your time" noemde).
+
+**Gevolg** (*voorstel* Claude): U1 tot en met U4 moeten vóór 13:30 klaar zijn. Het moment van ga of geen ga schuift naar
+**ongeveer 12:00**, gelijk met de termijn die Paxton kreeg.
+
+### Fase 1: ga of geen ga (rond 12:00)
+
+| Voorwaarde | Stand op 11 december 2026, rond 11:30 |
+|---|---|
+| Updatepad bekend | **klaar**: 6.00.7619, dan 6.07.13622, dan 6.09 (Paxton, 09:36) |
+| Akkoord Dennie op 6.09 | **open**: Dennie vroeg om 10:51 of CrewBoard nodig is; antwoord Losseny 11:17 (SH-15) |
+| Entry staat niet in de weg bij 6.09 | **open**: gevraagd aan Paxton om 10:50, antwoord gevraagd vóór 12:00 (PX-2) |
+| Iemand aan boord bij de deuren | **ja, om 07:30 EST = 13:30 Nederlandse tijd** (gezegd door Losseny) |
+| Installatiebestanden binnen | **open**: links in de mail van Paxton, nog niet gedownload |
+| Vooraf vastgelegd (SH-11, SH-12, SH-16) | **niet gedaan** |
+
+Is een van de eerste drie om 12:00 nog open: **geen update vandaag**, alleen fase 2.
+
+### Fase 2: voorbereiden (raakt de deuren niet; nu beginnen)
+
+1. De installatiebestanden van 6.07.13622 en 6.09 downloaden (links in de mail van Paxton, niet hier: ze bevatten een sleutel).
+2. Op de oude NUC: de Triggers and Actions per regel vastleggen met een schermafdruk (SH-11); in Entry kijken wat er met
+   disarming gebeurt (SH-12); de firmwareversie van Entry zoeken (SH-16).
+
+Dit levert ook iets op als de update vandaag niet doorgaat.
+
+### Fase 3: de update op de oude NUC (alleen bij "ga")
+
+| Stap | Wat je doet | Wat je bereikt | Wanneer |
+|---|---|---|---|
+| U1 | De dienst Net2 CrewBoard stoppen, Create copy (6.00) maken, nakijken dat SQL en de Net2-diensten weer draaien, de kopie van het schip af zetten. Mislukt de kopie: stoppen | een back-up om naar terug te gaan | vanaf 12:00 |
+| U2 | Configuration Utility: installateursmode aan, `.85` en `.86` uitvinken, "Uitvoeren"; in de client nakijken dat beide deuren offline staan | de deuren werken los door; nog geen nieuwe firmware | |
+| U3 | **6.07.13622** installeren over 6.00 heen, als Administrator. Nakijken: Net2 start, 43 gebruikers, 2 deuren | tussenstap gelukt | |
+| U4 | **6.09** installeren (was v7). Nakijken: Help > About toont 6.09; gebruikers, deuren en Triggers and Actions staan erin | Net2 bijgewerkt | klaar vóór 13:30 |
+| U5 | **Met iemand bij de deur:** de deuren één voor één weer aanvinken, de minst belangrijke eerst. Nieuwe firmware: niet onderbreken | de deuren weer verbonden | vanaf 13:30 |
+| U6 | Per deur een tag testen, events komen binnen; CrewBoard weer starten en aan boord vragen of het werkt | alles werkt zoals voorheen | |
+| U7 | SQL Server op automatisch; de nachtelijke back-up nakijken; een nieuwe Create copy van 6.09 buiten het schip bewaren | nieuwe back-up | |
+
+**Terugvallen:** mislukt U3 of U4, dan Net2 verwijderen, 6.00.7619 opnieuw installeren en de kopie van U1 importeren. Na U5
+kan dat niet zomaar meer (nieuwe firmware op de controllers); daarom U5 pas als U4 helemaal goed is.
+
+### Later, apart
+- De verhuizing naar de nieuwe NUC, na de vraag over Windows 11 (SH-17, PX-1).
+- Entry bijwerken, ter plaatse (Paxton).
+- v7, als CrewBoard niet nodig blijkt (SH-19) of IntoAccess een versie voor v7 heeft (SH-18).
+
 ## 2o. Antwoord van Paxton-support (11 december 2026): niet naar v7, wel naar 6.09
 
 *Bron:* de mail van Paxton-support (Jordi Snijders) van vrijdag 11 december 2026, 09:36
@@ -654,7 +709,7 @@ Sherpa. *Uitwerking Claude, 11 december 2026; **voorstel**, geen besluit.*
 
 ## 2n. Plan voor vrijdag 11 december 2026: de oude NUC bijwerken naar v7
 
-**Bijgesteld op 11 december 2026** (Claude, na het antwoord van Paxton-support): Paxton raadt v7 af vanwege CrewBoard; het doel wordt *voorstel* 6.09 via 6.07.13622. Zie §2o. Hieronder het plan zoals het op 10 december 2026 was.
+**Vervangen op 11 december 2026 door §2p** (6.09 in plaats van v7; iemand aan boord om 13:30 in plaats van 15:00). Zie ook §2o. Hieronder het plan zoals het op 10 december 2026 was.
 
 *Besluit Losseny, 10 december 2026:* "morgen toch updaten laten we de plan bijwerken". *Opgesteld door Claude*, op basis van
 de trainer (§2m), het stappenplan van Paxton
@@ -1026,3 +1081,4 @@ nog niet nagegaan.
 - **11 december 2026** (verstuurd door Claude op verzoek van Losseny): 10:48 mail aan Dennie (cc Jona) met de route naar 6.09 en de vraag om akkoord (SH-15); 10:50 vervolgvragen aan Paxton-support (cc Dennie en Jona) over Entry bij 6.09, de SQL-overgang, de OEM Client Library, Windows 11 en de vervanger van de SDK; antwoord gevraagd vóór 12:00. Losseny belt Paxton bewust nog niet (gezegd door Losseny, 11 december 2026).
 - **11 december 2026** (Dennie 10:51, Losseny 11:17, verstuurd door Claude): Dennie vraagt of CrewBoard nodig is; antwoord: onbekend, Losseny vraagt het aan boord (SH-19); voor v7 moet ook Entry in stappen omhoog. Nog geen akkoord op 6.09.
 - **11 december 2026** (gezegd door Losseny: "heb hem gestuurd in de groep"): de vraag of de bemanning CrewBoard gebruikt staat in de WhatsApp-groep (SH-19).
+- **11 december 2026** (Losseny: "ja zet het in het dossier"; gezegd door Losseny: voorbereiding nog niet gedaan, iemand aan boord om 07:30 EST): §2p, het plan voor 11 december 2026 bijgesteld naar 6.09; U5 en U6 om 13:30 in plaats van 15:00; ga of geen ga rond 12:00. §2n gemarkeerd als vervangen.

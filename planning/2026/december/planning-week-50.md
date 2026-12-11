@@ -194,6 +194,10 @@ het doel van U3 en U4 verandert. Dennie gaf op 10 december 2026 akkoord op v7, d
 [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2o. Dennie zette een agenda-afspraak "Sherpa paxton
 upgrade" van 12:00 tot 18:30 (uitnodiging 10 december 2026, 23:09).
 
+**Bijgesteld op 11 december 2026, rond 11:30** (gezegd door Losseny: iemand aan boord om 07:30 EST, voorbereiding nog niet
+gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13:30. Het volledige plan staat in
+[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2p; de tabel hieronder is verouderd.
+
 **Bijgesteld op 10 december 2026** (besluit Losseny: "morgen toch updaten"; strakker gemaakt op aanwijzing van Losseny:
 "een bericht versturen gaat niet 1 uur lang duren"; de roadmap voor SubVice is al op 10 december 2026 verstuurd; uitwerking Claude, zie
 [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2n):
@@ -241,6 +245,8 @@ upgrade" van 12:00 tot 18:30 (uitnodiging 10 december 2026, 23:09).
 4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
 
 ## Logboek
+
+- **11 december 2026** (Claude, op verzoek van Losseny): vrijdag bijgesteld naar het plan in Sherpa §2p (6.09, iemand aan boord om 13:30).
 
 - **11 december 2026** (Claude, op verzoek van Losseny: "laten we alles vastleggen"): bij vrijdag het antwoord van Paxton-support (6.09 in plaats van v7) en de agenda-afspraak van Dennie.
 
