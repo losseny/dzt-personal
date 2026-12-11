@@ -296,7 +296,33 @@ updaten".
 > Losseny Diaby
 > DZ Technologies
 
-Antwoord: [onbekend] op 11 december 2026, 12:21.
+## 3f. Antwoord van Paxton-support (Jordi Snijders, 11 december 2026, 13:19)
+
+Bericht `1a2650c13ea46965` (12:19 UTC), aan Losseny, geen cc. Handtekening en citaten weggelaten. Geen reactie nodig (alle
+vragen beantwoord; Claude, 11 december 2026).
+
+> Beste Losseny,
+>
+> 1. Op de Net2-server (Windows 10, met IPv6) staat de Net2 Entry Configuration Utility 2.18. Telt het als "lokaal" als we de update vanaf die server doen, via TeamViewer, met iemand van de bemanning bij de toestellen? Voorwaarde is dan natuurlijk dat de server in hetzelfde VLAN zit als de toestellen; dat kijken we nu na.
+> Dat klopt.
+>
+> 2. Met welk programma stuur je de firmware naar de toestellen: de Entry Configuration Utility? Kan versie 2.18 van de utility de nieuwere firmware (3.0 SR5, 3.1 SR1 en de nieuwste) versturen, of moeten we de utility eerst bijwerken?
+> De Entry Configuration Utility installeren per versie.
+> Dus als de huidige modules op versie 2.18 staan -> de 2.19 installeren en alles van 2.18 naar 2.19 updaten.
+> Daarna de 3.0 installeren en alles van 2.19 naar 3.0 updaten.
+> In stappen het systeem updaten.
+>
+> 3. Toont de Entry Configuration Utility de firmwareversie van elk toestel, zodat we die zonder installateurscode kunnen aflezen?
+> In de nieuwste Entry software versies doet ie dat wel maar bij oude versies zoals bij 2.19 zal dit er niet in zitten helaas.
+> Om te updaten dient er zoiezo altijd een installteurscode nodig zijn om uberhaupt in de software te kunnen inloggen.
+>
+> 4. Moeten de buitenposten en de monitoren allemaal bijgewerkt worden, of alleen de buitenposten?
+> Ja zowel de buiten als binnenposten.
+>
+> Met vriendelijke groet,
+>
+> Jordi Snijders
+> Technical and Sales Support Benelux
 
 ## 4. Wat erin staat (samenvatting Claude, 11 december 2026)
 
