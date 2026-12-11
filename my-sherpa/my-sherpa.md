@@ -654,7 +654,7 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
    reservepaneel daarna; tot dan het reservepaneel los (voorstel Claude). **De CTO, na 14:31:** reservepaneel losgekoppeld;
    paneel in gebruik bevestigd op 10.1.33.122, SIP registered. Manier voor het reservepaneel nog te kiezen. Na elke
    stap nakijken: SIP-status "registered" en bellen werkt.
-2. De instellingen van elk toestel vastleggen.
+2. De instellingen van elk toestel vastleggen. **Paneel in gebruik: gedaan** (B0, rond 15:35; [bron](bronnen/2026-12-11-entry-instellingen-voor.md)): ingelogd in de utility 2.18 (site "Default", de code van zes cijfers; die van vier cijfers werkt niet), paneel SHERPA [7356108] zichtbaar, zeven tabbladen vastgelegd, niets gewijzigd. Open: welke SIP-server het paneel gebruikt; welke controller bij "Control unit serial number" hoort; het bestand van het welkomstbeeld.
 3. Per stap: de utility van die versie installeren op de oude NUC, inloggen met de code, alle toestellen bijwerken (één
    tegelijk, de CTO kijkt na), dan pas de volgende stap. Pad: 2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste (Paxton, 09:36 en 13:19).
 4. Mislukt een toestel: opnieuw proberen; anders een factory reset en opnieuw instellen (Paxton, 12:06).
@@ -1232,3 +1232,4 @@ nog niet nagegaan.
 - **11 december 2026** (WhatsApp 14:13 tot 14:20; Losseny: "ja leg het vast en merge maar"): code werkt; twee Entry-panelen (één reserve), geen binnenposten; paneel in gebruik op 2.18.6912, 10.1.33.122; besluit Dennie: ook het reservepaneel; Losseny volgt het updateplan (§2r). Downloads nagekeken (§2r fase A). Code weggelaten.
 - **11 december 2026** (de CTO, 14:31; besluit Losseny: eerst het paneel in gebruik): reservepaneel ook op 2.18.6912, adresconflict door hetzelfde vaste adres; bestanden worden overgezet naar `C:\Users\admin\Downloads\DZT` op de oude NUC.
 - **11 december 2026** (de CTO, na 14:31): reservepaneel losgekoppeld; paneel in gebruik op 10.1.33.122, SIP registered.
+- **11 december 2026** (Losseny, rond 15:35): B0 voor het paneel in gebruik: ingelogd in de Entry-utility 2.18 (site Default; de code van zes cijfers werkt, die van vier niet; codes weggelaten), instellingen van zeven tabbladen vastgelegd met foto's.
