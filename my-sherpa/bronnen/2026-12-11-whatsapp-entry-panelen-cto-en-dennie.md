@@ -65,6 +65,13 @@ Foto 14:31 ([2026-12-11-foto-entry-reservepaneel-about.jpeg](2026-12-11-foto-ent
 op het reservepaneel, losgehaald, op tafel): firmware version **2.18.6912**; panel name SHERPA; group name SHERPA; serial number
 7540789; IPv4 status **address conflict**; SIP status **network address not assigned**.
 
+**De CTO, na 14:31** (geplakt door Losseny; antwoord op de vraag om het reservepaneel los te koppelen en het paneel in gebruik na
+te kijken):
+
+> Spare panel removed.
+>
+> In-use panel, confirmed 10.1.33.122 sip registered
+
 ---
 
 **Wat erin staat** (Gevonden, Claude, 11 december 2026):

@@ -651,7 +651,8 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
 1. Per toestel de firmware weten: dat bepaalt bij welke stap je begint. **Paneel in gebruik: 2.18.6912**, dus vijf stappen:
    2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste. **Reservepaneel: ook 2.18.6912** (14:31), maar met hetzelfde vaste adres
    (10.1.33.122): adresconflict. Beide bijwerken (besluit Dennie, 14:16). **Besluit Losseny:** eerst het paneel in gebruik, het
-   reservepaneel daarna; tot dan het reservepaneel los (voorstel Claude). Manier voor het reservepaneel nog te kiezen. Na elke
+   reservepaneel daarna; tot dan het reservepaneel los (voorstel Claude). **De CTO, na 14:31:** reservepaneel losgekoppeld;
+   paneel in gebruik bevestigd op 10.1.33.122, SIP registered. Manier voor het reservepaneel nog te kiezen. Na elke
    stap nakijken: SIP-status "registered" en bellen werkt.
 2. De instellingen van elk toestel vastleggen.
 3. Per stap: de utility van die versie installeren op de oude NUC, inloggen met de code, alle toestellen bijwerken (één
@@ -1230,3 +1231,4 @@ nog niet nagegaan.
 - **11 december 2026** (Losseny: "ja zet het in het dossier en merge maar"): §2r, het geldende plan (v7, eerst Entry); §2p gemarkeerd als vervangen.
 - **11 december 2026** (WhatsApp 14:13 tot 14:20; Losseny: "ja leg het vast en merge maar"): code werkt; twee Entry-panelen (één reserve), geen binnenposten; paneel in gebruik op 2.18.6912, 10.1.33.122; besluit Dennie: ook het reservepaneel; Losseny volgt het updateplan (§2r). Downloads nagekeken (§2r fase A). Code weggelaten.
 - **11 december 2026** (de CTO, 14:31; besluit Losseny: eerst het paneel in gebruik): reservepaneel ook op 2.18.6912, adresconflict door hetzelfde vaste adres; bestanden worden overgezet naar `C:\Users\admin\Downloads\DZT` op de oude NUC.
+- **11 december 2026** (de CTO, na 14:31): reservepaneel losgekoppeld; paneel in gebruik op 10.1.33.122, SIP registered.
