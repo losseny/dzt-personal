@@ -140,3 +140,4 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 - **8 december 2026** (gezegd door Losseny): rollen van het team in §8, met wie taken oppakt.
 - **9 december 2026** (Losseny vroeg om een map `stage` met een map `jakub`; Claude schreef): `stage/<naam>/` toegevoegd aan de indeling in §2.
 - **11 december 2026** (besluit Losseny: *"maak in intern een folder genaamd tools en dan paxton. en dan alles gerelateerd aan paxton zet je daar"*; Claude schreef): `intern/tools/<tool>/` toegevoegd aan de indeling in §2.
+- **11 december 2026** (gezegd door Losseny: *"ik begeleid zijn stage"*): Losseny begeleidt de stage van Jona; map `stage/jona/` met de BPV-opdrachten.
