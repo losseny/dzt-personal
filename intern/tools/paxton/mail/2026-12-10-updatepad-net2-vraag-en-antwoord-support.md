@@ -254,7 +254,49 @@ defineren? Kwestie van factory reset?"
 > Losseny Diaby
 > DZ Technologies
 
-Antwoord: [onbekend] op 11 december 2026, 11:50.
+## 3d. Antwoord van Paxton-support (Jordi Snijders, 11 december 2026, 12:06)
+
+Bericht `1a264c8a5c4eb8ce` (11:06 UTC), aan Losseny, geen cc. Handtekening en citaten weggelaten.
+
+> Beste Losseny,
+>
+> 1. Wat gebeurt er als een firmware-update van een Entry-toestel mislukt? Is dat op te lossen met een factory reset of door de firmware opnieuw te laden, of moet het toestel dan vervangen worden?
+> Hier is niet een eenduidig antwoord op te geven. Als een update faalt is de vraag of het toestel nog wel benaderbaar is en er opnieuw de firmware naar toe is te sturen voor een 2e poging.
+>
+> 2. Kan dat herstel op afstand, of moet er iemand met de juiste apparatuur ter plaatse zijn?
+> Entry benaderen/configureren en updaten moet altijd lokaal gedaan worden.
+> Bijvoorbeeld met een laptop in hetzelfde Vlan waar de Entry modules zitten.
+> Daarnaast wordt dit altijd via IPV6 gedaan ipv IPV4.
+>
+> 3. Raakt een toestel bij een factory reset zijn instellingen kwijt, en moeten we die daarna opnieuw instellen?
+> Ja bij een factory reset zal het Entry toestel terug naar fabrieksinstellingen staan.
+>
+> Met vriendelijke groet,
+>
+> Jordi Snijders
+> Technical and Sales Support Benelux
+
+## 3e. Vraag van Losseny over Entry vanaf de server (11 december 2026, 12:21)
+
+Bericht `1a264d5d2be23c5b` (11:21 UTC), aan support@paxton-benelux.com, cc Dennie en Jona. Geschreven door Claude als concept
+(een aanname in vraag 1 hersteld vóór verzending: dat de server in hetzelfde VLAN zit als de toestellen, is niet bekend);
+verstuurd na "verstuur maar". Aanleiding: besluit Losseny, 11 december 2026: "laten we proberen zoveel mogelijk vandaag te
+updaten".
+
+> Beste Jordi,
+>
+> Dank je. We willen vandaag eerst Entry bijwerken en daarna Net2. Daarvoor nog een paar vragen:
+>
+> 1. Op de Net2-server (Windows 10, met IPv6) staat de Net2 Entry Configuration Utility 2.18. Telt het als "lokaal" als we de update vanaf die server doen, via TeamViewer, met iemand van de bemanning bij de toestellen? Voorwaarde is dan natuurlijk dat de server in hetzelfde VLAN zit als de toestellen; dat kijken we nu na.
+> 2. Met welk programma stuur je de firmware naar de toestellen: de Entry Configuration Utility? Kan versie 2.18 van de utility de nieuwere firmware (3.0 SR5, 3.1 SR1 en de nieuwste) versturen, of moeten we de utility eerst bijwerken?
+> 3. Toont de Entry Configuration Utility de firmwareversie van elk toestel, zodat we die zonder installateurscode kunnen aflezen?
+> 4. Moeten de buitenposten en de monitoren allemaal bijgewerkt worden, of alleen de buitenposten?
+>
+> Met vriendelijke groet,
+> Losseny Diaby
+> DZ Technologies
+
+Antwoord: [onbekend] op 11 december 2026, 12:21.
 
 ## 4. Wat erin staat (samenvatting Claude, 11 december 2026)
 

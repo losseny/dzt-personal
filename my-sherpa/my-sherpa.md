@@ -678,6 +678,24 @@ Alles op de oude NUC via TeamViewer, behalve K1. Afvinken door Losseny.*
 | [ ] | K7 | Entry en disarming (SH-12): in Net2 en de Entry Configuration Utility kijken of er iets met disarming of een alarm is ingesteld | je weet wat je na de update moet testen |
 | [ ] | K8 | Nakijken dat je van de NUC naar de kantoorserver kunt kopiëren (de weg van U1) | bij U1 staat de back-up meteen buiten het schip |
 
+**Bijgesteld op 11 december 2026, rond 12:20** (besluit Losseny: *"nee laten we proberen zoveel mogelijk vandaag te
+updaten"*): staat Entry te laag, dan werken we Entry vandaag ook bij, vóór Net2 (Paxton: eerst Entry). Paxton (12:06): Entry
+updaten moet lokaal, in hetzelfde VLAN, via IPv6; een factory reset zet een toestel terug naar fabrieksinstellingen.
+
+| | Stap | Wat je doet | Wat je bereikt |
+|---|---|---|---|
+| [ ] | E0 | Op de oude NUC nakijken: ziet de Entry Configuration Utility de toestellen (namen, eventueel versie)? Staan er Entry-toestellen in Net2? Welke apparaten ziet de NUC via IPv6 (`ping ff02::1%<index>`, `Get-NetNeighbor -AddressFamily IPv6`)? Schermafdrukken | weten of de update vanaf de NUC kan en hoeveel toestellen er zijn |
+| [ ] | E1 | De Entry-firmware downloaden voor de stappen die nodig zijn (links in de mail van Paxton van 09:36, niet hier) | de bestanden voor Entry staan klaar |
+| [ ] | E2 | Vanaf 13:30, met iemand bij de toestellen: Entry bijwerken, één toestel tegelijk, het minst belangrijke eerst, alle stappen op dat toestel af voordat het volgende begint; vooraf de instellingen van elk toestel vastleggen | Entry op 3.0 SR4 of hoger |
+
+**Feiten over Entry aan boord** (Gevonden, Claude, 11 december 2026): de NUC staat op 10.1.33.80 in VLAN 33 en heeft een
+IPv6-adres (verkenning 8 december 2026). In de IT-documentatie van het schip staan geen Paxton Entry-toestellen (alleen een
+Axis P8221 op 10.1.33.95 en "de deurtelefoon op DHCP"). Aantal, plaats en VLAN van de Entry-toestellen: [onbekend], na te
+kijken in E0. Open bij Paxton: PX-6 (gevraagd 12:21).
+
+**Bericht aan de boot:** het concept van rond 12:15 (vandaag eerst Entry, dan Net2; iemand beschikbaar vanaf 07:30 hun tijd;
+installateurscode; klein risico; kan iemand een factory reset doen) is nog niet verstuurd (stand 12:21).
+
 **Bewust nog niet:** Create copy (U1) en controllers uitvinken (U2). Create copy stopt SQL en de Net2-diensten even; beide
 pas bij "ga" na 13:30. **Volgorde:** K1 eerst; K2 en K4 kunnen lopen terwijl je K5 tot en met K7 doet.
 
@@ -864,7 +882,7 @@ wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat 
 | SH-12 | Nagaan of Net2 Entry aan boord iets doet met disarming (*waarschijnlijk* een alarm) | 11 december 2026 (Dennie: "morgen") | Losseny en Jona |
 | ~~SH-13~~ | **Klaar** 10 december 2026 ([bericht](bronnen/2026-12-10-whatsapp-aankondiging-update.md)). De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
 | ~~SH-14~~ | **Klaar** 10 december 2026 (mail verstuurd, cc Jona; de zin over de "0" weggelaten, besluit Losseny). Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
-| SH-15 | Dennie laten weten dat Paxton v7 afraadt (CrewBoard) en dat de route 6.00 naar 6.07.13622 naar 6.09 wordt; zijn akkoord vragen (§2o). **Verstuurd** 11 december 2026, 10:48 ([mail](mail/2026-12-11-route-6-09-in-plaats-van-v7-aan-dennie.md)). Dennie vroeg om 10:51 "Hebben we crewboard nodig?"; Losseny antwoordde om 11:17 (weet nog niet, vraag aan boord; voor v7 moet ook Entry omhoog). Nog geen akkoord | 11 december 2026, vóór U3 | Losseny |
+| SH-15 | Dennie laten weten dat Paxton v7 afraadt (CrewBoard) en dat de route 6.00 naar 6.07.13622 naar 6.09 wordt; zijn akkoord vragen (§2o). **Verstuurd** 11 december 2026, 10:48 ([mail](mail/2026-12-11-route-6-09-in-plaats-van-v7-aan-dennie.md)). Dennie vroeg om 10:51 "Hebben we crewboard nodig?"; Losseny antwoordde om 11:17 (weet nog niet, vraag aan boord; voor v7 moet ook Entry omhoog). **Akkoord Dennie** 11:56 op het plan van 11:52 ("Sounds good to me. Zet alle installatie bestanden wel klaar") | 11 december 2026, vóór U3 | Losseny |
 | SH-16 | De firmwareversie van de Entry-apparaten aan boord nakijken (niet de Configuration Utility). **Hoe** (Paxton, 11:33): op elke buitenpost twee keer sterretje, installateurscode, belknop, Info. Bepaalt sinds 11:33 of de update kan: de eis van 3.0 SR4 geldt ook voor 6.09 | 11 december 2026, 13:30, met de bemanning | Losseny en Jona |
 | SH-17 | In het compatibiliteitsschema van Paxton nakijken of 6.09 op Windows 11 24H2 draait (voor de nieuwe NUC) | vóór de verhuizing | Losseny |
 | SH-18 | IntoAccess vragen of er een versie van CrewBoard is die met v7 werkt (WebAPI), zodat later toch v7 kan | later | [onbekend]; voorstel Losseny of Dennie |
@@ -1107,3 +1125,4 @@ nog niet nagegaan.
 - **11 december 2026** (Losseny: "ja zet het in het dossier"; gezegd door Losseny: voorbereiding nog niet gedaan, iemand aan boord om 07:30 EST): §2p, het plan voor 11 december 2026 bijgesteld naar 6.09; U5 en U6 om 13:30 in plaats van 15:00; ga of geen ga rond 12:00. §2n gemarkeerd als vervangen.
 - **11 december 2026** (Paxton 11:33, Dennie 11:39, Losseny 11:50): de Entry-eis van 3.0 SR4 geldt ook voor 6.09; de update kan vandaag alleen door als Entry al zo hoog staat (om 13:30 aflezen, SH-16). Dennie wil een mislukte Entry-update laten definiëren en de risico's met de CTO bespreken, eventueel in een call; Paxton gevraagd naar herstel (PX-5). §2p bijgesteld.
 - **11 december 2026** (Losseny: "ja zet het in het dossier"): fase 2 van §2p vervangen door de lijst K1 tot en met K8 om de update klaar te zetten (afvinklijst).
+- **11 december 2026** (Dennie 11:56 akkoord; besluit Losseny rond 12:15: vandaag zoveel mogelijk bijwerken, ook Entry; Paxton 12:06; vraag Losseny 12:21): stappen E0 tot en met E2 in fase 2 van §2p; SH-15 klaar (akkoord Dennie).

@@ -79,3 +79,16 @@ de context erbij") en de slotzin "Dus vandaag 6.09, of vandaag niet updaten." we
 (Handtekening en citaat weggelaten.) **Gevraagd** (Dennie aan Losseny): "defect" definiëren; de risico's van een
 Entry-update met de CTO doornemen, misschien in een call. Nog geen akkoord op 6.09. Losseny vroeg Paxton om 11:50 naar herstel
 (PX-5).
+
+## Losseny, 11 december 2026, 11:52 (bericht `1a264bd904850e47`, aan Dennie, cc Jona)
+
+Geschreven door Claude als concept, verstuurd na "verstuur maar". Kern: Paxton (11:33) zegt dat de Entry-eis ook voor 6.09
+geldt; "defect" heeft Paxton nog niet gedefinieerd (gevraagd 11:50); plan: om 13:30 de Entry-firmware aflezen; bij 3.0 SR4
+of hoger vandaag naar 6.09, anders vandaag geen update en een call met de CTO. Volledige tekst in Gmail.
+
+## Dennie, 11 december 2026, 11:56 (bericht `1a264bf0d9c1afe2`, aan Losseny, cc Jona)
+
+> Sounds good to me. Zet alle installatie bestanden wel klaar :)
+
+(Handtekening en citaat weggelaten.) **Akkoord Dennie** op het plan van 11:52 en daarmee op 6.09 (SH-15).
+
