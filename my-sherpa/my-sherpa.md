@@ -669,7 +669,7 @@ Alles op de oude NUC via TeamViewer, behalve K1. Afvinken door Losseny.*
 
 | | Stap | Wat je doet | Wat je bereikt |
 |---|---|---|---|
-| [ ] | K1 | Het WhatsApp-bericht aan de bemanning sturen: om 07:30 hun tijd (13:30 Nederlandse tijd) de firmware van elke Entry-buitenpost aflezen (twee keer sterretje, installateurscode, belknop, Info) en vragen of ze de installateurscode hebben | de bemanning heeft tijd om de code te zoeken; zonder aflezing geen besluit |
+| [x] | K1 | Het WhatsApp-bericht aan de bemanning sturen: om 07:30 hun tijd (13:30 Nederlandse tijd) de firmware van elke Entry-buitenpost aflezen (twee keer sterretje, installateurscode, belknop, Info) en vragen of ze de installateurscode hebben | de bemanning heeft tijd om de code te zoeken; zonder aflezing geen besluit |
 | [ ] | K2 | De installatiebestanden van 6.07.13622 en 6.09 downloaden op de oude NUC, bijvoorbeeld naar `C:\DZT\Net2Install\` (links in de mail van Paxton van 09:36, niet hier); nakijken dat de downloads compleet zijn | de bestanden staan klaar |
 | [ ] | K3 | Nakijken of je in Net2 kunt inloggen met een operator met System Engineer- of Supervisor-rechten (de installer vraagt dat bij een upgrade vanaf een versie onder 6.9, runbook fase 6) | de installer loopt niet vast op een login |
 | [ ] | K4 | Nulmeting: `.\DZT-Net2Migrate-v1.0.ps1 -Phase Inventory -Label VOOR-609` en `.\DZT-Net2UserExport-v1.1.ps1 -AsSystem` (als SYSTEM; uitvoer in `C:\DZT\Net2Migrate`) | een stand om na de update mee te vergelijken (Compare) |
@@ -693,8 +693,7 @@ IPv6-adres (verkenning 8 december 2026). In de IT-documentatie van het schip sta
 Axis P8221 op 10.1.33.95 en "de deurtelefoon op DHCP"). Aantal, plaats en VLAN van de Entry-toestellen: [onbekend], na te
 kijken in E0. Open bij Paxton: PX-6 (gevraagd 12:21).
 
-**Bericht aan de boot:** het concept van rond 12:15 (vandaag eerst Entry, dan Net2; iemand beschikbaar vanaf 07:30 hun tijd;
-installateurscode; klein risico; kan iemand een factory reset doen) is nog niet verstuurd (stand 12:21).
+**Bericht aan de boot:** ~~nog niet verstuurd~~ **verstuurd** door Losseny, 11 december 2026, na 12:21 ([bericht](bronnen/2026-12-11-whatsapp-entry-en-net2-vandaag.md)): vandaag eerst Entry, dan Net2; iemand vanaf 07:30 hun tijd; installateurscode; klein risico; kan iemand een factory reset doen. Antwoord: [onbekend].
 
 **Bewust nog niet:** Create copy (U1) en controllers uitvinken (U2). Create copy stopt SQL en de Net2-diensten even; beide
 pas bij "ga" na 13:30. **Volgorde:** K1 eerst; K2 en K4 kunnen lopen terwijl je K5 tot en met K7 doet.
@@ -1126,3 +1125,4 @@ nog niet nagegaan.
 - **11 december 2026** (Paxton 11:33, Dennie 11:39, Losseny 11:50): de Entry-eis van 3.0 SR4 geldt ook voor 6.09; de update kan vandaag alleen door als Entry al zo hoog staat (om 13:30 aflezen, SH-16). Dennie wil een mislukte Entry-update laten definiëren en de risico's met de CTO bespreken, eventueel in een call; Paxton gevraagd naar herstel (PX-5). §2p bijgesteld.
 - **11 december 2026** (Losseny: "ja zet het in het dossier"): fase 2 van §2p vervangen door de lijst K1 tot en met K8 om de update klaar te zetten (afvinklijst).
 - **11 december 2026** (Dennie 11:56 akkoord; besluit Losseny rond 12:15: vandaag zoveel mogelijk bijwerken, ook Entry; Paxton 12:06; vraag Losseny 12:21): stappen E0 tot en met E2 in fase 2 van §2p; SH-15 klaar (akkoord Dennie).
+- **11 december 2026** (gezegd door Losseny: "heb het bericht in de groep gestuurd"): het bericht over Entry en Net2 vandaag staat in de WhatsApp-groep; K1 afgevinkt.
