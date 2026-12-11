@@ -259,6 +259,15 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - **Nog doen:** in een sessie in `~/Projects/roadmap` opnemen als toekomstbeeld (met herkomst per item), en in 2027 bekijken
   of er genoeg knelpunten zijn voor een extra WBSO-vraagstuk.
 
+### Slimmere RAM-meldingen: trend in plaats van een vaste grens (idee van Dennie)
+
+- **Wat:** *"als iets over 80% RAM heen gaat en vervolgens beweegt naar de 90% wil je een alarm. Als iets 80% is maar stabiel,
+  dan 1x notice, en dat we dan kunnen zeggen "normal situation""* (Dennie, mail van 11 december 2026, 08:51,
+  [../henz/mail/2026-12-11-drempels-neryx-reactie-dennie.md](../henz/mail/2026-12-11-drempels-neryx-reactie-dennie.md)).
+- **Stand:** idee, geen taak en geen besluit. Vastgelegd door Claude, 11 december 2026. Het concrete deel (Henz op 85%) is
+  HZ-03 in [../henz/henz.md](../henz/henz.md).
+- **Nog doen:** bekijken of het in het portaal als dev-item of in de idee-intake moet.
+
 ## Klaar
 
 - **Thomas van SubVice gemaild met de vragen** (onderdeel van taak 4): verstuurd op mijn verzoek op 7 december 2026, 11:24;

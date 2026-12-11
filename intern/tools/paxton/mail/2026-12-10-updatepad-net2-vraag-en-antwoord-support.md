@@ -1,0 +1,197 @@
+# Mail: Updatepad Net2 6.00.7619 naar v7 en verhuizing naar een nieuwe pc (jacht MY Sherpa), vraag en antwoord van Paxton-support
+
+- **Wat het is:** de vraag van Losseny aan Paxton Benelux Support over het updatepad van Net2 voor de MY Sherpa (zeven
+  vragen), het automatische antwoord en het inhoudelijke antwoord van Paxton.
+- **Van / aan / cc:**
+  - vraag: van Losseny Diaby, aan support@paxton-benelux.com, cc Dennie en Jona;
+  - automatisch antwoord: van Paxton Benelux Support, aan Losseny;
+  - antwoord: van Jordi Snijders (Technical and Sales Support Benelux), via support@paxton-benelux.com, aan Losseny (geen cc;
+    Dennie en Jona staan er niet meer bij).
+- **Datum en tijd** (Nederlandse tijd, tussen haakjes UTC):
+  - vraag: donderdag 10 december 2026, 19:39 (18:39);
+  - automatisch antwoord: 10 december 2026, 19:40 (18:40), apart onderwerp "Automatisch antwoord: ...", thread-id
+    `1a2614181fec9a22`: kantoor gesloten, vanaf 08:30 weer bereikbaar;
+  - antwoord: vrijdag 11 december 2026, 09:36 (08:36).
+- **Waar het origineel staat:** Gmail van Losseny, onderwerp "Updatepad Net2 6.00.7619 naar v7 en verhuizing naar een nieuwe pc
+  (jacht MY Sherpa)" en "RE: ...", thread-id `1a2613f7be1aa8f2` (vraag: bericht `1a261412c2b21d28`; antwoord: bericht
+  `1a2643f814016c90`).
+- **Bijlagen:** bij het antwoord zeven afbeeldingen (`image001.png` tot en met `image007.png`, logo's en iconen in de
+  handtekening); niet opgehaald.
+- **Weggelaten** `[geheim weggelaten]`: de downloadlinks van get.massive.io (met een `secret=` in de link) en van WeTransfer
+  (we.tl en paxtonproductmanagement.wetransfer.com). Ze zijn persoonlijk en werken als sleutel; ze staan in de mail in Gmail.
+  De openbare links (paxton.info, paxton-access.com) staan er wel in. Verder weggelaten: de handtekening van Paxton (logo's
+  en sociale media) en de geciteerde vraag onder het antwoord (die staat hieronder al), met de waarschuwing van Outlook
+  over een eerste afzender.
+- **Opgehaald door:** Claude, 11 december 2026, op verzoek van Losseny ("haal mijn mails binnen", daarna "laten we alles
+  vastleggen").
+- **Verwant:** de vragen komen uit het advies van de trainer
+  ([../bronnen/2026-12-10-paxton-training-antwoorden-trainer.md](../bronnen/2026-12-10-paxton-training-antwoorden-trainer.md));
+  het plan voor de update in [../../../../my-sherpa/my-sherpa.md](../../../../my-sherpa/my-sherpa.md) §2n en §2o; de
+  samenvatting van wat we over Paxton weten in [../paxton.md](../paxton.md).
+- **Waarom het hier staat:** het officiële antwoord van Paxton over het updatepad, de SDK in v7 en Net2 Entry. Het geldt
+  voor elke Net2-klant van DZT, niet alleen voor de Sherpa (besluit Losseny, 11 december 2026: alles over Paxton in
+  `intern/tools/paxton/`).
+
+---
+
+## 1. De vraag van Losseny (10 december 2026, 19:39)
+
+> Beste support,
+>
+> Vandaag volgden mijn collega Jona en ik de Net2 Lite-training in Breda. De trainer adviseerde ons om voor de situatie hieronder het exacte updatepad bij jullie op te vragen.
+>
+> Situatie
+> Een Net2-systeem op een jacht (MY Sherpa) moet naar een nieuwe pc.
+> - Oude pc: Windows 10 Pro 22H2 (64-bit) met Net2 Access Control 6.00.7619.6120, Net2 Lite en SQL Server 2012 Express.
+> - Nieuwe pc: Windows 11 Pro 24H2 (64-bit). Net2 6.00 installeert daar niet. De installatie van SQL Server 2012 faalt, omdat PowerShell 2.0 niet meer in Windows 11 24H2 zit.
+> - Hardware: 2 deuren met 2 Net2 plus-deurcontrollers via TCP/IP. Er zijn geen Classic-controllers. Het systeem heeft ongeveer 43 gebruikers.
+> - Aan boord is ook Net2 Entry aanwezig. Op de server staat de Net2 Entry Configuration Utility 2.18.7513.5930.
+> - Op dezelfde server draait een integratie van een derde partij: de "Net2 CrewBoard Service" van IntoAccess (product Net2YachtCloud 1.0.2.0, uit 2018). Die praat via de Net2 OEM Client Library met Net2.
+>
+> Ons plan, op advies van de trainer: eerst op de oude pc (Windows 10) bijwerken naar Net2 v7. Daarna maken we een Create copy, installeren we dezelfde v7-versie op de nieuwe pc en importeren we de kopie.
+>
+> Onze vragen
+> 1. Welke tussenversies moeten we installeren om van 6.00.7619 naar v7 te gaan? En waar vinden we die (links)?
+> 2. Wordt Net2 v7 ondersteund op Windows 11 Pro 24H2? Op jullie compatibiliteitspagina noemt de tabel bij v7 alleen Windows 10.
+> 3. Blijft Net2 Lite in v7 gratis of is er een licentie nodig?
+> 4. Werken integraties die op de OEM Client Library van Net2 6.00 zijn gebouwd nog met v7? Of is daarvoor een nieuwere SDK nodig?
+> 5. Na de update krijgen de controllers nieuwe firmware. Kan een 6.00-server ze bij een terugval dan nog aansturen? Kan de firmware ook terug?
+> 6. Moeten we bij Net2 Entry 2.18 iets eerst bijwerken?
+> 7. Voor de configuratie van Net2 Entry hebben we de engineer code nodig. In onze documentatie staat als code alleen "0" vermeld. Hoe achterhalen of resetten we de engineer code zonder de instellingen op de apparaten te verliezen?
+>
+> Alvast bedankt.
+>
+> Met vriendelijke groet,
+> Losseny Diaby
+> DZ Technologies
+
+## 2. Het antwoord van Paxton-support (11 december 2026, 09:36)
+
+> Beste Losseny,
+>
+> Ons advies zou zijn om in deze situatie tot versie 6.9 te updaten en niet naar versie 7 omdat de Integratie die u beschrijft in uw mail op de SDK gebaseerd is en de SDK functie is vanaf versie 7 gestopt.
+> Om van versie 6.00 naar 6.9 of versie 7 te updaten dient er wel een tussenstap versie eerst naar versie 6.7 te worden gedaan.
+>
+> Hierbij het Net2 upgrade path met de tussenstap versie.
+>
+> Net2 Upgrade Path:
+>
+>   If you are on versions v5.01.2102 to v6.05.1033
+>
+>   * Upgrade to any version between v<http://www.paxton.info/1438>6.06.11130<[geheim weggelaten]> and v6.07.13622 (SR3)<[geheim weggelaten]> (depending on OS compatibility)
+>   * Then upgrade to the latest <http://www.paxton.info/1438> (depending on OS compatibility)
+>
+> Downloadlink van de tussenstap versie: (6.07.13622)
+> [geheim weggelaten]
+>
+> Downloadlink van de versie 6.09:
+> [geheim weggelaten]
+>
+> Downloadlink van de laatste versie van Net2: (Versie 7 op dit moment)
+> www.paxton.info/1438<http://www.paxton.info/1438>
+>
+> Handleiding voor het updaten van Net2:
+>
+> https://www.paxton-access.com/nl/technische-support/software-updates-net2-paxton10/
+>
+> Software compatibiliteit:
+> https://www.paxton-access.com/nl/technische-support/software-compatibiliteit/
+>
+> Let op: Heeft u ook Entry dan dienen deze op minimaal Entry firmware versie 3.0 SR4 of hoger te zitten als u gebruikt maakt van de nieuwste Net2 versies.
+> Belangrijk is om de update alleen te doen als alles deurcontrollers stabiel online zijn want alle deurcontrollers krijgen een firmware update.
+>
+> Let op: Vanaf Net2 versie 7 vervalt de mogelijkheid tot de SDK als functionaliteit. Integraties die nog functioneren op basis van de SDK zullen niet meer functioneren in combinatie met Net2 versie 7
+>
+> Daarnaast dient eerst de Entry modules geupdate te worden in meerdere stappen.
+> Versie 2.18 is een hele oude firmware versie.
+>
+> Entry Upgrade Path
+>
+> To ensure continued functionality, Entry devices must adhere to the upgrade steps below, starting within the range currently installed on the device and completing the firmware update in each subsequent step before moving on to the next. Each upgrade is a hard stop jump. There are no more upgrade ranges.
+>
+> For example, if a customer is on v2.19 the upgrade path will be v2.19 > v2.21 > v3.0 SR5 > 3.1 SR1 > Latest
+>
+>      From v2.14 to v2.19<[geheim weggelaten]>
+>             From v2.19 to v2.21
+>             From v2.21 to v3.0 SR5<[geheim weggelaten]>
+>
+>             From v3.0 SR5 to 3.1 SR1<[geheim weggelaten]>
+>
+>             From 3.1 SR1 to the latest<http://www.paxton.info/1907>
+>
+> 2.19:
+>
+> [geheim weggelaten]
+>
+> 2.21:
+> [geheim weggelaten]
+>
+> 3.0SR5:
+> [geheim weggelaten]
+>
+> 3.1SR1
+> [geheim weggelaten]
+>
+> Latest
+> www.paxton.info/1907<http://www.paxton.info/1907>
+>
+> Let op, bij het updaten van (oudere) Entry componenten is er altijd een klein risico dat firmware updates niet goed gaan waardoor de apparatuur defect kan raken.
+>
+> Om dit zoveel mogelijk te voorkomen adviseren wij om de updates zo lokaal mogelijk uit te voeren, bij voorkeur met een unmanaged switch direct aan de componenten.
+>
+> Onze vragen
+> 1. Welke tussenversies moeten we installeren om van 6.00.7619 naar v7 te gaan? En waar vinden we die (links)?
+> Zie bovenstaand Net2 upgrade path
+>
+> 2. Wordt Net2 v7 ondersteund op Windows 11 Pro 24H2? Op jullie compatibiliteitspagina noemt de tabel bij v7 alleen Windows 10.
+> Zie Net2 software compatibiliteitsschema
+> https://www.paxton-access.com/nl/technische-support/software-compatibiliteit/
+>
+> 3. Blijft Net2 Lite in v7 gratis of is er een licentie nodig?
+> Dit blijft gratis
+>
+> 4. Werken integraties die op de OEM Client Library van Net2 6.00 zijn gebouwd nog met v7? Of is daarvoor een nieuwere SDK nodig?
+> De SDK werkt tot versie 6.9 en niet meer met versie 7
+> Het advies is om te updaten naar versie 6.9 of contact opnemen met de integrator of men een alternatief heeft voor versie 7 in de vorm van een WebAPI
+>
+> 5. Na de update krijgen de controllers nieuwe firmware. Kan een 6.00-server ze bij een terugval dan nog aansturen? Kan de firmware ook terug?
+> Dit is wel mogelijk maar niet wenselijk. Dit zou dan in stappen terug gedowngrade moet worden. Dit komt bijna niet voor.
+> Wat wel eens voorkomt is halve firmware op een deurcontroller tijdens een mislukte firmware update.
+> Dan dient een Net2 Plus deurcontroller vaak hardware matig gereset te worden.
+>
+> 6. Moeten we bij Net2 Entry 2.18 iets eerst bijwerken?
+> Ja meerdere stappen. Zie bovenstaand Entry upgrade path.
+>
+> 7. Voor de configuratie van Net2 Entry hebben we de engineer code nodig. In onze documentatie staat als code alleen "0" vermeld. Hoe achterhalen of resetten we de engineer code zonder de instellingen op de apparaten te verliezen?
+> Op de achterkant van een buitenpost zit een verstopt zwart knopje.
+> Deze onder spanning indrukken geeft de mogelijkheid op het scherm om een nieuwe installateurscode te kiezen voor het hele Entry systeem.
+>
+> Met vriendelijke groet,
+>
+> Jordi Snijders
+> Technical and Sales Support Benelux
+>
+> Telefoon NL: +31 (0) 76 3333 999
+> Telefoon BE: +32 (0) 78 48 51 47
+> Website: www.paxton-benelux.com
+> E-mail: support@paxton-benelux.com
+>
+> Paxton Benelux
+> Korte Huifakkerstraat 34 | 4815 PS Breda | Nederland
+
+## 3. Wat erin staat (samenvatting Claude, 11 december 2026)
+
+| # | Wat Paxton zegt | Gevolg (voorstel Claude, nog geen besluit) |
+|---|---|---|
+| 1 | Van 6.00 eerst naar een versie tussen 6.06.11130 en 6.07.13622 (SR3), dan verder. Paxton noemt de tussenstap "6.7" | Pad voor de Sherpa: 6.00.7619 naar 6.07.13622, dan naar 6.09 |
+| 2 | Windows 11: zie het compatibiliteitsschema | Zelf nakijken voor 6.09 (nieuwe NUC heeft Windows 11 24H2) [onbekend] |
+| 3 | Net2 Lite blijft gratis in v7 | Geen licentie nodig |
+| 4 | **De SDK werkt tot 6.9, niet met v7.** Advies: 6.9, of de integrator vragen naar een WebAPI-versie | CrewBoard (OEM Client Library) stopt met v7. Dus niet naar v7 zolang CrewBoard nodig is |
+| 5 | Firmware terug kan in stappen, "niet wenselijk"; een mislukte firmware-update kan een hardware-reset van de Net2 Plus vragen | Deuren één voor één, niet onderbreken (zoals U5 al zegt) |
+| 6 | Entry moet in stappen omhoog: 2.14 tot 2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste. Elke stap is verplicht. Minimaal 3.0 SR4 "als u gebruik maakt van de nieuwste Net2 versies". Risico op defecte apparatuur; liefst lokaal met een unmanaged switch | Of de eis van 3.0 SR4 ook voor 6.09 geldt: [onbekend]. Let op: "2.18" in onze vraag was de versie van de Configuration Utility, niet per se de firmware op de apparaten. Paxton las het als firmware |
+| 7 | Engineer code van Entry: verborgen zwart knopje achter op de buitenpost, onder spanning indrukken; dan een nieuwe installateurscode kiezen voor het hele systeem | Kan alleen aan boord |
+
+**Tegenstrijdig met eerdere bronnen:**
+- De trainer zei op 10 december 2026 "uit mijn hoofd" 6.05, dan 6.07, dan in één keer naar 7. Paxton-support noemt geen
+  6.05 en raadt v7 af voor deze situatie.
+- Het plan van 10 december 2026 (Sherpa §2n, akkoord Dennie op de route) ging uit van v7.

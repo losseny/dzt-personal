@@ -21,6 +21,7 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `<klant>/bronnen/JJJJ-MM-DD-onderwerp.md` | Andere bronnen, letterlijk: WhatsApp, geplakte tekst, ticketopmerkingen die Losseny doorgaf |
 | `<klant>/JJJJ-MM-DD-<sleutel>-onderwerp.md` | Een ticket of projecttaak uit het portaal, letterlijk (voorbeeld: `henz/2026-12-03-ser-864-flapping-issues.md`) |
 | `intern/mail/` | Interne mail die niet bij één klant hoort |
+| `intern/tools/<tool>/` | Alles over een tool of leverancier dat bij geen klant hoort: mail met support en training, documentatie, kennisdeling, met een overzicht `<tool>.md` (sinds 11 december 2026; eerste: `intern/tools/paxton/`). Het klantwerk zelf blijft bij de klant, met een link hierheen |
 | `overleg/` | Verslagen van overleggen; de mail met het verslag in `overleg/mail/` |
 | `neryx/`, `wbso/` | Eigen taken en mailconcepten over Neryx en de WBSO (de analyse zelf staat in de roadmap) |
 | `stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
@@ -138,3 +139,4 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 - **8 december 2026** (besluit Losseny): dagafsluiting per dag in de weekplanning; skills `weekplanning` en `uren-van-de-dag` aangepast.
 - **8 december 2026** (gezegd door Losseny): rollen van het team in §8, met wie taken oppakt.
 - **9 december 2026** (Losseny vroeg om een map `stage` met een map `jakub`; Claude schreef): `stage/<naam>/` toegevoegd aan de indeling in §2.
+- **11 december 2026** (besluit Losseny: *"maak in intern een folder genaamd tools en dan paxton. en dan alles gerelateerd aan paxton zet je daar"*; Claude schreef): `intern/tools/<tool>/` toegevoegd aan de indeling in §2.

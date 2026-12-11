@@ -71,7 +71,7 @@ dus **niet officieel jouw taak**. Bij elk staat wie het vroeg en wat er in het p
 
 | Wat | Wanneer | Bestand |
 |---|---|---|
-| **Paxton Net2 Lite-training** in Breda (ontvangst 08:15); kosteloos annuleren tot 24 uur vooraf | donderdag 10 december 2026 | [intern/mail](intern/mail/2026-12-02-bevestiging-paxton-training-net2-lite.md) |
+| **Paxton Net2 Lite-training** in Breda (ontvangst 08:15); kosteloos annuleren tot 24 uur vooraf | donderdag 10 december 2026 | [intern/tools/paxton/mail](intern/tools/paxton/mail/2026-12-02-bevestiging-paxton-training-net2-lite.md) |
 | KNHS: upgrade op locatie in Ermelo | dinsdag 8 december 2026, 09:00 | [knhs/mail](knhs/mail/2026-12-02-uitnodiging-voorbereiding-en-stand-van-zaken.md) |
 | HVC-tender: verificatie na gunning | 6 januari 2027 | [hvc/mail](hvc/mail/2026-11-30-tender-kwaliteitshandboek-informatiebeveiligingsbeleid.md) |
 | Hotelrekening Gr8 Hotel Breda (bijlage "Invoice_5125-50545.pdf"); [onbekend] wie betaalde en of je moet declareren | 4 december 2026 | niet vastgelegd |

@@ -3,6 +3,7 @@
 - **Van:** Losseny · **Aan:** Dennie Zaad · **Cc:** Jona van der Kroon
 - **Stand op 10 december 2026:** **concept, nog niet verstuurd.** Verzending gepland op vrijdag 11 december 2026 rond
   07:59 (Nederlandse tijd).
+- **Stand op 11 december 2026:** **verstuurd** op 11 december 2026, 08:06 (bericht `1a263ed4865ff728`, aan Dennie, cc Jona); reactie van Dennie: [2026-12-11-drempels-neryx-reactie-dennie.md](2026-12-11-drempels-neryx-reactie-dennie.md).
 - **Gmail:** antwoord in de draad "Fwd: [ORANGE] henz — RAM at 76.6%", thread `1a25cd3ba5647ca0`; concept-id
   `r5677787815201397707`.
 - **Geschreven door:** Claude, 10 december 2026, op verzoek van Losseny (*"schrijf een antwoord aan dennie over de

@@ -6,7 +6,7 @@
 - **Waar het origineel staat:** Gmail van Losseny, onderwerp "Bevestiging:  Net2 Lite", thread-id `1a236560237d9ddb`.
 - **Bijlagen:** `calendar-invitation-19549.ics` (de inhoud is niet opgehaald).
 - **Opgehaald door:** Claude (agent), op verzoek van Losseny, 4 december 2026.
-- **Verwant:** Paxton Net2 speelt bij MY Sherpa (`../../my-sherpa/2026-12-03-ser-849-paxton-net2.md`) en Harlem Building (`../../harlem/mail/`). Dat verband staat niet in de mail.
+- **Verwant:** Paxton Net2 speelt bij MY Sherpa (`../../../../my-sherpa/2026-12-03-ser-849-paxton-net2.md`) en Harlem Building (`../../../../harlem/mail/`). Verplaatst van `intern/mail/` naar `intern/tools/paxton/mail/` op 11 december 2026 (besluit Losseny). Dat verband staat niet in de mail.
 
 ## De mail (letterlijk)
 

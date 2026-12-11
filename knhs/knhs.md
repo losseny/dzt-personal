@@ -1,6 +1,6 @@
 # Klant KNHS: upgrade naar XProtect 2026 R2 (8 december 2026)
 
-**Stand:** 3 december 2026 · **Bron:** B23 (mail van Dennie,
+**Stand:** 11 december 2026: **de upgrade is op 8 december 2026 afgerond** door Mahir, zonder rollback ([mail](mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)); nog open: Neryx bij KNHS installeren (Mahir met Jona, op afstand). Eerste stand: 3 december 2026 · **Bron:** B23 (mail van Dennie,
 [../bronnen/2026-12-03-mail-knhs-taken.md](bronnen/2026-12-03-mail-knhs-taken.md)), B02 (dzt-docs, runbook
 `mobile-server-certificaat.md`), B28 (verslag van het teamoverleg van *waarschijnlijk* 3 december 2026,
 [../../bronnen/2026-12-03-verslag-teamoverleg.md](../overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
@@ -115,14 +115,14 @@ nog niet gecontroleerd voor deze installatie.
 
 | Id | Actie | Wanneer | Stand |
 |---|---|---|---|
-| KN-01 | Vragen K-1 tot en met K-3 beantwoorden en de hostnaam van het certificaat aan Martin bevestigen | vrijdag 4 december 2026 | open |
-| KN-02 | Het draaiboek van Mahir (PRO-1024) meelezen met de punten uit §3 | vrijdag 4 december 2026 | open |
-| KN-03 | De verbinding voor dinsdag testen (K-4) en de afspraken over terugdraaien helder hebben (K-5) | uiterlijk maandag 7 december 2026 | open |
-| KN-04 | Nagaan of Neryx bij KNHS draait (K-6) | vóór dinsdag 8 december 2026 | open |
-| KN-05 | Dinsdag op afstand meekijken, eerste escalatie | dinsdag 8 december 2026, vanaf 09:00 | open |
-| KN-06 | Eigen stand meenemen naar het overleg ("morgen 16:30") | donderdag 3 of vrijdag 4 december 2026 | open |
+| KN-01 | Vragen K-1 tot en met K-3 beantwoorden en de hostnaam van het certificaat aan Martin bevestigen | vrijdag 4 december 2026 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
+| KN-02 | Het draaiboek van Mahir (PRO-1024) meelezen met de punten uit §3 | vrijdag 4 december 2026 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
+| KN-03 | De verbinding voor dinsdag testen (K-4) en de afspraken over terugdraaien helder hebben (K-5) | uiterlijk maandag 7 december 2026 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
+| KN-04 | Nagaan of Neryx bij KNHS draait (K-6) | vóór dinsdag 8 december 2026 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
+| KN-05 | Dinsdag op afstand meekijken, eerste escalatie | dinsdag 8 december 2026, vanaf 09:00 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
+| KN-06 | Eigen stand meenemen naar het overleg ("morgen 16:30") | donderdag 3 of vrijdag 4 december 2026 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
 | KN-07 | Datum van de mail aanvullen in B23 | — | open |
-| KN-08 | Met Mahir de upgrade doornemen (B28) | zondag 6 december 2026 | open |
+| KN-08 | Met Mahir de upgrade doornemen (B28) | zondag 6 december 2026 | ~~open~~ vervallen (vastgelegd door Claude, 11 december 2026): de upgrade is op 8 december 2026 afgerond door Mahir; Losseny ging niet (6 december 2026) |
 
 **Acties van anderen** (B28; ter informatie):
 
@@ -142,3 +142,4 @@ nog niet gecontroleerd voor deze installatie.
   K-9, K-7 deels beantwoord, actie KN-08 en de acties van anderen.
 - **6 december 2026** (gezegd door Losseny in een sessie met Claude): "ik ga niet naar knhs". De acties KN-03 tot en met
   KN-05 op naam van Losseny staan daarmee ter discussie; wie ze overneemt en of Dennie dat weet: [onbekend].
+- **11 december 2026** (mail van Mahir van 8 december 2026, opgehaald door Claude op verzoek van Losseny): upgrade naar 2026 R2 afgerond, geen rollback, eindtest met Piet doorgelopen. KN-01 tot en met KN-06 en KN-08 vervallen. Nog open bij anderen: Neryx bij KNHS installeren (Mahir met Jona). KN-07 (datum in B23) blijft open.

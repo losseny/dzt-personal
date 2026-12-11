@@ -623,11 +623,42 @@ Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fa
 | Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
 | Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
 
+## 2o. Antwoord van Paxton-support (11 december 2026): niet naar v7, wel naar 6.09
+
+*Bron:* de mail van Paxton-support (Jordi Snijders) van vrijdag 11 december 2026, 09:36
+([intern/tools/paxton/mail/2026-12-10-updatepad-net2-vraag-en-antwoord-support.md](../intern/tools/paxton/mail/2026-12-10-updatepad-net2-vraag-en-antwoord-support.md)). De algemene kennis over Paxton staat sinds 11 december 2026 in
+[../intern/tools/paxton/paxton.md](../intern/tools/paxton/paxton.md) (besluit Losseny). Hier alleen wat het betekent voor de
+Sherpa. *Uitwerking Claude, 11 december 2026; **voorstel**, geen besluit.*
+
+| Voorwaarde in §2n | Wat Paxton zegt | Stand |
+|---|---|---|
+| G1 updatepad | 6.00.7619 eerst naar 6.07.13622 (SR3), daarna verder. "Ons advies zou zijn om in deze situatie tot versie 6.9 te updaten en niet naar versie 7" | beantwoord; het doel is **6.09**, niet v7 |
+| G2 bestanden | Downloadlinks voor 6.07.13622 en 6.09 in de mail (met sleutel, dus niet hier; zie Gmail). v7 via paxton.info/1438 | de links zijn er; downloaden nog niet gedaan |
+| G6 CrewBoard | "Vanaf Net2 versie 7 vervalt de mogelijkheid tot de SDK [...]. Integraties die nog functioneren op basis van de SDK zullen niet meer functioneren in combinatie met Net2 versie 7." De SDK werkt tot 6.9 | met v7 stopt CrewBoard; **dus geen v7** zolang CrewBoard nodig is. Voor later: IntoAccess vragen naar een WebAPI-versie (SH-18) |
+| Terugvallen na U5 | Firmware terug kan in stappen, "niet wenselijk"; een mislukte update kan een hardware-reset van de Net2 Plus vragen | U5 pas als U4 helemaal goed is (zoals al in §2n) |
+
+**Nieuw, niet in §2n:**
+- **Net2 Entry.** Bij "de nieuwste Net2 versies" moet Entry minimaal op firmware 3.0 SR4 zitten. Het pad vanaf de 2.x-reeks
+  heeft verplichte stappen (2.19, 2.21, 3.0 SR5, 3.1 SR1, nieuwste), met risico op defecte apparatuur; liefst lokaal met een
+  unmanaged switch. Of dat ook voor 6.09 geldt: [onbekend] (PX-2). **Let op:** "2.18" in onze vraag was de versie van de
+  Entry Configuration Utility op de server, niet per se de firmware op de apparaten aan boord; die is [onbekend] (SH-16).
+- **Engineer code van Entry:** verborgen zwart knopje achter op een buitenpost, onder spanning; alleen aan boord.
+- **De nieuwe NUC:** of 6.09 op Windows 11 24H2 draait, staat in het compatibiliteitsschema (SH-17, PX-1). Daarvan hangt de
+  verhuizing af.
+
+**Gevolg voor het plan van 11 december 2026** (*voorstel* Claude):
+1. U3 wordt: 6.07.13622 installeren. U4 wordt: **6.09** installeren (niet v7). De rest van §2n blijft.
+2. Dennie gaf op 10 december 2026 akkoord op de route naar v7. 6.09 is een andere route: **Dennie eerst laten weten** (SH-15).
+3. Of 6.09 eisen stelt aan Entry: vóór U4 nakijken (PX-2); anders eerst Paxton bellen.
+4. Een besluit over doorgaan op 11 december 2026 ligt bij Losseny (en Dennie). Stand: [onbekend] op het moment van schrijven.
+
 ## 2n. Plan voor vrijdag 11 december 2026: de oude NUC bijwerken naar v7
+
+**Bijgesteld op 11 december 2026** (Claude, na het antwoord van Paxton-support): Paxton raadt v7 af vanwege CrewBoard; het doel wordt *voorstel* 6.09 via 6.07.13622. Zie §2o. Hieronder het plan zoals het op 10 december 2026 was.
 
 *Besluit Losseny, 10 december 2026:* "morgen toch updaten laten we de plan bijwerken". *Opgesteld door Claude*, op basis van
 de trainer (§2m), het stappenplan van Paxton
-([bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md](bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md))
+([intern/tools/paxton/bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md](../intern/tools/paxton/bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md))
 en het runbook van Dennie (§2k). Akkoord Dennie op de route: 10 december 2026 (§2m). **Voorstel van Claude:** op 11 december
 2026 alleen de **update op de oude NUC**; de **verhuizing naar de nieuwe NUC later**, omdat er voor CrewBoard geen
 installatiebestand is en het overzetten daarvan nog niet geregeld is. Na de update draait de Sherpa al op v7, op dezelfde
@@ -678,7 +709,7 @@ CrewBoard overzetten (installatiebestand of map en dienst: uitzoeken), dan de de
 
 ## 2m. Antwoorden van de trainer van Paxton (training 10 december 2026)
 
-*Bron:* [bronnen/2026-12-10-paxton-training-antwoorden-trainer.md](bronnen/2026-12-10-paxton-training-antwoorden-trainer.md)
+*Bron:* [intern/tools/paxton/bronnen/2026-12-10-paxton-training-antwoorden-trainer.md](../intern/tools/paxton/bronnen/2026-12-10-paxton-training-antwoorden-trainer.md)
 (transcriptie, geplakt door Losseny). Gezegd door de trainer van Paxton (naam [onbekend]); **mondeling, geen application
 note**. Samengevat door Claude, 10 december 2026, per vraag uit de mail van Dennie.
 
@@ -711,7 +742,7 @@ note**. Samengevat door Claude, 10 december 2026, per vraag uit de mail van Denn
 - Nachtelijke back-up om 02:00 op de schijf waar Net2 staat, de laatste **5 dagen**. De events worden standaard voor altijd
   bewaard; in de opties kun je een termijn instellen (wat ouder is, gaat weg).
 
-**Officieel stappenplan van Paxton** ([bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md](bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md)):
+**Officieel stappenplan van Paxton** ([intern/tools/paxton/bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md](../intern/tools/paxton/bronnen/2026-12-10-paxton-software-updates-pagina-en-stappenplan.md)):
 past bij het advies van de trainer. Bij een update ter plaatse eerst Create copy; bij een fout niet verder; de controllers
 uitvinken zodat de firmware niet meteen wordt verstuurd; updaten over de bestaande versie; daarna de controllers weer aan
 (de deuren zijn dan even buiten gebruik); de firmware-update nooit onderbreken. Integraties: eerst de leverancier vragen
@@ -755,6 +786,10 @@ wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat 
 | SH-12 | Nagaan of Net2 Entry aan boord iets doet met disarming (*waarschijnlijk* een alarm) | 11 december 2026 (Dennie: "morgen") | Losseny en Jona |
 | ~~SH-13~~ | **Klaar** 10 december 2026 ([bericht](bronnen/2026-12-10-whatsapp-aankondiging-update.md)). De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
 | ~~SH-14~~ | **Klaar** 10 december 2026 (mail verstuurd, cc Jona; de zin over de "0" weggelaten, besluit Losseny). Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
+| SH-15 | Dennie laten weten dat Paxton v7 afraadt (CrewBoard) en dat de route 6.00 naar 6.07.13622 naar 6.09 wordt; zijn akkoord vragen (§2o) | 11 december 2026, vóór U3 | Losseny |
+| SH-16 | De firmwareversie van de Entry-apparaten aan boord nakijken (niet de Configuration Utility) | vóór U4 | Losseny en Jona |
+| SH-17 | In het compatibiliteitsschema van Paxton nakijken of 6.09 op Windows 11 24H2 draait (voor de nieuwe NUC) | vóór de verhuizing | Losseny |
+| SH-18 | IntoAccess vragen of er een versie van CrewBoard is die met v7 werkt (WebAPI), zodat later toch v7 kan | later | [onbekend]; voorstel Losseny of Dennie |
 
 **Gevolg voor het plan** (*voorstel* Claude, 10 december 2026; besluit bij Dennie en Losseny):
 - De trainer adviseert **de upgrade op de oude NUC** (Windows 10) te doen, met de tussenstappen, en daarna te verhuizen.
@@ -985,3 +1020,5 @@ nog niet nagegaan.
 - **10 december 2026** (mail van Dennie, 20:14, bericht `1a26160fb02cf527`): *"Yes check the sherpa app maar. suc6 morgen met de migratie!"* Gelezen door Claude: de engineer code van Entry staat *waarschijnlijk* in de WhatsApp-groep van de Sherpa (in de kluis zetten, niet hier); Dennie verwacht de migratie op 11 december 2026, terwijl het antwoord van Paxton (tussenversies), SH-11, SH-12 en een avond met iemand aan boord nog open staan.
 - **10 december 2026** (besluit Losseny: morgen toch updaten): §2n, plan voor 11 december 2026; voorstel Claude: alleen de update op de oude NUC, de verhuizing later.
 - **10 december 2026** (gezegd door Losseny): de aankondiging van de update voor 11 december 2026 staat in de WhatsApp-groep van de Sherpa (om 09:00 lokale tijd iemand bij beide deuren); SH-13 klaar. Antwoord van de boot: [onbekend].
+- **11 december 2026** (mail van Paxton-support, 09:36, opgehaald door Claude op verzoek van Losseny): niet naar v7 (de SDK, en dus CrewBoard, werkt niet met v7), wel naar 6.09 via 6.07.13622; ook een updatepad voor Entry en de reset van de engineer code. §2o toegevoegd, §2n gemarkeerd als bijgesteld, taken SH-15 tot en met SH-18. De algemene Paxton-bronnen (antwoorden van de trainer, het stappenplan als md en PDF) verplaatst naar `intern/tools/paxton/` (besluit Losseny, 11 december 2026).
+- **11 december 2026** (uitnodiging van Dennie, 10 december 2026, 23:09): agenda-afspraak "Sherpa paxton upgrade" op 11 december 2026 van 12:00 tot 18:30, voor Losseny en Jona (de Meet-link staat in de uitnodiging, niet hier).

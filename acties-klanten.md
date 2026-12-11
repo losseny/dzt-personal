@@ -26,11 +26,11 @@ Contacten bij Conexao: Gautam (sales), Shripad (developer), Kamal (leidinggevend
 
 | | Actie | Waarom | Eigenaar | Details |
 |---|---|---|---|---|
-| [ ] | **KNHS: hostnaam van het certificaat bepalen en aan Martin bevestigen** (vrijdag 4 december 2026) | Taak van Dennie (B23) | Losseny, met Mahir | KN-01; [internal/clients/knhs.md](knhs/knhs.md) |
-| [ ] | **KNHS: draaiboek van Mahir meelezen** (vrijdag 4 december 2026) | Taak van Dennie (B23) | Losseny | KN-02 |
-| [ ] | **KNHS: verbinding voor dinsdag testen en afspraken over terugdraaien** (uiterlijk maandag 7 december 2026) | Losseny is dinsdag de eerste escalatie, Dennie is in Spanje | Losseny, met Mahir | KN-03, KN-04 |
-| [ ] | **KNHS: met Mahir de upgrade doornemen** (zondag 6 december 2026) | Afspraak uit het teamoverleg (B28) | Losseny, met Mahir | KN-08 |
-| [ ] | **KNHS: dinsdag op afstand meekijken, eerste escalatie** (8 december 2026, vanaf 09:00) | Taak van Dennie (B23) | Losseny | KN-05 |
+| [x] | ~~**KNHS: hostnaam van het certificaat bepalen en aan Martin bevestigen** (vrijdag 4 december 2026)~~ Vervallen 11 december 2026: upgrade op 8 december 2026 afgerond door Mahir ([mail](knhs/mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)) | Taak van Dennie (B23) | Losseny, met Mahir | KN-01; [internal/clients/knhs.md](knhs/knhs.md) |
+| [x] | ~~**KNHS: draaiboek van Mahir meelezen** (vrijdag 4 december 2026)~~ Vervallen 11 december 2026: upgrade op 8 december 2026 afgerond door Mahir ([mail](knhs/mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)) | Taak van Dennie (B23) | Losseny | KN-02 |
+| [x] | ~~**KNHS: verbinding voor dinsdag testen en afspraken over terugdraaien** (uiterlijk maandag 7 december 2026)~~ Vervallen 11 december 2026: upgrade op 8 december 2026 afgerond door Mahir ([mail](knhs/mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)) | Losseny is dinsdag de eerste escalatie, Dennie is in Spanje | Losseny, met Mahir | KN-03, KN-04 |
+| [x] | ~~**KNHS: met Mahir de upgrade doornemen** (zondag 6 december 2026)~~ Vervallen 11 december 2026: upgrade op 8 december 2026 afgerond door Mahir ([mail](knhs/mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)) | Afspraak uit het teamoverleg (B28) | Losseny, met Mahir | KN-08 |
+| [x] | ~~**KNHS: dinsdag op afstand meekijken, eerste escalatie** (8 december 2026, vanaf 09:00)~~ Vervallen 11 december 2026: upgrade op 8 december 2026 afgerond door Mahir ([mail](knhs/mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)) | Taak van Dennie (B23) | Losseny | KN-05 |
 
 **MY Sherpa (bericht van Dennie, B24):** Paxton Net2 op de NUC installeren, op afstand; voorstel: Losseny, week van
 7 december 2026. Zie `~/Projects/dzt-personal/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026).
@@ -44,6 +44,16 @@ Contacten bij Conexao: Gautam (sales), Shripad (developer), Kamal (leidinggevend
 | [ ] | **MY Sherpa: met de CTO afstemmen (haast? oude NUC kapot?) en documenteren in het portaal** (4 december 2026, middag) | Afspraak uit het teamoverleg (B28) | Losseny | SH-06 |
 | [ ] | **MY Sherpa: Teams-overleg met z'n vieren** (4 december 2026, rond 15:00) | Dennie plant het in (B28) | Dennie; Losseny neemt deel | SH-07 |
 | [ ] | **MY Sherpa: klus inplannen en uitvoeren**, niet op dinsdag 8 december 2026 (KNHS); volgens B28 een migratie op een avond, niet op vrijdagmiddag | Verzoek van Dennie (B24, B28) | Losseny en Jona | SH-02 |
+
+**MY Sherpa, update van 11 december 2026** (antwoord Paxton-support, 11 december 2026; details in
+[my-sherpa/my-sherpa.md](my-sherpa/my-sherpa.md) §2o):
+
+| | Actie | Waarom | Eigenaar | Details |
+|---|---|---|---|---|
+| [ ] | **MY Sherpa: Dennie laten weten dat het 6.09 wordt in plaats van v7** en zijn akkoord vragen | Paxton: de SDK (CrewBoard) werkt niet met v7 | Losseny | SH-15 |
+| [ ] | **MY Sherpa: firmware van de Entry-apparaten nakijken** | Paxton noemt eisen aan Entry bij nieuwe Net2-versies | Losseny en Jona | SH-16 |
+| [ ] | **MY Sherpa: 6.09 op Windows 11 24H2 nakijken** | Nodig voor de verhuizing naar de nieuwe NUC | Losseny | SH-17 |
+| [ ] | **MY Sherpa: IntoAccess vragen naar een CrewBoard-versie voor v7** | Later toch naar v7 | [onbekend] | SH-18 |
 
 **Henz en Harlem (teamoverleg, B28):** zonder eigenaar of datum; zie [internal/clients/henz.md](henz/henz.md)
 (controle van de monitoring, HZ-01) en [internal/clients/harlem.md](harlem/harlem.md) (troubleshoot-document
@@ -65,3 +75,4 @@ voor Jacob, HA-01).
 - **8 december 2026** (verstuurd door Claude op verzoek van Losseny): vraag aan Edwin of de Tata-upgrade van rond 15 december klopt en of iemand er al mee bezig is.
 - **8 december 2026** (antwoord Edwin, verwerkt door Claude): geen updatewerk bij Tata Steel rond 15 december; twee acties vervallen; nieuwe actie: wachten op de logins voor Losseny en Jona.
 - **9 december 2026** (Claude, op verzoek van Losseny): Evos toegevoegd (aansluitblokje CAM14, gevonden).
+- **11 december 2026** (Claude, op verzoek van Losseny: "laten we alles vastleggen"): KNHS-acties vervallen (upgrade op 8 december 2026 afgerond door Mahir); vier Sherpa-acties na het antwoord van Paxton-support.

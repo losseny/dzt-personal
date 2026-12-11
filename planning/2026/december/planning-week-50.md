@@ -188,6 +188,12 @@ en 3 (PRO-1457); de uren van 9 december na 14:30 en van 10 december; de stand "n
 
 ### Vrijdag 11 december: afronden en melden
 
+**Nieuw op 11 december 2026, 09:36** (antwoord Paxton-support; vastgelegd door Claude): **niet naar v7**, want de SDK, en
+daarmee CrewBoard, werkt niet met v7. Advies van Paxton: 6.00 naar 6.07.13622 naar **6.09**. G1 is daarmee beantwoord, maar
+het doel van U3 en U4 verandert. Dennie gaf op 10 december 2026 akkoord op v7, dus eerst Dennie laten weten (SH-15). Zie
+[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2o. Dennie zette een agenda-afspraak "Sherpa paxton
+upgrade" van 12:00 tot 18:30 (uitnodiging 10 december 2026, 23:09).
+
 **Bijgesteld op 10 december 2026** (besluit Losseny: "morgen toch updaten"; strakker gemaakt op aanwijzing van Losseny:
 "een bericht versturen gaat niet 1 uur lang duren"; de roadmap voor SubVice is al op 10 december 2026 verstuurd; uitwerking Claude, zie
 [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2n):
@@ -235,6 +241,8 @@ en 3 (PRO-1457); de uren van 9 december na 14:30 en van 10 december; de stand "n
 4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
 
 ## Logboek
+
+- **11 december 2026** (Claude, op verzoek van Losseny: "laten we alles vastleggen"): bij vrijdag het antwoord van Paxton-support (6.09 in plaats van v7) en de agenda-afspraak van Dennie.
 
 - **11 december 2026** (Losseny: "leg alles vast wat ik woensdag en gister heb gedaan"; Claude schreef): aanvulling op de dagafsluiting van woensdag 9 december (na 14:30) en de dagafsluiting van donderdag 10 december.
 
