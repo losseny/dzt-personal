@@ -140,9 +140,51 @@ over de regie; rollen van het team in de CLAUDE.md; de dagafsluiting in de plann
 - **Evos CAM14:** het 48VDC-aansluitblokje gevonden (mail aan Dennie 13:00); Edwin regelt de levering. Zie
   [../../../evos/evos.md](../../../evos/evos.md).
 
+**Aanvulling op de dagafsluiting van woensdag 9 december** (*opgesteld door Claude op 11 december 2026*, uit de chats van
+9 december 2026 na 14:30, de commits en de verstuurde mail; de dagafsluiting hierboven was om 14:22 geschreven):
+
+| Gepland | Stand na 14:30 | Volgende stap |
+|---|---|---|
+| 16:00 Sherpa: ga of geen ga; 19:00 de overstap | **deels**: geen overstap, wel de voorbereiding. De NUC's waren 's middags weer online. Het runbook en de scripts van Dennie binnengehaald en gelezen; plan van aanpak §2l; nulmeting op de oude NUC (A1: inventaris en gebruikersexport; nieuw: CrewBoard van IntoAccess, Windows 10, hostnaam `MY815-PAXTON`); uitkomst gemaild aan Dennie (16:56, A2); de Configuration Utility vastgelegd (10 schermafdrukken, A3 deels) | De installatie van Net2 6.00 op de nieuwe NUC mislukte (SQL 2012 heeft PowerShell 2.0 nodig; O-2). Route A (SQL 2019) gekozen en weer vervallen na het bericht van Dennie (meteen v7). Uitwerking op 10 en 11 december 2026 |
+
+**Ongepland gedaan na 14:30:**
+- **Uren van 8 en 9 december** in het portaal (tot 14:30; 14 regels).
+- **Sherpa:** zie de tabel hierboven; alles in [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2k, §2l
+  en "Zijstap C1".
+- Het adres van Evos Rotterdam opgezocht (15:27, aparte chat).
+
 ### Donderdag 10 december: training
 
 Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond met de overstap is dat genoeg.
+
+#### Dagafsluiting donderdag 10 december
+
+*Opgesteld door Claude op 11 december 2026, uit de chats van 10 december 2026 (18:59 tot 22:28), de commits en de
+verstuurde mail. De training zelf staat niet in de chats.*
+
+| Gepland | Stand | Waarom niet / volgende stap |
+|---|---|---|
+| Paxton-training Net2 Lite in Breda, 08:15 tot 16:30 | **gedaan** (met Jona); na afloop de vragen van Dennie aan de trainer gesteld | De antwoorden staan in [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2m; de slides komen als pdf |
+
+**Ongepland gedaan ('s avonds, 18:59 tot 22:28):**
+- **Mail** binnengehaald en vastgelegd: de vragen voor de training, Circet (Sanne), de drempels bij Henz (HZ-02), de
+  PoE-pilot bij de Sea Huntress (Neryx-taak 7).
+- **Sherpa:** de antwoorden van de trainer en het stappenplan van Paxton verwerkt (§2m); **verstuurd:** de vragen aan
+  Paxton-support (19:40, zeven vragen), de antwoorden en de route aan Dennie (19:40), het antwoord op zijn vragen (20:13);
+  Dennie akkoord met de route (voorzichtig). Plan voor 11 december 2026 (§2n, U1 tot en met U4 's ochtends, U5 tot en
+  met U7 om 15:00). Aankondiging in de WhatsApp-groep van de boot (rond 21:43; SH-13 klaar).
+- **WBSO:** de roadmap voor SubVice afgemaakt (geen "prototype" meer, kortere Uitgangssituatie, tijdlijn verbeterd, taal
+  nagelopen) en **verstuurd aan Thomas** (rond 21:25, cc Dennie en Arjan Kroes); taak 6 klaar, een dag voor de deadline.
+  Idee voor later vastgelegd: monitoring van andere beveiligingsplatformen.
+- **Henz:** de drempels van Neryx in de code uitgezocht (HZ-02); antwoord aan Dennie als concept, gepland voor 11 december
+  2026, 08:00 (aparte chat).
+- **TeamViewer:** Mahir gevraagd voor de Sea Huntress; Amara zonder iemand aan boord (besluit Losseny) en Circet zodra Sanne
+  toegang geeft ook bij Mahir; concept-antwoord aan Sanne (aparte chat; [../../../intern/teamviewer-tv-2026-1017.md](../../../intern/teamviewer-tv-2026-1017.md) §1c).
+
+**Nog open uit deze dagen:** de reactie op de draft-PR's van de Server Guardian (toezegging aan Dennie, M2); Neryx punt 2
+en 3 (PRO-1457); de uren van 9 december na 14:30 en van 10 december; de stand "nog niet verstuurd" bij bron B53 in
+`~/Projects/roadmap` bijwerken (vanuit dzt-personal alleen lezen).
+
 
 ### Vrijdag 11 december: afronden en melden
 
@@ -193,6 +235,8 @@ Paxton-training in Breda, 08:15 tot 16:30. Verder niets gepland; na een avond me
 4. **Monk-blokken:** wie vangt dinsdag- en woensdagochtend meldingen op (vraag uit het antwoord van Losseny op M5)?
 
 ## Logboek
+
+- **11 december 2026** (Losseny: "leg alles vast wat ik woensdag en gister heb gedaan"; Claude schreef): aanvulling op de dagafsluiting van woensdag 9 december (na 14:30) en de dagafsluiting van donderdag 10 december.
 
 - **10 december 2026** (Losseny: "ik wil de update morgen echt gedaan hebben"): U1 tot en met U4 naar de ochtend; alleen U5 tot en met U7 om 15:00 met de bemanning.
 
