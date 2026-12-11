@@ -182,7 +182,7 @@ verstuurde mail. De training zelf staat niet in de chats.*
   toegang geeft ook bij Mahir; concept-antwoord aan Sanne (aparte chat; [../../../intern/teamviewer-tv-2026-1017.md](../../../intern/teamviewer-tv-2026-1017.md) §1c).
 
 **Nog open uit deze dagen:** de reactie op de draft-PR's van de Server Guardian (toezegging aan Dennie, M2); Neryx punt 2
-en 3 (PRO-1457); ~~de uren van 9 december na 14:30~~ ~~en van 10 december~~ (beide in het portaal gezet, 11 december 2026) ; de stand "nog niet verstuurd" bij bron B53 in
+en 3 (PRO-1457); ~~de uren van 9 december na 14:30~~ ~~en van 10 december~~ (beide in het portaal gezet, 11 december 2026); de stand "nog niet verstuurd" bij bron B53 in
 `~/Projects/roadmap` bijwerken (vanuit dzt-personal alleen lezen).
 
 
