@@ -72,6 +72,7 @@ Tijdsverschil met de MY Sherpa: Nederland min 6 uur. Contact met de boot dus van
 
 **Ongepland gedaan:** ISO 27001, basis voor het onderzoek (1:00); het TeamViewer-lek TV-2026-1017 (kantoor-pc bijgewerkt,
 tweede ingang per klant uitgezocht, antwoord aan het team; 1:00). Uren in het portaal: 4:15.
+Aanvulling 11 december 2026 (gezegd door Losseny): stagegesprekken met Jona en Jakub (30 minuten per gesprek); tussen 13:00 en 14:00 gestopt voor het afscheid bij de oude baan. Uren in het portaal nu 5:15.
 
 ### Dinsdag 8 december: Neryx-back-up herstellen, Henz, nieuwe NUC klaarzetten
 
@@ -246,6 +247,7 @@ gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13
 
 ## Logboek
 
+- **11 december 2026** (Claude, na akkoord Losseny): maandag 7 december nagelopen. Toegevoegd: stagegesprekken met Jona en Jakub, 1:00 (gezegd door Losseny: "30 min per gesprek"), op DZ Technologies internal, HR. Gezegd door Losseny: tussen 13:00 en 14:00 gestopt en weggegaan (afscheid bij de oude baan), dat verklaart het gat 's middags. Maandag nu 5:15, de week 42:30. Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van woensdag 9 december na 14:30 in het portaal gezet: Sherpa 2:45 op Configuration (twee regels). Het opzoeken van het adres van Evos niet geschreven (besluit Losseny: "evos mag eruit"). Heel woensdag nagelopen: de ochtend stond al volledig in het portaal; woensdag nu 9:00. Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van donderdag 10 december in het portaal gezet, 13:45 in totaal (training 8:15, reistijd Breda 2:15 heen en terug, avond 3:15; gezegd door Losseny: reistijd 2:15, trainingstijd klopt, pauze niet erbij). Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van vrijdag 11 december in het portaal gezet, 8:15 in totaal (stand-up 0:15 op Team meeting, Sherpa 6:30, intern 1:30; pauze 11:30 tot 11:45 niet geteld, gezegd door Losseny). Niet ingediend. Voor donderdag 10 december staan nog geen uren in het portaal.
