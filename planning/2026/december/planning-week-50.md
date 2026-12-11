@@ -182,7 +182,7 @@ verstuurde mail. De training zelf staat niet in de chats.*
   toegang geeft ook bij Mahir; concept-antwoord aan Sanne (aparte chat; [../../../intern/teamviewer-tv-2026-1017.md](../../../intern/teamviewer-tv-2026-1017.md) §1c).
 
 **Nog open uit deze dagen:** de reactie op de draft-PR's van de Server Guardian (toezegging aan Dennie, M2); Neryx punt 2
-en 3 (PRO-1457); de uren van 9 december na 14:30; ~~en van 10 december~~ (in het portaal gezet, 11 december 2026); de stand "nog niet verstuurd" bij bron B53 in
+en 3 (PRO-1457); ~~de uren van 9 december na 14:30~~ ~~en van 10 december~~ (beide in het portaal gezet, 11 december 2026) ; de stand "nog niet verstuurd" bij bron B53 in
 `~/Projects/roadmap` bijwerken (vanuit dzt-personal alleen lezen).
 
 
@@ -246,6 +246,7 @@ gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13
 
 ## Logboek
 
+- **11 december 2026** (Claude, na akkoord Losseny): uren van woensdag 9 december na 14:30 in het portaal gezet: Sherpa 2:45 op Configuration (twee regels). Het opzoeken van het adres van Evos niet geschreven (besluit Losseny: "evos mag eruit"). Heel woensdag nagelopen: de ochtend stond al volledig in het portaal; woensdag nu 9:00. Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van donderdag 10 december in het portaal gezet, 13:45 in totaal (training 8:15, reistijd Breda 2:15 heen en terug, avond 3:15; gezegd door Losseny: reistijd 2:15, trainingstijd klopt, pauze niet erbij). Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van vrijdag 11 december in het portaal gezet, 8:15 in totaal (stand-up 0:15 op Team meeting, Sherpa 6:30, intern 1:30; pauze 11:30 tot 11:45 niet geteld, gezegd door Losseny). Niet ingediend. Voor donderdag 10 december staan nog geen uren in het portaal.
 - **11 december 2026** (Losseny, vrijdagavond): Sherpa, Entry bijgewerkt (paneel in gebruik op 4.02.16916, alles werkt); de Net2-update verschoven naar maandag 14 december 2026 (akkoord CTO gevraagd). Zie [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2s.
