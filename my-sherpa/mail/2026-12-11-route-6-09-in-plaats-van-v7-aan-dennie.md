@@ -62,3 +62,20 @@ de context erbij") en de slotzin "Dus vandaag 6.09, of vandaag niet updaten." we
 > Losseny
 
 **Toezegging Losseny:** de ETO in de WhatsApp-groep vragen of de bemanning CrewBoard gebruikt (SH-19).
+
+## Dennie, 11 december 2026, 11:39 (bericht `1a264afc2264b6fb`, aan Losseny, cc Jona)
+
+> Hey,
+>
+> Kan je defect defineren? Kwestie van factory reset? Lijkt me wel.
+> Risico's met de CTO doornemen, miss in een call.
+> Als hij factory reset kan doen als er iets is, dan top.
+>
+> Ze liggen in USA dus als t niet online komt, dan moet iemand erheen.
+>
+> Leg ze goed het risico uit, maar ook weer niet alsof we een operatie gaan
+> doen met patienten.
+
+(Handtekening en citaat weggelaten.) **Gevraagd** (Dennie aan Losseny): "defect" definiëren; de risico's van een
+Entry-update met de CTO doornemen, misschien in een call. Nog geen akkoord op 6.09. Losseny vroeg Paxton om 11:50 naar herstel
+(PX-5).

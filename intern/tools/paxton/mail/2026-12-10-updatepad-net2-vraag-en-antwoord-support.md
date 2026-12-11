@@ -201,7 +201,60 @@ Claude, op verzoek van Losseny ("laten we eerst een mail sturen naar paxton en k
 > Losseny Diaby
 > DZ Technologies
 
-Antwoord van Paxton: [onbekend] op 11 december 2026, 10:50.
+## 3b. Antwoord van Paxton-support (Jordi Snijders, 11 december 2026, 11:33)
+
+Bericht `1a264aa266cbd1f4` (10:33 UTC), aan Losseny, geen cc. Handtekening en geciteerde mails weggelaten; zeven afbeeldingen
+in de handtekening niet opgehaald.
+
+> Beste Losseny,
+>
+> 1. Je schrijft dat Entry minimaal op firmware 3.0 SR4 moet zitten bij de nieuwste Net2-versies. Geldt dat ook voor 6.09, of alleen voor v7? En waar lezen we de firmwareversie op de Entry-apparaten af? (De 2.18 uit onze vorige mail is de versie van de Entry Configuration Utility op de server, niet per se die van de apparaten.)
+> Dit geld ook voor versie 6.09. Dit kan je rechtstreeks op het toestel uitlezen.
+> Het kan ook zijn dat de Entry toestellen verschillende firmware versies hebben.
+> Op een buitenpost is dit sterretje sterretje drukken, de installateurscode invoeren en bevestigen met de belknop.
+> Op deze manier kan je in het installateursmenu van het toestel.
+> Dan bij info kan je de firmware versie controleren van het toestel.
+>
+> 2. Zet de installer de database vanzelf over van SQL Server 2012 Express (6.00) via 2017 (6.07) naar 2022 (6.09), of moeten we daar zelf iets voor doen?
+> Ja dit wordt automatisch gedaan.
+>
+> 3. Werkt de OEM Client Library van 6.00 nog met 6.09, of heeft de integratie een nieuwere versie van die bibliotheek nodig?
+> De SDK functioneert nog met versie 6.09.
+> Echter zou ons advies wel zijn om met de integrator controleren of deze specifieke integratie wel functioneert met versie 6.09
+>
+> 4. Draait 6.09 op Windows 11 Pro 24H2? Die versie staat niet op de compatibiliteitspagina.
+> Ja versie 6.09 werkt op Windows 11
+>
+> 5. Wat vervangt de SDK in v7, zodat we de leverancier van de integratie kunnen vragen naar een versie voor v7?
+> Er is geen enkele SDK functie meer vanaf versie 7.
+> Dit is alleen nog een Web API.
+>
+> Met vriendelijke groet,
+>
+> Jordi Snijders
+> Technical and Sales Support Benelux
+
+## 3c. Vraag van Losseny over een mislukte Entry-update (11 december 2026, 11:50)
+
+Bericht `1a264b9e4c2ea442` (10:50 UTC), aan support@paxton-benelux.com, cc Dennie en Jona. Geschreven door Claude als
+concept (vraag 3 toegevoegd door Claude), verstuurd na "verstuur maar". Aanleiding: Dennie vroeg om 11:39 "Kan je defect
+defineren? Kwestie van factory reset?"
+
+> Beste Jordi,
+>
+> Dank voor je snelle antwoord. Dat helpt ons veel.
+>
+> Als de Entry-toestellen onder 3.0 SR4 zitten, moeten we ze eerst bijwerken. Het schip ligt in de VS, dus we willen dat op afstand doen, met iemand van de bemanning bij de toestellen. Voordat we dat met de klant bespreken, willen we het risico goed kunnen uitleggen:
+>
+> 1. Wat gebeurt er als een firmware-update van een Entry-toestel mislukt? Is dat op te lossen met een factory reset of door de firmware opnieuw te laden, of moet het toestel dan vervangen worden?
+> 2. Kan dat herstel op afstand, of moet er iemand met de juiste apparatuur ter plaatse zijn?
+> 3. Raakt een toestel bij een factory reset zijn instellingen kwijt, en moeten we die daarna opnieuw instellen?
+>
+> Met vriendelijke groet,
+> Losseny Diaby
+> DZ Technologies
+
+Antwoord: [onbekend] op 11 december 2026, 11:50.
 
 ## 4. Wat erin staat (samenvatting Claude, 11 december 2026)
 

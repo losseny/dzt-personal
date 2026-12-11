@@ -643,12 +643,23 @@ Paxton-support (§2o), de mails aan Dennie (10:48, 11:17) en Paxton (10:50), het
 |---|---|
 | Updatepad bekend | **klaar**: 6.00.7619, dan 6.07.13622, dan 6.09 (Paxton, 09:36) |
 | Akkoord Dennie op 6.09 | **open**: Dennie vroeg om 10:51 of CrewBoard nodig is; antwoord Losseny 11:17 (SH-15) |
-| Entry staat niet in de weg bij 6.09 | **open**: gevraagd aan Paxton om 10:50, antwoord gevraagd vóór 12:00 (PX-2) |
+| Entry staat niet in de weg bij 6.09 | ~~open~~ **Paxton, 11:33: de eis van 3.0 SR4 geldt ook voor 6.09.** Dus alleen "ga" als Entry al op 3.0 SR4 of hoger staat; om 13:30 aflezen (stap 0 hieronder) |
 | Iemand aan boord bij de deuren | **ja, om 07:30 EST = 13:30 Nederlandse tijd** (gezegd door Losseny) |
 | Installatiebestanden binnen | **open**: links in de mail van Paxton, nog niet gedownload |
 | Vooraf vastgelegd (SH-11, SH-12, SH-16) | **niet gedaan** |
 
 Is een van de eerste drie om 12:00 nog open: **geen update vandaag**, alleen fase 2.
+
+**Bijgesteld op 11 december 2026, rond 11:50** (na Paxton 11:33 en Dennie 11:39; volgorde besloten door Losseny: "ja maak
+het concept voor paxton" na het voorstel van Claude):
+
+| Stap | Wat je doet | Wat je bereikt |
+|---|---|---|
+| 0a. Nu | Paxton vragen wat een mislukte Entry-update betekent (PX-5; **verstuurd** 11:50) | antwoord op de vraag van Dennie ("Kan je defect defineren?") |
+| 0b. 13:30 | De bemanning de firmware van elke buitenpost laten aflezen (twee keer sterretje, installateurscode, belknop, Info). Daarvoor is de installateurscode nodig [onbekend]; anders het zwarte knopje achter op de buitenpost (zet een nieuwe code voor het hele systeem) | weten of Entry hoog genoeg staat (SH-16) |
+| 1a. 3.0 SR4 of hoger | De update naar 6.09 volgens fase 3 | update vandaag klaar |
+| 1b. Lager | Vandaag geen update van Net2. Met de CTO een call over de Entry-update: risico, factory reset, wie er heen moet als het misgaat (Dennie, 11:39). Eerst Entry in stappen bijwerken, dan Net2 | een besluit met de klant |
+
 
 ### Fase 2: voorbereiden (raakt de deuren niet; nu beginnen)
 
@@ -842,7 +853,7 @@ wachtwoord van de Net2-software. De vraag naar de engineer code van Entry staat 
 | ~~SH-13~~ | **Klaar** 10 december 2026 ([bericht](bronnen/2026-12-10-whatsapp-aankondiging-update.md)). De boot vooraf laten weten dat het systeem tijdens de overstap even "degraded" is | vóór de update | Losseny |
 | ~~SH-14~~ | **Klaar** 10 december 2026 (mail verstuurd, cc Jona; de zin over de "0" weggelaten, besluit Losseny). Dennie antwoorden: de lezers gaan niet vanzelf naar de nieuwe server (alleen aangevinkte nodes praten met een server; eerst op de oude uitvinken); en vragen wat "code hebben jullie" betekent | 11 december 2026 | Losseny |
 | SH-15 | Dennie laten weten dat Paxton v7 afraadt (CrewBoard) en dat de route 6.00 naar 6.07.13622 naar 6.09 wordt; zijn akkoord vragen (§2o). **Verstuurd** 11 december 2026, 10:48 ([mail](mail/2026-12-11-route-6-09-in-plaats-van-v7-aan-dennie.md)). Dennie vroeg om 10:51 "Hebben we crewboard nodig?"; Losseny antwoordde om 11:17 (weet nog niet, vraag aan boord; voor v7 moet ook Entry omhoog). Nog geen akkoord | 11 december 2026, vóór U3 | Losseny |
-| SH-16 | De firmwareversie van de Entry-apparaten aan boord nakijken (niet de Configuration Utility) | vóór U4 | Losseny en Jona |
+| SH-16 | De firmwareversie van de Entry-apparaten aan boord nakijken (niet de Configuration Utility). **Hoe** (Paxton, 11:33): op elke buitenpost twee keer sterretje, installateurscode, belknop, Info. Bepaalt sinds 11:33 of de update kan: de eis van 3.0 SR4 geldt ook voor 6.09 | 11 december 2026, 13:30, met de bemanning | Losseny en Jona |
 | SH-17 | In het compatibiliteitsschema van Paxton nakijken of 6.09 op Windows 11 24H2 draait (voor de nieuwe NUC) | vóór de verhuizing | Losseny |
 | SH-18 | IntoAccess vragen of er een versie van CrewBoard is die met v7 werkt (WebAPI), zodat later toch v7 kan | later | [onbekend]; voorstel Losseny of Dennie |
 | SH-19 | De ETO in de WhatsApp-groep vragen of de bemanning CrewBoard gebruikt. Bepaalt of v7 later kan zonder CrewBoard (vraag van Dennie, 11 december 2026, 10:51). **Gevraagd** in de groep, 11 december 2026 ([bericht](bronnen/2026-12-11-whatsapp-vraag-crewboard.md)); wacht op antwoord | 11 december 2026 | Losseny |
@@ -1082,3 +1093,4 @@ nog niet nagegaan.
 - **11 december 2026** (Dennie 10:51, Losseny 11:17, verstuurd door Claude): Dennie vraagt of CrewBoard nodig is; antwoord: onbekend, Losseny vraagt het aan boord (SH-19); voor v7 moet ook Entry in stappen omhoog. Nog geen akkoord op 6.09.
 - **11 december 2026** (gezegd door Losseny: "heb hem gestuurd in de groep"): de vraag of de bemanning CrewBoard gebruikt staat in de WhatsApp-groep (SH-19).
 - **11 december 2026** (Losseny: "ja zet het in het dossier"; gezegd door Losseny: voorbereiding nog niet gedaan, iemand aan boord om 07:30 EST): §2p, het plan voor 11 december 2026 bijgesteld naar 6.09; U5 en U6 om 13:30 in plaats van 15:00; ga of geen ga rond 12:00. §2n gemarkeerd als vervangen.
+- **11 december 2026** (Paxton 11:33, Dennie 11:39, Losseny 11:50): de Entry-eis van 3.0 SR4 geldt ook voor 6.09; de update kan vandaag alleen door als Entry al zo hoog staat (om 13:30 aflezen, SH-16). Dennie wil een mislukte Entry-update laten definiëren en de risico's met de CTO bespreken, eventueel in een call; Paxton gevraagd naar herstel (PX-5). §2p bijgesteld.
