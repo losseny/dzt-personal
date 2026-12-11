@@ -22,6 +22,8 @@ vaste afspraken**; de volledige weekplanning nog maken (skill `weekplanning`).
 | Circet: onderhoud LV PC Hooftstraat in januari inplannen met Barry Möller | datum vóór januari | [../../../circet/circet.md](../../../circet/circet.md) |
 | Dennie antwoorden over de klantdocumentatie in Drive | niet genoemd | [../../../intern/mail/2026-12-11-klantdocumentatie-drive-dennie.md](../../../intern/mail/2026-12-11-klantdocumentatie-drive-dennie.md) |
 | Jona reageren op het voorstel om tickets te sluiten met een opmerking | niet genoemd | [../../../intern/mail/2026-12-11-voorstel-tickets-sluiten-jona.md](../../../intern/mail/2026-12-11-voorstel-tickets-sluiten-jona.md) |
+| **HVC: de kijkposten (SDI en weegbrug) haperen of crashen**; Dennie: "Prio hoog", met Arne afstemmen. Eerst nagaan of iemand het al oppakt (SER-870?) | open sinds 7 december 2026 | [../../../hvc/mail/2026-12-07-cctv-kijkposten-dennie.md](../../../hvc/mail/2026-12-07-cctv-kijkposten-dennie.md) |
+| Dennie op- en aanmerkingen geven op de opzet van eigen Milestone-trainingen (M9) | "volgende week is prima" | [../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md](../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md) |
 
 ## Maandag 14 december: de Sherpa
 
@@ -39,3 +41,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 
 - **11 december 2026** (Losseny: "leg het vast en merge maar"; Claude schreef): eerste versie met de vaste afspraken.
 - **11 december 2026** (Claude, na het ophalen van de mail): nieuwe punten uit de mails van 11 december 2026 toegevoegd.
+- **11 december 2026** (Claude, na de controle van de mail van week 50): HVC-kijkposten en de Milestone-trainingen toegevoegd.
