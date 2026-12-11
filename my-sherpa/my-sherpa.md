@@ -623,7 +623,68 @@ Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fa
 | Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
 | Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
 
+## 2s. Het geldende plan, stand 11 december 2026 rond 17:15 (Entry klaar voor het paneel in gebruik, Net2 nog te doen)
+
+*Opgesteld door Claude op verzoek van Losseny ("geef me de volledige plan nu", "ja zet het in het dossier"). **Dit is het
+geldende plan**; §2r blijft staan als geschiedenis en voor de details per stap. Bronnen: §2r, de bronnen van 11 december 2026
+in `bronnen/`, de antwoorden van Paxton (zie [../intern/tools/paxton/paxton.md](../intern/tools/paxton/paxton.md)).*
+
+### Fase A: klaarzetten
+
+| | Stap | Stand |
+|---|---|---|
+| [x] | K1: bericht aan de boot | gedaan |
+| [x] | Code van Entry | werkt (de code van zes cijfers; in de kluis) |
+| [x] | Downloads en overzetten | gedaan; alles Valid, Redist goed |
+| [x] | K3: wachtwoord "System engineer" | gedaan (in de kluis) |
+| [x] | K4: nulmeting VOOR-V7 | gedaan: 44 gebruikers, 42 kaarten, 2 ACU's; JSON ontbreekt, CSV's er wel ([bron](bronnen/2026-12-11-nulmeting-voor-v7.md)) |
+| [ ] | K5: schermafdrukken Server Configuration Utility (alle tabbladen) en Triggers and Actions (elke regel), in `C:\DZT\Net2Migrate\screenshots\net2-voor\` | open; de volgende stap |
+| [ ] | K7: Entry en disarming nakijken (gaat mee met K5) | open |
+| [ ] | K8: kopie oude NUC naar kantoor testen | open |
+| [ ] | K6: CrewBoard alleen stoppen, of ook uitschakelen (voorstel Claude: uitschakelen) | niet besloten |
+| [ ] | De CTO vragen hoe lang hij beschikbaar is (voor U5) | open |
+| [ ] | Dennie laten weten dat het v7 wordt | open |
+
+### Fase B: Entry
+
+| | Wat | Stand |
+|---|---|---|
+| [x] | Paneel in gebruik: 2.18 > 2.19 > 2.21 > 3.0 SR5 > 3.1 SR1 > 4.3 | klaar: firmware 4.02.16916, SIP registered, alles werkt (de CTO) |
+| [ ] | Reservepaneel (7540789, op 2.18) | later: vanaf de nieuwe NUC; utility op de oude NUC dicht; alleen het reservepaneel aanvinken; nooit downgraden; niet op .122 terwijl het andere paneel aangesloten is (Paxton, 16:42) |
+
+### Fase C: Net2 van 6.00 naar 6.07.13622 en dan naar v7 (na fase A)
+
+| Stap | Wat je doet | Klaar als |
+|---|---|---|
+| U1 | De dienst CrewBoard stoppen. Create copy (6.00). Nakijken dat SQL Server (NET2) en de Net2-diensten weer draaien (SQL staat op handmatig: zo nodig zelf starten). De kopie naar kantoor. Mislukt de kopie: stoppen | de kopie staat buiten het schip |
+| U2 | Server Configuration Utility: installateursmode aan, `.85` en `.86` uitvinken, "Uitvoeren"; in de client beide deuren offline | de deuren werken los door |
+| U3 | 6.07.13622 installeren als administrator (`...\Net2Install\6.07.13622.4566\Setup.exe`); daarna: Net2 start, 44 gebruikers, 2 deuren | tussenstap draait |
+| U4 | v7 installeren (`...\Net2Install\7.00.16916.3243\Net2Setup.exe`); de installer vraagt de operator System engineer en herstarts; SQL naar 2022, niet onderbreken; Help > About toont v7 | v7 draait met alle gegevens |
+| U5 | Met de CTO bij de deuren: de deuren één voor één weer aanvinken, de minst belangrijke eerst; nieuwe firmware, niet onderbreken | beide deuren online |
+| U6 | Per deur een tag; events komen binnen (CrewBoard testen hoeft niet) | alles werkt |
+| U7 | SQL Server (NET2) op automatisch; nachtelijke back-up nakijken; nieuwe Create copy van v7 naar kantoor | nieuwe back-up |
+
+**Terugvallen:** mislukt U3 of U4, dan Net2 verwijderen, 6.00.7619 opnieuw installeren en de kopie van U1 importeren. Na U5
+niet zomaar meer (nieuwe firmware op de controllers). **Risico:** TeamViewer kan wegvallen bij de herstarts in U4.
+
+### Fase D: afronden (na fase C)
+
+1. Inventory en gebruikersexport met het label NA-V7; met de hand vergelijken met VOOR-V7 (JSON ontbreekt).
+2. Vastleggen in dzt-personal, met foto's en uitkomst.
+3. Dennie melden hoe het ging.
+4. De werkwijze als handleiding op het portaal (taak uit de stand-up van 11 december 2026).
+5. De execution policy na de scripts weer standaard (nakijken met `Get-ExecutionPolicy -List`).
+
+### Later, apart
+
+- Het reservepaneel bijwerken vanaf de nieuwe NUC.
+- De verhuizing naar de nieuwe NUC (v7 op Windows 11: Paxton bevestigde Windows 11 alleen voor 6.09; eerst nakijken).
+- De registerfout in DZT-Net2Migrate melden aan Dennie.
+- De Paxton Entry App (aan, niet ingesteld): vragen of de klant die wil.
+
 ## 2r. Het geldende plan voor 11 december 2026 (v7, eerst Entry), stand rond 13:50
+
+**Vervangen rond 17:15 door §2s.** Hieronder de geschiedenis en de details per stap.
 
 *Opgesteld door Claude op verzoek van Losseny ("laten we weer kijken naar de hele plan", "ja zet het in het dossier").
 **Dit is het geldende plan**; §2p en §2q blijven staan als geschiedenis en als bron. Bronnen: §2q (besluit v7, de CTO,
@@ -1260,3 +1321,4 @@ nog niet nagegaan.
 - **11 december 2026** (16:42 tot 16:50): B5 klaar (Entry 4.02.16916, alles werkt); Paxton beantwoordde PX-7 (reservepaneel vanaf de nieuwe NUC, nooit downgraden); stand van fase A vastgelegd, K3 nog onbekend.
 - **11 december 2026** (Losseny, rond 17:00): K3 (wachtwoord System engineer, niet vastgelegd) en K4 (nulmeting VOOR-V7) gedaan; één gebruiker met kaart bij sinds 9 december.
 - **11 december 2026** (Losseny): inventory-VOOR-V7.json ontbreekt; acus-VOOR-V7.csv en net2-users.csv bestaan. K4 klaar; volgende K5.
+- **11 december 2026** (Losseny: "ja zet het in het dossier en merge maar"): §2s, het geldende plan rond 17:15; §2r gemarkeerd als vervangen.
