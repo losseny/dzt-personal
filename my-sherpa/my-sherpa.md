@@ -654,6 +654,15 @@ in `bronnen/`, de antwoorden van Paxton (zie [../intern/tools/paxton/paxton.md](
 
 ### Fase C: Net2 van 6.00 naar 6.07.13622 en dan naar v7 (na fase A)
 
+**Voorstel Losseny, 11 december 2026, vrijdagavond:** *"ik denk dat ik de update van net 2 maandag wil doen, want is nu vrijdag
+avond als er nu iets mis gaat is er niet genoeg tijd"*. Fase C dus op **maandag 14 december 2026**, als de CTO akkoord is.
+Gevraagd aan de CTO (WhatsApp, opgesteld door Claude; of verstuurd: [onbekend]):
+
+> Thanks a lot for your help today! The intercom update is done and everything works. Would you be okay with us doing the door software (Net2) update on Monday instead of today? Then we have enough time if something comes up.
+
+Antwoord van de CTO: [onbekend]. Tot maandag: Entry op 4.02.16916 met Net2 6.00 (de CTO: alles werkt); reservepaneel los;
+installatiebestanden staan klaar. K5, K7, K8 en K6 kunnen zonder risico vóór maandag.
+
 | Stap | Wat je doet | Klaar als |
 |---|---|---|
 | U1 | De dienst CrewBoard stoppen. Create copy (6.00). Nakijken dat SQL Server (NET2) en de Net2-diensten weer draaien (SQL staat op handmatig: zo nodig zelf starten). De kopie naar kantoor. Mislukt de kopie: stoppen | de kopie staat buiten het schip |
@@ -1322,3 +1331,4 @@ nog niet nagegaan.
 - **11 december 2026** (Losseny, rond 17:00): K3 (wachtwoord System engineer, niet vastgelegd) en K4 (nulmeting VOOR-V7) gedaan; één gebruiker met kaart bij sinds 9 december.
 - **11 december 2026** (Losseny): inventory-VOOR-V7.json ontbreekt; acus-VOOR-V7.csv en net2-users.csv bestaan. K4 klaar; volgende K5.
 - **11 december 2026** (Losseny: "ja zet het in het dossier en merge maar"): §2s, het geldende plan rond 17:15; §2r gemarkeerd als vervangen.
+- **11 december 2026** (Losseny, vrijdagavond): voorstel Net2-update op maandag 14 december 2026; akkoord van de CTO gevraagd.

@@ -246,6 +246,8 @@ gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13
 
 ## Logboek
 
+- **11 december 2026** (Losseny, vrijdagavond): Sherpa, Entry bijgewerkt (paneel in gebruik op 4.02.16916, alles werkt); de Net2-update verschoven naar maandag 14 december 2026 (akkoord CTO gevraagd). Zie [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2s.
+
 - **11 december 2026** (Claude, op verzoek van Losseny): vrijdag bijgesteld naar het plan in Sherpa §2p (6.09, iemand aan boord om 13:30).
 
 - **11 december 2026** (Claude, op verzoek van Losseny: "laten we alles vastleggen"): bij vrijdag het antwoord van Paxton-support (6.09 in plaats van v7) en de agenda-afspraak van Dennie.
