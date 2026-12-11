@@ -1238,3 +1238,4 @@ nog niet nagegaan.
 - **11 december 2026** (gezegd door Losseny: "allemaal gedaan en klopt"): B1 klaar; oproep en tag werken, instellingen gelijk aan B0, SIP Advanced vastgelegd, adresboek geëxporteerd.
 - **11 december 2026** (Losseny, middag): B2 tot en met B4 klaar, paneel in gebruik op 3.1 SR1, instellingen kloppen; reservepaneel wacht op Paxton (mail 16:19); het paneel in gebruik blijft in dienst.
 - **11 december 2026** (Losseny, rond 16:45): B5, Entry-paneel in gebruik bijgewerkt naar 4.3; controle nog open. Volgende: fase C; K3 (wachtwoord System engineer) onbekend.
+- **11 december 2026** (na 16:45): controleverzoek voor 4.3 aan de CTO verstuurd; de CTO vroeg wat de namenlijst is (uitleg opgesteld). Uitslag nog open.
