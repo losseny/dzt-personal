@@ -21,6 +21,9 @@
 | 5 | Sound | [5-sound.jpeg](2026-12-11-entry-instellingen-voor/5-sound.jpeg) |
 | 6 | Operation | [6-operation.jpeg](2026-12-11-entry-instellingen-voor/6-operation.jpeg) |
 | 7 | SIP | [7-sip.jpeg](2026-12-11-entry-instellingen-voor/7-sip.jpeg) |
+| 8 | Site Settings: Security (gemaakt rond 15:46 in de utility 2.19, vóór de update) | [8-site-security.jpeg](2026-12-11-entry-instellingen-voor/8-site-security.jpeg) |
+| 9 | Site Settings: SIP Account (Basic) | [9-site-sip-account.jpeg](2026-12-11-entry-instellingen-voor/9-site-sip-account.jpeg) |
+| 10 | Site Settings: SIP Address Book | [10-site-sip-address-book.jpeg](2026-12-11-entry-instellingen-voor/10-site-sip-address-book.jpeg) |
 
 ## Afgelezen waarden (Claude, 11 december 2026)
 
@@ -64,9 +67,21 @@ Er staan dus geen monitoren (binnenposten) in de utility.
 | | Password | leeg veld op de foto (of er een wachtwoord is ingesteld: [onbekend]) |
 | | Status | Registered |
 
+**Siteniveau (foto 8 tot en met 10, afgelezen door Claude):**
+
+| Tabblad | Instelling | Waarde |
+|---|---|---|
+| Security | Engineer code (applies to all detected devices) | knop Change...; de code zelf: `[geheim weggelaten]` |
+| | Site management | knop Create... |
+| | Require engineer access to edit monitor name and image | uit |
+| SIP Account | Enable SIP / Use SIP server | aan / aan |
+| | Server address / Port (Basic) | **10.1.44.20 / 5060** |
+| | Use outbound proxy | uit (proxy 0.0.0.0, poort 5060) |
+| | Advanced | niet vastgelegd [onbekend] |
+| SIP Address Book | ID 1 | naam SHERPA, groep SHERPA, Extension / IP address **557** |
+
 **Opvallend** (Gevonden, Claude, 11 december 2026):
-- Het SIP-tabblad toont geen adres van een SIP-server. Waar het paneel zich aanmeldt: [onbekend]. Op het bureaublad van de oude
-  NUC staat een bestand "SIPAddress..." (niet geopend).
+- ~~Het SIP-tabblad toont geen adres van een SIP-server~~: het staat op siteniveau, SIP Account: **10.1.44.20:5060** (foto 9). Paneel: toestel 222; in het adresboek: SHERPA, 557. Wat 557 is (bijvoorbeeld het toestel dat gebeld wordt): [onbekend].
 - De koppeling met Net2 loopt via "Control unit serial number" en "Reader 1": welke van de twee controllers (`.85` LD Crew
   Entrance of `.86` MD Crew Entrance) dat is: [onbekend]; na te kijken in Net2 aan de hand van het serienummer.
 - Het eigen welkomstbeeld moet na een factory reset opnieuw worden geladen; het bestand is niet gevonden.
