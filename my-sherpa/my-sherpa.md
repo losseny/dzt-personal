@@ -636,7 +636,7 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
 | [x] | K1 | Bericht aan de boot | verstuurd; de CTO kan aanwezig zijn |
 | [x] | Code | De CTO test de code op een Entry-buitenpost en leest per toestel de firmware af | **werkt** (via het tandwiel, 14:18); paneel in gebruik op **2.18.6912** ([bron](bronnen/2026-12-11-whatsapp-entry-panelen-cto-en-dennie.md)); reservepaneel: wordt aangesloten (14:20), firmware [onbekend] |
 | [ ] | Downloads | Net2 v7 (www.paxton.info/1438) en de Entry-utilities 2.19, 2.21, 3.0 SR5, 3.1 SR1 en de nieuwste (links in de mail van Paxton van 09:36) | **deels** (nagekeken door Claude, 14:05): Net2 6.07.13622 klopt met de SHA1-checksums van Paxton (de twee Redist-bestanden op de Mac uitgepakt als `Redist\...` in de naam: op de NUC in een submap `Redist` zetten); Net2 v7 7.00.16916.3243 compleet; Entry 2.19, 2.21, 3.0 SR5 compleet (Windows); **Entry 3.1 SR1 en 4.3 (de nieuwste) niet goed**: afgebroken download van de Mac-versie; opnieuw downloaden als Windows-versie |
-| [ ] | Overzetten | De bestanden via TeamViewer naar de oude NUC, bijvoorbeeld `C:\DZT\Net2Install\` | open |
+| [ ] | Overzetten | De bestanden via TeamViewer naar de oude NUC | **loopt** (gezegd door Losseny, rond 14:35): op de kantoor-pc in `Documenten\net2\Net2Install` (6.07.13622.4566, 6.09.15829.4760, 7.00.16916.3243) en `Documenten\net2\EntryInstall` (2.19, 2.21, 3.0 SR5, 3.1 SR1, 4.3); naar de oude NUC in `C:\Users\admin\Downloads\DZT`. Daarna nakijken: handtekening Valid, Redist-submap bij 6.07 |
 | [ ] | E0 | Op de oude NUC: welke apparaten via IPv6; hoeveel Entry-toestellen. Inloggen in de utility pas met de code | **deels**: twee panelen van hetzelfde type (één in gebruik, één reserve), geen binnenposten; paneel in gebruik op 10.1.33.122 (VLAN 33). Open: inloggen in de utility met de code |
 | [ ] | K3 | Operator voor Net2 met System Engineer- of Supervisor-rechten | open; de CTO: "unsure about the net2 software inside the server" |
 | [ ] | K4 | Nulmeting (Inventory, gebruikersexport) | open |
@@ -649,7 +649,9 @@ Paxton 13:19), §2p (K- en U-stappen), het runbook van Dennie (fase 6).*
 ### Fase B: Entry bijwerken (zodra de code werkt, met de CTO bij de toestellen)
 
 1. Per toestel de firmware weten: dat bepaalt bij welke stap je begint. **Paneel in gebruik: 2.18.6912**, dus vijf stappen:
-   2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste. Reservepaneel: [onbekend]. Beide bijwerken (besluit Dennie, 14:16). Na elke
+   2.19, 2.21, 3.0 SR5, 3.1 SR1, de nieuwste. **Reservepaneel: ook 2.18.6912** (14:31), maar met hetzelfde vaste adres
+   (10.1.33.122): adresconflict. Beide bijwerken (besluit Dennie, 14:16). **Besluit Losseny:** eerst het paneel in gebruik, het
+   reservepaneel daarna; tot dan het reservepaneel los (voorstel Claude). Manier voor het reservepaneel nog te kiezen. Na elke
    stap nakijken: SIP-status "registered" en bellen werkt.
 2. De instellingen van elk toestel vastleggen.
 3. Per stap: de utility van die versie installeren op de oude NUC, inloggen met de code, alle toestellen bijwerken (één
@@ -1227,3 +1229,4 @@ nog niet nagegaan.
 - **11 december 2026** (besluit Losseny: v7; de CTO: CrewBoard niet in gebruik, aanwezig, code onbekend; bericht van de CTO van 9 december 2026 met een mogelijke code, weggelaten; Paxton 13:19): §2q.
 - **11 december 2026** (Losseny: "ja zet het in het dossier en merge maar"): §2r, het geldende plan (v7, eerst Entry); §2p gemarkeerd als vervangen.
 - **11 december 2026** (WhatsApp 14:13 tot 14:20; Losseny: "ja leg het vast en merge maar"): code werkt; twee Entry-panelen (één reserve), geen binnenposten; paneel in gebruik op 2.18.6912, 10.1.33.122; besluit Dennie: ook het reservepaneel; Losseny volgt het updateplan (§2r). Downloads nagekeken (§2r fase A). Code weggelaten.
+- **11 december 2026** (de CTO, 14:31; besluit Losseny: eerst het paneel in gebruik): reservepaneel ook op 2.18.6912, adresconflict door hetzelfde vaste adres; bestanden worden overgezet naar `C:\Users\admin\Downloads\DZT` op de oude NUC.

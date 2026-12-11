@@ -56,6 +56,15 @@ serial number 7356108; IPv4 status **10.1.33.122**; SIP status registered.
 > CTO, 14:20: 5 min
 > Dennie, 14:20: ok great
 
+**De CTO, rond 14:31** (geplakt door Losseny):
+
+> Spare panel
+> Address conflict. Must be static ip same as the in-use one
+
+Foto 14:31 ([2026-12-11-foto-entry-reservepaneel-about.jpeg](2026-12-11-foto-entry-reservepaneel-about.jpeg); scherm "about"
+op het reservepaneel, losgehaald, op tafel): firmware version **2.18.6912**; panel name SHERPA; group name SHERPA; serial number
+7540789; IPv4 status **address conflict**; SIP status **network address not assigned**.
+
 ---
 
 **Wat erin staat** (Gevonden, Claude, 11 december 2026):
@@ -65,5 +74,7 @@ serial number 7356108; IPv4 status **10.1.33.122**; SIP status registered.
 - Paneel in gebruik: firmware 2.18.6912, 10.1.33.122 (VLAN 33, net als de oude NUC op 10.1.33.80), SIP geregistreerd (welke
   SIP-server: [onbekend]).
 - **Besluit Dennie, 14:16:** ook het reservepaneel bijwerken. De CTO sluit het aan op het securitynetwerk (14:20).
+- **Reservepaneel (14:31):** ook 2.18.6912; zelfde naam en groep; zelfde vaste IPv4-adres als het paneel in gebruik, dus een adresconflict. Of het paneel in gebruik daar last van had: [onbekend] (aan de CTO gevraagd na te kijken: voorstel, of verstuurd [onbekend]).
+- **Besluit Losseny, 11 december 2026:** *"eerst het paneel in gebruik bijwerken"*; het reservepaneel daarna (manier nog te kiezen: tijdelijk ander vrij adres, na elkaar met het paneel in gebruik los, of via IPv6 als de utility het ondanks het conflict ziet).
 - **Gezegd door Losseny, 11 december 2026:** "nee we blijven onze update plan gewoon volgen" (na de zinnen van Dennie over
   "degrade the old NUC" en "focus now on the new system"; wat Dennie daarmee bedoelde: niet nagevraagd).
