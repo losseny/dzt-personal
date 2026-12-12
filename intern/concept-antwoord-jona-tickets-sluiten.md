@@ -7,6 +7,7 @@
 - **Inhoud:** instemmen, met twee aanvullingen (voorstel Claude, overgenomen door Losseny op 12 december 2026): bij
   "Gedaan" ook van wat naar wat; Dennie vragen of het portaal een opmerking kan afdwingen bij het sluiten.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026.
+- **Versie 2** (12 december 2026, na het nalopen): algemeen voorbeeld (IP-adres of firmwareversie) in plaats van .80 naar .120. Bijgewerkt in Gmail (zelfde concept-id).
 - **Stand:** versie 1. **Als concept in Gmail gezet** door Claude, 12 december 2026, op verzoek van Losseny, in de thread `1a265b9e211b060a`, concept-id `r-1522922977503426902`. Niet verstuurd; versturen doet Losseny.
 
 ---
@@ -18,7 +19,7 @@
 Hey Jona,
 
 Goed voorstel, ik ben voor. Twee aanvullingen:
-- Zet bij "Gedaan" ook wat er veranderd is, van wat naar wat. Bijvoorbeeld "IP van de NUC van .80 naar .120". Het portaal
+- Zet bij "Gedaan" ook wat er veranderd is, van wat naar wat, bijvoorbeeld bij een IP-adres of een firmwareversie. Het portaal
   bewaart de vorige waarde in Documentatie nu niet, dus zo staat het in elk geval in het ticket.
 - Dennie, kan het portaal afdwingen dat een ticket pas dicht kan als er een interne opmerking bij staat? Dan hangt het
   niet alleen af van onthouden.

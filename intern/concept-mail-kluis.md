@@ -8,6 +8,7 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
+- **Versie 7** (12 december 2026, na het nalopen): "De licentie is daar hetzelfde als bij zelf hosten", zonder bedrag. Bijgewerkt in Gmail (zelfde concept-id).
 - **Stand:** versie 6, 12 december 2026. Losseny: *"dit is heel erg goed"*. **Als concept in Gmail gezet** door Claude, 12 december 2026, als antwoord in de thread `1a241b54276a17c7`, aan Jona en Dennie, concept-id `r-1838835264336593675`. Niet verstuurd; versturen doet Losseny.
 - **Opmerkingen Losseny op versie 5** (12 december 2026): de alinea over de kluis van het portaal en de cloud *"komt ook echt
   random uit het niets"*; *"wat ik wil is de wachtwoorden op bitwarden zetten en dan de kluis vervangen met bitwarden en
@@ -74,7 +75,7 @@ zijn ze ook zelf ISO 27001-gecertificeerd.
 Nog uitzoeken
 Of Secrets Manager zelf gehost al kan, is op de site van Bitwarden nog niet duidelijk. Dat zou ik bij de besluitpunten
 navragen, samen met de afrekening die al open stond. Kan het niet, dan komt de cloud van Bitwarden in beeld. De licentie
-is daar hetzelfde (Enterprise, $6 per gebruiker per maand), er is een EU-regio en wij hoeven de server dan niet zelf bij
+is daar hetzelfde als bij zelf hosten, er is een EU-regio en wij hoeven de server dan niet zelf bij
 te houden. Dennie, eist een klant (bijvoorbeeld in een tender) dat de gegevens bij ons zelf blijven? Dan valt de cloud af.
 
 Wat vinden jullie?

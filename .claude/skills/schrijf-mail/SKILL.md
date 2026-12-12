@@ -34,7 +34,7 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   <naam>," bij een klant of leverancier. Engels: "Hi <naam>," of "Hi!". (Correctie 12 december 2026: *"hey niet gepast
   hier hallo Dennie en jona"*.)
 - **Geen inleidende zin over de mail zelf.** Niet: "Ik heb je mail gelezen en ...", "Hieronder vind je ...", "Ik heb X en Y
-  naast elkaar gelegd". Begin met de inhoud. (*"eerste zin is ook overbodig"*)
+  naast elkaar gelegd", "Dank voor je vraag. Ik heb je opzet bekeken ... Mijn antwoord op je vier vragen". Begin met de inhoud. (*"eerste zin is ook overbodig"*)
 - **Direct en persoonlijk:** "Mijn voorkeur is ...", "Ik zou ...", "Het beste is ...", "Dat moet echt duidelijk zijn".
   Losseny zegt wat hij vindt en waarom, in gewone woorden.
 - **Kopjes als gewone regel, zonder vet of nummer**, alleen bij een langere mail met echt verschillende onderwerpen
@@ -78,6 +78,14 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 
 ## Feiten
 
+- **Voorbeelden moeten kloppen.** Een voorbeeld uit de praktijk moet echt zo gebeurd zijn; klopt het niet precies, neem dan
+  een algemeen voorbeeld. (Gevonden bij het nalopen, 12 december 2026: "IP van de NUC van .80 naar .120" waren twee
+  verschillende NUC's.)
+- **Bedragen precies:** zeg waar een bedrag voor geldt. "$6 per gebruiker" was alleen de Password Manager, niet Secrets
+  Manager. Twijfel: het bedrag weglaten.
+- **Meerdere mails over hetzelfde:** hetzelfde feit in dezelfde woorden. Zeg niet in de ene mail "in Bitwarden" en in de
+  andere "in Secrets Manager" over hetzelfde.
+
 - Elk feit in de mail moet kloppen en ergens vandaan komen (mail, code, documentatie, portaal). Kun je het niet nagaan,
   laat het weg of vraag het aan Losseny. Geen schattingen of aannames invullen (zie het geheugen).
 - Controleer een standpunt dat Losseny toevoegt op juistheid; zeg het hem apart (niet in de mail) als er een
@@ -93,7 +101,10 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
    wie, waarop het reageert (thread-id), stand (versie, niet verstuurd) en de opmerkingen van Losseny per versie,
    letterlijk.
 4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`).
-5. Pas na akkoord in Gmail als concept zetten (`create_draft`, met `replyToMessageId` bij een antwoord). Versturen doet
+5. Staan er meerdere concepten klaar, loop ze dan samen na vóór het versturen: kloppen de feiten nog (nieuwe mail?),
+   spreken ze elkaar tegen, en zijn de oudere concepten volgens de huidige regels van deze skill geschreven? Een concept
+   bijwerken in Gmail met `update_draft` (zelfde concept-id, zelfde thread; het citaat van de vorige mail valt dan weg).
+6. Pas na akkoord in Gmail als concept zetten (`create_draft`, met `replyToMessageId` bij een antwoord). Versturen doet
    Losseny zelf.
 
 ## Deze skill verbeteren
@@ -114,3 +125,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **12 december 2026** (correcties Losseny bij versie 5 van de mail over de kluis): elke alinea volgt uit de vorige; begin bij wat Losseny wil.
 - **12 december 2026** (correctie Losseny bij het antwoord over de monitoring): werk voor een ander als voorstel formuleren.
 - **12 december 2026** (correctie Losseny bij het antwoord over de Evos-licentie): bij een nakijkvraag zeggen wat en hoe je nakeek.
+- **12 december 2026** (Losseny: *"pas die vier punten aan in de concepten en verbeter de mail skill zo nodig"*): regels over voorbeelden, bedragen en samenhang tussen mails; stap om concepten samen na te lopen.
