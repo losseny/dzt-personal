@@ -185,7 +185,7 @@ RunCloud is geen hosting maar een beheerpaneel (SaaS) bovenop een eigen server, 
 Docker-servers. Bitwarden standaardinstallatie op Linux: minimaal 2 GB geheugen, 4 GB aangeraden, 12 tot 25 GB opslag,
 Docker Engine 26+. Of Hetzner ISO 27001-gecertificeerd is: in deze sessie niet gevonden [onbekend].
 
-### 3h. Het portaal een wachtwoord tijdelijk laten tonen, en Secrets Manager voor Neryx (12 december 2026)
+### 3h. Het portaal een wachtwoord tijdelijk laten tonen; Secrets Manager voor Neryx (12 december 2026)
 
 **Gevraagd door Losseny, 12 december 2026:** *"het portaal zou niet op een veilige manier vanuit biwarden een wachtwoord
 tijdelijk kunnen tonen??"* **Voorstel Claude** (algemene kennis en documentatie van Bitwarden, niet getest), met een
