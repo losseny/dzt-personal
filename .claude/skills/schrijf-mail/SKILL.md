@@ -50,6 +50,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   gewoon combineren"*; *"4 is op dit moment echt heel random nu erin gezet"*)
 - **Geef context bij een feit**: waarom doet het ertoe, voor wie, wat volgt eruit. Een los feit zonder reden is
   "random".
+- **Werk voor een ander als voorstel, niet als besluit.** Wijst Losseny iemand anders een taak toe die nog niet is
+  afgesproken, schrijf dan "Jona zou maandag kunnen beginnen", niet "Jona begint maandag". (Correctie 12 december 2026:
+  *"'jona zou maandag kunnen beginnen..'"*.)
 - **Vragen aan iemand bij naam**, in de tekst waar ze horen ("Dennie, is dat zo bedoeld?"), of aan het eind. Liefst een
   open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
 - **Afsluiting:** "Groet,\nLosseny". Geen "Met vriendelijke groet" naar het eigen team; geen handtekening toevoegen.
@@ -106,3 +109,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
   en de correcties bij de mail over de kluis.
 - **12 december 2026** (correcties Losseny bij de mail over de kluis): aanhef bij een inhoudelijke reactie aan meer mensen; reageren op een voorstel langs de onderdelen ervan.
 - **12 december 2026** (correcties Losseny bij versie 5 van de mail over de kluis): elke alinea volgt uit de vorige; begin bij wat Losseny wil.
+- **12 december 2026** (correctie Losseny bij het antwoord over de monitoring): werk voor een ander als voorstel formuleren.
