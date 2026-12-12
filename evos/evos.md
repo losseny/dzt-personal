@@ -33,8 +33,18 @@ DZT staat; zonder die licentie kan de extra device license voor CAM14 niet beste
 15 december 2026 "voor niks" ([mail](mail/2026-12-11-milestone-licentie-slc-dennie.md)). Dennie vroeg Milestone om een
 bevestiging uiterlijk maandagochtend 14 december 2026. Wie het nakijkt: niet verdeeld. Stand: [onbekend].
 
+**Nagekeken in het portaal** (Claude, 12 december 2026, op verzoek van Losseny; project 310 "Extra PTZ-camera CAM14-RTO"
+via de koppeling): de licentie staat **nog niet bevestigd** op het account van DZT. PRO-1321 (SLC-overdracht) staat op
+"bezig", PRO-1322 (inkoop device license) op "wacht", PRO-1488 (mails aan Milestone en BusinessCom versturen, Sam bellen,
+deadline 11 december 2026) en PRO-1489 (quote BusinessCom, deadline 14 december 2026) staan open, allebei bij Dennie. De
+go/no-go voor 15 december 2026 (PRO-1490) ligt bij **Jona**, uiterlijk eind 14 december 2026. Het licentieoverzicht op de
+projectpagina ("Licenties en Care Plus") is via de koppeling niet te lezen [onbekend]. In de mail van Losseny staat geen
+antwoord van Milestone (Losseny staat niet in de cc van die mail). Edities: het wordt Professional+ in plaats van Express+
+(PRO-1491).
+
 ## Logboek
 
 - **9 december 2026** (Losseny vroeg alles vast te leggen; Claude schreef): eerste versie, na de mail van Dennie over het
   aansluitblokje.
 - **11 december 2026** (mail van Dennie, 13:31): licentie nakijken in het portaal vóór 15 december 2026.
+- **12 december 2026** (Claude, op verzoek van Losseny): licentie nagekeken in het portaal; nog niet bevestigd, go/no-go bij Jona.
