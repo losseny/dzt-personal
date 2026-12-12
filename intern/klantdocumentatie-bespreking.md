@@ -110,6 +110,20 @@ nooit in een bestand; werkinstructies die een collega kan herhalen; zekerheid in
 **Het gat in één zin** (Claude, 12 december 2026): de opzet van Dennie legt vast *hoe het systeem er nu bij staat*;
 dzt-personal legt daarnaast vast *hoe we daar kwamen*. Bij een storing heb je allebei nodig.
 
+### 3e. Voorstel van Jona over Bitwarden (4 december 2026)
+
+**Bron:** [bijlagen/2026-12-04-voorstel-bitwarden-self-hosted-dzt-jona.pdf](bijlagen/2026-12-04-voorstel-bitwarden-self-hosted-dzt-jona.pdf),
+versie 0.1, bij de mail van Jona ([mail](mail/2026-12-04-concept-voorstel-bitwarden-self-hosted.md), thread-id
+`1a241b54276a17c7`). Opgehaald door Claude, 12 december 2026, op verzoek van Losseny (*"haal nu de pdf van jona op"*).
+
+- **Voorstel Jona:** Bitwarden Enterprise zelf hosten (VM op Proxmox op kantoor, back-up naar een NAS); Bitwarden vervangt
+  1Password **en** de kluis van het portaal. Fase 1 de wachtwoordkluis; fase 2 Secrets Manager met een machine-account voor
+  het portaal, per klant een project. Toegang buiten kantoor via VPN; zonder verbinding alleen lezen.
+- **Reactie Dennie, 6 december 2026** (zelfde thread): verschil met 1Password en waarom Bitwarden nog niet helder; liever
+  geen NAS maar een kleine VM op de grote server; opties voor de back-up naast elkaar.
+- **Toezegging Losseny, 5 december 2026** (zelfde thread): *"Ik probeer je voorstel dit weekend door te lezen en laat je zo
+  snel mogelijk weten wat ik ervan vind."* Antwoord aan Jona: [onbekend] op 12 december 2026, niet gevonden in de verzonden mail.
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -159,3 +173,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Claude): correctie over partners en wachtwoorden: de route staat bewust in `PARTNER_ROUTES`.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): partners alleen toegang in overleg, per klus; voorstel om Bitwarden aan het portaal te koppelen.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): twee soorten wachtwoorden: intern naar Bitwarden; gedeeld met klanten of installateurs in een kluis gekoppeld aan het portaal, product nog open.
+- **12 december 2026** (Claude, op verzoek van Losseny): voorstel van Jona over Bitwarden opgehaald en als §3e toegevoegd.
