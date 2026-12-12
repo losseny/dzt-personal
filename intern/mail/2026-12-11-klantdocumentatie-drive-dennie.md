@@ -71,4 +71,4 @@
 
 ---
 
-**Gevraagd** (Dennie aan Losseny): zijn mening; geen termijn. Antwoord: [onbekend] op 11 december 2026.
+**Gevraagd** (Dennie aan Losseny): zijn mening; geen termijn. Antwoord: ~~[onbekend] op 11 december 2026~~ verstuurd op 12 december 2026, zie [../concept-antwoord-dennie-klantdocumentatie.md](../concept-antwoord-dennie-klantdocumentatie.md).
