@@ -6,8 +6,8 @@
 - **Gebaseerd op:** [klantdocumentatie-bespreking.md](klantdocumentatie-bespreking.md) §6 (de antwoorden van Losseny van
   12 december 2026) en de bevindingen in §3.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"ja stel het antwoord aan Dennie op"*).
-- **Stand:** versie 3, 12 december 2026, na de tweede ronde opmerkingen van Losseny; nog niet in Gmail gezet, niet verstuurd.
-- **Opmerkingen Losseny op versie 2** (12 december 2026): *"jona als medewerker eruit halen dat is al algemene kennis binen dzt"*; *"datasheets zijn vooral excel bestand met indelingen van de infrastructuur en configs van de cameras van de klant, das klant specifiek"*; *"ik denk dat de wachtwoorden en secrest gedeelte beter in de mail over kluis moet en dat we hier kort zeggen dat het een probleem is en dat ik dit in een ander mail bespreek"*. De punten over de kluis staan nu in [punten-mail-kluis.md](punten-mail-kluis.md).
+- **Stand:** versie 4, 12 december 2026, na de tweede ronde opmerkingen van Losseny; nog niet in Gmail gezet, niet verstuurd.
+- **Opmerkingen Losseny op versie 2** (12 december 2026): *"jona als medewerker eruit halen dat is al algemene kennis binen dzt"*; *"datasheets zijn vooral excel bestand met indelingen van de infrastructuur en configs van de cameras van de klant, das klant specifiek"*; *"ik denk dat de wachtwoorden en secrest gedeelte beter in de mail over kluis moet en dat we hier kort zeggen dat het een probleem is en dat ik dit in een ander mail bespreek"*. Op versie 3: *"datasheets in gedeeld met klant, IP benoemen en zeggen dat het bitwarden gezet kan worden"*. De punten over de kluis staan nu in [punten-mail-kluis.md](punten-mail-kluis.md).
 - **Opmerkingen Losseny op versie 1** (12 december 2026): *"sherpa werk op mijn laptop gaat uiteindelijk naar hert portaal zodra ik klaar ben dat was mijn vanaf het begin"*; *"ook wel handig om een voorstel van de drive structuur te maken"*; *"hetzner of dezelfde manier waarop neryx gehost wordt"*; *"laatste zin van jona mag eruit"*.
 
 ---
@@ -52,7 +52,8 @@ via de koppeling. De map zelf heb ik nog niet gebruikt.
 **Voorstel voor de Drive-structuur**
 
 Zonder sheet en met de handleidingen per merk zou de structuur er zo uitzien. De datasheets (de Excel-bestanden met de
-indeling van de infrastructuur en de configuratie van de camera's) zijn klantspecifiek en blijven bij de klant:
+indeling van de infrastructuur en de configuratie van de camera's) zijn klantspecifiek en gaan bij de overdracht naar de
+klant:
 
 ```
 DZT Klantdocumentatie
@@ -60,10 +61,10 @@ DZT Klantdocumentatie
     └── <Project>
         ├── <Klant> – Gedeeld met klant      (pas delen bij de overdracht)
         │   ├── 01 Tekeningen en schema's
-        │   ├── 02 Foto's
-        │   └── 03 Rapporten en oplevering
+        │   ├── 02 Datasheets                (Excel: indeling van de infrastructuur, configuratie van de camera's)
+        │   ├── 03 Foto's
+        │   └── 04 Rapporten en oplevering
         └── <Klant> – Intern DZT (nooit delen)
-            ├── Datasheets                   (Excel: indeling van de infrastructuur, configuratie van de camera's)
             ├── Configuratie en back-ups
             ├── Exports en metingen          (ruwe bestanden, zoals een nulmeting)
             └── Werkbestanden
@@ -74,7 +75,12 @@ DZT Leveranciers                             (generiek, per merk)
 ```
 
 De tekst (stand van het systeem, werkinstructies, besluiten, logboek) staat in het portaal bij het project, met een link
-naar deze map. Waar installatiebestanden, software en firmware komen, laat ik aan jou; in je kennisartikel staat dat ze
+naar deze map.
+
+Eén punt: in je kennisartikel staat dat er geen IP-adressen in de map komen, maar de datasheets bevatten die meestal wel.
+Die kunnen in Bitwarden, met in de datasheet een verwijzing ernaar.
+
+Waar installatiebestanden, software en firmware komen, laat ik aan jou; in je kennisartikel staat dat ze
 niet in de klantmap horen.
 
 **3. Komt de informatie bij de juiste mensen?**
