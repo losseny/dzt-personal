@@ -1,6 +1,6 @@
 ---
 name: schrijf-mail
-description: Schrijf een mail, antwoord of WhatsApp-bericht namens Losseny in zijn eigen stijl, niet in AI-stijl. Gebruik dit bij elk concept dat Losseny verstuurt: "stel een antwoord op", "schrijf een mail aan Dennie", "reageer op de mail van Jona", "maak een bericht voor de boot", en bij het nalopen of verbeteren van zo'n concept. Niet voor dossiers, verslagen of documentatie in dzt-personal; die volgen CLAUDE.md.
+description: Schrijf een mail, antwoord of WhatsApp-bericht namens Losseny in zijn eigen stijl, niet in AI-stijl. Gebruik dit bij elk concept dat Losseny verstuurt: "stel een antwoord op", "schrijf een mail aan Dennie", "reageer op de mail van Jona", "maak een bericht voor de boot"; ook bij het nalopen of verbeteren van zo'n concept. Niet voor dossiers, verslagen of documentatie in dzt-personal; die volgen CLAUDE.md.
 ---
 
 # Schrijf een mail in de stijl van Losseny
@@ -12,7 +12,7 @@ en op zijn correcties van 12 december 2026. Verbeteren na elke correctie: zie on
 
 ## Eerst: wat voor mail is het?
 
-Bepaal dit vóór het schrijven, en vraag het als het niet duidelijk is:
+Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 
 - **Reactie of voorstel?** Een antwoord op een mail van iemand anders is een *reactie*: je deelt wat je vond of vindt, je
   doet geen nieuw voorstel tenzij Losseny dat zegt. (Correctie 12 december 2026: *"dit klinkt meer als ik die een
@@ -64,7 +64,7 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 
 - Elk feit in de mail moet kloppen en ergens vandaan komen (mail, code, documentatie, portaal). Kun je het niet nagaan,
   laat het weg of vraag het aan Losseny. Geen schattingen of aannames invullen (zie het geheugen).
-- Controleer een standpunt dat Losseny toevoegt op juistheid, en zeg het hem apart (niet in de mail) als er een
+- Controleer een standpunt dat Losseny toevoegt op juistheid; zeg het hem apart (niet in de mail) als er een
   kanttekening is.
 - Absolute datums ("op 27 november"), geen "gisteren".
 - Geen ", en" (geen komma voor "en"); spelling en grammatica nalopen. Geen emoji's.
@@ -74,7 +74,7 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 1. Thread en eerdere mails lezen (Gmail), ook wat Losseny zelf schreef.
 2. Vragen wat Losseny wil zeggen, als dat niet al gezegd is.
 3. Concept schrijven in een bestand in dzt-personal (bij de klant of in `intern/`), met bovenaan de kop: wat het is, aan
-   wie, waarop het reageert (thread-id), stand (versie, niet verstuurd), en de opmerkingen van Losseny per versie,
+   wie, waarop het reageert (thread-id), stand (versie, niet verstuurd) en de opmerkingen van Losseny per versie,
    letterlijk.
 4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`).
 5. Pas na akkoord in Gmail als concept zetten (`create_draft`, met `replyToMessageId` bij een antwoord). Versturen doet
