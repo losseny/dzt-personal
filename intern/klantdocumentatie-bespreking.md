@@ -1,0 +1,148 @@
+# Bespreking: klantdocumentatie (Drive, portaal, ISO 27001)
+
+**Stand:** 12 december 2026. Richting besproken; de vier vragen van Dennie nog te beantwoorden. **Opgesteld door:** Claude,
+op verzoek van Losseny (*"ja maak het bestand aan en dan de vragen"*, 12 december 2026).
+
+**Waarom dit bestand bestaat:** Dennie vroeg Losseny op 11 december 2026 om zijn mening over de klantdocumentatie in Drive
+([mail](mail/2026-12-11-klantdocumentatie-drive-dennie.md), thread-id `1a2645510d956667`). Losseny wilde het eerst goed
+bespreken voordat er een antwoord komt. Hier staan wat er gezegd is, wat er gevonden is en de antwoorden op de vier vragen.
+
+## 1. Wat Dennie vraagt
+
+**Gevraagd** (Dennie aan Losseny, 11 december 2026, 10:00):
+
+1. Werkt dit voor jou in de praktijk, bij installatie en bij support?
+2. Mis je iets in de opbouw, of is er iets overbodig?
+3. Komt de informatie zo bij de mensen die hem nodig hebben: het team, support en de klant? Of zie je een betere manier?
+4. Waar verwacht je dat het misgaat? (Dennie zelf: twee plekken voor hetzelfde, de sheet en Documentatie in het portaal,
+   en de discipline met de nummers in kolom #.)
+
+## 2. Wat Losseny zei
+
+- **Gezegd door Losseny, 12 december 2026:** *"Als er iets mis gaat dan is het lastig om te zoeken want alles is een beetje
+  verspreid over drive in het portaal en plekken waar niet gedocumenteerd staat. Dus daar moeten we echt iets aan gaan wat
+  kan helpen bij iso27001. Het idee is dat vastleggen gebeurt in de portaal."*
+- **Gezegd door Losseny, 12 december 2026**, over de voorgestelde richting (§5): *"we gaan de goeie kant op"*.
+
+## 3. Wat er gevonden is
+
+### 3a. De opzet van Dennie
+
+**Gevonden** (Claude, 12 december 2026, in Drive en in de kennisbank):
+
+- Kennisartikel "Werkwijze: klantdocumentatie in Drive (één map per project)", door Dennie, bewerkt 11 december 2026,
+  status **Ongetest**.
+- Voorbeeld MY Sherpa (map gemaakt op 11 december 2026, 09:33; sheet en mappen nog leeg, alleen het sjabloon):
+
+  ```
+  MY Sherpa
+  ├── MY Sherpa – Gedeeld met klant
+  │   ├── MY Sherpa documentatie en werklijst  (sheet: Lees mij, Overzicht, Te doen, Tekening, Legenda)
+  │   ├── 01 Tekeningen en schema's
+  │   ├── 02 Foto's
+  │   ├── 03 Handleidingen en datasheets
+  │   └── 04 Rapporten en oplevering
+  └── MY Sherpa – Intern DZT (nooit delen)
+      ├── Configuratie en back-ups
+      └── Werkbestanden en exports
+  ```
+
+- Afspraken uit het artikel: geen installatiebestanden, software, offertes of inkoop in de map; geen wachtwoorden, logins,
+  licentiesleutels of IP-adressen (die horen in het portaal onder Documentatie, "later naar Bitwarden"); alleen Dennie
+  deelt met de klant; binnen DZT kan iedereen de hoofdmap openen en bewerken.
+
+### 3b. Waar de informatie over de MY Sherpa nu echt staat (voorbeeld van het verspreide beeld)
+
+| Plek | Wat er staat | Wie kan erbij |
+|---|---|---|
+| Drive, de nieuwe map | niets, alleen het sjabloon | het team |
+| Portaal, project 716 | 2 logregels en de TeamViewer-notitie; geen documenten, geen projectleider | het team |
+| Portaal, tickets SER-849 en SER-887 | opdracht en checklist | het team |
+| Portaal, kennisbank | kennis over Net2, API en exports | het team |
+| `dzt-personal/my-sherpa/` op de Mac van Losseny | het dossier, de nulmeting, de Entry-instellingen, WhatsApp, de werkinstructie Entry-firmware | alleen Losseny |
+| Gmail | runbook, antwoorden van Paxton, afspraken met Dennie | wie in de mail zat |
+| WhatsApp-groep | afspraken met de CTO | wie in de groep zit |
+| TeamViewer | map MY-815-SHERPA | teamaccount |
+
+### 3c. Wat het portaal kan (code `~/Projects/dzt-portal`, stand 11 december 2026, 14:31)
+
+**Gevonden** (Claude, 12 december 2026; een deel via een zoekactie in de code op de stand van 1 december 2026, de
+punten met [gecontroleerd] nagelopen op de stand van 11 december 2026):
+
+| Plek | Wat het vastlegt | Herkomst | Geschiedenis |
+|---|---|---|---|
+| Project > Documentatie (`werk/projectdoc.mjs`) | per apparaat: merk, model, serie, IP, login, wachtwoord (versleuteld), beugel, notitie (2.000 tekens), instructie (4.000 tekens), foto's, plattegrond, kabels, toegang | per rij wie het laatst wijzigde | geen oude waarden: de audit noemt alleen de veldnamen (`werk/projectdoc.mjs:193`) [gecontroleerd]; verwijderen is definitief |
+| Projectlog (`werk/projectlog.mjs`) | update, besluit, risico, klantcontact, mail, meerwerk | wie, datum, via Claude | alleen toevoegen |
+| Notities (`notities.mjs`) | vrije tekst per klant of project | maker en wijziger | elke versie bewaard |
+| Kennisbank (`learning/kennis.mjs`) | procedures, zonder klantnamen | auteur | elke versie bewaard |
+| Projectdocumenten (`documenten/`) | Drive-bestand plus een eigen kopie | wie, wanneer | alleen de laatste kopie |
+| Klantrapporten | pdf's | wie, wanneer | elk rapport een nieuwe rij; iedereen met een account kan ze zien |
+| Voortgang (`voortgang/`) | kopie van de werklijst-sheet, elke dag om 17:30 | alleen tellingen | **de sheet is leidend**; het portaal overschrijft de rijen |
+| Documentatiemap (`docmap/docmap.mjs`, migratie 1400, 10 december 2026) | kopie van de sjabloonmap bij elk nieuw project, link bij het project, sheet gekoppeld aan Voortgang | ids en codes in de audit | nooit delen, nooit verwijderen |
+
+Andere bevindingen:
+
+- **Partners zien wachtwoorden:** de route om een wachtwoord te tonen gebruikt dezelfde check als het team, met partners
+  van het project erbij (`werk/projectdoc.mjs:120` en `:241`) [gecontroleerd]. Of dat bewust is: [onbekend];
+  *waarschijnlijk* niet, want andere routes sluiten partners wel uit.
+- **Wachtwoorden op twee plekken:** `kantoor/dzt-voor-het-team.md:29` zegt "Wachtwoorden staan alleen in 1Password",
+  terwijl het portaal ze zelf versleuteld bewaart [gecontroleerd]; het kennisartikel noemt "later Bitwarden".
+- **ISO 27001 en ISMS** komen in de portaalcode niet voor (zoekactie op de stand van 1 december 2026). In de kennisbank
+  staan wel beleidsartikelen (onder meer DZT-ISMS-01 en DZT-ISMS-06, status Ongetest).
+- **Geen plek voor een dossier of systeemdocument per klant:** de instructie per apparaat is kort, de kennisbank heeft geen
+  klantnamen en notities hebben geen vaste opbouw.
+- Het plan van Dennie (`plannen/klantdocumentatie-sjabloon/voorstel.md`) staat op zijn eigen computer en is niet gelezen.
+
+### 3d. Inspiratie
+
+**Logidon Odoo (Vorteq)** ([bron](bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md)): rangorde van bronnen bij
+tegenspraak; een statusblok per document (status, geldt voor, gecontroleerd op datum, bronnen); vaste nummers met één
+index; een README per map; sjablonen; generiek los van klantspecifiek; kennis los van werkhistorie; besluiten met het
+waarom (ADR's); datum in de bestandsnaam. Niet overnemen: de omvang (1.743 bestanden, waarvan meer dan 1.300 werkhistorie).
+
+**dzt-personal** ([../CLAUDE.md](../CLAUDE.md)): dossier met Stand, Waarom en Logboek; de herkomstregel (gezegd, gevraagd,
+besluit, voorstel, gevonden); bronnen letterlijk; één feit op één plek; niets weggooien maar doorstrepen; geheimen
+nooit in een bestand; werkinstructies die een collega kan herhalen; zekerheid in woorden.
+
+**Het gat in één zin** (Claude, 12 december 2026): de opzet van Dennie legt vast *hoe het systeem er nu bij staat*;
+dzt-personal legt daarnaast vast *hoe we daar kwamen*. Bij een storing heb je allebei nodig.
+
+## 4. Vergelijking
+
+| Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
+|---|---|---|
+| Rangorde van bronnen | niet vastgelegd; sheet, Documentatie, kennisbank en projectlog naast elkaar | per soort informatie één leidende plek |
+| Statusblok, herkomst | "Bijgewerkt: [datum]" en "STAND [datum]" | wie het zag, wanneer en waar |
+| Werkhistorie apart van kennis | geen plek voor logboek, metingen en verslagen in de map | plek voor bijvoorbeeld de Sherpa-nulmeting |
+| Besluiten met het waarom | ontbreekt | bijvoorbeeld waarom 6.09 en niet v7 |
+| Werkinstructies | niet in de map; de kennisbank is generiek | klantspecifieke stappen, zoals het Sherpa-runbook |
+| Niets weggooien | een regel in de sheet kan zonder spoor veranderen | geschiedenis per regel |
+| Vaste nummers met index | kolom # | is er |
+| README per map | tabblad Lees mij | is er |
+| Sjablonen | sheet en principeschema-sjabloon | is er |
+
+## 5. Richting
+
+**Voorstel** (Claude, 12 december 2026); Losseny: *"we gaan de goeie kant op"* (12 december 2026). Nog geen besluit en nog
+niet met Dennie besproken.
+
+- **Het portaal is leidend voor tekst en gegevens:** Documentatie (stand per apparaat), Projectlog (wat er gebeurde en
+  wie wat besloot), een vast systeemdocument per project (stand, hoe het werkt, besluiten, werkinstructies, met versies)
+  en geheimen.
+- **Drive alleen voor bestanden:** tekeningen, foto's, handleidingen, exports, met een link vanuit het portaal.
+- **De werklijst in het portaal**, of de sheet alleen als invoer in het veld, waarna het portaal de rest bewaart met
+  geschiedenis.
+
+## 6. Antwoorden op de vier vragen
+
+| # | Vraag van Dennie | Antwoord Losseny |
+|---|---|---|
+| 1 | Werkt dit in de praktijk, bij installatie en support? | [nog te bespreken] |
+| 2 | Mis je iets, of is iets overbodig? | [nog te bespreken] |
+| 3 | Komt de informatie bij de juiste mensen? Betere manier? | [nog te bespreken] |
+| 4 | Waar gaat het mis? | [nog te bespreken] |
+
+## Logboek
+
+- **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, met de opzet van Dennie, de stand van het portaal,
+  de inspiratie uit Logidon en dzt-personal, en de richting.
