@@ -8,7 +8,12 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
-- **Stand:** versie 1, nog niet gelezen door Losseny; niet in Gmail, niet verstuurd.
+- **Stand:** versie 2, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Opmerking Losseny op versie 1** (12 december 2026): *"nee dit klinkt meer als ik die een voorstel doe. das niet de
+  bedoeling. ik reageer op de mail jona en dennie met wat we hier hebben onderzocht en dingen ik heb gevonden dat misschien
+  ff over nagedacht moet zoals de vpn gedeelte. ook is het probleem eigenlijk bekend dus hoef je dat nog een keer te
+  benoemen. eerste zin is ook over bodig."* Versie 2 is herschreven als reactie met bevindingen en aandachtspunten, zonder
+  eigen voorstel, zonder het probleem en zonder de eerste zin.
 
 ---
 
@@ -17,77 +22,63 @@
 
 Hoi Jona en Dennie,
 
-Jona, sorry dat mijn reactie later is dan ik beloofde. Ik heb je voorstel gelezen en het naast de vragen van Dennie en de
-bespreking over de klantdocumentatie gelegd. Het is een goede basis.
+Ik heb het voorstel van Jona en de reactie van Dennie naast elkaar gelegd en een paar dingen uitgezocht. Hieronder wat ik
+vond en waar we volgens mij nog even over moeten nadenken. De bedragen komen van de website van Bitwarden (12 december,
+in USD, exclusief btw); de certificaten zijn wat Bitwarden zelf opgeeft.
 
-**Het probleem**
+**1. VPN en delen met installateurs**
 
-Wachtwoorden staan nu op drie plekken: 1Password (volgens het teamdocument), de kluis van het portaal en "later Bitwarden"
-(het kennisartikel over de klantdocumentatie). Dat moeten we snel oplossen.
+Alleen toegang via VPN werkt voor ons team, maar niet als we een wachtwoord willen delen met een installateur of klant.
+Een Send-link van Bitwarden wijst naar de server zelf; zonder VPN kan de ontvanger daar niet bij. Dan moet de server
+(of alleen Send) op internet staan, of we gebruiken de cloud van Bitwarden, of het portaal toont het wachtwoord (zie
+punt 5).
 
-**Mijn voorkeur: één kluis, Bitwarden**
+**2. Cloud of zelf hosten**
 
-Eén Bitwarden-organisatie voor drie dingen:
+- De licentie is hetzelfde: Enterprise $6 per gebruiker per maand, of we nu zelf hosten of niet. Zelf hosten kan alleen
+  met Enterprise. Teams ($4) is alleen cloud.
+- Bitwarden heeft een cloud in de EU. Volgens Bitwarden zelf zijn ze ISO 27001-gecertificeerd, hebben ze een SOC 2 Type
+  II-rapport en is er een verwerkersovereenkomst.
+- Het voordeel van zelf hosten is vooral dat de gegevens bij ons staan. De kluis is end-to-end versleuteld, dus ook in
+  de cloud kan Bitwarden de inhoud niet lezen.
+- Zelf hosten kan ook bij een provider zoals Hetzner, of op dezelfde manier als Neryx (op kantoor, beheer via Headscale).
 
-1. de interne wachtwoorden van DZT;
-2. wachtwoorden die we via het portaal tijdelijk delen met klanten of installateurs;
-3. later de geheimen van Neryx (Secrets Manager), zodat de server ze zelf ophaalt in plaats van een handmatige `.env`.
+**3. Toegang per klus**
 
-Ook de IP-adressen uit de datasheets van klanten kunnen erin, zodat die niet in Drive staan.
+Iemand tijdelijk toegang geven die vanzelf vervalt, heb ik in Bitwarden niet als functie gevonden. Het kan wel via de
+Public API (Teams en Enterprise, ook zelf gehost): iemand in een collectie zetten en er na de klus weer uithalen. Dat zou
+het portaal kunnen doen.
 
-**Wat de kluis moet kunnen**
+**4. Wie wat opende en vorige waarden**
 
-- **Delen met installateurs en klanten zonder account:** kort en eenmalig. Met Bitwarden Send kan dat: een link met een
-  verloopdatum (1 uur tot 30 dagen), een maximaal aantal keer openen en een eigen wachtwoord.
-- **Toegang per klus:** een installateur alleen toegang in overleg met ons en alleen voor de klus. Dat zit niet vanzelf in
-  Bitwarden; het portaal kan het regelen via de Public API (iemand in een collectie zetten en er na de klus weer uithalen).
-- **Bijhouden wie wat opende:** de event logs (Teams en Enterprise) leggen vast wie een wachtwoord bekeek of kopieerde.
-- **Vorige waarden:** Bitwarden bewaart alleen de laatste 5 wachtwoorden van een login, niet van andere velden.
-  Secrets Manager bewaart wel elke vorige waarde. De geschiedenis van IP, gebruikersnaam en notities lossen we in het
-  portaal op.
+- De event logs (Teams en Enterprise) leggen vast wie een wachtwoord bekeek of kopieerde.
+- Bitwarden bewaart alleen de laatste 5 wachtwoorden van een login, niet de vorige waarden van andere velden of notities.
+  Secrets Manager bewaart wel elke vorige waarde.
 
-**Waar we hem draaien**
+**5. Koppeling met het portaal**
 
-Alleen via VPN, zoals in je voorstel, werkt goed voor het team, maar niet voor installateurs: een Send-link wijst naar onze
-eigen server; zonder VPN kunnen zij daar niet bij. De opties:
+Ik zie twee manieren, allebei zo dat het portaal alleen bij de gedeelde wachtwoorden kan en nooit bij de interne:
 
-| | Bitwarden cloud (EU) | Zelf hosten: Hetzner of zoals Neryx (op kantoor, beheer via Headscale) |
-|---|---|---|
-| Licentie | Teams $4 of Enterprise $6 per gebruiker per maand | Enterprise $6 per gebruiker per maand (zelf hosten kan alleen met Enterprise) |
-| Hardware | geen | een server bij een provider, of de VM op de grote server die Dennie noemde |
-| Delen met installateurs (Send) | werkt | alleen als de server op internet staat |
-| Beheer (updates, certificaten, back-ups) | Bitwarden | wij |
-| Gegevens | bij Bitwarden, end-to-end versleuteld | bij ons |
+- het portaal maakt een Send-link aan voor de klus (de server moet dan op internet staan);
+- het portaal leest via Secrets Manager (alleen lezen, per klant een project) en toont het wachtwoord tijdens de klus.
+  Dan hoeft alleen het portaal op internet en kan de kluis achter de VPN blijven.
 
-De licentie is in beide gevallen hetzelfde; zelf hosten maakt het niet goedkoper. Het voordeel van zelf hosten is vooral
-dat de gegevens bij ons staan. Bitwarden zegt zelf ISO 27001-gecertificeerd te zijn, met SOC 2 Type II en een
-verwerkersovereenkomst; dat helpt bij onze eigen ISO-certificering als we voor de cloud kiezen.
+Over Secrets Manager zelf gehost spreken de pagina's van Bitwarden elkaar tegen: de FAQ zegt dat het kan met Enterprise,
+een andere pagina zegt "Coming Soon". Dat zou ik navragen bij Bitwarden, samen met de afrekening die in het voorstel al
+open stond.
 
-**Wachtwoorden tijdelijk tonen via het portaal**
+**6. Neryx**
 
-Twee manieren, allebei met alleen de gedeelde wachtwoorden bereikbaar voor het portaal, nooit de interne:
+Secrets Manager zou ook voor Neryx kunnen: de server haalt zijn geheimen dan zelf op, in plaats van ze met de hand in de
+`.env` te zetten. Neryx gebruikt nu al de collectie Neryx in Bitwarden.
 
-1. **Send:** het portaal maakt een Send-link aan voor de klus. De Bitwarden-server moet dan op internet staan.
-2. **Secrets Manager:** het portaal leest met een eigen account (alleen lezen, per klant een project) en toont het
-   wachtwoord aan een partner alleen tijdens de klus. Dan hoeft alleen het portaal op internet; de kluis zelf kan
-   achter de VPN blijven.
+**7. In het portaal**
 
-Na een klus met een externe het wachtwoord wijzigen.
+- Een partner kan nu in Documentatie een wachtwoord laten tonen. Dennie, is dat zo bedoeld?
+- De datasheets van klanten bevatten meestal IP-adressen. Die zouden ook in Bitwarden kunnen, zodat ze niet in Drive staan.
 
-**Vragen**
-
-Dennie:
-
-1. Is het zo bedoeld dat een partner in Documentatie in het portaal wachtwoorden kan laten tonen? Ik zou dat alleen in
-   overleg en per klus willen.
-2. Eist een klant (bijvoorbeeld in een tender) dat de gegevens bij DZT zelf blijven? Dat bepaalt of de cloud kan.
-3. Send of Secrets Manager voor het tijdelijk tonen via het portaal?
-
-Jona, voor je definitieve versie:
-
-1. Neem de cloud (EU) mee als optie naast zelf hosten, met de kosten naast elkaar.
-2. Neem de eisen hierboven mee: delen met externen, toegang per klus, event logs, vorige waarden.
-3. Wat kost ons huidige 1Password-abonnement en wanneer verlengt het? Dat stond nog open.
+**Nog een vraag, Dennie:** eist een klant (bijvoorbeeld in een tender) dat de gegevens bij DZT zelf blijven? Dat
+bepaalt of de cloud een optie is.
 
 Groet,
 Losseny
