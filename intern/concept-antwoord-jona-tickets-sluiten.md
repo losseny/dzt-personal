@@ -7,7 +7,7 @@
 - **Inhoud:** instemmen, met twee aanvullingen (voorstel Claude, overgenomen door Losseny op 12 december 2026): bij
   "Gedaan" ook van wat naar wat; Dennie vragen of het portaal een opmerking kan afdwingen bij het sluiten.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026.
-- **Stand:** versie 1; niet in Gmail, niet verstuurd.
+- **Stand:** versie 1. **Als concept in Gmail gezet** door Claude, 12 december 2026, op verzoek van Losseny, in de thread `1a265b9e211b060a`, concept-id `r-1522922977503426902`. Niet verstuurd; versturen doet Losseny.
 
 ---
 
