@@ -95,6 +95,11 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 Corrigeert Losseny een concept op toon of opbouw, voeg dan de correctie hier toe: letterlijk, met datum, bij het juiste
 kopje. Een correctie die vaker terugkomt, wordt een regel.
 
+Dit is verplicht, niet optioneel. Losseny, 12 december 2026: *"De mail skill is heel belangrijk om te blijven updaten met
+dingen dat we vinden in het opstellen van mails."* Ook wat goed werkte, mag erin: de mail over de kluis (versie 6,
+12 december 2026, `intern/concept-mail-kluis.md`) vond Losseny *"heel erg goed"*; hij volgt de opbouw: wat Losseny wil,
+wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
+
 ## Logboek
 
 - **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, op basis van de mails in [voorbeelden.md](voorbeelden.md)

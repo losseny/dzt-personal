@@ -8,7 +8,7 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
-- **Stand:** versie 6, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Stand:** versie 6, 12 december 2026. Losseny: *"dit is heel erg goed"*. **Als concept in Gmail gezet** door Claude, 12 december 2026, als antwoord in de thread `1a241b54276a17c7`, aan Jona en Dennie, concept-id `r-1838835264336593675`. Niet verstuurd; versturen doet Losseny.
 - **Opmerkingen Losseny op versie 5** (12 december 2026): de alinea over de kluis van het portaal en de cloud *"komt ook echt
   random uit het niets"*; *"wat ik wil is de wachtwoorden op bitwarden zetten en dan de kluis vervangen met bitwarden en
   bitwarden secrets manager [...] en ik wil dat die wachtwoorden te zien zijn op het portaal [...] maakt de vpn in principe
