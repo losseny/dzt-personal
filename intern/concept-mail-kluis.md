@@ -49,7 +49,7 @@ Ook de IP-adressen uit de datasheets van klanten kunnen erin, zodat die niet in 
 **Waar we hem draaien**
 
 Alleen via VPN, zoals in je voorstel, werkt goed voor het team, maar niet voor installateurs: een Send-link wijst naar onze
-eigen server, en zonder VPN kunnen zij daar niet bij. De opties:
+eigen server; zonder VPN kunnen zij daar niet bij. De opties:
 
 | | Bitwarden cloud (EU) | Zelf hosten: Hetzner of zoals Neryx (op kantoor, beheer via Headscale) |
 |---|---|---|
@@ -69,7 +69,7 @@ Twee manieren, allebei met alleen de gedeelde wachtwoorden bereikbaar voor het p
 
 1. **Send:** het portaal maakt een Send-link aan voor de klus. De Bitwarden-server moet dan op internet staan.
 2. **Secrets Manager:** het portaal leest met een eigen account (alleen lezen, per klant een project) en toont het
-   wachtwoord aan een partner alleen tijdens de klus. Dan hoeft alleen het portaal op internet, en kan de kluis zelf
+   wachtwoord aan een partner alleen tijdens de klus. Dan hoeft alleen het portaal op internet; de kluis zelf kan
    achter de VPN blijven.
 
 Na een klus met een externe het wachtwoord wijzigen.
