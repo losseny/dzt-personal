@@ -138,7 +138,7 @@ niet met Dennie besproken.
 | # | Vraag van Dennie | Antwoord Losseny |
 |---|---|---|
 | 1 | Werkt dit in de praktijk, bij installatie en support? | **Gezegd door Losseny, 12 december 2026:** werkt liever direct in het portaal dan in de sheet, *"want dat maakt het makkelijker om claude te gebruiken voor alles"*; bij een storing ook liever in het portaal (*"makkelijker in portaal ook weer claude"*); de map nog niet gebruikt (*"nee heb nog niet gebruikt"*) |
-| 2 | Mis je iets, of is iets overbodig? | [nog te bespreken] |
+| 2 | Mis je iets, of is iets overbodig? | **Gezegd door Losseny, 12 december 2026:** *"sheet weg"*. Over handleidingen: *"voor handleidingen kan je een argument maken dat je de stappen kunnen hetzelfde zijn, maar bepaalde waardes of andere dingen kunnen klant specifiek zijn. en handleidngen voor bijv paxton paneel is dat dan niet beter onder een paxton map te zetten en dan alles wat klant specfiek bij de klant te zetten met een referntie naar die paxton andleidng??"* (dezelfde opzet als `intern/tools/paxton/` in dzt-personal, sinds 11 december 2026). Wat er ontbreekt: [nog te bespreken] |
 | 3 | Komt de informatie bij de juiste mensen? Betere manier? | [nog te bespreken] |
 | 4 | Waar gaat het mis? | [nog te bespreken] |
 
@@ -147,3 +147,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, met de opzet van Dennie, de stand van het portaal,
   de inspiratie uit Logidon en dzt-personal en de richting.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): antwoord op vraag 1.
+- **12 december 2026** (gezegd door Losseny; Claude schreef): vraag 2, eerste deel: sheet weg, handleidingen generiek per merk met een verwijzing vanuit de klant.
