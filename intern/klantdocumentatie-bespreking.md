@@ -185,6 +185,27 @@ RunCloud is geen hosting maar een beheerpaneel (SaaS) bovenop een eigen server, 
 Docker-servers. Bitwarden standaardinstallatie op Linux: minimaal 2 GB geheugen, 4 GB aangeraden, 12 tot 25 GB opslag,
 Docker Engine 26+. Of Hetzner ISO 27001-gecertificeerd is: in deze sessie niet gevonden [onbekend].
 
+### 3h. Het portaal een wachtwoord tijdelijk laten tonen, en Secrets Manager voor Neryx (12 december 2026)
+
+**Gevraagd door Losseny, 12 december 2026:** *"het portaal zou niet op een veilige manier vanuit biwarden een wachtwoord
+tijdelijk kunnen tonen??"* **Voorstel Claude** (algemene kennis en documentatie van Bitwarden, niet getest), met een
+correctie op het eerdere advies tegen "manier B": dat ging over een volledig ontgrendelde kluis; beperkt tot alleen de
+gedeelde wachtwoorden kan het wel.
+
+- **Manier 1, Send:** een collectie "Gedeeld met externen" per klant; het portaal heeft een eigen account dat alleen die
+  collectie leest en maakt met `bw send` een Send (verloopt, één keer openen, eigen wachtwoord). Bitwarden toont het
+  wachtwoord. De Bitwarden-server moet dan op internet staan.
+- **Manier 2, Secrets Manager:** per klant een project; het portaal leest met een machine-account (alleen lezen, token met
+  einddatum) en toont het wachtwoord aan een partner alleen tijdens de klus, zonder het te bewaren, met audit in het portaal
+  en in Bitwarden. Alleen het portaal hoeft op internet te staan (dat staat het al, achter Cloudflare Access), dus het
+  VPN-idee van Jona kan dan blijven.
+- Voor beide: alleen de gedeelde wachtwoorden bereikbaar voor het portaal; kort en eenmalig; na de klus het wachtwoord wijzigen.
+
+**Gevraagd door Losseny, 12 december 2026:** *"de secrets manager kan ook voor neryx gebruikt wordden toch??"* Ja: zie
+[../neryx/taken.md](../neryx/taken.md), Ideeën voor later. **Argument voor één kluis** (Claude, 12 december 2026): één
+Bitwarden met Password Manager en Secrets Manager dekt drie dingen: de interne wachtwoorden, het delen via het portaal en de
+geheimen van Neryx. Losseny: *"ja voeg het toe aan beide"*.
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -239,3 +260,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Claude, op verzoek van Losseny): bereikbaarheid, prijs en certificaten van Bitwarden, §3g.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): conclusie over self-hosted: het voordeel is vooral het zelf beheren van de data.
 - **12 december 2026** (Claude, op vraag van Losseny): hosten op Hetzner of RunCloud uitgezocht.
+- **12 december 2026** (Claude, op vraag van Losseny): §3h, tijdelijk tonen via het portaal en Secrets Manager voor Neryx.

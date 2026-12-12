@@ -253,6 +253,22 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 
 ## Ideeën voor later (geen taak)
 
+### Secrets Manager van Bitwarden voor de geheimen van Neryx
+
+- **Herkomst:** gevraagd door Losseny, 12 december 2026 (*"de secrets manager kan ook voor neryx gebruikt wordden toch??"*),
+  tijdens de bespreking van de klantdocumentatie en de kluis ([../intern/klantdocumentatie-bespreking.md](../intern/klantdocumentatie-bespreking.md) §3h).
+  Losseny: *"ja voeg het toe aan beide"*. Een idee, geen besluit.
+- **Nu** (README van `~/Projects/neryx`, gelezen door Claude op 12 december 2026): de wachtwoordkluis van Bitwarden,
+  collectie Neryx, item `neryx-prod-env` met één verborgen veld per variabele; de waarden worden met de hand in de
+  productie-`.env` gezet. Of de collectie al gevuld is: [onbekend].
+- **Idee:** de server (en later de agents per site, bijvoorbeeld de Milestone-gebruiker voor de REST API, PRO-1408) halen
+  hun geheimen bij het starten zelf op uit Secrets Manager (CLI `bws` of SDK), met een machine-account per server of site,
+  alleen lezen, tokens met een einddatum; elke vorige waarde blijft bewaard.
+- **Let op:** Teams 20 en Enterprise 50 machine-accounts, daarboven $1 per stuk; het aantal sites: [onbekend]. Kan een
+  server Secrets Manager niet bereiken, dan start hij niet zonder lokale kopie. De herstelsleutel van de back-up
+  (`backup-age-key`) niet alleen in dit systeem zetten. Of Secrets Manager self-hosted beschikbaar is: [onbekend].
+- **Hangt af van:** de keuze voor één kluis (Bitwarden) en voor cloud of self-hosted.
+
 ### Neryx bewaakt of de toegang op afstand (TeamViewer) werkt
 
 - **Wat:** Neryx meldt wanneer TeamViewer op een bewaakte computer niet meer draait of niet bereikbaar is, zodat DZT het weet
@@ -305,3 +321,4 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 
 (nog niets)
 - **10 december 2026** (mail van Dennie, verwerkt door Claude): taak 7, PoE-reboot via de switch, pilot Sea Huntress.
+- **12 december 2026** (Losseny vroeg; Claude schreef): idee Secrets Manager voor Neryx bij Ideeën voor later.
