@@ -8,7 +8,8 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
-- **Stand:** versie 3, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Stand:** versie 4, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Versie 4** (12 december 2026): drie punten aangepast na een test met de skill `schrijf-mail` (zin over datasheets en Neryx, detail over Secrets Manager, open vraag aan het eind); Losseny: *"pas die drie dingen aan in de mail"*.
 - **Opmerkingen Losseny op versie 2** (12 december 2026): opening raar want het is een reactie; te "AI-erig"; het
   standpunt toevoegen: *"We delen wachtwoorden en dat moet veilig, de huidige manier met de kluis is een mooi begin, maar wat
   ik het lieft wil is geen eigen kluis dingen maken, puur omdat het niet veilig genoeg is. geheimen en secrets zijn dingen
@@ -51,8 +52,9 @@ wel via de Public API, door iemand in een collectie te zetten en er na de klus w
 kunnen doen. Dennie, nu kan een partner in Documentatie zelf een wachtwoord laten tonen. Is dat zo bedoeld? Ik zou dat
 alleen in overleg en per klus willen.
 
-Twee dingen die er ook in passen: de IP-adressen uit de datasheets van klanten, zodat die niet in Drive staan. En de
-geheimen van Neryx. Die worden nu met de hand in de .env op de server gezet; met Secrets Manager haalt de server ze zelf op.
+De IP-adressen uit de datasheets van klanten kunnen er ook in. Dan staan ze niet meer in Drive, waar ze volgens het
+kennisartikel ook niet horen. Hetzelfde geldt voor de geheimen van Neryx: die worden nu met de hand in de .env op de server
+gezet. Met Secrets Manager haalt de server ze zelf op en hoeft niemand ze meer te kopiëren.
 
 De koppeling met het portaal
 Dennie, op 27 november noemde jij Secrets Manager al als voorkeur: het portaal leest met een eigen account dat alleen mag
@@ -63,10 +65,12 @@ manier is dat het portaal een Send-link maakt, maar dan moet de Bitwarden-server
 Secrets Manager lost ook een deel van de geschiedenis op. De gewone kluis bewaart alleen de laatste 5 wachtwoorden van een
 login; Secrets Manager bewaart elke vorige waarde. Wie wat bekeek of kopieerde, staat in de event logs van Bitwarden.
 
-Een punt om na te vragen bij Bitwarden: of Secrets Manager zelf gehost al kan. Hun FAQ zegt ja, een andere pagina zegt nog
-"Coming Soon". De afrekening stond in het voorstel ook al open.
+Wel nog navragen bij Bitwarden: of Secrets Manager zelf gehost al kan. Dat is op hun site nog niet duidelijk. De
+afrekening stond in het voorstel ook al open.
 
 Dennie, eist een klant (bijvoorbeeld in een tender) dat de gegevens bij ons zelf blijven? Dan valt de cloud af.
+
+Wat vinden jullie?
 
 Groet,
 Losseny
