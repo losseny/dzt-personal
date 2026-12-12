@@ -283,3 +283,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Claude, op vraag van Losseny): Passbolt uitgezocht, §3i.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): vraag 4, oude waarden: verouderd is werkproces; de vorige waarde na een wijziging is een knelpunt, op te lossen in het portaal.
 - **12 december 2026** (besluit Losseny; Claude schreef): vraag 4 afgerond met de aanpak voor discipline; overzetten later.
+- **12 december 2026** (gezegd door Losseny, bij versie 1 van het concept aan Dennie): *"sherpa werk op mijn laptop gaat uiteindelijk naar hert portaal zodra ik klaar ben dat was mijn vanaf het begin"*. Concept aangepast: voorstel Drive-structuur erbij, hosten bij Hetzner of zoals Neryx (on-prem op kantoor, beheer via Headscale, volgens `~/Projects/neryx/README.md`), zin over Jona weg.
