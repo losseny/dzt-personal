@@ -178,6 +178,13 @@ beschikbaarheid van Bitwarden en zelf bepalen wanneer er bijgewerkt wordt; daar 
 versleuteld is (Bitwarden kan de inhoud niet lezen), zodat het voordeel van zelf beheren kleiner is dan het lijkt. Of een
 klant eist dat de gegevens bij DZT blijven: [onbekend].
 
+**Gevraagd door Losseny, 12 december 2026:** *"maar als we het nou hosten op een platform zoals hetzner of runcloud??"*
+**Gevonden** (Claude, 12 december 2026): Hetzner verhuurt servers (VPS) in onder meer Duitsland en Finland; prijzen zijn
+in juni 2026 verhoogd en de bronnen spreken elkaar tegen, dus de actuele prijs op hetzner.com nakijken [onbekend].
+RunCloud is geen hosting maar een beheerpaneel (SaaS) bovenop een eigen server, gericht op webapps (PHP), met
+Docker-servers. Bitwarden standaardinstallatie op Linux: minimaal 2 GB geheugen, 4 GB aangeraden, 12 tot 25 GB opslag,
+Docker Engine 26+. Of Hetzner ISO 27001-gecertificeerd is: in deze sessie niet gevonden [onbekend].
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -231,3 +238,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Claude, op verzoek van Losseny): onbekende punten over Bitwarden uitgezocht, §3f.
 - **12 december 2026** (Claude, op verzoek van Losseny): bereikbaarheid, prijs en certificaten van Bitwarden, §3g.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): conclusie over self-hosted: het voordeel is vooral het zelf beheren van de data.
+- **12 december 2026** (Claude, op vraag van Losseny): hosten op Hetzner of RunCloud uitgezocht.
