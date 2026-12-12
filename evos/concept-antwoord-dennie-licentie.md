@@ -21,7 +21,7 @@
 Hoi Dennie,
 
 In het portaal staat nog geen licentie van Evos: bij het project is geen licentie of Care Plus bekend. In het logboek staat
-ook nog geen bevestiging van Sam of Fleur, en de inkoop (PRO-1322) staat nog op wacht.
+ook nog geen bevestiging van Sam of Fleur. De inkoop (PRO-1322) staat nog op wacht.
 
 Jona beslist maandag aan het eind van de dag over go of no-go voor dinsdag (PRO-1490).
 
