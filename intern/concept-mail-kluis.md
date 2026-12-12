@@ -8,7 +8,15 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
-- **Stand:** versie 2, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Stand:** versie 3, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Opmerkingen Losseny op versie 2** (12 december 2026): opening raar want het is een reactie; te "AI-erig"; het
+  standpunt toevoegen: *"We delen wachtwoorden en dat moet veilig, de huidige manier met de kluis is een mooi begin, maar wat
+  ik het lieft wil is geen eigen kluis dingen maken, puur omdat het niet veilig genoeg is. geheimen en secrets zijn dingen
+  die je door proffesionals of een proffesionelere software wilt laten beheren."*; punt 1, 2, 3, 6 en 7 combineren met meer
+  context; punt 4 combineren met 5, met meer context.
+- **Gebruikt als voorbeeld voor toon en inhoud:** de eigen mails van Losseny van 27 november 2026 ("Wachtwoordbeheer" aan
+  Jona; "Re: Bitwarden in de documentatie van het portaal: opzet en vraag" aan Dennie, thread `1a21c7f62a0a7170`), van
+  5 december 2026 ("Re: Monk modus en Planning") en van 6 december 2026 ("Re: Monitoringmeldingen: wie pakt ze op?").
 - **Opmerking Losseny op versie 1** (12 december 2026): *"nee dit klinkt meer als ik die een voorstel doe. das niet de
   bedoeling. ik reageer op de mail jona en dennie met wat we hier hebben onderzocht en dingen ik heb gevonden dat misschien
   ff over nagedacht moet zoals de vpn gedeelte. ook is het probleem eigenlijk bekend dus hoef je dat nog een keer te
@@ -20,65 +28,45 @@
 **Aan:** Jona, Dennie
 **Onderwerp:** Re: Concept voorstel Bitwarden self-hosted (test DZT-portaalkoppeling)
 
-Hoi Jona en Dennie,
+Hey,
 
-Ik heb het voorstel van Jona en de reactie van Dennie naast elkaar gelegd en een paar dingen uitgezocht. Hieronder wat ik
-vond en waar we volgens mij nog even over moeten nadenken. De bedragen komen van de website van Bitwarden (12 december,
-in USD, exclusief btw); de certificaten zijn wat Bitwarden zelf opgeeft.
+We delen wachtwoorden met klanten en installateurs. Dat moet veilig. De kluis in het portaal is een mooi begin, maar het
+liefst bouwen we geen eigen kluis. Wachtwoorden en secrets wil je laten beheren door software die daarvoor gemaakt is en
+door mensen die daar dagelijks mee bezig zijn. Die kunnen dat beter en veiliger dan wij, ook met AI erbij. Security moet je
+in één keer goed doen.
 
-**1. VPN en delen met installateurs**
+Bitwarden en waar we het draaien
+In het voorstel is de kluis alleen via VPN bereikbaar. Voor ons team werkt dat, maar niet voor een installateur of klant
+aan wie we een wachtwoord sturen. Een Send-link wijst naar onze eigen server; zonder VPN kan hij daar niet bij. Dan moet
+de server toch op internet, of we kiezen de cloud van Bitwarden.
 
-Alleen toegang via VPN werkt voor ons team, maar niet als we een wachtwoord willen delen met een installateur of klant.
-Een Send-link van Bitwarden wijst naar de server zelf; zonder VPN kan de ontvanger daar niet bij. Dan moet de server
-(of alleen Send) op internet staan, of we gebruiken de cloud van Bitwarden, of het portaal toont het wachtwoord (zie
-punt 5).
+Wat ik over de cloud heb gevonden: de licentie is dezelfde als bij zelf hosten (Enterprise, $6 per gebruiker per maand).
+Er is een EU-regio. Volgens Bitwarden zelf hebben ze ISO 27001, een SOC 2-rapport en een verwerkersovereenkomst. De
+kluis is end-to-end versleuteld, dus ook in de cloud kunnen zij de inhoud niet lezen. Hosten we zelf, op kantoor zoals
+Neryx of bij een provider als Hetzner, dan blijven de gegevens bij ons, maar doen wij de updates, certificaten en back-ups.
+Dat is precies het stuk dat ik liever bij een professionele partij leg.
 
-**2. Cloud of zelf hosten**
+Wat Bitwarden niet vanzelf doet, is toegang per klus: iemand tijdelijk toegang geven die na de klus weer vervalt. Dat kan
+wel via de Public API, door iemand in een collectie te zetten en er na de klus weer uit te halen. Dat zou het portaal
+kunnen doen. Dennie, nu kan een partner in Documentatie zelf een wachtwoord laten tonen. Is dat zo bedoeld? Ik zou dat
+alleen in overleg en per klus willen.
 
-- De licentie is hetzelfde: Enterprise $6 per gebruiker per maand, of we nu zelf hosten of niet. Zelf hosten kan alleen
-  met Enterprise. Teams ($4) is alleen cloud.
-- Bitwarden heeft een cloud in de EU. Volgens Bitwarden zelf zijn ze ISO 27001-gecertificeerd, hebben ze een SOC 2 Type
-  II-rapport en is er een verwerkersovereenkomst.
-- Het voordeel van zelf hosten is vooral dat de gegevens bij ons staan. De kluis is end-to-end versleuteld, dus ook in
-  de cloud kan Bitwarden de inhoud niet lezen.
-- Zelf hosten kan ook bij een provider zoals Hetzner, of op dezelfde manier als Neryx (op kantoor, beheer via Headscale).
+Twee dingen die er ook in passen: de IP-adressen uit de datasheets van klanten, zodat die niet in Drive staan. En de
+geheimen van Neryx. Die worden nu met de hand in de .env op de server gezet; met Secrets Manager haalt de server ze zelf op.
 
-**3. Toegang per klus**
+De koppeling met het portaal
+Dennie, op 27 november noemde jij Secrets Manager al als voorkeur: het portaal leest met een eigen account dat alleen mag
+lezen, per klant een project. Dat sluit hier goed op aan. Het portaal komt dan alleen bij de wachtwoorden die we delen,
+niet bij de interne. De kluis zelf kan achter de VPN blijven, omdat alleen het portaal op internet hoeft. De andere
+manier is dat het portaal een Send-link maakt, maar dan moet de Bitwarden-server wel op internet.
 
-Iemand tijdelijk toegang geven die vanzelf vervalt, heb ik in Bitwarden niet als functie gevonden. Het kan wel via de
-Public API (Teams en Enterprise, ook zelf gehost): iemand in een collectie zetten en er na de klus weer uithalen. Dat zou
-het portaal kunnen doen.
+Secrets Manager lost ook een deel van de geschiedenis op. De gewone kluis bewaart alleen de laatste 5 wachtwoorden van een
+login; Secrets Manager bewaart elke vorige waarde. Wie wat bekeek of kopieerde, staat in de event logs van Bitwarden.
 
-**4. Wie wat opende en vorige waarden**
+Een punt om na te vragen bij Bitwarden: of Secrets Manager zelf gehost al kan. Hun FAQ zegt ja, een andere pagina zegt nog
+"Coming Soon". De afrekening stond in het voorstel ook al open.
 
-- De event logs (Teams en Enterprise) leggen vast wie een wachtwoord bekeek of kopieerde.
-- Bitwarden bewaart alleen de laatste 5 wachtwoorden van een login, niet de vorige waarden van andere velden of notities.
-  Secrets Manager bewaart wel elke vorige waarde.
-
-**5. Koppeling met het portaal**
-
-Ik zie twee manieren, allebei zo dat het portaal alleen bij de gedeelde wachtwoorden kan en nooit bij de interne:
-
-- het portaal maakt een Send-link aan voor de klus (de server moet dan op internet staan);
-- het portaal leest via Secrets Manager (alleen lezen, per klant een project) en toont het wachtwoord tijdens de klus.
-  Dan hoeft alleen het portaal op internet en kan de kluis achter de VPN blijven.
-
-Over Secrets Manager zelf gehost spreken de pagina's van Bitwarden elkaar tegen: de FAQ zegt dat het kan met Enterprise,
-een andere pagina zegt "Coming Soon". Dat zou ik navragen bij Bitwarden, samen met de afrekening die in het voorstel al
-open stond.
-
-**6. Neryx**
-
-Secrets Manager zou ook voor Neryx kunnen: de server haalt zijn geheimen dan zelf op, in plaats van ze met de hand in de
-`.env` te zetten. Neryx gebruikt nu al de collectie Neryx in Bitwarden.
-
-**7. In het portaal**
-
-- Een partner kan nu in Documentatie een wachtwoord laten tonen. Dennie, is dat zo bedoeld?
-- De datasheets van klanten bevatten meestal IP-adressen. Die zouden ook in Bitwarden kunnen, zodat ze niet in Drive staan.
-
-**Nog een vraag, Dennie:** eist een klant (bijvoorbeeld in een tender) dat de gegevens bij DZT zelf blijven? Dat
-bepaalt of de cloud een optie is.
+Dennie, eist een klant (bijvoorbeeld in een tender) dat de gegevens bij ons zelf blijven? Dan valt de cloud af.
 
 Groet,
 Losseny
