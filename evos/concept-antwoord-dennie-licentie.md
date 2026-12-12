@@ -10,7 +10,8 @@
   uiterlijk 14 december 2026.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026, na de vraag van Losseny
   (*"wilt dennie geen antwoordt op die evos licentie dat we moesten uitzoeken op de portaal"*).
-- **Stand:** versie 1; niet in Gmail, niet verstuurd.
+- **Stand:** versie 2; niet in Gmail, niet verstuurd.
+- **Opmerking Losseny op versie 1** (12 december 2026): *"vertel hoe en wat ik heb onderzocht om tot deze info te komen"*.
 
 ---
 
@@ -20,8 +21,16 @@
 
 Hoi Dennie,
 
-In het portaal staat nog geen licentie van Evos: bij het project is geen licentie of Care Plus bekend. In het logboek staat
-ook nog geen bevestiging van Sam of Fleur. De inkoop (PRO-1322) staat nog op wacht.
+In het portaal staat nog geen licentie van Evos.
+
+Wat ik heb nagekeken:
+- De projectpagina van "Extra PTZ-camera CAM14-RTO", ook onder Meer. Het blok "Licenties en Care Plus" staat er niet. In
+  de code van het portaal heb ik gezien dat dat blok alleen verschijnt als er voor het project of de klant een licentie
+  bekend is. Er is dus geen licentie of Care Plus van Evos binnengekomen.
+- Het logboek van het project: de laatste regels zijn van 11 december, met de reminder aan Sam en Fleur en het concept
+  voor BusinessCom. Een bevestiging van Milestone staat er niet in.
+- De licentieketen: de overdracht van de SLC (PRO-1321) staat op bezig, de inkoop (PRO-1322) op wacht. De quote van
+  BusinessCom (PRO-1489) staat nog open.
 
 Jona beslist maandag aan het eind van de dag over go of no-go voor dinsdag (PRO-1490).
 

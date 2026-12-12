@@ -48,6 +48,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Begin bij wat Losseny wil**, daarna wat erbij hoort, daarna wat nog uitgezocht moet worden.
 - **Combineer wat bij elkaar hoort.** Liever één alinea met context dan vijf genummerde losse punten. (*"1, 2, 3, 6 en 7
   gewoon combineren"*; *"4 is op dit moment echt heel random nu erin gezet"*)
+- **Bij een antwoord op "kun je dit nakijken": zeg wat je hebt nagekeken en hoe**, kort per plek (scherm, logboek,
+  taken), zodat de lezer weet waar de conclusie op rust. (Correctie 12 december 2026: *"vertel hoe en wat ik heb
+  onderzocht om tot deze info te komen"*.)
 - **Geef context bij een feit**: waarom doet het ertoe, voor wie, wat volgt eruit. Een los feit zonder reden is
   "random".
 - **Werk voor een ander als voorstel, niet als besluit.** Wijst Losseny iemand anders een taak toe die nog niet is
@@ -110,3 +113,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **12 december 2026** (correcties Losseny bij de mail over de kluis): aanhef bij een inhoudelijke reactie aan meer mensen; reageren op een voorstel langs de onderdelen ervan.
 - **12 december 2026** (correcties Losseny bij versie 5 van de mail over de kluis): elke alinea volgt uit de vorige; begin bij wat Losseny wil.
 - **12 december 2026** (correctie Losseny bij het antwoord over de monitoring): werk voor een ander als voorstel formuleren.
+- **12 december 2026** (correctie Losseny bij het antwoord over de Evos-licentie): bij een nakijkvraag zeggen wat en hoe je nakeek.
