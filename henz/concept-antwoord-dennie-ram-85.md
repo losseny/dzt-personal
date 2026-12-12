@@ -7,7 +7,7 @@
   85% oranje en 90% rood, alleen Henz; eerst in productie kijken waarom de waarde van november niet actief was; de standaard
   voor alle sites blijft staan tot de meldingen slimmer worden gemaakt.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026.
-- **Stand:** versie 1; niet in Gmail, niet verstuurd.
+- **Stand:** versie 1. **Als concept in Gmail gezet** door Claude, 12 december 2026, op verzoek van Losseny, in de thread `1a25cd3ba5647ca0`, aan Dennie, cc Jona, concept-id `r8516067074578349522`. Niet verstuurd; versturen doet Losseny.
 
 ---
 

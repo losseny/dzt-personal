@@ -46,3 +46,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **12 december 2026** (besluit Losseny; Claude schreef): taak toegevoegd om de mail "Planning volgende week" van Dennie (11 december 2026, 20:17) in week 51 te bekijken.
 - **12 december 2026** (Claude, op verzoek van Losseny): concepten in Gmail gezet: antwoord aan Dennie over de klantdocumentatie, mail over de kluis (Jona en Dennie), antwoord aan Dennie over de monitoringmeldingen, antwoord aan Jona over tickets sluiten. Niet verstuurd. De opzet van de Milestone-trainingen (M9) later (Losseny: *"laten we dit later doen"*).
 - **12 december 2026** (Claude, op vraag van Losseny *"moet ik echt die hvc doen??"*): HVC-kijkposten nagekeken; SER-870 staat op naam van Jona.
+- **12 december 2026** (Claude, op verzoek van Losseny): ook in Gmail gezet: antwoord aan Dennie over de Evos-licentie en over de RAM-drempel van Henz (85/90). Na het versturen: HZ-03 uitvoeren (eerst kijken in productie).
