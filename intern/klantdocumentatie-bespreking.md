@@ -137,7 +137,7 @@ niet met Dennie besproken.
 
 | # | Vraag van Dennie | Antwoord Losseny |
 |---|---|---|
-| 1 | Werkt dit in de praktijk, bij installatie en support? | [nog te bespreken] |
+| 1 | Werkt dit in de praktijk, bij installatie en support? | **Gezegd door Losseny, 12 december 2026:** werkt liever direct in het portaal dan in de sheet, *"want dat maakt het makkelijker om claude te gebruiken voor alles"*; bij een storing ook liever in het portaal (*"makkelijker in portaal ook weer claude"*); de map nog niet gebruikt (*"nee heb nog niet gebruikt"*) |
 | 2 | Mis je iets, of is iets overbodig? | [nog te bespreken] |
 | 3 | Komt de informatie bij de juiste mensen? Betere manier? | [nog te bespreken] |
 | 4 | Waar gaat het mis? | [nog te bespreken] |
@@ -146,3 +146,4 @@ niet met Dennie besproken.
 
 - **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, met de opzet van Dennie, de stand van het portaal,
   de inspiratie uit Logidon en dzt-personal en de richting.
+- **12 december 2026** (gezegd door Losseny; Claude schreef): antwoord op vraag 1.
