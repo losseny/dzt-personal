@@ -221,7 +221,7 @@ geheimen van Neryx. Losseny: *"ja voeg het toe aan beide"*.
 - Een product voor geheimen van machines (zoals Secrets Manager voor Neryx): niet gevonden [onbekend].
 - Certificaten: SOC 2 Type II volgens een prijsvergelijker; ISO 27001 niet gevonden [onbekend].
 
-**Inschatting Claude:** naast Bitwarden geeft Passbolt een tweede kluis, en dat gaat tegen de richting van één kluis in.
+**Inschatting Claude:** naast Bitwarden geeft Passbolt een tweede kluis; dat gaat tegen de richting van één kluis in.
 Als vervanger van Bitwarden: sterker in geschiedenis (10 versies, ook notities) en open source; zwakker in delen met
 externen en geheimen voor Neryx.
 
