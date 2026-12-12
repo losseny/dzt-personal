@@ -147,6 +147,31 @@ onbekend ik wil altijd geinformeerde keuzes maken"*. Nog geen besluit.
 - *Delen met installateurs*: kan met Send, maar botst met "toegang buiten kantoor alleen via VPN" uit het voorstel van Jona.
 - *Per klus*: niet ingebouwd gevonden; het portaal moet toegang geven en weer intrekken.
 
+### 3g. Bitwarden: bereikbaarheid, prijs en certificaten (12 december 2026)
+
+**Bereikbaarheid** (voorstel Claude, 12 december 2026, algemene kennis, niet gecontroleerd): alleen via VPN (Jona) werkt
+voor het team (DZT gebruikt al Headscale), maar **niet** voor installateurs en klanten zonder VPN: een Send-link wijst naar
+de eigen server. Opties: A self-hosted alleen VPN; B self-hosted open op internet; C alleen Send open (niet officieel
+ondersteund); D Bitwarden cloud, EU-regio. Claude stelt voor D serieus naast het voorstel van Jona te leggen. Geen besluit.
+
+**Prijs** (gevonden, Claude, 12 december 2026, bitwarden.com/pricing/business; USD per gebruiker per maand, jaarlijks
+gefactureerd, exclusief btw):
+
+| Plan | Per gebruiker per maand | 5 gebruikers per jaar | 10 gebruikers per jaar | Self-hosted |
+|---|---|---|---|---|
+| Password Manager Teams | $4 | $240 | $480 | nee |
+| Password Manager Enterprise | $6 | $360 | $720 | ja |
+| Secrets Manager Teams | $6 (tot 20 machine-accounts) | per geactiveerde gebruiker | idem | nee |
+| Secrets Manager Enterprise | $12 (tot 50 machine-accounts) | per geactiveerde gebruiker | idem | ja (FAQ); een andere help-pagina zegt "Coming Soon" [onbekend welke klopt] |
+
+Extra machine-accounts: $1 per stuk. Self-hosted komt daar de hardware van het voorstel van Jona bij (eenmalig €397 tot
+€3.393, Proxmox-support optioneel €370 per jaar) en het eigen beheer. Wat het huidige 1Password-abonnement kost:
+[onbekend] (open punt van Jona). Account recovery zit alleen in Enterprise (voorstel Jona).
+
+**Certificaten** (volgens Bitwarden zelf, bitwarden.com/compliance; niet onafhankelijk nagegaan): ISO 27001, SOC 2 Type II
+(rapport op aanvraag), SOC 3, AVG (GDPR) met EU-modelcontractbepalingen en een verwerkersovereenkomst (Data Protection
+Agreement) voor zakelijke klanten. Cloud in de VS of de EU.
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -198,3 +223,4 @@ niet met Dennie besproken.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): twee soorten wachtwoorden: intern naar Bitwarden; gedeeld met klanten of installateurs in een kluis gekoppeld aan het portaal, product nog open.
 - **12 december 2026** (Claude, op verzoek van Losseny): voorstel van Jona over Bitwarden opgehaald en als §3e toegevoegd.
 - **12 december 2026** (Claude, op verzoek van Losseny): onbekende punten over Bitwarden uitgezocht, §3f.
+- **12 december 2026** (Claude, op verzoek van Losseny): bereikbaarheid, prijs en certificaten van Bitwarden, §3g.
