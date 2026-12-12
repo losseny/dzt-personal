@@ -222,6 +222,38 @@ gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13
 | 14:00 tot 15:00 | Dennie laten weten wat je van de twee draft-PR's van de Server Guardian vindt (als dat woensdag nog niet is gebeurd) | M2: "daarna laat ik je weten wat ik ervan vind" |
 | 15:00 tot 17:00 | Uren schrijven, ticketstand nalopen, de planning voor week 51 | — |
 
+### Zaterdag 12 december: mail beantwoorden, klantdocumentatie en kluis (niet gepland)
+
+**Dagafsluiting** (Claude, 12 december 2026; uit de chat, de commits en Gmail). Niets van deze dag stond in de planning;
+alles is "ongepland gedaan".
+
+- Openstaand werk en mail nagelopen; zes antwoorden als concept in Gmail gezet (niet verstuurd): klantdocumentatie
+  (Dennie), kluis (Jona en Dennie), monitoringmeldingen (Dennie), tickets sluiten (Jona en allen), Evos-licentie
+  (Dennie), RAM-drempel Henz (Dennie).
+- Klantdocumentatie besproken en vastgelegd: [../../../intern/klantdocumentatie-bespreking.md](../../../intern/klantdocumentatie-bespreking.md).
+- Kluis onderzocht (Bitwarden, OpenBao, Passbolt, Hetzner): idem, §3e tot en met §3i.
+- Skill `schrijf-mail` gemaakt; idee interne assistent vastgelegd
+  ([../../../intern/idee-interne-assistent-agent.md](../../../intern/idee-interne-assistent-agent.md)).
+- Doorgeschoven naar week 51: WBSO-feedback aan SubVice, opzet Milestone-trainingen (Losseny: *"laten we dit later doen"*).
+
+**Urenvoorstel** (Claude, 12 december 2026; afgerond op kwartieren naar boven). **Nog niet in het portaal.** Het gat tussen
+09:41 en 10:31 blijft leeg (Losseny: *"gat is geen probleem"*).
+
+| Van | Tot | Duur | Waarop | Omschrijving |
+|---|---|---|---|---|
+| 09:23 | 09:41 | 0:30 | DZ Technologies internal · Admin | Openstaand werk en mail nagelopen; mail Dennie "planning volgende week" als taak vastgelegd |
+| 10:31 | 11:39 en 12:33 tot 12:47 | 1:30 | DZ Technologies internal · Admin | Klantdocumentatie: opzet Dennie in Drive en de code van het portaal vergeleken, vier vragen van Dennie besproken |
+| 11:39 | 12:33 | 1:00 | DZ Technologies internal · Admin | Kluis voor wachtwoorden onderzocht (Bitwarden, OpenBao, Passbolt, Hetzner); voorstel Jona gelezen |
+| 12:47 | 13:22 | 0:45 | DZ Technologies internal · Admin | Antwoord aan Dennie over de klantdocumentatie met voorstel Drive-structuur (concept) |
+| 13:22 | 14:19 | 1:00 | DZ Technologies internal · Admin | Reactie aan Jona en Dennie over de kluis (concept); skill voor het schrijven van mails |
+| 14:24 | 14:48 | 0:30 | DZ Technologies internal · Admin | Monitoringmeldingen: werkwijze en antwoord aan Dennie (concept); idee interne assistent onderzocht |
+| 14:48 | 14:56 | 0:15 | DZ Technologies internal · Admin | Antwoord aan Jona over tickets sluiten (concept); HVC nagekeken; mails ASWF en Neryx vastgelegd |
+| 14:21 en 14:56 | 15:07 | 0:15 | Extra PTZ-camera CAM14-RTO · Project Management | Licentie Evos nagekeken in het portaal; antwoord aan Dennie (concept) |
+| 15:07 | 15:12 | 0:15 | Henz Saasveld - Bijgebouw · Support with contract | RAM-drempel Henz 85/90 (HZ-03); antwoord aan Dennie (concept) |
+
+Totaal **6:00**. Uit het voorstel gelaten: de vraag over de USB-stick (09:41) en het maken van de uren. Open: of de uren in
+het portaal gezet worden, en of de klantdocumentatie en de kluis op Admin blijven.
+
 ## Niet deze week (tenzij er tijd over is)
 
 - Op- en aanmerkingen op de opzet voor eigen Milestone-trainingen (M9): "volgende week is prima", dus week 51.
@@ -282,3 +314,4 @@ gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13
   Guardian 0.5.0 bij het gesprek met Jona; de Milestone-trainingen naar week 51.
 - **6 december 2026** (Gevonden, Claude, bij `git init`): de mail aan Thomas is al geschreven en ligt ter bevestiging bij
   Dennie (`wbso/mail-4` en `wbso/mail-5`); het maandagblok aangepast.
+- **12 december 2026** (Claude, op verzoek van Losseny: *"leg dit vast in dzt personal"*): dagafsluiting en urenvoorstel van zaterdag 12 december, 6:00; nog niet in het portaal.
