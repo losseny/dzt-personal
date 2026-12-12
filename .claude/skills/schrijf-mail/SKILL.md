@@ -102,7 +102,7 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
    letterlijk.
 4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`).
 5. Staan er meerdere concepten klaar, loop ze dan samen na vóór het versturen: kloppen de feiten nog (nieuwe mail?),
-   spreken ze elkaar tegen, en zijn de oudere concepten volgens de huidige regels van deze skill geschreven? Een concept
+   spreken ze elkaar tegen? Zijn de oudere concepten volgens de huidige regels van deze skill geschreven? Een concept
    bijwerken in Gmail met `update_draft` (zelfde concept-id, zelfde thread; het citaat van de vorige mail valt dan weg).
 6. Pas na akkoord in Gmail als concept zetten (`create_draft`, met `replyToMessageId` bij een antwoord). Versturen doet
    Losseny zelf.
