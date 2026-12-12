@@ -41,4 +41,4 @@
 
 ---
 
-**Gevraagd** (Jona aan iedereen): reacties op het voorstel. Antwoord van Losseny: [onbekend] op 11 december 2026.
+**Gevraagd** (Jona aan iedereen): reacties op het voorstel. Antwoord van Losseny: ~~[onbekend] op 11 december 2026~~ verstuurd op 12 december 2026, zie [../concept-antwoord-jona-tickets-sluiten.md](../concept-antwoord-jona-tickets-sluiten.md).

@@ -7,6 +7,7 @@
 - **Inhoud:** instemmen, met twee aanvullingen (voorstel Claude, overgenomen door Losseny op 12 december 2026): bij
   "Gedaan" ook van wat naar wat; Dennie vragen of het portaal een opmerking kan afdwingen bij het sluiten.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026.
+- **Verstuurd** door Claude op verzoek van Losseny (*"verstuur de tickets mail ook"*), zaterdag 12 december 2026 (bericht `1a26ae5136b925d9`, thread `1a265b9e211b060a`, aan Jona en Dennie, cc Mahir, Jakub en Edwin), versie 2.
 - **Versie 2** (12 december 2026, na het nalopen): algemeen voorbeeld (IP-adres of firmwareversie) in plaats van .80 naar .120. Bijgewerkt in Gmail (zelfde concept-id).
 - **Stand:** versie 1. **Als concept in Gmail gezet** door Claude, 12 december 2026, op verzoek van Losseny, in de thread `1a265b9e211b060a`, concept-id `r-1522922977503426902`. Niet verstuurd; versturen doet Losseny.
 
