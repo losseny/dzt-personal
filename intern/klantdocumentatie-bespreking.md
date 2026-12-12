@@ -124,6 +124,29 @@ versie 0.1, bij de mail van Jona ([mail](mail/2026-12-04-concept-voorstel-bitwar
 - **Toezegging Losseny, 5 december 2026** (zelfde thread): *"Ik probeer je voorstel dit weekend door te lezen en laat je zo
   snel mogelijk weten wat ik ervan vind."* Antwoord aan Jona: [onbekend] op 12 december 2026, niet gevonden in de verzonden mail.
 
+### 3f. Bitwarden: wat eerst onbekend was (uitgezocht 12 december 2026)
+
+**Gezegd door Losseny, 12 december 2026:** *"ik denk een kluis bitwarden, maar zoek eerst even uit waar je zegt dat nog
+onbekend ik wil altijd geinformeerde keuzes maken"*. Nog geen besluit.
+
+**Gevonden** (Claude, 12 december 2026, op de websites en het forum van Bitwarden; niet getest bij DZT):
+
+| Vraag | Antwoord | Zekerheid |
+|---|---|---|
+| Wie heeft wat geopend? | Event logs (Teams en Enterprise): item bekeken, wachtwoord bekeken, verborgen veld bekeken, wachtwoord gekopieerd; bewaard zonder einddatum, per keer 367 dagen te bekijken; ook via de Public API | help-pagina Event Logs |
+| Oude waarden | Alleen het **wachtwoordveld** van een login: de laatste **5** wachtwoorden met datum, alleen bekijken, niet terugzetten. Andere velden en notities: **geen geschiedenis**. Secrets Manager houdt wel per geheim de vorige waarden bij, met terugzetten | forum (gebruikers) en roadmap; niet in de officiële help gevonden |
+| Public API bij self-hosted | Ja, op het eigen domein, voor Teams en Enterprise; leden, groepen, collecties, event logs en beleid; geen wachtwoorden zelf | help-pagina Public API |
+| Tijdelijke toegang tot een collectie | Niet gevonden als functie in de help. Een blog van Bitwarden noemt toegang met een einddatum, maar zonder handleiding. Zelf regelen: het portaal haalt iemand na de klus via de Public API weer uit de collectie | [onbekend] of het in de beheeromgeving zit |
+| Delen met iemand zonder account | Send: link met verloopdatum (1 uur tot 30 dagen), maximaal aantal keer openen, eigen wachtwoord. Self-hosted: de link wijst naar het eigen domein, dus de server moet voor de ontvanger **vanaf internet bereikbaar** zijn. Een aparte Send-server in een DMZ is alleen een verzoek op het forum | help-pagina's Send; forum |
+| Send beheren | Beleid "Manage Send" (sinds 2026.8.0) regelt alle Send-functies voor de organisatie | release notes |
+| Secrets Manager self-hosted | Alleen Enterprise, standaardinstallatie (niet de unified/lite); machine-account met per project lezen of lezen en schrijven; toegangstoken standaard zonder einddatum, wel in te stellen; na intrekken kan een machine nog tot een uur geheimen ophalen; eigen event logs | help-pagina's Machine Accounts, Access Tokens, Manage your Organization |
+
+**Gevolg voor de eisen** (Claude, 12 december 2026):
+
+- *Oude waarden*: in de wachtwoordkluis alleen deels (5 wachtwoorden); voor IP, login en notities niet.
+- *Delen met installateurs*: kan met Send, maar botst met "toegang buiten kantoor alleen via VPN" uit het voorstel van Jona.
+- *Per klus*: niet ingebouwd gevonden; het portaal moet toegang geven en weer intrekken.
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -174,3 +197,4 @@ niet met Dennie besproken.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): partners alleen toegang in overleg, per klus; voorstel om Bitwarden aan het portaal te koppelen.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): twee soorten wachtwoorden: intern naar Bitwarden; gedeeld met klanten of installateurs in een kluis gekoppeld aan het portaal, product nog open.
 - **12 december 2026** (Claude, op verzoek van Losseny): voorstel van Jona over Bitwarden opgehaald en als §3e toegevoegd.
+- **12 december 2026** (Claude, op verzoek van Losseny): onbekende punten over Bitwarden uitgezocht, §3f.
