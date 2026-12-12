@@ -145,4 +145,4 @@ niet met Dennie besproken.
 ## Logboek
 
 - **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, met de opzet van Dennie, de stand van het portaal,
-  de inspiratie uit Logidon en dzt-personal, en de richting.
+  de inspiratie uit Logidon en dzt-personal en de richting.
