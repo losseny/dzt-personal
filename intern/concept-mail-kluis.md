@@ -67,7 +67,7 @@ Een paar dingen die erbij horen:
 
 ISO 27001
 Dit helpt ook gelijk voor de certificering. Alle wachtwoorden en secrets staan op één plek, in software die daarvoor
-gemaakt is, in plaats van in een kluis die we zelf hebben gebouwd. Toegang is per persoon en per project in te stellen,
+gemaakt is, in plaats van in een kluis die we zelf hebben gebouwd. Toegang is per persoon en per project in te stellen.
 Bitwarden legt vast wie wat bekeek of kopieerde. Secrets Manager bewaart elke vorige waarde. Volgens Bitwarden zelf
 zijn ze ook zelf ISO 27001-gecertificeerd.
 
