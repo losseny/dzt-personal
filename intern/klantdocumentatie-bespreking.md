@@ -172,6 +172,12 @@ Extra machine-accounts: $1 per stuk. Self-hosted komt daar de hardware van het v
 (rapport op aanvraag), SOC 3, AVG (GDPR) met EU-modelcontractbepalingen en een verwerkersovereenkomst (Data Protection
 Agreement) voor zakelijke klanten. Cloud in de VS of de EU.
 
+**Gezegd door Losseny, 12 december 2026**, na de vergelijking van cloud en self-hosted: *"dan het enige voordeel is dat
+we de data zelf beheren"*. Aanvulling Claude (algemene kennis, niet gecontroleerd): ook geen afhankelijkheid van de
+beschikbaarheid van Bitwarden en zelf bepalen wanneer er bijgewerkt wordt; daar staat tegenover dat de kluis end-to-end
+versleuteld is (Bitwarden kan de inhoud niet lezen), zodat het voordeel van zelf beheren kleiner is dan het lijkt. Of een
+klant eist dat de gegevens bij DZT blijven: [onbekend].
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -224,3 +230,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Claude, op verzoek van Losseny): voorstel van Jona over Bitwarden opgehaald en als §3e toegevoegd.
 - **12 december 2026** (Claude, op verzoek van Losseny): onbekende punten over Bitwarden uitgezocht, §3f.
 - **12 december 2026** (Claude, op verzoek van Losseny): bereikbaarheid, prijs en certificaten van Bitwarden, §3g.
+- **12 december 2026** (gezegd door Losseny; Claude schreef): conclusie over self-hosted: het voordeel is vooral het zelf beheren van de data.
