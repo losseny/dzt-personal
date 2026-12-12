@@ -41,6 +41,11 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   ("Escalatie", "Tegelijk oppakken", "Hosting"). Geen kopje boven elke alinea.
 - **Alinea's van gewone zinnen.** Opsommingen alleen voor echte lijstjes (3 tot 5 korte punten), niet om alles in stukjes
   te hakken.
+- **Elke alinea volgt uit de vorige.** Een standpunt of vraag staat waar het logisch uit het verhaal volgt, niet als losse
+  alinea ertussen. Noem iets uit het document waarop je reageert (een fase, een besluitpunt) alleen met de verwijzing erbij
+  ("wat je in fase 2 van het voorstel beschrijft"). (Correcties 12 december 2026: *"komt ook echt random uit het niets"*;
+  *"je komt ook opeens uit het niets met fase 2"*.)
+- **Begin bij wat Losseny wil**, daarna wat erbij hoort, daarna wat nog uitgezocht moet worden.
 - **Combineer wat bij elkaar hoort.** Liever één alinea met context dan vijf genummerde losse punten. (*"1, 2, 3, 6 en 7
   gewoon combineren"*; *"4 is op dit moment echt heel random nu erin gezet"*)
 - **Geef context bij een feit**: waarom doet het ertoe, voor wie, wat volgt eruit. Een los feit zonder reden is
@@ -95,3 +100,4 @@ kopje. Een correctie die vaker terugkomt, wordt een regel.
 - **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, op basis van de mails in [voorbeelden.md](voorbeelden.md)
   en de correcties bij de mail over de kluis.
 - **12 december 2026** (correcties Losseny bij de mail over de kluis): aanhef bij een inhoudelijke reactie aan meer mensen; reageren op een voorstel langs de onderdelen ervan.
+- **12 december 2026** (correcties Losseny bij versie 5 van de mail over de kluis): elke alinea volgt uit de vorige; begin bij wat Losseny wil.

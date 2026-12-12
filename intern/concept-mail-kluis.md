@@ -8,7 +8,17 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
-- **Stand:** versie 5, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Stand:** versie 6, 12 december 2026; niet in Gmail, niet verstuurd.
+- **Opmerkingen Losseny op versie 5** (12 december 2026): de alinea over de kluis van het portaal en de cloud *"komt ook echt
+  random uit het niets"*; *"wat ik wil is de wachtwoorden op bitwarden zetten en dan de kluis vervangen met bitwarden en
+  bitwarden secrets manager [...] en ik wil dat die wachtwoorden te zien zijn op het portaal [...] maakt de vpn in principe
+  niet uit want dat is alleen voor bitwarden voor ons. maar we gebruiken toch secrets manager voor het portaal en neryx
+  toch? OOk benoemen dat dit gelijk goed is voor onze iso 27001 certifercering"*; *"je komt ook opeens uit het niets met
+  fase 2"*.
+- **Keuze Claude** (gevraagd door Losseny, niet voor in de mail): voor het portaal **Secrets Manager**, niet de gewone
+  kluis. Secrets Manager is gemaakt om door software gelezen te worden (machine-account, alleen lezen, per klant een
+  project, elke vorige waarde bewaard). De gewone kluis kan het portaal alleen openen met de CLI en het masterwachtwoord op
+  de server; dat raadde Dennie zelf af op 27 november 2026. Het team gebruikt de gewone kluis (Password Manager).
 - **Opmerking Losseny op versie 4** (12 december 2026): *"het voelt nog niet echt als een reactie op jona zijn voortstel
   vind je niet?? ook is hey niet gepast hier hallo Dennie en jona"*. Versie 5 volgt de onderdelen van het voorstel
   (zelf hosten op Proxmox met NAS, toegang via VPN, fase 2 met Secrets Manager) en de reactie van Dennie van
@@ -35,46 +45,37 @@
 
 Hallo Dennie en Jona,
 
-Jona, je voorstel is een goede basis: de fasering, de kosten per optie en de besluitpunten maken het makkelijk om er een
-keuze op te maken. Ik heb er nog een paar dingen bij uitgezocht, vooral over het zelf hosten en de toegang via VPN.
+Jona, je voorstel is een goede basis. Dat Bitwarden zowel 1Password als de kluis van het portaal vervangt, is precies wat
+ik wil. Ik heb er nog een paar dingen bij uitgezocht.
 
-Zelf hosten of de cloud
-In het voorstel hosten we Bitwarden zelf, in een VM op Proxmox met een back-up naar een NAS. Dennie gaf al aan liever geen
-NAS erbij te hebben. Ik zou daarnaast de cloud van Bitwarden als optie meenemen. De licentie is namelijk hetzelfde: zelf
-hosten kan alleen met Enterprise ($6 per gebruiker per maand); dat is ook de prijs in de cloud. Er is een EU-regio.
-Volgens Bitwarden zelf hebben ze ISO 27001, een SOC 2-rapport en een verwerkersovereenkomst. De kluis is end-to-end
-versleuteld, dus ook in de cloud kunnen zij de inhoud niet lezen.
+Hoe ik het voor me zie
+Het team gebruikt de gewone Bitwarden-kluis, voor onze eigen wachtwoorden. Het portaal en Neryx gebruiken Secrets Manager.
+De wachtwoorden die we met klanten en installateurs delen, staan dan in Secrets Manager, per klant een project. Ze zijn
+te zien in het portaal, zoals nu met de kluis van het portaal. Dit is wat je in fase 2 van het voorstel beschrijft. Het
+sluit aan op wat Dennie op 27 november als voorkeur noemde: het portaal leest met een eigen account dat alleen mag lezen.
 
-Het voordeel van zelf hosten is dat de gegevens bij ons staan. Het nadeel is dat wij dan de updates, certificaten en
-back-ups doen. Dat is precies het stuk dat ik liever bij een professionele partij leg. De kluis in het portaal is een
-mooi begin, maar wachtwoorden en secrets wil je laten beheren door software en mensen die daar dagelijks mee bezig zijn.
-Die kunnen dat beter en veiliger dan wij, ook met AI erbij. Dennie, eist een klant (bijvoorbeeld in een tender) dat de
-gegevens bij ons zelf blijven? Dan valt de cloud af.
+Daardoor maakt de VPN uit het voorstel in principe niet uit. Alleen het team logt in op Bitwarden zelf; dat kan via de
+VPN. Een klant of installateur ziet het wachtwoord in het portaal en hoeft nooit bij Bitwarden te komen.
 
-Toegang via VPN
-In het voorstel is de kluis buiten kantoor alleen via VPN bereikbaar. Voor ons team werkt dat goed, maar niet als we een
-wachtwoord delen met een installateur of klant. Een Send-link wijst naar onze eigen server; zonder VPN kan de ontvanger
-daar niet bij. Bij zelf hosten moet de server dan toch op internet, of we laten het delen via het portaal lopen (zie
-hieronder). In de cloud speelt dit niet.
+Een paar dingen die erbij horen:
+- Bitwarden geeft niet vanzelf toegang per klus, die na de klus weer vervalt. Dat moet het portaal regelen. Dennie, nu
+  kan een partner in Documentatie zelf een wachtwoord laten tonen. Is dat zo bedoeld? Ik zou dat alleen in overleg en per
+  klus willen.
+- De IP-adressen uit de datasheets van klanten kunnen ook in Secrets Manager. Dan staan ze niet meer in Drive, waar ze
+  volgens het kennisartikel ook niet horen.
+- Neryx haalt zijn geheimen dan zelf op, in plaats van dat we ze met de hand in de .env op de server zetten.
 
-Fase 2: Secrets Manager en het portaal
-Dit sluit aan op wat Dennie op 27 november als voorkeur noemde: het portaal leest met een eigen account dat alleen mag
-lezen, per klant een project. Het portaal komt dan alleen bij de wachtwoorden die we delen, niet bij de interne. Omdat
-alleen het portaal op internet hoeft, kan de kluis zelf dan wel achter de VPN blijven.
+ISO 27001
+Dit helpt ook gelijk voor de certificering. Alle wachtwoorden en secrets staan op één plek, in software die daarvoor
+gemaakt is, in plaats van in een kluis die we zelf hebben gebouwd. Toegang is per persoon en per project in te stellen,
+Bitwarden legt vast wie wat bekeek of kopieerde. Secrets Manager bewaart elke vorige waarde. Volgens Bitwarden zelf
+zijn ze ook zelf ISO 27001-gecertificeerd.
 
-Wat Bitwarden niet vanzelf doet, is toegang per klus: iemand toegang geven die na de klus weer vervalt. Dat zou het
-portaal kunnen regelen via de Public API. Dennie, nu kan een partner in Documentatie zelf een wachtwoord laten tonen. Is
-dat zo bedoeld? Ik zou dat alleen in overleg en per klus willen.
-
-Secrets Manager bewaart ook elke vorige waarde van een geheim; de gewone kluis alleen de laatste 5 wachtwoorden van een
-login. Wie wat bekeek of kopieerde, staat in de event logs.
-
-In fase 2 zou ik ook de IP-adressen uit de datasheets van klanten meenemen. Dan staan ze niet meer in Drive, waar ze
-volgens het kennisartikel ook niet horen. Hetzelfde geldt voor de geheimen van Neryx: die worden nu met de hand in de .env
-op de server gezet. Met Secrets Manager haalt de server ze zelf op.
-
-Bij de besluitpunten zou ik nog navragen bij Bitwarden of Secrets Manager zelf gehost al kan; dat is op hun site nog niet
-duidelijk. De afrekening stond al open.
+Nog uitzoeken
+Of Secrets Manager zelf gehost al kan, is op de site van Bitwarden nog niet duidelijk. Dat zou ik bij de besluitpunten
+navragen, samen met de afrekening die al open stond. Kan het niet, dan komt de cloud van Bitwarden in beeld. De licentie
+is daar hetzelfde (Enterprise, $6 per gebruiker per maand), er is een EU-regio en wij hoeven de server dan niet zelf bij
+te houden. Dennie, eist een klant (bijvoorbeeld in een tender) dat de gegevens bij ons zelf blijven? Dan valt de cloud af.
 
 Wat vinden jullie?
 
