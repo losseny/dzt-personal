@@ -8,6 +8,7 @@
   self-hosted (test DZT-portaalkoppeling)", thread-id `1a241b54276a17c7`), aan Jona en Dennie. Zo komen de reactie aan
   Jona en de vragen aan Dennie bij elkaar.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"laten we de mail over de kluis opstellen"*).
+- **Verstuurd** door Claude op verzoek van Losseny (*"verstuur de kluis mail ook"*), zaterdag 12 december 2026 (bericht `1a26ac0f8ad872ff`, thread `1a241b54276a17c7`, aan Jona en Dennie), versie 7. Daarmee is ook de toezegging van 5 december 2026 aan Jona ingelost.
 - **Versie 7** (12 december 2026, na het nalopen): "De licentie is daar hetzelfde als bij zelf hosten", zonder bedrag. Bijgewerkt in Gmail (zelfde concept-id).
 - **Stand:** versie 6, 12 december 2026. Losseny: *"dit is heel erg goed"*. **Als concept in Gmail gezet** door Claude, 12 december 2026, als antwoord in de thread `1a241b54276a17c7`, aan Jona en Dennie, concept-id `r-1838835264336593675`. Niet verstuurd; versturen doet Losseny.
 - **Opmerkingen Losseny op versie 5** (12 december 2026): de alinea over de kluis van het portaal en de cloud *"komt ook echt

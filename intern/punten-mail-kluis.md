@@ -28,3 +28,4 @@
 
 - **12 december 2026** (besluit Losseny; Claude schreef): eerste versie, met de punten uit het concept aan Dennie.
 - **12 december 2026** (Claude): verwerkt in [concept-mail-kluis.md](concept-mail-kluis.md), versie 6, als concept in Gmail gezet.
+- **12 december 2026** (Claude): de mail over de kluis is verstuurd (bericht `1a26ac0f8ad872ff`).

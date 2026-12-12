@@ -286,3 +286,4 @@ niet met Dennie besproken.
 - **12 december 2026** (gezegd door Losseny, bij versie 1 van het concept aan Dennie): *"sherpa werk op mijn laptop gaat uiteindelijk naar hert portaal zodra ik klaar ben dat was mijn vanaf het begin"*. Concept aangepast: voorstel Drive-structuur erbij, hosten bij Hetzner of zoals Neryx (on-prem op kantoor, beheer via Headscale, volgens `~/Projects/neryx/README.md`), zin over Jona weg.
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie (versie 5) als concept in Gmail gezet, in de thread van zijn mail; niet verstuurd.
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie (versie 6) verstuurd, bericht `1a26aa55532cef36`.
+- **12 december 2026** (Claude, op verzoek van Losseny): mail over de kluis verstuurd aan Jona en Dennie, bericht `1a26ac0f8ad872ff`.
