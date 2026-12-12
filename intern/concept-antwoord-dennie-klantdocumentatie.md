@@ -18,7 +18,7 @@
 Hoi Dennie,
 
 Dank voor je vraag. Ik heb je opzet bekeken (de map van de MY Sherpa, het kennisartikel en de code van het portaal van
-11 december) en het naast mijn eigen werk gelegd. Mijn antwoord op je vier vragen, daarna een paar vragen aan jou.
+11 december) en het naast mijn eigen werk gelegd. Mijn antwoord op je vier vragen, daarna een vraag aan jou.
 
 **Het uitgangspunt**
 
@@ -79,7 +79,6 @@ naar deze map.
 
 Eén punt: in je kennisartikel staat dat er geen IP-adressen in de map komen, maar de datasheets bevatten die meestal wel.
 Die kunnen in Bitwarden, met in de datasheet een verwijzing ernaar.
-
 
 **3. Komt de informatie bij de juiste mensen?**
 
