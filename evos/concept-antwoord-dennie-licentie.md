@@ -10,7 +10,7 @@
   uiterlijk 14 december 2026.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026, na de vraag van Losseny
   (*"wilt dennie geen antwoordt op die evos licentie dat we moesten uitzoeken op de portaal"*).
-- **Stand:** versie 3; niet in Gmail, niet verstuurd.
+- **Stand:** versie 3. **Als concept in Gmail gezet** door Claude, 12 december 2026, op verzoek van Losseny, in de thread `1a2651665932b727`, aan Dennie, cc Jona en Mahir, concept-id `r5332347854207835861`. Niet verstuurd; versturen doet Losseny.
 - **Opmerking Losseny op versie 1** (12 december 2026): *"vertel hoe en wat ik heb onderzocht om tot deze info te komen"*. Op versie 2, over de zin over Jona en PRO-1490 (de taak is in een Claude-sessie gemaakt; volgens de taak controleert Jona en beslist Dennie): *"laat de zin gewoon weg"*.
 
 ---
