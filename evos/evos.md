@@ -49,3 +49,4 @@ antwoord van Milestone (Losseny staat niet in de cc van die mail). Edities: het 
 - **11 december 2026** (mail van Dennie, 13:31): licentie nakijken in het portaal vóór 15 december 2026.
 - **12 december 2026** (Claude, op verzoek van Losseny): licentie nagekeken in het portaal; nog niet bevestigd, go/no-go bij Jona.
 - **12 december 2026** (Claude, met schermafdrukken van Losseny): op de projectpagina geen blok "Licenties en Care Plus"; het portaal kent dus geen licentie van Evos. Concept-antwoord aan Dennie: [concept-antwoord-dennie-licentie.md](concept-antwoord-dennie-licentie.md).
+- **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie over de licentie verstuurd, bericht `1a26ac9207e7f153`.
