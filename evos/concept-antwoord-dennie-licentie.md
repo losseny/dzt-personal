@@ -10,8 +10,8 @@
   uiterlijk 14 december 2026.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 12 december 2026, na de vraag van Losseny
   (*"wilt dennie geen antwoordt op die evos licentie dat we moesten uitzoeken op de portaal"*).
-- **Stand:** versie 2; niet in Gmail, niet verstuurd.
-- **Opmerking Losseny op versie 1** (12 december 2026): *"vertel hoe en wat ik heb onderzocht om tot deze info te komen"*.
+- **Stand:** versie 3; niet in Gmail, niet verstuurd.
+- **Opmerking Losseny op versie 1** (12 december 2026): *"vertel hoe en wat ik heb onderzocht om tot deze info te komen"*. Op versie 2, over de zin over Jona en PRO-1490 (de taak is in een Claude-sessie gemaakt; volgens de taak controleert Jona en beslist Dennie): *"laat de zin gewoon weg"*.
 
 ---
 
@@ -31,8 +31,6 @@ Wat ik heb nagekeken:
   voor BusinessCom. Een bevestiging van Milestone staat er niet in.
 - De licentieketen: de overdracht van de SLC (PRO-1321) staat op bezig, de inkoop (PRO-1322) op wacht. De quote van
   BusinessCom (PRO-1489) staat nog open.
-
-Jona beslist maandag aan het eind van de dag over go of no-go voor dinsdag (PRO-1490).
 
 Groet,
 Losseny
