@@ -21,7 +21,7 @@ Ik zet Henz op 85% oranje en 90% rood. Eerst kijk ik in productie waarom de waar
 ik je daarna weten.
 
 De standaard voor alle sites laat ik nog staan. Dat nemen we mee als we de meldingen slimmer maken, zoals je voorstelt:
-een alarm als het geheugen doorstijgt, en één melding als het stabiel hoog blijft.
+een alarm als het geheugen doorstijgt en één melding als het stabiel hoog blijft.
 
 Groet,
 Losseny
