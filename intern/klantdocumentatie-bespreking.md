@@ -206,6 +206,25 @@ gedeelde wachtwoorden kan het wel.
 Bitwarden met Password Manager en Secrets Manager dekt drie dingen: de interne wachtwoorden, het delen via het portaal en de
 geheimen van Neryx. Losseny: *"ja voeg het toe aan beide"*.
 
+### 3i. Passbolt als alternatief (12 december 2026)
+
+**Gevraagd door Losseny, 12 december 2026:** *"zou iets als passbolt een bijdrage kunnen leveren"*. **Gevonden** (Claude,
+12 december 2026; documentatie van Passbolt en prijsvergelijkers, niet getest):
+
+- Open source (AGPL), self-hosted Community-editie gratis; cloud volgens een prijsvergelijker gehost in België en Duitsland.
+- Prijs Business volgens prijsvergelijkers $4,90 tot $5,40 per gebruiker per maand, cloud met minimaal 10 gebruikers; de
+  bronnen spreken elkaar tegen [onbekend].
+- Geschiedenis van geheimen (sinds 5.7): wachtwoord, eenmalige code en notitie, standaard tot 10 versies, instelbaar;
+  gebruikersnaam en URL niet; alleen bekijken (de bronnen spreken elkaar tegen over terugzetten).
+- Auditlog: elke API-aanroep, ook het lezen van een geheim; in de betaalde versie.
+- Delen met iemand zonder account via een link: in 2026 nog een verzoek op het forum, niet bevestigd [onbekend].
+- Een product voor geheimen van machines (zoals Secrets Manager voor Neryx): niet gevonden [onbekend].
+- Certificaten: SOC 2 Type II volgens een prijsvergelijker; ISO 27001 niet gevonden [onbekend].
+
+**Inschatting Claude:** naast Bitwarden geeft Passbolt een tweede kluis, en dat gaat tegen de richting van één kluis in.
+Als vervanger van Bitwarden: sterker in geschiedenis (10 versies, ook notities) en open source; zwakker in delen met
+externen en geheimen voor Neryx.
+
 ## 4. Vergelijking
 
 | Logidon / dzt-personal | Opzet van Dennie | Wat ontbreekt |
@@ -261,3 +280,4 @@ niet met Dennie besproken.
 - **12 december 2026** (gezegd door Losseny; Claude schreef): conclusie over self-hosted: het voordeel is vooral het zelf beheren van de data.
 - **12 december 2026** (Claude, op vraag van Losseny): hosten op Hetzner of RunCloud uitgezocht.
 - **12 december 2026** (Claude, op vraag van Losseny): §3h, tijdelijk tonen via het portaal en Secrets Manager voor Neryx.
+- **12 december 2026** (Claude, op vraag van Losseny): Passbolt uitgezocht, §3i.
