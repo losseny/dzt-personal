@@ -66,7 +66,7 @@ via de koppeling. De map zelf heb ik nog niet gebruikt.
   niet gebeurt (uren op een project zonder logregel die dag als signaal).
 - **Wachtwoorden:** die staan nu op drie plekken (1Password volgens het teamdocument, de kluis van het portaal en "later
   Bitwarden" in het kennisartikel). Die keuze moeten we snel maken. Mijn voorkeur is één kluis: Bitwarden, voor de interne
-  wachtwoorden, voor wachtwoorden die we via het portaal tijdelijk delen met klanten of installateurs, en later ook voor
+  wachtwoorden, voor wachtwoorden die we via het portaal tijdelijk delen met klanten of installateurs en later ook voor
   de geheimen van Neryx (Secrets Manager).
 
 **Vragen aan jou**
