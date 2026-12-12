@@ -6,7 +6,8 @@
 - **Gebaseerd op:** [klantdocumentatie-bespreking.md](klantdocumentatie-bespreking.md) §6 (de antwoorden van Losseny van
   12 december 2026) en de bevindingen in §3.
 - **Opgesteld door:** Claude, 12 december 2026, op verzoek van Losseny (*"ja stel het antwoord aan Dennie op"*).
-- **Stand:** versie 2, 12 december 2026, na de opmerkingen van Losseny; nog niet in Gmail gezet, niet verstuurd.
+- **Stand:** versie 3, 12 december 2026, na de tweede ronde opmerkingen van Losseny; nog niet in Gmail gezet, niet verstuurd.
+- **Opmerkingen Losseny op versie 2** (12 december 2026): *"jona als medewerker eruit halen dat is al algemene kennis binen dzt"*; *"datasheets zijn vooral excel bestand met indelingen van de infrastructuur en configs van de cameras van de klant, das klant specifiek"*; *"ik denk dat de wachtwoorden en secrest gedeelte beter in de mail over kluis moet en dat we hier kort zeggen dat het een probleem is en dat ik dit in een ander mail bespreek"*. De punten over de kluis staan nu in [punten-mail-kluis.md](punten-mail-kluis.md).
 - **Opmerkingen Losseny op versie 1** (12 december 2026): *"sherpa werk op mijn laptop gaat uiteindelijk naar hert portaal zodra ik klaar ben dat was mijn vanaf het begin"*; *"ook wel handig om een voorstel van de drive structuur te maken"*; *"hetzner of dezelfde manier waarop neryx gehost wordt"*; *"laatste zin van jona mag eruit"*.
 
 ---
@@ -50,7 +51,8 @@ via de koppeling. De map zelf heb ik nog niet gebruikt.
 
 **Voorstel voor de Drive-structuur**
 
-Zonder sheet en met de handleidingen per merk zou de structuur er zo uitzien:
+Zonder sheet en met de handleidingen per merk zou de structuur er zo uitzien. De datasheets (de Excel-bestanden met de
+indeling van de infrastructuur en de configuratie van de camera's) zijn klantspecifiek en blijven bij de klant:
 
 ```
 DZT Klantdocumentatie
@@ -61,13 +63,14 @@ DZT Klantdocumentatie
         │   ├── 02 Foto's
         │   └── 03 Rapporten en oplevering
         └── <Klant> – Intern DZT (nooit delen)
+            ├── Datasheets                   (Excel: indeling van de infrastructuur, configuratie van de camera's)
             ├── Configuratie en back-ups
             ├── Exports en metingen          (ruwe bestanden, zoals een nulmeting)
             └── Werkbestanden
 
 DZT Leveranciers                             (generiek, per merk)
 └── <Merk>, bijvoorbeeld Paxton of Milestone
-    └── Handleidingen en datasheets          (de pdf's van de fabrikant)
+    └── Handleidingen                        (de pdf's van de fabrikant)
 ```
 
 De tekst (stand van het systeem, werkinstructies, besluiten, logboek) staat in het portaal bij het project, met een link
@@ -77,9 +80,9 @@ niet in de klantmap horen.
 **3. Komt de informatie bij de juiste mensen?**
 
 - **Team en support:** het portaal als enige ingang, met de link naar de Drive-map voor bestanden.
-- **Stagiairs:** Documentatie lezen, zonder wachtwoorden en toegang. Jona zou ik als medewerker behandelen.
-- **Partners:** alleen lezen in hun eigen project; wachtwoorden alleen in overleg met ons en per klus, niet altijd. Nu kan
-  een partner in Documentatie een wachtwoord laten tonen.
+- **Stagiairs:** Documentatie lezen, zonder wachtwoorden en toegang.
+- **Partners:** alleen lezen in hun eigen project; wachtwoorden alleen in overleg met ons en per klus (meer daarover in de
+  mail over de kluis).
 - **Klant:** de lopende stand via My DZT; de map "Gedeeld met klant" pas bij de overdracht.
 - **Klantrapporten:** nu ziet iedereen met een account ze. Liever per project of rol, met een indeling openbaar, intern of
   vertrouwelijk.
@@ -90,22 +93,14 @@ niet in de klantmap horen.
   in het projectlog), vaste momenten (een ticket sluiten met een korte opmerking, zoals Jona voorstelt; een klus is pas af
   als log en Documentatie bijgewerkt zijn; in de stand-up de vraag "staat het in het portaal?") en zichtbaar maken als het
   niet gebeurt (uren op een project zonder logregel die dag als signaal).
-- **Wachtwoorden:** die staan nu op drie plekken (1Password volgens het teamdocument, de kluis van het portaal en "later
-  Bitwarden" in het kennisartikel). Die keuze moeten we snel maken. Mijn voorkeur is één kluis: Bitwarden, voor de interne
-  wachtwoorden, voor wachtwoorden die we via het portaal tijdelijk delen met klanten of installateurs en later ook voor
-  de geheimen van Neryx (Secrets Manager).
+- **Wachtwoorden en geheimen:** die staan nu op drie plekken (1Password volgens het teamdocument, de kluis van het portaal
+  en "later Bitwarden" in het kennisartikel). Dat is een probleem dat we snel moeten oplossen. Ik bespreek het in een
+  aparte mail over de kluis.
 
-**Vragen aan jou**
+**Vraag aan jou**
 
-1. Is het zo bedoeld dat een partner in Documentatie wachtwoorden kan laten tonen?
-2. Eist een klant (bijvoorbeeld in een tender) dat de gegevens bij DZT zelf blijven? Dat bepaalt of de kluis in de cloud
-   van Bitwarden (EU) kan, of dat we hem zelf hosten: bij een provider zoals Hetzner, of op dezelfde manier als Neryx (op
-   kantoor, beheer via Headscale). Alleen via VPN, zoals in het voorstel van Jona, werkt voor het team, maar niet voor
-   installateurs die we een wachtwoord willen sturen.
-3. Hoe tonen we via het portaal tijdelijk een wachtwoord: met een Send-link uit Bitwarden (de server moet dan op internet
-   staan), of laat het portaal het zelf zien via Secrets Manager (dan hoeft alleen het portaal op internet)?
-4. Kun jij de geschiedenis per veld in Documentatie en de stand voor de klant uit het portaal (in plaats van de sheet)
-   inplannen?
+Kun jij de geschiedenis per veld in Documentatie en de stand voor de klant uit het portaal (in plaats van de sheet)
+inplannen?
 
 Groet,
 Losseny
