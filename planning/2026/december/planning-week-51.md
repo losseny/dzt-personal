@@ -24,6 +24,7 @@ vaste afspraken**; de volledige weekplanning nog maken (skill `weekplanning`).
 | Jona reageren op het voorstel om tickets te sluiten met een opmerking | niet genoemd | [../../../intern/mail/2026-12-11-voorstel-tickets-sluiten-jona.md](../../../intern/mail/2026-12-11-voorstel-tickets-sluiten-jona.md) |
 | **HVC: de kijkposten (SDI en weegbrug) haperen of crashen**; Dennie: "Prio hoog", met Arne afstemmen. Eerst nagaan of iemand het al oppakt (SER-870?) | open sinds 7 december 2026 | [../../../hvc/mail/2026-12-07-cctv-kijkposten-dennie.md](../../../hvc/mail/2026-12-07-cctv-kijkposten-dennie.md) |
 | Dennie op- en aanmerkingen geven op de opzet van eigen Milestone-trainingen (M9) | "volgende week is prima" | [../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md](../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md) |
+| **Mail van Dennie "Planning volgende week" bekijken:** beslissen of Losseny hier in week 51 aan wil werken (LV PC Hooftstraat al in week 51, Sherpa 2 middagen, DSV, Walrus, Neryx) en Dennie antwoorden. Besluit Losseny, 12 december 2026: *"Leg dit vast als taak dat ik volgende week even naar moet kijken of ik hier wil werken"* | week 51; Dennie is donderdagmiddag 17 december niet bereikbaar | [../../../intern/mail/2026-12-11-planning-volgende-week-lv-dsv-sherpa-walrus-dennie.md](../../../intern/mail/2026-12-11-planning-volgende-week-lv-dsv-sherpa-walrus-dennie.md) |
 
 ## Maandag 14 december: de Sherpa
 
@@ -42,3 +43,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **11 december 2026** (Losseny: "leg het vast en merge maar"; Claude schreef): eerste versie met de vaste afspraken.
 - **11 december 2026** (Claude, na het ophalen van de mail): nieuwe punten uit de mails van 11 december 2026 toegevoegd.
 - **11 december 2026** (Claude, na de controle van de mail van week 50): HVC-kijkposten en de Milestone-trainingen toegevoegd.
+- **12 december 2026** (besluit Losseny; Claude schreef): taak toegevoegd om de mail "Planning volgende week" van Dennie (11 december 2026, 20:17) in week 51 te bekijken.
