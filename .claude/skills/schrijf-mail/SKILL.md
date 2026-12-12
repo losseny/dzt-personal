@@ -17,6 +17,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Reactie of voorstel?** Een antwoord op een mail van iemand anders is een *reactie*: je deelt wat je vond of vindt, je
   doet geen nieuw voorstel tenzij Losseny dat zegt. (Correctie 12 december 2026: *"dit klinkt meer als ik die een
   voorstel doe. das niet de bedoeling."*)
+- **Reageer je op een voorstel of document?** Volg dan de onderdelen ervan (fases, opties, besluitpunten) en zeg per
+  onderdeel wat je ervan vindt of wat je erbij vond. Zonder die verwijzingen leest het als een losse mail. (Correctie
+  12 december 2026: *"het voelt nog niet echt als een reactie op jona zijn voortstel"*.)
 - **Wat weet de lezer al?** Lees de hele thread en eerdere mails over hetzelfde onderwerp (Gmail, ook `in:sent`). Herhaal
   niet wat bekend is: geen probleemschets als iedereen het probleem kent. (*"het probleem eigenlijk bekend dus hoef je dat
   nog een keer te benoemen"*)
@@ -26,8 +29,10 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 
 ## Toon en vorm
 
-- **Aanhef:** "Hey," bij het eigen team (meerdere mensen of informeel), "Hoi Dennie," of "Hoi Jona," bij één persoon,
-  "Beste <naam>," bij een klant of leverancier. Engels: "Hi <naam>," of "Hi!".
+- **Aanhef:** "Hey," bij een korte, informele reactie in het team; "Hoi Dennie," of "Hoi Jona," bij één persoon;
+  "Hallo Dennie en Jona," (namen voluit) bij een inhoudelijke reactie aan meer mensen, zoals op een voorstel; "Beste
+  <naam>," bij een klant of leverancier. Engels: "Hi <naam>," of "Hi!". (Correctie 12 december 2026: *"hey niet gepast
+  hier hallo Dennie en jona"*.)
 - **Geen inleidende zin over de mail zelf.** Niet: "Ik heb je mail gelezen en ...", "Hieronder vind je ...", "Ik heb X en Y
   naast elkaar gelegd". Begin met de inhoud. (*"eerste zin is ook overbodig"*)
 - **Direct en persoonlijk:** "Mijn voorkeur is ...", "Ik zou ...", "Het beste is ...", "Dat moet echt duidelijk zijn".
@@ -89,3 +94,4 @@ kopje. Een correctie die vaker terugkomt, wordt een regel.
 
 - **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, op basis van de mails in [voorbeelden.md](voorbeelden.md)
   en de correcties bij de mail over de kluis.
+- **12 december 2026** (correcties Losseny bij de mail over de kluis): aanhef bij een inhoudelijke reactie aan meer mensen; reageren op een voorstel langs de onderdelen ervan.
