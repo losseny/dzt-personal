@@ -69,9 +69,9 @@ dat zo bedoeld? Ik zou dat alleen in overleg en per klus willen.
 Secrets Manager bewaart ook elke vorige waarde van een geheim; de gewone kluis alleen de laatste 5 wachtwoorden van een
 login. Wie wat bekeek of kopieerde, staat in de event logs.
 
-Twee dingen die ik in fase 2 zou meenemen: de IP-adressen uit de datasheets van klanten, zodat die niet in Drive staan,
-waar ze volgens het kennisartikel ook niet horen. En de geheimen van Neryx: die worden nu met de hand in de .env op de
-server gezet. Met Secrets Manager haalt de server ze zelf op.
+In fase 2 zou ik ook de IP-adressen uit de datasheets van klanten meenemen. Dan staan ze niet meer in Drive, waar ze
+volgens het kennisartikel ook niet horen. Hetzelfde geldt voor de geheimen van Neryx: die worden nu met de hand in de .env
+op de server gezet. Met Secrets Manager haalt de server ze zelf op.
 
 Bij de besluitpunten zou ik nog navragen bij Bitwarden of Secrets Manager zelf gehost al kan; dat is op hun site nog niet
 duidelijk. De afrekening stond al open.
