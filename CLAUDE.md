@@ -130,6 +130,7 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 | `weekplanning` | "Maak de planning voor komende week", "zet de weekplanning op"; ook de **dagafsluiting** per dag (wat gedaan, deels, niet gedaan en waarom) |
 | `verwerk-klantbron` | Er komt een mail, ticket of bericht over een klant of klus binnen: "verwerk dit", "ik kreeg dit van Dennie", een ticketsleutel |
 | `uren-van-de-dag` | "Maak mijn uren", "wat heb ik gisteren gedaan", uren voor een dag of week (bronnen: de chats met Claude, commits, verstuurde mail, het portaal, de planning) |
+| `schrijf-mail` | Een mail, antwoord of WhatsApp-bericht namens Losseny opstellen of verbeteren, in zijn eigen stijl (niet AI-achtig); met voorbeelden van zijn eigen mails |
 
 ## Logboek
 
@@ -141,3 +142,4 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 - **9 december 2026** (Losseny vroeg om een map `stage` met een map `jakub`; Claude schreef): `stage/<naam>/` toegevoegd aan de indeling in §2.
 - **11 december 2026** (besluit Losseny: *"maak in intern een folder genaamd tools en dan paxton. en dan alles gerelateerd aan paxton zet je daar"*; Claude schreef): `intern/tools/<tool>/` toegevoegd aan de indeling in §2.
 - **11 december 2026** (gezegd door Losseny: *"ik begeleid zijn stage"*): Losseny begeleidt de stage van Jona; map `stage/jona/` met de BPV-opdrachten.
+- **12 december 2026** (Losseny vroeg: *"eerst de skill en dan kunnen we het gelijk testen en verbeteren waar nodig"*; Claude schreef): skill `schrijf-mail` met voorbeelden van eigen mails van Losseny.

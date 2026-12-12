@@ -1,0 +1,91 @@
+---
+name: schrijf-mail
+description: Schrijf een mail, antwoord of WhatsApp-bericht namens Losseny in zijn eigen stijl, niet in AI-stijl. Gebruik dit bij elk concept dat Losseny verstuurt: "stel een antwoord op", "schrijf een mail aan Dennie", "reageer op de mail van Jona", "maak een bericht voor de boot", en bij het nalopen of verbeteren van zo'n concept. Niet voor dossiers, verslagen of documentatie in dzt-personal; die volgen CLAUDE.md.
+---
+
+# Schrijf een mail in de stijl van Losseny
+
+Opgesteld op 12 december 2026 op verzoek van Losseny (*"je kan de mails die zijn vast gelegd in dzt personal gebruiken als
+inspiratie om beter te schrijven en dan zelfs een skill van maken in dzt personal"*; *"eerst de skill en dan kunnen we het
+gelijk testen en verbeteren waar nodig"*). Gebaseerd op mails die Losseny zelf schreef ([voorbeelden.md](voorbeelden.md))
+en op zijn correcties van 12 december 2026. Verbeteren na elke correctie: zie onderaan.
+
+## Eerst: wat voor mail is het?
+
+Bepaal dit vóór het schrijven, en vraag het als het niet duidelijk is:
+
+- **Reactie of voorstel?** Een antwoord op een mail van iemand anders is een *reactie*: je deelt wat je vond of vindt, je
+  doet geen nieuw voorstel tenzij Losseny dat zegt. (Correctie 12 december 2026: *"dit klinkt meer als ik die een
+  voorstel doe. das niet de bedoeling."*)
+- **Wat weet de lezer al?** Lees de hele thread en eerdere mails over hetzelfde onderwerp (Gmail, ook `in:sent`). Herhaal
+  niet wat bekend is: geen probleemschets als iedereen het probleem kent. (*"het probleem eigenlijk bekend dus hoef je dat
+  nog een keer te benoemen"*)
+- **Wat zei Losseny er eerder zelf over?** Zoek zijn eigen mails over het onderwerp en sluit daarop aan; spreek ze niet
+  tegen zonder het te zeggen.
+- **Wat wil Losseny zeggen?** Zijn standpunt komt van hem. Vul geen mening in; vraag het.
+
+## Toon en vorm
+
+- **Aanhef:** "Hey," bij het eigen team (meerdere mensen of informeel), "Hoi Dennie," of "Hoi Jona," bij één persoon,
+  "Beste <naam>," bij een klant of leverancier. Engels: "Hi <naam>," of "Hi!".
+- **Geen inleidende zin over de mail zelf.** Niet: "Ik heb je mail gelezen en ...", "Hieronder vind je ...", "Ik heb X en Y
+  naast elkaar gelegd". Begin met de inhoud. (*"eerste zin is ook overbodig"*)
+- **Direct en persoonlijk:** "Mijn voorkeur is ...", "Ik zou ...", "Het beste is ...", "Dat moet echt duidelijk zijn".
+  Losseny zegt wat hij vindt en waarom, in gewone woorden.
+- **Kopjes als gewone regel, zonder vet of nummer**, alleen bij een langere mail met echt verschillende onderwerpen
+  ("Escalatie", "Tegelijk oppakken", "Hosting"). Geen kopje boven elke alinea.
+- **Alinea's van gewone zinnen.** Opsommingen alleen voor echte lijstjes (3 tot 5 korte punten), niet om alles in stukjes
+  te hakken.
+- **Combineer wat bij elkaar hoort.** Liever één alinea met context dan vijf genummerde losse punten. (*"1, 2, 3, 6 en 7
+  gewoon combineren"*; *"4 is op dit moment echt heel random nu erin gezet"*)
+- **Geef context bij een feit**: waarom doet het ertoe, voor wie, wat volgt eruit. Een los feit zonder reden is
+  "random".
+- **Vragen aan iemand bij naam**, in de tekst waar ze horen ("Dennie, is dat zo bedoeld?"), of aan het eind. Liefst een
+  open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
+- **Afsluiting:** "Groet,\nLosseny". Geen "Met vriendelijke groet" naar het eigen team; geen handtekening toevoegen.
+- **Lengte:** zo kort als het kan. Een bevestiging is één of twee zinnen ("Dank, helder. ...").
+
+## Te vermijden (AI-stijl)
+
+Deze dingen maken een mail "AI-erig" en horen er niet in:
+
+- "Kort:", "Samengevat:", "Ik hoop dat dit helpt", "Laat het me weten als je vragen hebt". "Hieronder" mag alleen als
+  het echt een lange mail met delen is (zoals voorbeeld 2), niet als standaardopening.
+- Vet aan het begin van elk punt (`**Punt:** uitleg`), genummerde secties ("**1. ...**"), tabellen in een mail.
+- Overal dubbele punten en puntkomma's; kopjes die een vraag herhalen.
+- Een overzicht of herhaling van wat de ander schreef.
+- Voorbehouden en bronvermelding in de lopende tekst als de lezer daar niet om vraagt ("volgens de documentatie, niet
+  gecontroleerd"). Zet zekerheid alleen erbij als het ertoe doet, kort ("volgens Bitwarden zelf").
+- Vaktaal of afkortingen die de lezer niet kent; codepaden en bestandsnamen in een mail aan Dennie of een klant.
+- Woorden als "cruciaal", "essentieel", "naadloos", "robuust", "optimaal", "in essentie", "het is belangrijk om te
+  benadrukken".
+
+## Feiten
+
+- Elk feit in de mail moet kloppen en ergens vandaan komen (mail, code, documentatie, portaal). Kun je het niet nagaan,
+  laat het weg of vraag het aan Losseny. Geen schattingen of aannames invullen (zie het geheugen).
+- Controleer een standpunt dat Losseny toevoegt op juistheid, en zeg het hem apart (niet in de mail) als er een
+  kanttekening is.
+- Absolute datums ("op 27 november"), geen "gisteren".
+- Geen ", en" (geen komma voor "en"); spelling en grammatica nalopen. Geen emoji's.
+
+## Werkwijze
+
+1. Thread en eerdere mails lezen (Gmail), ook wat Losseny zelf schreef.
+2. Vragen wat Losseny wil zeggen, als dat niet al gezegd is.
+3. Concept schrijven in een bestand in dzt-personal (bij de klant of in `intern/`), met bovenaan de kop: wat het is, aan
+   wie, waarop het reageert (thread-id), stand (versie, niet verstuurd), en de opmerkingen van Losseny per versie,
+   letterlijk.
+4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`).
+5. Pas na akkoord in Gmail als concept zetten (`create_draft`, met `replyToMessageId` bij een antwoord). Versturen doet
+   Losseny zelf.
+
+## Deze skill verbeteren
+
+Corrigeert Losseny een concept op toon of opbouw, voeg dan de correctie hier toe: letterlijk, met datum, bij het juiste
+kopje. Een correctie die vaker terugkomt, wordt een regel.
+
+## Logboek
+
+- **12 december 2026** (Losseny vroeg; Claude schreef): eerste versie, op basis van de mails in [voorbeelden.md](voorbeelden.md)
+  en de correcties bij de mail over de kluis.
