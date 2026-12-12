@@ -8,8 +8,8 @@
   start maandag 14 december 2026; *"ja klopt, ik begin, geef de voorstel antwoord"*.
 - **Geschreven met** de skill `schrijf-mail`.
 - **Opgesteld door:** Claude, 12 december 2026.
-- **Stand:** versie 3; niet in Gmail, niet verstuurd.
-- **Opmerking Losseny op versie 1** (12 december 2026): *"haal jakub weg en jona zou maandag kunnen beginnen aangezien hij vrijdag heel wat dingen heeft geordent in het portaal"*. Rooster nu Jona, Mahir en Losseny; Jona begint. Op versie 2: *"'jona zou maandag kunnen beginnen..'"*: als voorstel formuleren, niet als besluit.
+- **Stand:** versie 4; niet in Gmail, niet verstuurd.
+- **Opmerking Losseny op versie 1** (12 december 2026): *"haal jakub weg en jona zou maandag kunnen beginnen aangezien hij vrijdag heel wat dingen heeft geordent in het portaal"*. Rooster nu Jona, Mahir en Losseny; Jona begint. Op versie 2: *"'jona zou maandag kunnen beginnen..'"*: als voorstel formuleren, niet als besluit. Op versie 3: *"en dus al een beter idee is wat nog open staat en wat dringend is"*.
 
 ---
 
@@ -20,7 +20,8 @@
 Hey,
 
 Dan zetten we het zo op. Per week is er één verantwoordelijke voor de monitoringmeldingen: Jona, Mahir en ik. Jona
-zou maandag 14 december kunnen beginnen, omdat hij vrijdag al veel in het portaal heeft geordend. De verantwoordelijke wijst de meldingen toe in de stand-up van 09:30 en zet dat ook in het
+zou maandag 14 december kunnen beginnen, omdat hij vrijdag al veel in het portaal heeft geordend.
+Hij heeft dus al een goed beeld van wat er nog open staat en wat dringend is. De verantwoordelijke wijst de meldingen toe in de stand-up van 09:30 en zet dat ook in het
 portaal.
 
 Wat ik van jou verwacht, in het portaal:
