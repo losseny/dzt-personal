@@ -1,0 +1,33 @@
+# Concept: antwoord aan Dennie over de monitoringmeldingen
+
+- **Wat het is:** antwoord van Losseny op Dennie, 11 december 2026, 13:12: *"Ok zet het maar op en laat mij maar weten wat
+  je van mij verwacht."* ([thread](mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md), thread-id `1a24103e9d5f9fc7`,
+  bericht `1a26505855ad563d`; aan Losseny, cc Jona en Mahir).
+- **Besluiten Losseny** (12 december 2026), na een voorstel van Claude: van Dennie punt 1 (escalatie, 4 uur binnen werktijd),
+  2 (één eigenaar per ticket) en 3 (zichtbaar wie verantwoordelijk is); per week; rooster Losseny, Mahir, Jona en Jakub;
+  start maandag 14 december 2026; *"ja klopt, ik begin, geef de voorstel antwoord"*.
+- **Geschreven met** de skill `schrijf-mail`.
+- **Opgesteld door:** Claude, 12 december 2026.
+- **Stand:** versie 1; niet in Gmail, niet verstuurd.
+
+---
+
+**Aan:** Dennie
+**Cc:** Jona, Mahir
+**Onderwerp:** Re: Monitoringmeldingen: wie pakt ze op?
+
+Hey,
+
+Dan zetten we het zo op. Per week is er één verantwoordelijke voor de monitoringmeldingen: Mahir, Jona, Jakub en ik. Ik
+begin maandag 14 december. De verantwoordelijke wijst de meldingen toe in de stand-up van 09:30 en zet dat ook in het
+portaal.
+
+Wat ik van jou verwacht, in het portaal:
+- Escalatie als een melding binnen werktijd 4 uur geen eigenaar heeft: een mail en een duidelijke melding op de homepage
+  die blijft terugkomen tot iemand hem oppakt.
+- Eén eigenaar per ticket: staat er al iemand op, dan kan een ander hem niet meer oppakken. Misschien kan dat al; laat het
+  weten als dat zo is.
+- Zichtbaar wie die week verantwoordelijk is, bijvoorbeeld op de statusplek.
+
+Groet,
+Losseny
