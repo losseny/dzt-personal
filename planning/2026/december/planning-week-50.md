@@ -227,7 +227,7 @@ gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13
 **Dagafsluiting** (Claude, 12 december 2026; uit de chat, de commits en Gmail). Niets van deze dag stond in de planning;
 alles is "ongepland gedaan".
 
-- Openstaand werk en mail nagelopen; zes antwoorden als concept in Gmail gezet (niet verstuurd): klantdocumentatie
+- Openstaand werk en mail nagelopen; zes antwoorden opgesteld, samen nagelopen en aan het eind van de middag verstuurd: klantdocumentatie
   (Dennie), kluis (Jona en Dennie), monitoringmeldingen (Dennie), tickets sluiten (Jona en allen), Evos-licentie
   (Dennie), RAM-drempel Henz (Dennie).
 - Klantdocumentatie besproken en vastgelegd: [../../../intern/klantdocumentatie-bespreking.md](../../../intern/klantdocumentatie-bespreking.md).

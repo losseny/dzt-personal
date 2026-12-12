@@ -8,6 +8,7 @@
   start maandag 14 december 2026; *"ja klopt, ik begin, geef de voorstel antwoord"*.
 - **Geschreven met** de skill `schrijf-mail`.
 - **Opgesteld door:** Claude, 12 december 2026.
+- **Verstuurd** door Claude op verzoek van Losseny (*"verstuur de monitoring mail ook"*), zaterdag 12 december 2026 (bericht `1a26afc648e0eb74`, thread `1a24103e9d5f9fc7`, aan Dennie, cc Jona en Mahir), versie 4.
 - **Stand:** versie 4. **Als concept in Gmail gezet** door Claude, 12 december 2026, op verzoek van Losseny, als antwoord in de thread `1a24103e9d5f9fc7`, aan Dennie, cc Jona en Mahir, concept-id `r-82475264546816515`. Niet verstuurd; versturen doet Losseny.
 - **Opmerking Losseny op versie 1** (12 december 2026): *"haal jakub weg en jona zou maandag kunnen beginnen aangezien hij vrijdag heel wat dingen heeft geordent in het portaal"*. Rooster nu Jona, Mahir en Losseny; Jona begint. Op versie 2: *"'jona zou maandag kunnen beginnen..'"*: als voorstel formuleren, niet als besluit. Op versie 3: *"en dus al een beter idee is wat nog open staat en wat dringend is"*.
 
