@@ -1344,3 +1344,4 @@ nog niet nagegaan.
 - **14 december 2026** (15:22, Losseny maakte de foto's): K5 aangevuld en compleet; regel 8 en 11 schakelen B3 output 1; de tweede controller is .86.
 - **14 december 2026** (Losseny deed het, Claude legde vast): K8 gedaan (testbestand op kantoor); K6: CrewBoard uitgeschakeld (besluit Losseny), map veiliggesteld. Fase A: alleen het bericht aan Dennie open.
 - **14 december 2026** (Losseny deed het, Claude legde vast): fase A klaar. U1 klaar: Create copy 46,17 MB om 15:43, even groot op de kantoor-pc; diensten draaien ([bron](bronnen/2026-12-14-fase-c-net2.md)).
+- **14 december 2026** (Losseny deed het, Claude legde vast): U2 klaar rond 16:35, deuren offline en vrij open (de CTO: "all good"). **Harde grens:** U5 vóór 18:00 aan boord (00:00 Nederlandse tijd), dan arm-en ze via de Crestron ([bron](bronnen/2026-12-14-fase-c-net2.md)). U3 gestart.
