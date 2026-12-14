@@ -111,3 +111,15 @@ PS C:\DZT>
    Auto; CEIP stuurt gebruiksgegevens naar Microsoft).
 3. Onderdelen van SQL Server 2012 (Hotfix 7507, SP4) staan nog in de lijst naast SQL 2022; opruimen later.
 4. De registerfout van 9 en 11 december treedt onder v7 niet meer op: de sleutel bestaat nu *waarschijnlijk*.
+
+## Aanvulling: camera's en execution policy (14 december 2026)
+
+- **Camera LD Crew Entrance Port** in Net2 Access Control ([IMG_0175](2026-12-14-fase-c/IMG_0175.jpg), 19:08): de pagina
+  van de camera laadt ("Network Camera WV-S2531L", naam "Crew-Entrance-LD", adres 10.1.33.37), maar geen beeld; **Script
+  Error**: *"Object doesn't support property or method 'addEventListener'"* in `jquery-3.6.0.min.js` van de camera.
+  **Gevonden** (Claude): de camera is rechtstreeks aangesloten, niet via Milestone; *waarschijnlijk* kan de ingebouwde
+  browser van Net2 (oude Internet Explorer-engine) het script van de camera niet aan. Of het vóór de update werkte:
+  [onbekend] (niet getest). MD niet bekeken.
+- **Vraag aan de CTO** (WhatsApp, opgesteld door Claude, verstuurd door Losseny): *"Quick question: do you ever look at the
+  crew entrance cameras inside the Paxton software, or only in Milestone?"* Antwoord: [onbekend].
+- **D5:** `Get-ExecutionPolicy -List` geeft overal **Undefined** (gezegd door Losseny: *"is undefined"*).
