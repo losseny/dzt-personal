@@ -643,7 +643,7 @@ in `bronnen/`, de antwoorden van Paxton (zie [../intern/tools/paxton/paxton.md](
 | [x] | K8: kopie oude NUC naar kantoor testen | **gedaan** 14 december 2026: testbestand via TeamViewer op de kantoor-pc ([bron](bronnen/2026-12-14-k6-k8.md)) |
 | [x] | K6: CrewBoard alleen stoppen, of ook uitschakelen | **besluit Losseny, 14 december 2026: uitschakelen.** Gedaan om 15:39: map gekopieerd naar `C:\DZT\`, dienst gestopt en op Disabled ([bron](bronnen/2026-12-14-k6-k8.md)). Daarmee is ook het stoppen van CrewBoard in U1 gedaan |
 | [x] | De CTO vragen hoe lang hij beschikbaar is (voor U5) | **gezegd door Losseny, 14 december 2026:** "cto weet ervan, hij is er tot laat vandaag" |
-| [ ] | Dennie laten weten dat het v7 wordt | open |
+| [x] | Dennie laten weten dat het v7 wordt | gedaan (gezegd door Losseny, 14 december 2026: "dennie weet er al van") |
 
 ### Fase B: Entry
 
@@ -1343,3 +1343,4 @@ nog niet nagegaan.
 - **14 december 2026** (Losseny maakte de foto's, Claude legde vast): K5 en K7 gedaan (117 foto's, 10 tabbladen, 14 Triggers and Actions); twee aanvullingen open. De CTO is er tot laat (gezegd door Losseny).
 - **14 december 2026** (15:22, Losseny maakte de foto's): K5 aangevuld en compleet; regel 8 en 11 schakelen B3 output 1; de tweede controller is .86.
 - **14 december 2026** (Losseny deed het, Claude legde vast): K8 gedaan (testbestand op kantoor); K6: CrewBoard uitgeschakeld (besluit Losseny), map veiliggesteld. Fase A: alleen het bericht aan Dennie open.
+- **14 december 2026** (Losseny deed het, Claude legde vast): fase A klaar. U1 klaar: Create copy 46,17 MB om 15:43, even groot op de kantoor-pc; diensten draaien ([bron](bronnen/2026-12-14-fase-c-net2.md)).
