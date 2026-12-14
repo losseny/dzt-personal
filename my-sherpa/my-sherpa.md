@@ -640,8 +640,8 @@ in `bronnen/`, de antwoorden van Paxton (zie [../intern/tools/paxton/paxton.md](
 | [x] | K4: nulmeting VOOR-V7 | gedaan: 44 gebruikers, 42 kaarten, 2 ACU's; JSON ontbreekt, CSV's er wel ([bron](bronnen/2026-12-11-nulmeting-voor-v7.md)) |
 | [x] | K5: schermafdrukken Server Configuration Utility (alle tabbladen) en Triggers and Actions (elke regel) | **gedaan** 14 december 2026, 14:37 tot 14:55 (117 foto's, [bron](bronnen/2026-12-14-net2-voor-k5.md)): 10 tabbladen, 14 regels; aangevuld 15:17 tot 15:22 (regel 8 en 11: B3 output 1 aan of uit; tweede node .86, serienummer 5354730; beide nodes vast IP, gateway .254). **Compleet** |
 | [x] | K7: Entry en disarming nakijken (gaat mee met K5) | **gedaan**: geen Entry-koppeling in Net2; arm/disarm en brandalarm lopen via Triggers and Actions (Crestron, regels 1, 2, 9, 10, 13, 14) |
-| [ ] | K8: kopie oude NUC naar kantoor testen | open |
-| [ ] | K6: CrewBoard alleen stoppen, of ook uitschakelen (voorstel Claude: uitschakelen) | niet besloten |
+| [x] | K8: kopie oude NUC naar kantoor testen | **gedaan** 14 december 2026: testbestand via TeamViewer op de kantoor-pc ([bron](bronnen/2026-12-14-k6-k8.md)) |
+| [x] | K6: CrewBoard alleen stoppen, of ook uitschakelen | **besluit Losseny, 14 december 2026: uitschakelen.** Gedaan om 15:39: map gekopieerd naar `C:\DZT\`, dienst gestopt en op Disabled ([bron](bronnen/2026-12-14-k6-k8.md)). Daarmee is ook het stoppen van CrewBoard in U1 gedaan |
 | [x] | De CTO vragen hoe lang hij beschikbaar is (voor U5) | **gezegd door Losseny, 14 december 2026:** "cto weet ervan, hij is er tot laat vandaag" |
 | [ ] | Dennie laten weten dat het v7 wordt | open |
 
@@ -1342,3 +1342,4 @@ nog niet nagegaan.
 - **11 december 2026** (de CTO): akkoord met maandag 14 december 2026, zelfde tijd (07:30 hun tijd, 13:30 Nederlandse tijd).
 - **14 december 2026** (Losseny maakte de foto's, Claude legde vast): K5 en K7 gedaan (117 foto's, 10 tabbladen, 14 Triggers and Actions); twee aanvullingen open. De CTO is er tot laat (gezegd door Losseny).
 - **14 december 2026** (15:22, Losseny maakte de foto's): K5 aangevuld en compleet; regel 8 en 11 schakelen B3 output 1; de tweede controller is .86.
+- **14 december 2026** (Losseny deed het, Claude legde vast): K8 gedaan (testbestand op kantoor); K6: CrewBoard uitgeschakeld (besluit Losseny), map veiliggesteld. Fase A: alleen het bericht aan Dennie open.
