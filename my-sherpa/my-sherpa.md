@@ -643,8 +643,8 @@ het adres `.80`.
 | | Stap | Wat je bereikt |
 |---|---|---|
 | [ ] | M0.1 Nakijken dat Net2 v7 op **Windows 11 24H2** draait: compatibiliteitspagina van Paxton, anders Paxton-support. De trainer zei Windows 10 en 11; Paxton-support bevestigde Windows 11 alleen voor 6.09 (PX-1). De installatie van 9 december liep vast op SQL 2012; v7 brengt SQL 2022 mee (gezien op de oude NUC) | zekerheid vóór de installatie |
-| [ ] | M0.2 Nieuwe NUC: tijdzone en regio gelijk aan de oude (Amerikaanse oostkust; nu Australia); Windows-updates bijwerken en een herstart, zodat dat niet tijdens de installatie gebeurt | geen verrassingen met tijd of herstarts |
-| [ ] | M0.3 Installer van v7 (`7.00.16916.3243\Net2Setup.exe`) naar de nieuwe NUC; handtekening nakijken (Authenticode Valid, zoals op 11 december 2026) | de installer staat klaar |
+| [x] | M0.2 Nieuwe NUC: tijdzone en regio gelijk aan de oude; Windows-updates | **14 december 2026:** tijd klopt (gezegd door Losseny: *"tijd klopt"*); **regio blijft Australia** en **geen Windows-updates** (besluit Losseny: *"regio laat ik zo, updates doe ik niet"*). Kanttekening Claude: Windows kan zelf herstarten; updates eventueel een week onderbreken |
+| [x] | M0.3 Installer van v7 naar de nieuwe NUC; handtekening nakijken | **14 december 2026:** overgezet, Authenticode **Valid** (gezegd door Losseny: *"valid"*) |
 | [ ] | M0.4 v7 installeren op de nieuwe NUC. **Geen TCP/IP-nodes toevoegen, niet op Detect klikken.** Daarna de Net2-diensten op Handmatig en gestopt, zodat er nooit twee servers met de controllers praten | v7 staat klaar zonder risico |
 | [ ] | M0.5 De CTO vragen: een datum en tijd voor de overstap (niet vlak voor het arm-en om 18:00 aan boord); en of er **andere pc's met de Net2-client** zijn die naar de server wijzen | de overstap is gepland |
 
@@ -664,6 +664,15 @@ het adres `.80`.
 
 **Terugvallen:** werkt het niet vóór het arm-en, dan de nieuwe NUC terug naar `.120` met de Net2-diensten uit, de oude NUC
 terug op `.80`, diensten aan, nodes weer aanvinken (zoals U5). Daarom de oude NUC in M1.3 niet wissen.
+
+### Entry bij de verhuizing
+
+**Niets te migreren** (Claude, 14 december 2026, uit de antwoorden van de trainer, 10 december 2026: *"The Entry
+configuration utility stores nothing, so there is nothing to export; Entry keeps working"* en *"In principe hoeft het niet
+opnieuw gekoppeld te worden"*). De instellingen staan op de panelen. De Entry Configuration Utility 4.3 op de nieuwe NUC is
+**optioneel** (alleen om daar later te beheren; één pc tegelijk ingelogd). Terugval als er toch iets wegvalt: de foto's van
+B0 en het geëxporteerde adresboek (11 december 2026). Volgorde (gezegd door Losseny, 14 december 2026): eerst Net2, dan
+Entry.
 
 ### Fase M2: daarna
 
@@ -1416,3 +1425,4 @@ nog niet nagegaan.
 - **14 december 2026** (Losseny vroeg, Claude schreef): §2t, plan (voorstel) voor de verhuizing van Net2 v7 naar de nieuwe NUC, met open vragen MV-1 tot en met MV-5. Morgen eerst de werkinstructie voor Net2 (gezegd door Losseny).
 - **14 december 2026** (Claude): MV-1 nagekeken op de pagina's van Paxton: niet eenduidig (tabel v7 alleen Windows 10; 24H2 niet genoemd). Vraag aan Paxton-support als PX-8.
 - **14 december 2026** (besluit Losseny): v7 op de nieuwe NUC gewoon installeren om MV-1 uit te zoeken; PX-8 alleen als het mislukt.
+- **14 december 2026** (Losseny): M0.2 (tijd klopt; regio Australia en geen updates, besluit Losseny) en M0.3 (installer Valid) klaar; M0.4 gestart. Entry: niets te migreren (trainer).
