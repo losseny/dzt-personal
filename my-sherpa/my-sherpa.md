@@ -638,7 +638,7 @@ in `bronnen/`, de antwoorden van Paxton (zie [../intern/tools/paxton/paxton.md](
 | [x] | Downloads en overzetten | gedaan; alles Valid, Redist goed |
 | [x] | K3: wachtwoord "System engineer" | gedaan (in de kluis) |
 | [x] | K4: nulmeting VOOR-V7 | gedaan: 44 gebruikers, 42 kaarten, 2 ACU's; JSON ontbreekt, CSV's er wel ([bron](bronnen/2026-12-11-nulmeting-voor-v7.md)) |
-| [x] | K5: schermafdrukken Server Configuration Utility (alle tabbladen) en Triggers and Actions (elke regel) | **gedaan** 14 december 2026, 14:37 tot 14:55 (117 foto's, [bron](bronnen/2026-12-14-net2-voor-k5.md)): 10 tabbladen, 14 regels. Nog aanvullen: de relaisactie van regel 8 en 11 (lijst niet doorgescrold) en de details van de tweede TCP/IP-node |
+| [x] | K5: schermafdrukken Server Configuration Utility (alle tabbladen) en Triggers and Actions (elke regel) | **gedaan** 14 december 2026, 14:37 tot 14:55 (117 foto's, [bron](bronnen/2026-12-14-net2-voor-k5.md)): 10 tabbladen, 14 regels; aangevuld 15:17 tot 15:22 (regel 8 en 11: B3 output 1 aan of uit; tweede node .86, serienummer 5354730; beide nodes vast IP, gateway .254). **Compleet** |
 | [x] | K7: Entry en disarming nakijken (gaat mee met K5) | **gedaan**: geen Entry-koppeling in Net2; arm/disarm en brandalarm lopen via Triggers and Actions (Crestron, regels 1, 2, 9, 10, 13, 14) |
 | [ ] | K8: kopie oude NUC naar kantoor testen | open |
 | [ ] | K6: CrewBoard alleen stoppen, of ook uitschakelen (voorstel Claude: uitschakelen) | niet besloten |
@@ -1341,3 +1341,4 @@ nog niet nagegaan.
 - **11 december 2026** (Losseny, vrijdagavond): voorstel Net2-update op maandag 14 december 2026; akkoord van de CTO gevraagd.
 - **11 december 2026** (de CTO): akkoord met maandag 14 december 2026, zelfde tijd (07:30 hun tijd, 13:30 Nederlandse tijd).
 - **14 december 2026** (Losseny maakte de foto's, Claude legde vast): K5 en K7 gedaan (117 foto's, 10 tabbladen, 14 Triggers and Actions); twee aanvullingen open. De CTO is er tot laat (gezegd door Losseny).
+- **14 december 2026** (15:22, Losseny maakte de foto's): K5 aangevuld en compleet; regel 8 en 11 schakelen B3 output 1; de tweede controller is .86.
