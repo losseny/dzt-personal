@@ -121,5 +121,7 @@ PS C:\DZT>
   browser van Net2 (oude Internet Explorer-engine) het script van de camera niet aan. Of het vóór de update werkte:
   [onbekend] (niet getest). MD niet bekeken.
 - **Vraag aan de CTO** (WhatsApp, opgesteld door Claude, verstuurd door Losseny): *"Quick question: do you ever look at the
-  crew entrance cameras inside the Paxton software, or only in Milestone?"* Antwoord: [onbekend].
+  crew entrance cameras inside the Paxton software, or only in Milestone?"* **Antwoord van de CTO** (WhatsApp, geplakt
+  door Losseny): *"we just use milestone or the crestron which is just the camera IP also"*. De cameraweergave in Net2 wordt
+  niet gebruikt; de scriptfout heeft geen gevolgen voor de bemanning. Bekende beperking, geen actie.
 - **D5:** `Get-ExecutionPolicy -List` geeft overal **Undefined** (gezegd door Losseny: *"is undefined"*).
