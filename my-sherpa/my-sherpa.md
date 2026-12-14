@@ -665,6 +665,13 @@ het adres `.80`.
 **Terugvallen:** werkt het niet vóór het arm-en, dan de nieuwe NUC terug naar `.120` met de Net2-diensten uit, de oude NUC
 terug op `.80`, diensten aan, nodes weer aanvinken (zoals U5). Daarom de oude NUC in M1.3 niet wissen.
 
+### MFA bij de installatie van v7 op de nieuwe NUC
+
+**Besluit Losseny, 14 december 2026:** *"mfa voor nu uitzetten toch dat mag de cto wel regelen"*: MFA bij de installatie van
+v7 op de nieuwe NUC uitgelaten. Welke MFA precies: *waarschijnlijk* voor het inloggen van operators in Net2 (aanname Claude,
+geen foto van het scherm). Gelijk aan de oude NUC, waar na de update zonder MFA werd ingelogd. **Na de verhuizing aan de
+CTO voorleggen** (beveiligingskeuze van de klant); nakijken of MFA later in Net2 aan te zetten is.
+
 ### Entry bij de verhuizing
 
 **Niets te migreren** (Claude, 14 december 2026, uit de antwoorden van de trainer, 10 december 2026: *"The Entry
@@ -1426,3 +1433,4 @@ nog niet nagegaan.
 - **14 december 2026** (Claude): MV-1 nagekeken op de pagina's van Paxton: niet eenduidig (tabel v7 alleen Windows 10; 24H2 niet genoemd). Vraag aan Paxton-support als PX-8.
 - **14 december 2026** (besluit Losseny): v7 op de nieuwe NUC gewoon installeren om MV-1 uit te zoeken; PX-8 alleen als het mislukt.
 - **14 december 2026** (Losseny): M0.2 (tijd klopt; regio Australia en geen updates, besluit Losseny) en M0.3 (installer Valid) klaar; M0.4 gestart. Entry: niets te migreren (trainer).
+- **14 december 2026** (besluit Losseny): MFA bij de installatie van v7 op de nieuwe NUC uit; na de verhuizing aan de CTO voorleggen.
