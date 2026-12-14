@@ -1345,3 +1345,4 @@ nog niet nagegaan.
 - **14 december 2026** (Losseny deed het, Claude legde vast): K8 gedaan (testbestand op kantoor); K6: CrewBoard uitgeschakeld (besluit Losseny), map veiliggesteld. Fase A: alleen het bericht aan Dennie open.
 - **14 december 2026** (Losseny deed het, Claude legde vast): fase A klaar. U1 klaar: Create copy 46,17 MB om 15:43, even groot op de kantoor-pc; diensten draaien ([bron](bronnen/2026-12-14-fase-c-net2.md)).
 - **14 december 2026** (Losseny deed het, Claude legde vast): U2 klaar rond 16:35, deuren offline en vrij open (de CTO: "all good"). **Harde grens:** U5 vóór 18:00 aan boord (00:00 Nederlandse tijd), dan arm-en ze via de Crestron ([bron](bronnen/2026-12-14-fase-c-net2.md)). U3 gestart.
+- **14 december 2026** (Losseny deed het, Claude legde vast): U3 klaar rond 17:00, Net2 6.07.13622.4566 (Lite), gegevens compleet. U4 (v7) gestart. Bestand "Paxton Password" op het bureaublad van de NUC gezien (niet geopend).
