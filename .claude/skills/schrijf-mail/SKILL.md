@@ -61,6 +61,14 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Afsluiting:** "Groet,\nLosseny". Geen "Met vriendelijke groet" naar het eigen team; geen handtekening toevoegen.
 - **Lengte:** zo kort als het kan. Een bevestiging is één of twee zinnen ("Dank, helder. ...").
 
+- **Laat gedaan werk niet klinken als nog te doen.** Begin niet met "Next step is ..." over iets waarvoor al werk is
+  gedaan; zeg wat al klaar is en wat er overblijft. (Correctie 14 december 2026, bericht aan de CTO: *"lijkt alsof ik nog
+  niks heb gedaan voor de nieuwe nuc deze zin"*.)
+- **Stappen voor een klant: kort maar krachtig.** Een opsomming van wat je gaat doen in één zin met de hoofdstappen, niet
+  elke handeling. (Correctie 14 december 2026: *"wat ik ga doen korter maar krachtig maken"*.)
+- **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
+  alleen op de oude nuc"*.)
+
 ## Te vermijden (AI-stijl)
 
 Deze dingen maken een mail "AI-erig" en horen er niet in:
@@ -126,3 +134,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **12 december 2026** (correctie Losseny bij het antwoord over de monitoring): werk voor een ander als voorstel formuleren.
 - **12 december 2026** (correctie Losseny bij het antwoord over de Evos-licentie): bij een nakijkvraag zeggen wat en hoe je nakeek.
 - **12 december 2026** (Losseny: *"pas die vier punten aan in de concepten en verbeter de mail skill zo nodig"*): regels over voorbeelden, bedragen en samenhang tussen mails; stap om concepten samen na te lopen.
+- **14 december 2026** (correcties Losseny bij de berichten aan de CTO van de Sherpa): gedaan werk niet als nog te doen; stappen kort maar krachtig; geen vraag waarvan het antwoord bekend is.
