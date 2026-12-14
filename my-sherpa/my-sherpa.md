@@ -645,7 +645,7 @@ het adres `.80`.
 | [ ] | M0.1 Nakijken dat Net2 v7 op **Windows 11 24H2** draait: compatibiliteitspagina van Paxton, anders Paxton-support. De trainer zei Windows 10 en 11; Paxton-support bevestigde Windows 11 alleen voor 6.09 (PX-1). De installatie van 9 december liep vast op SQL 2012; v7 brengt SQL 2022 mee (gezien op de oude NUC) | zekerheid vóór de installatie |
 | [x] | M0.2 Nieuwe NUC: tijdzone en regio gelijk aan de oude; Windows-updates | **14 december 2026:** tijd klopt (gezegd door Losseny: *"tijd klopt"*); **regio blijft Australia** en **geen Windows-updates** (besluit Losseny: *"regio laat ik zo, updates doe ik niet"*). Kanttekening Claude: Windows kan zelf herstarten; updates eventueel een week onderbreken |
 | [x] | M0.3 Installer van v7 naar de nieuwe NUC; handtekening nakijken | **14 december 2026:** overgezet, Authenticode **Valid** (gezegd door Losseny: *"valid"*) |
-| [ ] | M0.4 v7 installeren op de nieuwe NUC. **Geen TCP/IP-nodes toevoegen, niet op Detect klikken.** Daarna de Net2-diensten op Handmatig en gestopt, zodat er nooit twee servers met de controllers praten | v7 staat klaar zonder risico |
+| [x] | M0.4 v7 installeren op de nieuwe NUC; geen nodes, Net2-diensten op Handmatig en gestopt | **14 december 2026, rond 20:00: gedaan** (gezegd door Losseny: *"ja gedaan"*). Eerste inlogscherm "Log onto Paxton-server" vroeg voor System engineer een **e-mailadres** en een nieuw wachtwoord; volgens Dennie doet v7 een eenmalige 2FA (*"Version 7 does... One time 2FA"*, doorgegeven door Losseny). Ingevuld e-mailadres: [onbekend]. Het wachtwoord: in de kluis (niet hier). Details (versie in Help > About, TCP/IP Nodes leeg, diensten Handmatig) niet met foto bevestigd. **MV-1 beantwoord: v7 installeert en draait op Windows 11 Pro 24H2** |
 | [ ] | M0.5 De CTO vragen: een datum en tijd voor de overstap (niet vlak voor het arm-en om 18:00 aan boord); en of er **andere pc's met de Net2-client** zijn die naar de server wijzen | de overstap is gepland |
 
 ### Fase M1: de overstap (met de CTO aan boord)
@@ -668,7 +668,8 @@ terug op `.80`, diensten aan, nodes weer aanvinken (zoals U5). Daarom de oude NU
 ### MFA bij de installatie van v7 op de nieuwe NUC
 
 **Besluit Losseny, 14 december 2026:** *"mfa voor nu uitzetten toch dat mag de cto wel regelen"*: MFA bij de installatie van
-v7 op de nieuwe NUC uitgelaten. Welke MFA precies: *waarschijnlijk* voor het inloggen van operators in Net2 (aanname Claude,
+v7 op de nieuwe NUC uitgelaten. **Aanvulling:** v7 vroeg bij het eerste inloggen wel een e-mailadres voor een eenmalige 2FA
+(Dennie); hoe dat zich verhoudt tot "MFA uit": [onbekend]. Welke MFA precies: *waarschijnlijk* voor het inloggen van operators in Net2 (aanname Claude,
 geen foto van het scherm). Gelijk aan de oude NUC, waar na de update zonder MFA werd ingelogd. **Na de verhuizing aan de
 CTO voorleggen** (beveiligingskeuze van de klant); nakijken of MFA later in Net2 aan te zetten is.
 
@@ -691,7 +692,7 @@ Entry.
 
 | # | Vraag | Aan wie |
 |---|---|---|
-| MV-1 | Draait v7 op Windows 11 24H2 (M0.1)? **Nagekeken** (Claude via een hulpagent, 14 december 2026): niet eenduidig. De Nederlandse pagina ([software-compatibiliteit](https://www.paxton-access.com/nl/technische-support/software-compatibiliteit/)) zegt in de tekst dat "de huidige versie" werkt op Windows 10 64-bit en **Windows 11** (Home, Pro, Enterprise) en Server 2016 tot 2025, maar in de tabel staat bij **"v7 (SQL 2022)"** alleen Windows 10 (64-bit) aangevinkt. De Engelse pagina ([compatibility and support](https://www.paxton-access.com/systems/net2/access-control-software/net2-software-compatibility-and-support/)) noemt Windows 11 22H2, 23H2 en 25H2, **niet 24H2**, en niet per Net2-versie. v7 gebruikt SQL 2022 Express ("Het is niet mogelijk om een andere versie van SQL te gebruiken"); PowerShell 2.0 wordt nergens genoemd. ~~Open: navragen bij Paxton-support (PX-8)~~ **Besluit Losseny, 14 december 2026:** *"v7 werkt met windows 11 anders zoeken we het uit door het te installeren en dan zien we wel"*: M0.4 gewoon uitvoeren; lukt de installatie niet, dan alsnog Paxton (PX-8 in de wacht) | Losseny |
+| ~~MV-1~~ | **Beantwoord 14 december 2026: ja, v7 installeert en start op de nieuwe NUC (M0.4).** Draait v7 op Windows 11 24H2 (M0.1)? **Nagekeken** (Claude via een hulpagent, 14 december 2026): niet eenduidig. De Nederlandse pagina ([software-compatibiliteit](https://www.paxton-access.com/nl/technische-support/software-compatibiliteit/)) zegt in de tekst dat "de huidige versie" werkt op Windows 10 64-bit en **Windows 11** (Home, Pro, Enterprise) en Server 2016 tot 2025, maar in de tabel staat bij **"v7 (SQL 2022)"** alleen Windows 10 (64-bit) aangevinkt. De Engelse pagina ([compatibility and support](https://www.paxton-access.com/systems/net2/access-control-software/net2-software-compatibility-and-support/)) noemt Windows 11 22H2, 23H2 en 25H2, **niet 24H2**, en niet per Net2-versie. v7 gebruikt SQL 2022 Express ("Het is niet mogelijk om een andere versie van SQL te gebruiken"); PowerShell 2.0 wordt nergens genoemd. ~~Open: navragen bij Paxton-support (PX-8)~~ **Besluit Losseny, 14 december 2026:** *"v7 werkt met windows 11 anders zoeken we het uit door het te installeren en dan zien we wel"*: M0.4 gewoon uitvoeren; lukt de installatie niet, dan alsnog Paxton (PX-8 in de wacht) | Losseny |
 | MV-2 | Zijn er andere pc's met de Net2-client die naar `.80` wijzen? | de CTO |
 | MV-3 | Wat gebeurt er met de oude NUC na M1: ander adres in VLAN 33 (nodig voor het reservepaneel) of uit? | Losseny, eventueel Dennie |
 | MV-4 | Werkt Import copy van een v7-kopie in een verse v7-installatie zonder meer (zelfde versie, APN-1071)? | *waarschijnlijk* ja; bij twijfel Paxton-support |
@@ -1434,3 +1435,4 @@ nog niet nagegaan.
 - **14 december 2026** (besluit Losseny): v7 op de nieuwe NUC gewoon installeren om MV-1 uit te zoeken; PX-8 alleen als het mislukt.
 - **14 december 2026** (Losseny): M0.2 (tijd klopt; regio Australia en geen updates, besluit Losseny) en M0.3 (installer Valid) klaar; M0.4 gestart. Entry: niets te migreren (trainer).
 - **14 december 2026** (besluit Losseny): MFA bij de installatie van v7 op de nieuwe NUC uit; na de verhuizing aan de CTO voorleggen.
+- **14 december 2026** (Losseny): M0.4 klaar, v7 op de nieuwe NUC (Windows 11 24H2): MV-1 beantwoord. Volgende: M0.5 (de CTO: datum overstap, andere pc's met de Net2-client).
