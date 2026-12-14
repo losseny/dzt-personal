@@ -16,7 +16,7 @@ De Sherpa draait op Net2 v7 (7.0.16916.3243). Ik ben via 6.07.13622 gegaan, zoal
 
 De CTO heeft aan boord getest: arm-en en disarm-en via de Crestron werkt, en de tags werken op beide deuren. De nameting na de update is gelijk aan die van vrijdag (44 gebruikers, 42 kaarten, 2 controllers) en er komen weer events binnen. CrewBoard heb ik uitgeschakeld, omdat ze het niet gebruiken. De SQL-dienst staat nu op automatisch starten. Van zowel 6.00 als v7 staat een kopie op kantoor.
 
-In Net2 geeft de camera bij de LD crew entrance een scriptfout in plaats van beeld, maar dat gebruiken ze niet: ze kijken via Milestone of de Crestron. Wat nog openstaat: het reservepaneel van Entry staat nog op 2.18 en werk ik later bij vanaf de nieuwe NUC. Je registerfout in het script komt onder v7 niet meer voor, want de JSON werd nu wel geschreven.
+In Net2 geeft de camera bij de LD crew entrance een scriptfout in plaats van beeld, maar dat gebruiken ze niet: ze kijken via Milestone of de Crestron. Wat nog openstaat: het reservepaneel van Entry staat nog op 2.18 en werk ik bij na de verhuizing naar de nieuwe NUC. Je registerfout in het script komt onder v7 niet meer voor, want de JSON werd nu wel geschreven.
 
 Groet,
 Losseny

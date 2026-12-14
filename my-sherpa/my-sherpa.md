@@ -693,7 +693,11 @@ niet zomaar meer (nieuwe firmware op de controllers). **Risico:** TeamViewer kan
 
 ### Later, apart
 
-- Het reservepaneel bijwerken vanaf de nieuwe NUC.
+- Het reservepaneel bijwerken: ~~vanaf de nieuwe NUC~~ **na de migratie vanaf de oude NUC** (gezegd door Losseny, 14 december
+  2026: *"de reservepaneel updaten kan ook met oude nuc als de migratie is gedaan"*). Dat is optie 1 van Paxton (16:42, PX-7):
+  de utility 4.3 verwijderen, 2.19 opnieuw installeren, dan stap voor stap omhoog. Vanaf de nieuwe NUC kan ook (optie 2).
+  Altijd: één pc tegelijk ingelogd, alleen het reservepaneel aanvinken, nooit downgraden, niet op .122 zolang het andere
+  paneel is aangesloten.
 - De verhuizing naar de nieuwe NUC (v7 op Windows 11: Paxton bevestigde Windows 11 alleen voor 6.09; eerst nakijken).
 - De registerfout in DZT-Net2Migrate melden aan Dennie.
 - De Paxton Entry App (aan, niet ingesteld): vragen of de klant die wil.
@@ -1350,3 +1354,4 @@ nog niet nagegaan.
 - **14 december 2026** (Losseny draaide de scripts, Claude vergeleek): nameting NA-V7: 44 gebruikers, 42 kaarten, 2 ACU's, export gelijk aan VOOR-V7; events komen binnen. Open: camera's in Net2 nakijken (Milestone SDK 3.5 Redistributable Paxton weg), execution policy, Dennie ([bron](bronnen/2026-12-14-nameting-na-v7.md)).
 - **14 december 2026** (Claude, op verzoek van Losseny: "leg het vast en merge maar"): **fase C klaar.** Fase D: nameting gedaan, execution policy Undefined; camera LD in Net2 geeft een scriptfout (vraag aan de CTO verstuurd); bericht aan Dennie als concept ([concept-bericht-dennie-net2-v7.md](concept-bericht-dennie-net2-v7.md)), niet verstuurd. Nog open: Dennie, de handleiding op het portaal, het reservepaneel, de verhuizing naar de nieuwe NUC, het bestand "Paxton Password" op het bureaublad.
 - **14 december 2026** (de CTO, WhatsApp): de camera's worden niet in Net2 bekeken, alleen via Milestone of de Crestron; scriptfout in Net2 is geen actiepunt.
+- **14 december 2026** (gezegd door Losseny): reservepaneel na de migratie vanaf de oude NUC bijwerken (optie 1 van Paxton).
