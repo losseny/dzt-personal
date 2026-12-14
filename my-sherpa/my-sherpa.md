@@ -623,6 +623,64 @@ Upgrade naar Net2 v7 op een eigen avond, alleen als de klant het wil (runbook fa
 | Dennie | Inventaris nalopen; keuze bij O-1; bereikbaar op de avond |
 | Bemanning | Deuren testen; herstarten als de verbinding wegvalt |
 
+## 2t. Plan: Net2 v7 verhuizen naar de nieuwe NUC (voorstel, 14 december 2026)
+
+*Opgesteld door Claude op verzoek van Losseny ("laten we nu alvast wat voorbereiden voor migratie naar v7"), 14 december
+2026. **Voorstel**, nog niet besloten; datum met de CTO nog af te spreken. Bronnen: de verkenning van de nieuwe NUC (§2i),
+zijstap C1 (9 december 2026), het runbook van Dennie ([bron](bronnen/2026-12-09-runbook-net2-migratie-nieuwe-nuc.md)),
+APN-1071 en het stappenplan van Paxton (§2f, [../intern/tools/paxton/paxton.md](../intern/tools/paxton/paxton.md)), de
+update van 14 december 2026 (§2s, [bron](bronnen/2026-12-14-fase-c-net2.md)).*
+
+**Uitgangspunt:** de oude NUC (MY815-PAXTON, `.80`, Windows 10) draait sinds 14 december 2026 Net2 **v7 7.0.16916.3243**
+(Lite). Paxton (APN-1071): op de nieuwe pc **dezelfde versie**, dan Create copy en Import copy. De trainer (10 december
+2026): *"Version 7 is compatible with both Windows 10 and Windows 11"*; aanbevolen route was eerst op de oude NUC naar v7,
+dan verhuizen (zo gedaan). De nieuwe NUC (`.120`, Windows 11 Pro 24H2, hostnaam PAXTON-SERVER, regio Australia) is schoon,
+op de Visual C++-runtime en de Log Collector van de mislukte installatie van 9 december na. Besluit B28: de nieuwe NUC krijgt
+het adres `.80`.
+
+### Fase M0: voorbereiden (zonder risico, de oude NUC blijft gewoon draaien)
+
+| | Stap | Wat je bereikt |
+|---|---|---|
+| [ ] | M0.1 Nakijken dat Net2 v7 op **Windows 11 24H2** draait: compatibiliteitspagina van Paxton, anders Paxton-support. De trainer zei Windows 10 en 11; Paxton-support bevestigde Windows 11 alleen voor 6.09 (PX-1). De installatie van 9 december liep vast op SQL 2012; v7 brengt SQL 2022 mee (gezien op de oude NUC) | zekerheid vóór de installatie |
+| [ ] | M0.2 Nieuwe NUC: tijdzone en regio gelijk aan de oude (Amerikaanse oostkust; nu Australia); Windows-updates bijwerken en een herstart, zodat dat niet tijdens de installatie gebeurt | geen verrassingen met tijd of herstarts |
+| [ ] | M0.3 Installer van v7 (`7.00.16916.3243\Net2Setup.exe`) naar de nieuwe NUC; handtekening nakijken (Authenticode Valid, zoals op 11 december 2026) | de installer staat klaar |
+| [ ] | M0.4 v7 installeren op de nieuwe NUC. **Geen TCP/IP-nodes toevoegen, niet op Detect klikken.** Daarna de Net2-diensten op Handmatig en gestopt, zodat er nooit twee servers met de controllers praten | v7 staat klaar zonder risico |
+| [ ] | M0.5 De CTO vragen: een datum en tijd voor de overstap (niet vlak voor het arm-en om 18:00 aan boord); en of er **andere pc's met de Net2-client** zijn die naar de server wijzen | de overstap is gepland |
+
+### Fase M1: de overstap (met de CTO aan boord)
+
+| | Stap | Wat je bereikt |
+|---|---|---|
+| [ ] | M1.1 Oude NUC: Create copy (v7), naar de nieuwe NUC én naar kantoor | de laatste stand staat veilig |
+| [ ] | M1.2 Oude NUC: beide TCP/IP-nodes uitvinken, Apply, herstart van de server (zoals U2). De CTO weet vooraf dat Triggers and Actions (Crestron, brandalarm) tot M1.7 niet werken | de oude server laat de controllers los |
+| [ ] | M1.3 Oude NUC: Net2-diensten stoppen en op Uitgeschakeld; het adres `.80` vrijmaken (ander adres in VLAN 33, of de NUC uit; zie open vragen) | de oude NUC kan de controllers niet meer pakken |
+| [ ] | M1.4 Nieuwe NUC: vast adres van `.120` naar `.80` (gateway `.254`, DNS `10.1.12.10` en `.11` zoals de oude). TeamViewer valt even weg en komt terug | de nieuwe NUC heeft het adres van de server |
+| [ ] | M1.5 Nieuwe NUC: Net2-diensten starten; Configuration Utility > Database > **Import copy** met de kopie van M1.1 | de gegevens staan op de nieuwe NUC |
+| [ ] | M1.6 Instellingen nalopen tegen K5 ([bron](bronnen/2026-12-14-net2-voor-k5.md)): commissioning mode aan, Wiegand uit, HTML Reports, enzovoort. TCP/IP-nodes `.85` en `.86` toevoegen (Detect of Add) en aanvinken | de nieuwe server praat met de controllers |
+| [ ] | M1.7 Controleren: Help > About v7, 44 gebruikers, 14 Triggers and Actions, beide deuren groen; SQL-dienst en Net2-diensten op Automatisch | v7 draait op de nieuwe NUC |
+| [ ] | M1.8 Testen met de CTO: arm-en en disarm-en via de Crestron, tag op beide deuren, exitknop; events komen binnen | alles werkt |
+| [ ] | M1.9 Nameting (Inventory met label NA-MIGRATIE en de gebruikersexport, in een eigen map) en vergelijken met NA-V7; Create copy van de nieuwe NUC naar kantoor | de verhuizing is aantoonbaar compleet |
+
+**Terugvallen:** werkt het niet vóór het arm-en, dan de nieuwe NUC terug naar `.120` met de Net2-diensten uit, de oude NUC
+terug op `.80`, diensten aan, nodes weer aanvinken (zoals U5). Daarom de oude NUC in M1.3 niet wissen.
+
+### Fase M2: daarna
+
+- Het reservepaneel bijwerken vanaf de oude NUC (gezegd door Losseny, 14 december 2026). Daarvoor moet de oude NUC in VLAN
+  33 blijven (Entry via IPv6), met een ander adres dan `.80`, en de Net2-diensten uit.
+- De oude NUC opruimen of uitzetten (Dennie, 9 december 2026: *"Dan zet je die oude ff uit"*), pas na het reservepaneel.
+
+### Open vragen
+
+| # | Vraag | Aan wie |
+|---|---|---|
+| MV-1 | Draait v7 op Windows 11 24H2 (M0.1)? | compatibiliteitspagina, anders Paxton-support |
+| MV-2 | Zijn er andere pc's met de Net2-client die naar `.80` wijzen? | de CTO |
+| MV-3 | Wat gebeurt er met de oude NUC na M1: ander adres in VLAN 33 (nodig voor het reservepaneel) of uit? | Losseny, eventueel Dennie |
+| MV-4 | Werkt Import copy van een v7-kopie in een verse v7-installatie zonder meer (zelfde versie, APN-1071)? | *waarschijnlijk* ja; bij twijfel Paxton-support |
+| MV-5 | Moet Milestone of de Crestron iets weten van het adres van de Net2-server? De Crestron schakelt via de ingangen van de IO-boards (hardware), *waarschijnlijk* niet | de CTO |
+
 ## 2s. Het geldende plan, stand 11 december 2026 rond 17:15 (Entry klaar voor het paneel in gebruik, Net2 nog te doen)
 
 *Opgesteld door Claude op verzoek van Losseny ("geef me de volledige plan nu", "ja zet het in het dossier"). **Dit is het
@@ -1355,3 +1413,4 @@ nog niet nagegaan.
 - **14 december 2026** (Claude, op verzoek van Losseny: "leg het vast en merge maar"): **fase C klaar.** Fase D: nameting gedaan, execution policy Undefined; camera LD in Net2 geeft een scriptfout (vraag aan de CTO verstuurd); bericht aan Dennie als concept ([concept-bericht-dennie-net2-v7.md](concept-bericht-dennie-net2-v7.md)), niet verstuurd. Nog open: Dennie, de handleiding op het portaal, het reservepaneel, de verhuizing naar de nieuwe NUC, het bestand "Paxton Password" op het bureaublad.
 - **14 december 2026** (de CTO, WhatsApp): de camera's worden niet in Net2 bekeken, alleen via Milestone of de Crestron; scriptfout in Net2 is geen actiepunt.
 - **14 december 2026** (gezegd door Losseny): reservepaneel na de migratie vanaf de oude NUC bijwerken (optie 1 van Paxton).
+- **14 december 2026** (Losseny vroeg, Claude schreef): §2t, plan (voorstel) voor de verhuizing van Net2 v7 naar de nieuwe NUC, met open vragen MV-1 tot en met MV-5. Morgen eerst de werkinstructie voor Net2 (gezegd door Losseny).
