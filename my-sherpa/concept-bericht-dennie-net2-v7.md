@@ -3,8 +3,8 @@
 - **Wat het is:** verslag aan Dennie dat de Sherpa op Net2 v7 draait (fase D, stap 3 van §2s in [my-sherpa.md](my-sherpa.md)).
 - **Aan:** Dennie; kanaal (mail of app): [onbekend].
 - **Stand:** versie 1, opgesteld door Claude op 14 december 2026 (skill `schrijf-mail`); **niet verstuurd**.
-- **Na te lopen door Losseny vóór verzenden:** of de kopie van v7 ook op kantoor staat (U7 alleen "klaar" gemeld); of de
-  zin over de registerfout erin moet.
+- **Na te lopen door Losseny vóór verzenden:** ~~of de kopie van v7 ook op kantoor staat~~ (bevestigd door Losseny,
+  14 december 2026: *"ja, de kopie van v7 staat op kantoor"*); of de zin over de registerfout erin moet: open.
 - **Opmerkingen van Losseny:** nog geen.
 
 ---
