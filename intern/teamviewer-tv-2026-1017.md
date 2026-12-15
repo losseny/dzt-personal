@@ -255,3 +255,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **15 december 2026** (gezegd door Losseny: *"sea huntress teamviewer is geupdate"*; Claude schreef): §1e, SER-875 bijgewerkt; in het portaal nog niet op klaar.
 - **15 december 2026** (Claude, op verzoek van Losseny): SER-875 op klaar in het portaal, met sluitopmerking; gedaan door Losseny en Mahir.
 - **15 december 2026** (Claude, op verzoek van Losseny): concept aan Dennie in Gmail over Sea Huntress en Putten klaar; daarmee ook de open melding van Putten uit §1b.
+- **15 december 2026** (opgehaald door Claude): Henz, Borne: Gert-Jan meldt "Het is gelukt bij iedereen" ([mail](../henz/mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md)).

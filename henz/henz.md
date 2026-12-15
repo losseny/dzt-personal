@@ -120,3 +120,4 @@ Drie mogelijke oorzaken, geen ervan nagegaan (inschatting Claude, 10 december 20
 - **11 december 2026** (opgehaald door Claude op verzoek van Losseny): het antwoord aan Dennie is om 08:06 verstuurd; Dennie antwoordde om 08:51 (Henz voor nu op 85%, idee voor slimmere meldingen). HZ-02 bijgewerkt, HZ-03 toegevoegd.
 - **12 december 2026** (besluit Losseny; Claude schreef): HZ-03 ingevuld met 85% oranje en 90% rood, alleen Henz; concept-antwoord aan Dennie.
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie over 85/90 verstuurd, bericht `1a26acf38d74cd8f`. Volgende stap: HZ-03 uitvoeren (eerst kijken in productie).
+- **15 december 2026** (opgehaald door Claude): Gert-Jan meldt dat TeamViewer bij iedereen is bijgewerkt (Borne) ([mail](mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md)). Nieuw: .NET-lek (SER-902), Dennie doet Henz zelf ([mail](../intern/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md)).

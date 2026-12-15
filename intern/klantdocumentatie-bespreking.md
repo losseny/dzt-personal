@@ -287,3 +287,4 @@ niet met Dennie besproken.
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie (versie 5) als concept in Gmail gezet, in de thread van zijn mail; niet verstuurd.
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie (versie 6) verstuurd, bericht `1a26aa55532cef36`.
 - **12 december 2026** (Claude, op verzoek van Losseny): mail over de kluis verstuurd aan Jona en Dennie, bericht `1a26ac0f8ad872ff`.
+- **15 december 2026** (opgehaald door Claude op verzoek van Losseny): antwoord van Dennie van 13 december 2026: portaal leidend, sheet vervalt, rapporten met zicht, support per week (28 december Losseny); vraag of de werkwijze klopt ([mail](mail/2026-12-13-klantdocumentatie-aangepast-dennie.md)). Bitwarden: besluit Dennie voor cloud EU als uitgangspunt ([mail](mail/2026-12-14-bitwarden-jona-uitgezocht-en-antwoord-dennie.md)).

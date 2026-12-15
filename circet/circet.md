@@ -15,3 +15,4 @@ Circet (SER-881) staat in [../intern/teamviewer-tv-2026-1017.md](../intern/teamv
 ## Logboek
 
 - **11 december 2026** (Claude): map en dossier aangemaakt met de mail van Dennie van 15:35.
+- **15 december 2026** (opgehaald door Claude op verzoek van Losseny): Circet akkoord met onderhoud in januari ([mail 14 december](mail/2026-12-14-onderhoud-lv-januari-circet-dennie.md)); Dennie combineert Chanel (IO260671) en LV PC Hooftstraat (IO260668) en vraagt Jona om twee of drie datums in januari, niet 8 januari ([mail 15 december](mail/2026-12-15-planning-onderhoud-chanel-en-lv-pc-hooft-dennie.md)). De .NET-update bij Chanel alleen met een aparte inkooporder.
