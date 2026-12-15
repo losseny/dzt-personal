@@ -56,4 +56,5 @@ lezer "(In)". De derde is *waarschijnlijk* een lezer "(Out)" (Reader 2) aan éé
 2026: *"cto zit in de groep dus hij ziet de voortgang ook"*).
 
 **Nameting op de nieuwe NUC:** **wel doen** (besluit Losseny, 15 december 2026: *"nameting wel doen"*). Label NA-MIGRATIE,
-vergelijken met NA-V7 ([2026-12-14-nameting-na-v7.md](2026-12-14-nameting-na-v7.md)). Uitkomst: volgt.
+vergelijken met NA-V7 ([2026-12-14-nameting-na-v7.md](2026-12-14-nameting-na-v7.md)). **Uitkomst: compleet** (44 gebruikers,
+42 kaarten, 2 ACU's, export gelijk, events mee): [2026-12-15-nameting-na-migratie.md](2026-12-15-nameting-na-migratie.md).

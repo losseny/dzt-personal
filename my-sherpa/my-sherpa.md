@@ -1462,3 +1462,4 @@ nog niet nagegaan.
 - **15 december 2026** (chief engineer aan boord): **overstap getest en gelukt**: arm-en sluit beide deuren, 3 kaartlezers en 2 exitknoppen, alarmen werken. Net2 draait op de nieuwe NUC (`.80`); oude NUC op `.121`, Net2 uit. Open: kopie naar kantoor, nameting, de CTO inlichten ([bron](bronnen/2026-12-15-overstap-nieuwe-nuc.md)).
 - **15 december 2026** (chief engineer; Losseny): disarm-en werkt, tweede test goed; back-up van de nieuwe NUC gemaakt. Open: nameting (keuze Losseny), de CTO inlichten.
 - **15 december 2026** (besluit Losseny): nameting op de nieuwe NUC wel doen (NA-MIGRATIE); de CTO volgt het in de groep, geen apart bericht.
+- **15 december 2026** (Losseny draaide de scripts, Claude vergeleek): nameting NA-MIGRATIE op de nieuwe NUC: compleet, gelijk aan NA-V7. **Fase M1 klaar.** Open: execution policy nakijken op de nieuwe NUC; daarna fase M2 (reservepaneel, oude NUC) ([bron](bronnen/2026-12-15-nameting-na-migratie.md)).
