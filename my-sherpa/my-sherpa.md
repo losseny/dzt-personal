@@ -1489,4 +1489,4 @@ nog niet nagegaan.
     NUC, 2 controllers, Entry-paneel in gebruik, reservepaneel) toegevoegd; geen wachtwoorden of codes. Fout van Claude: bij de
     nieuwe NUC het merk "Intel" aangenomen; correctie eerst mislukt door een 502 van het portaal, daarna gelukt (merk leeg).
   - Volgende: 2 (nieuwe kennisartikelen) en 1 (artikelen van Dennie aanvullen).
-
+- **15 december 2026**: stap 2 en 1 van de kennis naar het portaal: 3 nieuwe artikelen, 4 artikelen van Dennie aangevuld, alle Geverifieerd (besluit Losseny: getest). Overzicht en links: [../intern/tools/paxton/paxton.md](../intern/tools/paxton/paxton.md) §3a. **Alle vier stappen klaar.**

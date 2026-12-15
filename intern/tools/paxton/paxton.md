@@ -47,6 +47,25 @@ de boot, mails van Dennie over een klus). Dat blijft bij de klant, bijvoorbeeld
 | Harlem Building | De deuren zitten in Paxton Net2 (keyfobs aanmelden; het alarmpaneel is een apart systeem, Vanderbilt SPC) | [../../../harlem/harlem.md](../../../harlem/harlem.md); mails in `../../../harlem/mail/` (30 november tot en met 2 december 2026) |
 | Suprema-koppeling (klant [onbekend]) | Suprema Paxton Integration 2.x met BioStar; werk van Dennie | [mail van Dennie](mail/2026-12-11-kennis-net2-api-autogen-token-exports-dennie.md) |
 
+## 3a. In de kennisbank van het portaal (15 december 2026)
+
+Op verzoek van Losseny (*"nu moeten we alle kennis hier sturen naar het portaal"*; scope: Paxton en de Sherpa; artikelen van
+Dennie aanvullen; alles als getest, besluit Losseny). Status van alle zeven: **Geverifieerd (DZT)**.
+
+| Artikel | Wat | Link |
+|---|---|---|
+| Paxton Entry-panelen bijwerken naar de nieuwste firmware, op afstand vanaf de Net2-server | nieuw (uit de werkinstructie Entry) | [portaal](https://portal.dztechnologies.dev/kennis/981639a19f518811426adac435ce7798) |
+| Net2 6.0x installeert niet op Windows 11 24H2 (SQL Server 2012 heeft PowerShell 2.0 nodig) | nieuw | [portaal](https://portal.dztechnologies.dev/kennis/accc85fa65f6c8eb88748c103ea64692) |
+| Paxton Entry-paneel belt wel maar ontgrendelt de deur niet na Net2 v7 (firmware onder 3.0 SR4) | nieuw | [portaal](https://portal.dztechnologies.dev/kennis/644008c2b0e058488c3c12ac93e03b6c) |
+| Paxton Net2-server verhuizen naar nieuwe hardware | aangevuld (artikel van Dennie) | [portaal](https://portal.dztechnologies.dev/kennis/c4447fa5a31f16aa900a132e5a8fb6fd) |
+| Paxton Net2 upgraden naar v7: checklist en valkuilen | aangevuld (artikel van Dennie) | [portaal](https://portal.dztechnologies.dev/kennis/ac71efe6e78408e10dcf073a824b7a72) |
+| Net2 Create copy stopt SQL en de Net2-services | aangevuld (artikel van Dennie) | [portaal](https://portal.dztechnologies.dev/kennis/8a6f99624ad0fd23229cba9483deccd7) |
+| Net2 en BioStar exporteren en vergelijken (DZT-scripts) | aangevuld (artikel van Dennie) | [portaal](https://portal.dztechnologies.dev/kennis/70787679beee7451b24b991ea9b98c37) |
+
+**Na te kijken** (Claude, 15 december 2026): in "Paxton Net2 upgraden naar v7" staat na het verwerken: *"Alle ACU's kunnen kort
+PSU fault tonen. In het veld trok dat vanzelf weg na het opnieuw verbinden."* Dat is niet door ons aangeleverd en op de Sherpa
+niet gezien; of het al in de tekst van Dennie stond: [onbekend].
+
 ## 4. Bronnen in deze map
 
 | Bestand | Wat |
@@ -89,3 +108,4 @@ de boot, mails van Dennie over een klus). Dat blijft bij de klant, bijvoorbeeld
 - **11 december 2026** (Paxton 16:42): PX-7 beantwoord; nooit downgraden; één pc tegelijk ingelogd in de Entry-software.
 - **11 december 2026** (Losseny: "schrijf de werkinstructie"): werkinstructie voor het bijwerken van Entry, versie 1.
 - **15 december 2026** (Losseny: "werkinstructie voor Net2"): werkinstructie Net2 bijwerken en verhuizen, versie 1.
+- **15 december 2026** (Losseny vroeg; Claude schreef): drie nieuwe artikelen in de kennisbank en vier artikelen van Dennie aangevuld (§3a).
