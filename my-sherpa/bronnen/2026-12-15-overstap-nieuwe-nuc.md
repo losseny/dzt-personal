@@ -20,11 +20,29 @@
 | M1.4 | Vrij adres gezocht met ping en `arp -a` (voorstel Claude); **oude NUC naar `10.1.33.121`**, daarna **nieuwe NUC naar `10.1.33.80`** (masker /24, gateway `.254`, DNS `10.1.12.10` en `.11`) | beide op hun nieuwe adres, TeamViewer weer verbonden | gezegd door Losseny: *"121 is vrij"*, *"beide nuc's staan op hun nieuwe adres"* |
 | M1.6 | Nieuwe NUC: firewallregel weg, diensten op Automatisch, nodes `.85` en `.86` aangevinkt, Apply, herstart | `.85`: Up to date, firmware **6.01**; `.86` eerst "Unknown", daarna **Up to date**. Net2 Access Control meldde "Connection to server lost" door de herstart (verwacht) | schermafdruk 14:30; Losseny |
 | M1.7 | Net2 Access Control op de nieuwe NUC | **beide deuren groen vinkje** | gezegd door Losseny |
-| M1.8 | Testen aan boord | de CTO zit in een training; de **chief engineer** test (bericht hieronder). Uitkomst: [onbekend] | |
+| M1.8 | Testen aan boord door de **chief engineer** (de CTO zat in een training) | **Geslaagd:** arm-en met de Crestron sluit beide deuren; 3 kaartlezers en 2 exitknoppen werken; alarmen werken. Disarm-en en de deuren weer vrij open: gevraagd, bevestiging [onbekend] | WhatsApp, geplakt door Losseny (hieronder) |
 
 **WhatsApp aan de chief engineer** (opgesteld door Claude, verstuurd door Losseny):
 
 > Hi! I've just moved the door access system (Paxton) to the new server, and both crew doors are back online. Could you help me test? Please arm the system with the Crestron and check both crew doors lock, then try a tag on each door and the exit buttons, and disarm again to check the doors open freely. Let me know what you see.
 
-**Niet vastgelegd vóór de overstap:** of de SQL-dienst op de nieuwe NUC op Automatisch staat (gevraagd in M1.6, niet apart
-bevestigd).
+**Antwoorden van de chief engineer** (WhatsApp, geplakt door Losseny, 15 december 2026, letterlijk):
+
+- *"Main deck door in and out ok. Waiting now for lower deck."*
+- *"Yes. That is what I am testing now. The system is armed. Both doors locked. I have tested the exit button and card on one door. Now working on the second door."*
+- *"3 card readers and 2 exit buttons working. Just going to test the actual alarms."*
+- *"Entry and exit functioning. Alarms functioning."*
+
+**Losseny aan de chief engineer daarna** (concept van Claude, verstuurd door Losseny): *"Perfect, thanks a lot for testing!
+Could you confirm the system is disarmed again and the doors are open freely like this morning?"* Antwoord: [onbekend].
+
+**SQL-dienst op de nieuwe NUC:** op Automatisch (gezegd door Losseny: *"sql staat op automatisch"*).
+
+**Gevonden** (Claude): de chief engineer telt **3 kaartlezers**; in de instellingen van 14 december 2026 stond per deur één
+lezer "(In)". De derde is *waarschijnlijk* een lezer "(Out)" (Reader 2) aan één deur; nakijken in Net2.
+
+**Uitkomst M1: de overstap is gelukt.** Net2 v7 draait op de nieuwe NUC (PAXTON-SERVER, `10.1.33.80`); de oude NUC
+(MY815-PAXTON) staat op `10.1.33.121` met de Net2-diensten uitgeschakeld.
+
+**Nog open (M1.9 en daarna):** Create copy van de nieuwe NUC naar kantoor; nameting op de nieuwe NUC of niet (keuze
+Losseny); de CTO laten weten dat het klaar is; bevestiging dat het systeem weer gedisarmd is.
