@@ -52,4 +52,8 @@ lezer "(In)". De derde is *waarschijnlijk* een lezer "(Out)" (Reader 2) aan éé
 **Uitkomst M1: de overstap is gelukt.** Net2 v7 draait op de nieuwe NUC (PAXTON-SERVER, `10.1.33.80`); de oude NUC
 (MY815-PAXTON) staat op `10.1.33.121` met de Net2-diensten uitgeschakeld.
 
-**Nog open:** nameting op de nieuwe NUC of niet (keuze Losseny); de CTO laten weten dat het klaar is.
+**De CTO:** geen apart bericht nodig; hij zit in de WhatsApp-groep en ziet de voortgang (gezegd door Losseny, 15 december
+2026: *"cto zit in de groep dus hij ziet de voortgang ook"*).
+
+**Nameting op de nieuwe NUC:** **wel doen** (besluit Losseny, 15 december 2026: *"nameting wel doen"*). Label NA-MIGRATIE,
+vergelijken met NA-V7 ([2026-12-14-nameting-na-v7.md](2026-12-14-nameting-na-v7.md)). Uitkomst: volgt.
