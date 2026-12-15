@@ -1463,3 +1463,4 @@ nog niet nagegaan.
 - **15 december 2026** (chief engineer; Losseny): disarm-en werkt, tweede test goed; back-up van de nieuwe NUC gemaakt. Open: nameting (keuze Losseny), de CTO inlichten.
 - **15 december 2026** (besluit Losseny): nameting op de nieuwe NUC wel doen (NA-MIGRATIE); de CTO volgt het in de groep, geen apart bericht.
 - **15 december 2026** (Losseny draaide de scripts, Claude vergeleek): nameting NA-MIGRATIE op de nieuwe NUC: compleet, gelijk aan NA-V7. **Fase M1 klaar.** Open: execution policy nakijken op de nieuwe NUC; daarna fase M2 (reservepaneel, oude NUC) ([bron](bronnen/2026-12-15-nameting-na-migratie.md)).
+- **15 december 2026** (Losseny): afsluitend bericht in de groep van de boot verstuurd (verhuizing klaar, volgende: reservepaneel).

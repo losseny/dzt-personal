@@ -65,7 +65,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   gedaan; zeg wat al klaar is en wat er overblijft. (Correctie 14 december 2026, bericht aan de CTO: *"lijkt alsof ik nog
   niks heb gedaan voor de nieuwe nuc deze zin"*.)
 - **Stappen voor een klant: kort maar krachtig.** Een opsomming van wat je gaat doen in één zin met de hoofdstappen, niet
-  elke handeling. (Correctie 14 december 2026: *"wat ik ga doen korter maar krachtig maken"*.)
+  elke handeling. (Correctie 14 december 2026: *"wat ik ga doen korter maar krachtig maken"*; opnieuw 15 december 2026 bij het bericht in de
+  groep: *"iets korter en krachtiger"*. **Regel:** berichten aan de boot standaard kort: wat klaar is, wat de volgende stap is,
+  bedankt. Vier of vijf korte zinnen.)
 - **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
   alleen op de oude nuc"*.)
 
