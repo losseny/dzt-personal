@@ -113,6 +113,6 @@ Paxton, PX-7); pas dan de chief engineer vragen te wisselen. De oude NUC blijft 
 
 > Before switching off the old NUC: there's other software and files on it besides Paxton. What would you like us to do with those? Move them to the new NUC, keep them on the old one, or are they no longer needed?
 
-Antwoord: [onbekend]. **Voorstel Claude:** de oude NUC daarna uitzetten en een paar weken bewaren; pas daarna de map
+**Antwoord van de chief engineer** (groep, geplakt door Losseny, 15 december 2026, letterlijk): *"Standby on shutting it down. I will talk to @CTO-Yacht Sherpa Stewart about it when he has lunch in an hour. Think he should be able to sort it out from here."* De oude NUC dus **voorlopig niet uitzetten**; de CTO beslist. **Voorstel Claude:** de oude NUC daarna uitzetten en een paar weken bewaren; pas daarna de map
 `C:\DZT\` en de gebruikersexporten (namen en kaartnummers) verwijderen en de NUC afvoeren. Niet besloten.
 
