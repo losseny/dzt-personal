@@ -20,7 +20,7 @@
 | M1.4 | Vrij adres gezocht met ping en `arp -a` (voorstel Claude); **oude NUC naar `10.1.33.121`**, daarna **nieuwe NUC naar `10.1.33.80`** (masker /24, gateway `.254`, DNS `10.1.12.10` en `.11`) | beide op hun nieuwe adres, TeamViewer weer verbonden | gezegd door Losseny: *"121 is vrij"*, *"beide nuc's staan op hun nieuwe adres"* |
 | M1.6 | Nieuwe NUC: firewallregel weg, diensten op Automatisch, nodes `.85` en `.86` aangevinkt, Apply, herstart | `.85`: Up to date, firmware **6.01**; `.86` eerst "Unknown", daarna **Up to date**. Net2 Access Control meldde "Connection to server lost" door de herstart (verwacht) | schermafdruk 14:30; Losseny |
 | M1.7 | Net2 Access Control op de nieuwe NUC | **beide deuren groen vinkje** | gezegd door Losseny |
-| M1.8 | Testen aan boord door de **chief engineer** (de CTO zat in een training) | **Geslaagd:** arm-en met de Crestron sluit beide deuren; 3 kaartlezers en 2 exitknoppen werken; alarmen werken. Disarm-en en de deuren weer vrij open: gevraagd, bevestiging [onbekend] | WhatsApp, geplakt door Losseny (hieronder) |
+| M1.8 | Testen aan boord door de **chief engineer** (de CTO zat in een training) | **Geslaagd:** arm-en met de Crestron sluit beide deuren; 3 kaartlezers en 2 exitknoppen werken; alarmen werken. Disarm-en: deuren weer open; tweede test *"Looks good"* | WhatsApp, geplakt door Losseny (hieronder) |
 
 **WhatsApp aan de chief engineer** (opgesteld door Claude, verstuurd door Losseny):
 
@@ -34,7 +34,15 @@
 - *"Entry and exit functioning. Alarms functioning."*
 
 **Losseny aan de chief engineer daarna** (concept van Claude, verstuurd door Losseny): *"Perfect, thanks a lot for testing!
-Could you confirm the system is disarmed again and the doors are open freely like this morning?"* Antwoord: [onbekend].
+Could you confirm the system is disarmed again and the doors are open freely like this morning?"* Antwoorden:
+
+- *"System is disarmed and doors have unlocked. I will test again in about 5 minutes. We have a class going on onboard and the alarms were beeping."*
+- *"Looks good from the tests done."*
+
+Daarmee is ook het disarm-en (regel 2) op de nieuwe server getest.
+
+**M1.9:** Create copy op de nieuwe NUC gemaakt (gezegd door Losseny: *"heb ook de back up gedaan"*); naam, grootte en of hij
+op kantoor staat: [onbekend].
 
 **SQL-dienst op de nieuwe NUC:** op Automatisch (gezegd door Losseny: *"sql staat op automatisch"*).
 
@@ -44,5 +52,4 @@ lezer "(In)". De derde is *waarschijnlijk* een lezer "(Out)" (Reader 2) aan éé
 **Uitkomst M1: de overstap is gelukt.** Net2 v7 draait op de nieuwe NUC (PAXTON-SERVER, `10.1.33.80`); de oude NUC
 (MY815-PAXTON) staat op `10.1.33.121` met de Net2-diensten uitgeschakeld.
 
-**Nog open (M1.9 en daarna):** Create copy van de nieuwe NUC naar kantoor; nameting op de nieuwe NUC of niet (keuze
-Losseny); de CTO laten weten dat het klaar is; bevestiging dat het systeem weer gedisarmd is.
+**Nog open:** nameting op de nieuwe NUC of niet (keuze Losseny); de CTO laten weten dat het klaar is.
