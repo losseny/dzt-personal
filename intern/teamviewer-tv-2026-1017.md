@@ -118,7 +118,8 @@ teamvieuwe van sea huntres op te pakken. ik wil hier ook scott en sanne bij doen
   15 december 2026). Welke apparaten en welke versies: [onbekend], niet vastgelegd.
 - **In het portaal:** SER-875 op **klaar** gezet door Claude op verzoek van Losseny (15 december 2026: *"zet het ticket op
   klaar"*), met een sluitopmerking (Gedaan / Status / Kennisbank). Daarvoor stond er al een eerdere opmerking van die dag;
-  die staat er dus dubbel in. Nog open: Dennie melden zodat hij de klant mailt (werkwijze §1a). Niet gedaan.
+  die staat er dus dubbel in. ~~Nog open: Dennie melden~~ Mail aan Dennie (cc Mahir) over SER-875 en SER-878 (Putten) als
+  concept in Gmail gezet, 15 december 2026 ([concept](concept-mail-dennie-ser-875-klaar.md)); versturen doet Losseny.
 
 ## 1. Wat er speelt
 
@@ -253,3 +254,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **11 december 2026** (mail van Dennie aan Sanne, 08:47, aparte draad; opgehaald door Claude): "voor nu geen aanmelding nodig, we regelen dit op afstand"; alleen akkoord om in te loggen ([mail](mail/2026-12-11-teamviewer-lv-en-chanel-dennie-aan-sanne.md)).
 - **15 december 2026** (gezegd door Losseny: *"sea huntress teamviewer is geupdate"*; Claude schreef): §1e, SER-875 bijgewerkt; in het portaal nog niet op klaar.
 - **15 december 2026** (Claude, op verzoek van Losseny): SER-875 op klaar in het portaal, met sluitopmerking; gedaan door Losseny en Mahir.
+- **15 december 2026** (Claude, op verzoek van Losseny): concept aan Dennie in Gmail over Sea Huntress en Putten klaar; daarmee ook de open melding van Putten uit §1b.
