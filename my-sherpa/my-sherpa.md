@@ -1487,6 +1487,6 @@ nog niet nagegaan.
     werk afstemmen met de klant of Dennie (dat is gebeurd).
   - **3. Projectdocumentatie MY Sherpa (portaal):** 2 plekken (Crew Door MD, Crew Door LD) en 6 apparaten (nieuwe NUC, oude
     NUC, 2 controllers, Entry-paneel in gebruik, reservepaneel) toegevoegd; geen wachtwoorden of codes. Fout van Claude: bij de
-    nieuwe NUC het merk "Intel" aangenomen; correctie mislukte door een 502 van het portaal, opnieuw proberen.
+    nieuwe NUC het merk "Intel" aangenomen; correctie eerst mislukt door een 502 van het portaal, daarna gelukt (merk leeg).
   - Volgende: 2 (nieuwe kennisartikelen) en 1 (artikelen van Dennie aanvullen).
 
