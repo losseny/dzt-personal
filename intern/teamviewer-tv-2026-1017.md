@@ -73,7 +73,7 @@ de opmerkingen op de tickets, en wat Losseny in de sessie zei.
 | SER-883 | Henz | **klaar** (8 december 2026) |
 | SER-878 | Putten | **klaar** (9 december 2026) |
 | SER-886 | MY Amara | wacht op iemand aan boord, of op Scott die het zelf laat doen |
-| SER-875 | MY Sea Huntress | toestemming gegeven; ~~nog zelf uitvoeren~~ **bijgewerkt** (gezegd door Losseny, 15 december 2026; §1e) |
+| SER-875 | MY Sea Huntress | toestemming gegeven; ~~nog zelf uitvoeren~~ **klaar** (bijgewerkt door Losseny en Mahir, 15 december 2026; §1e) |
 | SER-876, 884, 885 | MY Helios, MY Siran, MY Whisper | wacht op antwoord |
 | SER-881 | Circet | ~~wacht op antwoord~~ Circet kan niemand ter plaatse leveren, maar wil DZT aanmelden bij de winkels (Sanne, 10 december 2026, [mail](mail/2026-12-10-teamviewer-circet-antwoord-sanne.md)). **Keuze Losseny open:** laten aanmelden en met iemand van de winkel doen, of op afstand zonder vangnet |
 | SER-887 | MY Sherpa | de NUC's zijn offline (zie [../my-sherpa/my-sherpa.md](../my-sherpa/my-sherpa.md)) |
@@ -114,10 +114,11 @@ teamvieuwe van sea huntres op te pakken. ik wil hier ook scott en sanne bij doen
 ## 1e. Stand op 15 december 2026: Sea Huntress bijgewerkt
 
 - **SER-875 (MY Sea Huntress):** TeamViewer is bijgewerkt (gezegd door Losseny, 15 december 2026: *"sea huntress
-  teamviewer is geupdate"*). Wie het deed (Mahir was gevraagd, §1c), welke apparaten en welke versies: [onbekend].
-- **In het portaal** staat SER-875 op 15 december 2026 nog op wacht (klant), op naam van Losseny; de laatste opmerking is
-  van 8 december 2026 [gecontroleerd door Claude, 15 december 2026]. Nog te doen volgens de werkwijze (§2 en TV-08):
-  apparaten, oude en nieuwe versie in een opmerking, ticket op klaar, Dennie melden zodat hij de klant mailt. Niet gedaan.
+  teamviewer is geupdate"*). ~~Wie het deed: [onbekend]~~ Gedaan door Losseny en Mahir (gezegd door Losseny,
+  15 december 2026). Welke apparaten en welke versies: [onbekend], niet vastgelegd.
+- **In het portaal:** SER-875 op **klaar** gezet door Claude op verzoek van Losseny (15 december 2026: *"zet het ticket op
+  klaar"*), met een sluitopmerking (Gedaan / Status / Kennisbank). Daarvoor stond er al een eerdere opmerking van die dag;
+  die staat er dus dubbel in. Nog open: Dennie melden zodat hij de klant mailt (werkwijze §1a). Niet gedaan.
 
 ## 1. Wat er speelt
 
@@ -251,3 +252,4 @@ updaten, maar een moment plannen met iemand ter plaatse") kan bij geen klant dir
 - **11 december 2026** (mails van Sanne en Dennie, verwerkt door Claude): §1d, Circet nu op afstand bijwerken (besluit Dennie); ter plaatse pas met een servicecontract.
 - **11 december 2026** (mail van Dennie aan Sanne, 08:47, aparte draad; opgehaald door Claude): "voor nu geen aanmelding nodig, we regelen dit op afstand"; alleen akkoord om in te loggen ([mail](mail/2026-12-11-teamviewer-lv-en-chanel-dennie-aan-sanne.md)).
 - **15 december 2026** (gezegd door Losseny: *"sea huntress teamviewer is geupdate"*; Claude schreef): §1e, SER-875 bijgewerkt; in het portaal nog niet op klaar.
+- **15 december 2026** (Claude, op verzoek van Losseny): SER-875 op klaar in het portaal, met sluitopmerking; gedaan door Losseny en Mahir.
