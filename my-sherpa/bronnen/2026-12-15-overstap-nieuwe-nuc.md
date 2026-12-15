@@ -101,3 +101,18 @@ de utility op de nieuwe NUC sluiten; op de oude NUC (`.121`) de utility 4.3 verw
 Paxton, PX-7); pas dan de chief engineer vragen te wisselen. De oude NUC blijft daarvoor nodig: nog niet uitzetten
 (vraag van de CTO, 15:19).
 
+## De oude NUC: wat er met de rest gebeurt (15 december 2026)
+
+- **Gevraagd** door de CTO (groep, 15:19): *"Nice so we can decommission the old Nuc now?"*
+- **Gevraagd** door Dennie aan Losseny (doorgegeven door Losseny, 15 december 2026): eerst navragen wat de klant wil met de
+  tools en software die nog op de oude NUC staan.
+- **Gevonden** (Claude, uit de schermafdrukken van 15 december 2026): op het bureaublad van de oude NUC staan naast Paxton
+  onder meer programma's voor AMX, Crestron, Milestone, FLIR, Geolux, Synology en Veeam, en mappen met bestanden (onder
+  andere Alarm Logs en Net2Files). Wat er verder op de schijf staat: [onbekend].
+- **Bericht in de groep** (opgesteld door Claude, op aanwijzing van Losseny zonder losse namen; verstuurd door Losseny):
+
+> Before switching off the old NUC: there's other software and files on it besides Paxton. What would you like us to do with those? Move them to the new NUC, keep them on the old one, or are they no longer needed?
+
+Antwoord: [onbekend]. **Voorstel Claude:** de oude NUC daarna uitzetten en een paar weken bewaren; pas daarna de map
+`C:\DZT\` en de gebruikersexporten (namen en kaartnummers) verwijderen en de NUC afvoeren. Niet besloten.
+

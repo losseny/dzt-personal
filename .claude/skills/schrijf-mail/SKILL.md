@@ -68,6 +68,8 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   elke handeling. (Correctie 14 december 2026: *"wat ik ga doen korter maar krachtig maken"*; opnieuw 15 december 2026 bij het bericht in de
   groep: *"iets korter en krachtiger"*. **Regel:** berichten aan de boot standaard kort: wat klaar is, wat de volgende stap is,
   bedankt. Vier of vijf korte zinnen.)
+- **Geen opsomming van losse namen als een verzamelwoord genoeg is.** (Correctie 15 december 2026, bericht aan de boot:
+  *"je hoeft ze niet individueel te noemen"*.)
 - **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
   alleen op de oude nuc"*.)
 
@@ -137,3 +139,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **12 december 2026** (correctie Losseny bij het antwoord over de Evos-licentie): bij een nakijkvraag zeggen wat en hoe je nakeek.
 - **12 december 2026** (Losseny: *"pas die vier punten aan in de concepten en verbeter de mail skill zo nodig"*): regels over voorbeelden, bedragen en samenhang tussen mails; stap om concepten samen na te lopen.
 - **14 december 2026** (correcties Losseny bij de berichten aan de CTO van de Sherpa): gedaan werk niet als nog te doen; stappen kort maar krachtig; geen vraag waarvan het antwoord bekend is.
+- **15 december 2026** (correctie Losseny): geen losse namen opsommen als een verzamelwoord genoeg is.
