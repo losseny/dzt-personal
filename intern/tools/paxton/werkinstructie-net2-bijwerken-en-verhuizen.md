@@ -75,7 +75,7 @@ Status moet **Valid** zijn, met Paxton als ondertekenaar.
 | Stap | Wat | Waarom |
 |---|---|---|
 | K1 | **Alle tabbladen van de Net2 Server Configuration Utility** fotograferen (in het Startmenu soms "Net2 Configuration Utility"; inloggen als System engineer). Op 6.00: General, Database, Wiegand, TCP/IP Nodes, Net2Air Bridges, HTML Reports, Email, SMS, Diagnostics, Printer Options. Bij **TCP/IP Nodes** elke node aanklikken en van elke node de subtabbladen Configuration, IP Address Configuration en Advanced | Deze instellingen gaan niet mee in een kopie (runbook Dennie) |
-| K2 | **Triggers and Actions:** de lijst, en elke regel openen en **elke pagina** van de wizard fotograferen; bij de relaispagina de lijst **helemaal naar beneden scrollen** (anders mis je de actie) | Geen export mogelijk (de trainer); bij een probleem moet je ze kunnen nabouwen |
+| K2 | **Triggers and Actions:** de lijst fotograferen; daarna elke regel openen en **elke pagina** van de wizard fotograferen; bij de relaispagina de lijst **helemaal naar beneden scrollen** (anders mis je de actie) | Geen export mogelijk (de trainer); bij een probleem moet je ze kunnen nabouwen |
 | K3 | **Deuren:** per deur de instellingen (open-tijd, lezers) en of ze online zijn (groen vinkje) | Vergelijken na de update |
 | K4 | **Nulmeting:** `DZT-Net2Migrate-v1.0.ps1 -Phase Inventory -Label VOOR` en `DZT-Net2UserExport-v1.1.ps1 -AsSystem -OutFolder <eigen map>` (zie §7) | Met cijfers kunnen aantonen dat er niets verloren gaat |
 | K5 | **Diensten** in `services.msc`: SQL Server (NET2), Net2 Service, Net2 Client Service, andere Net2-diensten (bijvoorbeeld CrewBoard) | Op de Sherpa stond SQL op Handmatig |
@@ -130,7 +130,7 @@ Paxton). De nieuwe server krijgt het IP-adres van de oude, zodat alles wat naar 
 | B1.6 | Oude server naar het vrije adres (`ncpa.cpl` > Ethernet > IPv4: adres, masker, gateway, DNS); opnieuw verbinden. **Daarna** de nieuwe server naar het oude adres; opnieuw verbinden; `ipconfig` nakijken. Nooit twee keer hetzelfde adres | beide op hun nieuwe adres | oude `.80` naar `.121`, nieuwe `.120` naar `.80` |
 | B1.7 | Nieuwe server: firewallregel weg (`Remove-NetFirewallRule -DisplayName "DZT blokkeer ACU tot overstap"`), `Test-NetConnection` geeft **True**; SQL, Net2 Service, Net2 Client Service op **Automatisch** en starten | | |
 | B1.8 | Nieuwe server: Configuration Utility nalopen tegen K1 (commissioning mode en de rest); TCP/IP Nodes: de nodes aanvinken (of Detect/Add), Apply, Yes. De melding "Connection to server lost ... This application will now terminate" in de client hoort bij de herstart: OK, wachten, opnieuw openen | alle deuren groen; Firmware "Up to date" | de tweede node stond eerst op "Unknown", na opnieuw openen "Up to date" |
-| B1.9 | **Testen ter plaatse** (zoals A8), en daarna weer in de normale stand (bijvoorbeeld disarm) | alles werkt | chief engineer: arm-en sluit beide deuren, 3 kaartlezers, 2 exitknoppen, alarmen; disarm: deuren open |
+| B1.9 | **Testen ter plaatse** (zoals A8); daarna weer in de normale stand (bijvoorbeeld disarm) | alles werkt | chief engineer: arm-en sluit beide deuren, 3 kaartlezers, 2 exitknoppen, alarmen; disarm: deuren open |
 | B1.10 | Create copy op de nieuwe server, buiten de locatie; **nameting** met label `NA-MIGRATIE` (§7) en vergelijken | gelijke aantallen; de events zijn mee | gelijk; events +387 (de tests) |
 
 **Terugvallen** (niet nodig geweest): nieuwe server terug naar zijn eigen adres en Net2-diensten uit; oude server terug op
