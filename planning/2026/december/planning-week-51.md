@@ -26,6 +26,28 @@ vaste afspraken**; de volledige weekplanning nog maken (skill `weekplanning`).
 | Dennie op- en aanmerkingen geven op de opzet van eigen Milestone-trainingen (M9) | "volgende week is prima" | [../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md](../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md) |
 | **Mail van Dennie "Planning volgende week" bekijken:** beslissen of Losseny hier in week 51 aan wil werken (LV PC Hooftstraat al in week 51, Sherpa 2 middagen, DSV, Walrus, Neryx) en Dennie antwoorden. Besluit Losseny, 12 december 2026: *"Leg dit vast als taak dat ik volgende week even naar moet kijken of ik hier wil werken"* | week 51; Dennie is donderdagmiddag 17 december niet bereikbaar | [../../../intern/mail/2026-12-11-planning-volgende-week-lv-dsv-sherpa-walrus-dennie.md](../../../intern/mail/2026-12-11-planning-volgende-week-lv-dsv-sherpa-walrus-dennie.md) |
 
+## Mail van 14 en 15 december 2026: reageren of taak
+
+Opgesteld door Claude op 15 december 2026, na de opmerking van Losseny: *"je moet mails niet alleen vast leggen het doel is
+ook om erop te reageren en als er niet gelijk op gereageerd kan worden moet het als taak worden opgeslagen voor later om op
+te pakken of te beslissen wat we ermee gaan doen"*. Op 15 december 2026 was op geen van deze mails gereageerd (`in:sent`
+nagekeken; alleen het Sherpa-rapport is verstuurd). De uitkomsten "reageren" en "taak" zijn een **voorstel van Claude**,
+tenzij er "besluit Losseny" staat.
+
+| Mail | Gevraagd | Uitkomst | Termijn | Bron |
+|---|---|---|---|---|
+| Dennie: .NET-lek CVE-2026-142748 | Sea Huntress (SER-901, met contract) inplannen met "Ik pak hem op"; input op drie vragen (vaste dag of meteen; wie controleert na de update; wat mist in Service › Beveiliging) | **reageren** (input op de drie vragen) en **taak**: beslissen of Losseny SER-901 oppakt | uiterlijk donderdag 17 december 2026 | [../../../intern/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md](../../../intern/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md) |
+| Jona: coding conventions, keuzes 1 tot en met 14 | Losseny kiest per punt | **taak**: keuzes maken, daarna reageren aan Jona | niet genoemd | [../../../intern/mail/2026-12-14-coding-conventions-open-keuzes-jona.md](../../../intern/mail/2026-12-14-coding-conventions-open-keuzes-jona.md) |
+| Edwin: documenten kwaliteitssysteem HVC-tender | aan de stukken werken; nummer 10 tot en met 12 nakijken (stond "vóór 11 december") | **taak**: stukken 10 tot en met 12 nakijken; **reageren** aan Edwin dat het is opgepakt | 7 januari 2027 als DZT de tender wint | [../../../hvc/mail/2026-12-15-documenten-kwaliteitssysteem-edwin.md](../../../hvc/mail/2026-12-15-documenten-kwaliteitssysteem-edwin.md) |
+| Dennie: onderhoud LV in januari ("Regelen jullie dag?") en Chanel + LV combineren (aan Jona: twee of drie datums) | een dag in januari kiezen, met Jona en Mahir | **taak**: beschikbaarheid in januari aan Jona doorgeven | vóór januari | [../../../circet/mail/2026-12-14-onderhoud-lv-januari-circet-dennie.md](../../../circet/mail/2026-12-14-onderhoud-lv-januari-circet-dennie.md), [../../../circet/mail/2026-12-15-planning-onderhoud-chanel-en-lv-pc-hooft-dennie.md](../../../circet/mail/2026-12-15-planning-onderhoud-chanel-en-lv-pc-hooft-dennie.md) |
+| Dennie: kennismaking coach | of Losseny interesse heeft en in welke vorm | **taak**: beslissen (persoonlijk), daarna reageren aan Dennie | niet genoemd | [../../../intern/mail/2026-12-15-coach-kennismaking-doorgestuurd-dennie.md](../../../intern/mail/2026-12-15-coach-kennismaking-doorgestuurd-dennie.md) |
+| Dennie: certificaat cameraserver Putten | koppelen en testen; wie, niet verdeeld | **taak voor later** (besluit Losseny, 15 december 2026); eerst beslissen wie het doet | niet genoemd | [../../../putten/putten.md](../../../putten/putten.md) |
+| Dennie: test kerstkaart | afspelen nakijken, ook op de telefoon | **geen antwoord** (besluit Losseny, 15 december 2026) | | [../../../intern/mail/2026-12-15-kerstkaart-en-kerstgroet-test-dennie.md](../../../intern/mail/2026-12-15-kerstkaart-en-kerstgroet-test-dennie.md) |
+| Edwin aan Tata Steel: call om Jona en Losseny voor te stellen | aan Paul, Menno en Ali; Losseny in cc | geen actie: wachten op een voorstel voor de call | | [../../../tata-steel/mail/2026-12-14-contactpersonen-herinnering-edwin.md](../../../tata-steel/mail/2026-12-14-contactpersonen-herinnering-edwin.md) |
+| Jona en Dennie: Bitwarden | vragen van Jona aan Dennie; Dennie antwoordde; Losseny in cc | geen actie | | [../../../intern/mail/2026-12-14-bitwarden-jona-uitgezocht-en-antwoord-dennie.md](../../../intern/mail/2026-12-14-bitwarden-jona-uitgezocht-en-antwoord-dennie.md) |
+| Gert-Jan: "Het is gelukt bij iedereen" | niets | geen actie | | [../../../henz/mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md](../../../henz/mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md) |
+| Dennie: release notes portaal; kerstgroet aan klanten | niets (informatie) | geen actie | | [../../../intern/mail/2026-12-14-dzt-portaal-release-notes-14-december.md](../../../intern/mail/2026-12-14-dzt-portaal-release-notes-14-december.md) |
+
 ## Maandag 14 december: de Sherpa
 
 *Voorstel Claude; volgorde uit §2s.*
@@ -56,3 +78,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **15 december 2026** (Claude, op verzoek van Losseny: "zet de uren van vandaag bij"): 0:30 bijgeschreven (17:45 tot 18:10): SER-849 en projectdocumentatie Sherpa 0:15, kennisbank Paxton 0:15. Dinsdag nu 6:00 in het portaal; de week 13:45. Sea Huntress (SER-875) nog open. Niet ingediend.
 - **15 december 2026** (gezegd door Losseny: *"sea huntress was een uur rond 10:00"*): 1:00 bijgeschreven op Milestone upgrade + Care (MY Sea Huntress), Project Management: TeamViewer bijgewerkt met Mahir, SER-875 op klaar. Dinsdag nu 7:00 in het portaal; de week 14:45. Niet ingediend.
 - **15 december 2026** (Claude, na het ophalen van de mail): taak voor later: certificaat cameraserver Putten koppelen en testen ([../../../putten/putten.md](../../../putten/putten.md)); kerstkaart van Dennie: geen antwoord nodig (besluit Losseny).
+- **15 december 2026** (Claude, na de opmerking van Losseny dat een mail een reactie of een taak moet krijgen): per mail van 14 en 15 december 2026 de uitkomst vastgelegd (reageren, taak of geen actie).
