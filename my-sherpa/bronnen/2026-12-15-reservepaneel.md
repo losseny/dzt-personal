@@ -35,6 +35,9 @@ getest op 3.0 SR5 (de test kwam pas na 4.3).
 
 > Ready on my side. Could you swap them now? Unplug the current door phone and plug in the reserve panel in the same spot. Let me know when it's plugged in.
 
-**Nog open:** de utility op de oude NUC sluiten; op de nieuwe NUC nakijken dat SHERPA [7356108] weer Registered is; de
+**Nagekeken na het terugwisselen:** op de nieuwe NUC staat SHERPA [7356108] weer op **Registered** (gezegd door Losseny,
+15 december 2026: *"ja staat weer op registered"*).
+
+**Nog open:** of de utility op de oude NUC gesloten is: [onbekend]; de
 versie 4.02.16916 van het reservepaneel niet met een schermafdruk bevestigd; of het paneel in gebruik na het terugwisselen
 bellen en ontgrendelen nog doet (*"all ok"* van de chief engineer ging *waarschijnlijk* over het reservepaneel).
