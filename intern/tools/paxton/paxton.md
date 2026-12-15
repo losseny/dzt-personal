@@ -51,6 +51,7 @@ de boot, mails van Dennie over een klus). Dat blijft bij de klant, bijvoorbeeld
 
 | Bestand | Wat |
 |---|---|
+| [werkinstructie-net2-bijwerken-en-verhuizen.md](werkinstructie-net2-bijwerken-en-verhuizen.md) | **Werkinstructie** (versie 1, 15 december 2026): Net2 bijwerken van 6.00 naar v7 en v7 verhuizen naar een nieuwe server, op afstand; getest op de MY Sherpa (14 en 15 december 2026) |
 | [werkinstructie-entry-firmware-bijwerken.md](werkinstructie-entry-firmware-bijwerken.md) | **Werkinstructie** (versie 1, 11 december 2026): Entry-panelen bijwerken van 2.18 tot de nieuwste, op afstand vanaf de Net2-server; getest op de MY Sherpa |
 | [mail/2026-12-02-bevestiging-paxton-training-net2-lite.md](mail/2026-12-02-bevestiging-paxton-training-net2-lite.md) | Bevestiging van de inschrijving voor de training (verplaatst uit `intern/mail/`, 11 december 2026) |
 | [mail/2026-12-09-herinnering-training-net2-lite.md](mail/2026-12-09-herinnering-training-net2-lite.md) | Herinnering voor de training |
@@ -87,3 +88,4 @@ de boot, mails van Dennie over een klus). Dat blijft bij de klant, bijvoorbeeld
 - **11 december 2026** (Losseny 16:19): PX-7 gevraagd (het reservepaneel van de Sherpa). Ervaring: de melding "Completed" van 3.0 SR5 naar 3.1 SR1 kwam pas later binnen; eerst leek de update mislukt.
 - **11 december 2026** (Paxton 16:42): PX-7 beantwoord; nooit downgraden; één pc tegelijk ingelogd in de Entry-software.
 - **11 december 2026** (Losseny: "schrijf de werkinstructie"): werkinstructie voor het bijwerken van Entry, versie 1.
+- **15 december 2026** (Losseny: "werkinstructie voor Net2"): werkinstructie Net2 bijwerken en verhuizen, versie 1.
