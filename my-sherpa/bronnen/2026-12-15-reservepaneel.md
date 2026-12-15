@@ -1,7 +1,7 @@
 # Bron: het reservepaneel van Entry bijgewerkt, MY Sherpa, 15 december 2026
 
 - **Wat het is:** het bijwerken van het reservepaneel (touchscreen, serienummer **7540789**) van firmware 2.18 naar 4.02.16916,
-  vanaf de oude NUC (MY815-PAXTON, nu `10.1.33.121`), en de tests aan boord.
+  vanaf de oude NUC (MY815-PAXTON, nu `10.1.33.121`); daarna de tests aan boord.
 - **Gedaan door:** Losseny, via TeamViewer, dinsdag 15 december 2026, ongeveer 15:30 tot 16:30; aan boord de chief engineer
   (wisselde de panelen en testte). Vastgelegd door Claude. Berichten van de chief engineer geplakt door Losseny.
 - **Werkwijze** (zie [2026-12-15-overstap-nieuwe-nuc.md](2026-12-15-overstap-nieuwe-nuc.md), laatste deel): optie 1 van
