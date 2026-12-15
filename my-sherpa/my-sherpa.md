@@ -1467,3 +1467,4 @@ nog niet nagegaan.
 - **15 december 2026** (Losseny): afsluitend bericht in de groep van de boot verstuurd (verhuizing klaar, volgende: reservepaneel).
 - **15 december 2026** (Claude, op verzoek van Losseny): werkinstructie voor Net2 (bijwerken en verhuizen), versie 1: [../intern/tools/paxton/werkinstructie-net2-bijwerken-en-verhuizen.md](../intern/tools/paxton/werkinstructie-net2-bijwerken-en-verhuizen.md).
 - **15 december 2026** (besluit Losseny): Entry Configuration Utility 4.3 op de nieuwe NUC; paneel SHERPA [7356108] gezien, SIP Registered, instellingen intact.
+- **15 december 2026** (groep 15:17 tot 15:29): de CTO vraagt of de oude NUC weg kan (nog niet, nodig voor het reservepaneel); de chief engineer wisselt het reservepaneel op de aansluiting van het huidige paneel als wij klaar zijn (antwoord verstuurd).

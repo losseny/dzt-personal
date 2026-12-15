@@ -80,3 +80,24 @@ geïnstalleerd op de nieuwe NUC; ingelogd op site Default met de engineer code (
 **Regel vanaf nu** (Paxton, één pc tegelijk): de utility niet tegelijk openen op de oude en de nieuwe NUC; op de nieuwe NUC
 sluiten vóór het reservepaneel vanaf de oude NUC wordt bijgewerkt.
 
+## WhatsApp-groep 15:17 tot 15:29 en het reservepaneel
+
+Schermafdruk van Losseny ([whatsapp-1517-1529.jpg](2026-12-15-overstap/whatsapp-1517-1529.jpg)), letterlijk:
+
+- Losseny, 15:17: *"oke! Paxton now runs on the new NUC with the latest version. Everything is tested and working. The old NUC no longer controls the doors."*
+- CTO-Yacht Sherpa, 15:19: *"Nice so we can decommission the old Nuc now?"*
+- Losseny, 15:23: *"The net2 migration on the new nuc is complete. Now only entry for the panels. Oh remebered i still need to upgrade the reserve panel and that can be done on the old nuc. The last step"*
+- SherpaChiefEngineer, 15:27: *"The reserve door phone panel? Do you need me to plug that in?"*
+- Losseny, 15:28: *"Not yet. After i finish the the entry migration"*
+- SherpaChiefEngineer, 15:29: *"Copy. I will standby. When you do ask me to plug it in can i just plug it in where the current door phone is plugged?"*
+
+**Antwoord van Losseny** (opgesteld door Claude, verstuurd door Losseny):
+
+> Yes, that's the best way. Unplug the current door phone and plug the reserve panel in the same spot, they have the same IP address so they can't be connected at the same time. While it's swapped, the door intercom won't work. I'll let you know when I'm ready, then afterwards we swap them back.
+
+**Werkwijze reservepaneel** (voorstel Claude, 15 december 2026): wisselen op dezelfde aansluiting (geen adresconflict, zeker
+in VLAN 33); de intercom bij de deur werkt dan niet tot het terugwisselen; duur [onbekend]. Eerst aan onze kant klaarzetten:
+de utility op de nieuwe NUC sluiten; op de oude NUC (`.121`) de utility 4.3 verwijderen en 2.19 installeren (optie 1 van
+Paxton, PX-7); pas dan de chief engineer vragen te wisselen. De oude NUC blijft daarvoor nodig: nog niet uitzetten
+(vraag van de CTO, 15:19).
+
