@@ -1472,3 +1472,4 @@ nog niet nagegaan.
 - **15 december 2026** (Losseny): paneel in gebruik 7356108 op de nieuwe NUC weer Registered. Entry klaar: beide panelen 4.02.16916, utility op de nieuwe NUC. Open: de oude NUC (vraag van de CTO).
 - **15 december 2026** (op vraag van Dennie): de klant gevraagd wat er moet gebeuren met de andere software en bestanden op de oude NUC; antwoord open.
 - **15 december 2026** (chief engineer): de oude NUC voorlopig niet uitzetten; hij overlegt met de CTO, die het *waarschijnlijk* zelf regelt.
+- **15 december 2026** (Losseny: Dennie wees op de rapportagetool van het portaal; Claude maakte het): **rapport voor de klant** (Engels, lezer klant), concept in het portaal: stijldocument **33**, versie 1, 3 pagina's, controle groen, bij project MY Sherpa (716). Door de regels van het portaal geen leveranciersnamen (Paxton, Milestone) en geen IP-adressen. Nog nalezen door Losseny; versturen doet Losseny. Dennie is al ingelicht (gezegd door Losseny).

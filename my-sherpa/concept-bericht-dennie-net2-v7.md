@@ -2,8 +2,8 @@
 
 - **Wat het is:** verslag aan Dennie dat de Sherpa op Net2 v7 draait (fase D, stap 3 van §2s in [my-sherpa.md](my-sherpa.md)).
 - **Aan:** Dennie; kanaal (mail of app): [onbekend].
-- **Stand:** versie 2 (14 december 2026): de zin over de camera aangepast na het antwoord van de CTO; alleen de camera LD is
-  bekeken, dus enkelvoud (correctie Claude); **niet verstuurd**.
+- **Stand:** ~~versie 2 (14 december 2026), niet verstuurd~~ **vervallen** (15 december 2026): Losseny heeft Dennie zelf ingelicht
+  (gezegd door Losseny: *"ik heb dennie al gemeld"*).
 - **Na te lopen door Losseny vóór verzenden:** ~~of de kopie van v7 ook op kantoor staat~~ (bevestigd door Losseny,
   14 december 2026: *"ja, de kopie van v7 staat op kantoor"*); of de zin over de registerfout erin moet: open.
 - **Opmerkingen van Losseny:** nog geen.
