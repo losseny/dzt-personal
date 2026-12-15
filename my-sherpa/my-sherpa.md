@@ -1481,3 +1481,12 @@ nog niet nagegaan.
 - **15 december 2026** (Losseny: *"25:15 bij de tabel moet beter uitgelijnd worden"*, met schermafdruk): rapport **versie 7**, stijldocument **39** (vervangt 38), 5 pagina's, controle groen: het totaal als gewone laatste rij (de totaalregel van het portaal gebruikt een grote letter en brak "25:15" af); datums zonder jaar, met "Date (2026)" in de kop. Nog nalezen en versturen door Losseny.
 - **15 december 2026** (Losseny: "als bestand mailen", "geef het ook een betere naam"): rapport versie 7 als PDF in [rapport/](rapport/rapport.md); concept-mail aan Dennie in Gmail met de PDF als bijlage; versturen doet Losseny.
 - **15 december 2026** (Losseny: "verstuur hem"): mail met het servicerapport (versie 7) aan Dennie verstuurd (bericht `1a27a966c0a64926`). Naar de CTO: nog niet.
+- **15 december 2026** (besluit Losseny: kennis van Paxton en de Sherpa naar het portaal; volgorde 4, 3, 2, 1; artikelen van Dennie aanvullen):
+  - **4. SER-849:** afsluitende opmerkingen gezet (uitgebreid, en in de vorm Gedaan/Status/Kennisbank die het portaal eist
+    om te sluiten) en het ticket op **klaar** (besluit Losseny: *"zet hem op klaar"*). Het portaal meldde: geen servicecontract,
+    werk afstemmen met de klant of Dennie (dat is gebeurd).
+  - **3. Projectdocumentatie MY Sherpa (portaal):** 2 plekken (Crew Door MD, Crew Door LD) en 6 apparaten (nieuwe NUC, oude
+    NUC, 2 controllers, Entry-paneel in gebruik, reservepaneel) toegevoegd; geen wachtwoorden of codes. Fout van Claude: bij de
+    nieuwe NUC het merk "Intel" aangenomen; correctie mislukte door een 502 van het portaal, opnieuw proberen.
+  - Volgende: 2 (nieuwe kennisartikelen) en 1 (artikelen van Dennie aanvullen).
+
