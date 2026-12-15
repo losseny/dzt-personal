@@ -1458,3 +1458,4 @@ nog niet nagegaan.
 - **14 december 2026** (besluit Losseny): MFA bij de installatie van v7 op de nieuwe NUC uit; na de verhuizing aan de CTO voorleggen.
 - **14 december 2026** (Losseny): M0.4 klaar, v7 op de nieuwe NUC (Windows 11 24H2): MV-1 beantwoord. Volgende: M0.5 (de CTO: datum overstap, andere pc's met de Net2-client).
 - **14 december 2026** (Losseny: "leg het vast en merge maar"): proefimport P1 tot en met P5 als voorstel in §2t; MV-2 beantwoord; afsluitend bericht aan de CTO verstuurd met de vraag om de overstap morgen rond dezelfde tijd. Einde van de dag.
+- **15 december 2026** (Losseny deed het, Claude legde vast): **overstap naar de nieuwe NUC**: import (47,09 MB), oude NUC los en naar `.121`, nieuwe NUC op `.80`, beide deuren online op de nieuwe NUC; test door de chief engineer loopt ([bron](bronnen/2026-12-15-overstap-nieuwe-nuc.md)).
