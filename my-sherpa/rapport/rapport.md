@@ -7,4 +7,4 @@
 - **Vervangen:** [versie 6](2026-12-15-servicerapport-toegangscontrole-versie-6-vervangen.pdf) (stijldocument 38): het
   totaal van de uren brak af ("25:1"); per ongeluk eerst gedownload (Losseny, 17:38). Bewaard, niet gebruiken.
 - **Versies en wijzigingen:** zie het logboek van [../my-sherpa.md](../my-sherpa.md), 15 december 2026 (versie 1 tot en met 7).
-- **Mail aan Dennie:** concept in Gmail (15 december 2026, opgesteld door Claude, laatste zin weggelaten op aanwijzing van Losseny), bijlage "MY Sherpa - Service report access control - 15 Dec 2026.pdf" (versie 7). Versturen doet Losseny. Concept-id `r102653090429782838`.
+- **Mail aan Dennie:** concept in Gmail (15 december 2026, opgesteld door Claude, laatste zin weggelaten op aanwijzing van Losseny), bijlage "MY Sherpa - Service report access control - 15 Dec 2026.pdf" (versie 7). **Verstuurd** 15 december 2026 op verzoek van Losseny (*"verstuur hem"*), bericht `1a27a966c0a64926`, thread `1a27a948b34065db`.
