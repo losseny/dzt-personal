@@ -690,7 +690,8 @@ CTO voorleggen** (beveiligingskeuze van de klant); nakijken of MFA later in Net2
 **Niets te migreren** (Claude, 14 december 2026, uit de antwoorden van de trainer, 10 december 2026: *"The Entry
 configuration utility stores nothing, so there is nothing to export; Entry keeps working"* en *"In principe hoeft het niet
 opnieuw gekoppeld te worden"*). De instellingen staan op de panelen. De Entry Configuration Utility 4.3 op de nieuwe NUC is
-**optioneel** (alleen om daar later te beheren; één pc tegelijk ingelogd). Terugval als er toch iets wegvalt: de foto's van
+~~**optioneel**~~ **geïnstalleerd** op 15 december 2026 (besluit Losseny; ziet het paneel in gebruik, SIP Registered,
+firmware 4.02.16916). Eén pc tegelijk ingelogd. Terugval als er toch iets wegvalt: de foto's van
 B0 en het geëxporteerde adresboek (11 december 2026). Volgorde (gezegd door Losseny, 14 december 2026): eerst Net2, dan
 Entry.
 
@@ -1465,3 +1466,4 @@ nog niet nagegaan.
 - **15 december 2026** (Losseny draaide de scripts, Claude vergeleek): nameting NA-MIGRATIE op de nieuwe NUC: compleet, gelijk aan NA-V7. **Fase M1 klaar.** Open: execution policy nakijken op de nieuwe NUC; daarna fase M2 (reservepaneel, oude NUC) ([bron](bronnen/2026-12-15-nameting-na-migratie.md)).
 - **15 december 2026** (Losseny): afsluitend bericht in de groep van de boot verstuurd (verhuizing klaar, volgende: reservepaneel).
 - **15 december 2026** (Claude, op verzoek van Losseny): werkinstructie voor Net2 (bijwerken en verhuizen), versie 1: [../intern/tools/paxton/werkinstructie-net2-bijwerken-en-verhuizen.md](../intern/tools/paxton/werkinstructie-net2-bijwerken-en-verhuizen.md).
+- **15 december 2026** (besluit Losseny): Entry Configuration Utility 4.3 op de nieuwe NUC; paneel SHERPA [7356108] gezien, SIP Registered, instellingen intact.

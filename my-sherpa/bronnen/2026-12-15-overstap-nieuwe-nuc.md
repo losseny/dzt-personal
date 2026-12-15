@@ -65,3 +65,18 @@ Opgesteld door Claude, op aanwijzing van Losseny ingekort (*"iets korter en krac
 
 > Hi all, Paxton now runs on the new NUC with the latest version. Everything is tested and working. The old NUC no longer controls the doors. Next up is the spare intercom panel. Thanks for the help!
 
+## Entry Configuration Utility op de nieuwe NUC (15 december 2026)
+
+**Besluit Losseny, 15 december 2026:** *"ja ik wil het nu doen"* (voorstel Claude was: na het reservepaneel). Utility 4.3
+geïnstalleerd op de nieuwe NUC; ingelogd op site Default met de engineer code (in de kluis).
+
+| Wat | Gezien | Bron |
+|---|---|---|
+| Paneel | **SHERPA [7356108]** (het paneel in gebruik) | [schermafdruk 15:26](2026-12-15-overstap/entry-utility-sip-1526.jpg) |
+| SIP | Panel extension 222, Status **Registered**; het wachtwoordveld is leeg | idem |
+| Netwerk | IPv6 link-local actief; IPv4 vast `10.1.33.122`/24, gateway `.254`, DNS `10.1.12.10` en `.11`, "Address assigned ok" | [schermafdruk 15:27](2026-12-15-overstap/entry-utility-netwerk-1527.jpg) |
+| Firmware, site-instellingen (SIP-account, adresboek) | 4.02.16916; SIP-account en adresboek aanwezig | gezegd door Losseny: *"klopt"* |
+
+**Regel vanaf nu** (Paxton, één pc tegelijk): de utility niet tegelijk openen op de oude en de nieuwe NUC; op de nieuwe NUC
+sluiten vóór het reservepaneel vanaf de oude NUC wordt bijgewerkt.
+

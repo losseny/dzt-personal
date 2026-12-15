@@ -136,8 +136,18 @@ Paxton). De nieuwe server krijgt het IP-adres van de oude, zodat alles wat naar 
 **Terugvallen** (niet nodig geweest): nieuwe server terug naar zijn eigen adres en Net2-diensten uit; oude server terug op
 het oude adres, diensten aan, nodes aanvinken. Daarom de oude server **niet wissen** tot alles getest is.
 
-**Entry** hoeft niet mee: de Entry Configuration Utility slaat niets op, de instellingen staan op de panelen (de trainer).
-De utility op de nieuwe server installeren is optioneel; maar één pc tegelijk ingelogd.
+**Entry** hoeft niet gemigreerd te worden: de Entry Configuration Utility slaat niets op, de instellingen staan op de panelen
+(de trainer). **Wel de utility op de nieuwe server installeren**, anders kan na het uitzetten van de oude server niemand de
+panelen nog beheren (Paxton: lokaal, in hetzelfde VLAN, via IPv6):
+
+| Stap | Wat je doet | Klaar als | Ervaring op de Sherpa |
+|---|---|---|---|
+| B2.1 | De utility op de oude server sluiten (maar één pc tegelijk ingelogd, Paxton) | | |
+| B2.2 | Installer van de **nieuwste** utility (Windows-versie) naar de nieuwe server; Authenticode Valid; installeren als administrator | | 4.3 |
+| B2.3 | Openen, site kiezen, inloggen met de engineer code (in de kluis); niets aanpassen of bijwerken | | site Default, code van zes cijfers |
+| B2.4 | Per paneel nakijken: Information (firmware), Network (IPv4, IPv6), SIP (Registered); de site-instellingen (SIP-account, adresboek) | alles zoals vastgelegd | paneel 7356108: 4.02.16916, `.122`, Registered; adresboek en SIP-account aanwezig |
+
+Ziet de utility geen panelen: IPv6 op de netwerkkaart van de nieuwe server nakijken.
 
 ---
 
@@ -187,3 +197,5 @@ Get-ChildItem .\*.ps1 | Unblock-File
 
 - **15 december 2026** (Losseny vroeg, Claude schreef): versie 1, na de update (14 december) en de verhuizing (15 december)
   op de MY Sherpa.
+- **15 december 2026** (Losseny: "en entry dan moet die niet geinstalleerd worden??"): stap B2, de Entry-utility op de
+  nieuwe server.
