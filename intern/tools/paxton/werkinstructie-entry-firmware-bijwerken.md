@@ -180,3 +180,4 @@ een aparte vraag.
 ## Logboek
 
 - **11 december 2026** (Losseny vroeg; Claude schreef): versie 1, op basis van de update op de MY Sherpa.
+- **15 december 2026** (Claude): tweede keer gebruikt, voor het reservepaneel van de MY Sherpa (2.18 naar 4.02.16916, vanaf de oude server na het verwijderen van de utility 4.3 en het installeren van 2.19). Ervaring: met Net2 v7 belde het paneel op 2.19 wel maar ontgrendelde het de deur niet; na 4.3 wel ([bron](../../../my-sherpa/bronnen/2026-12-15-reservepaneel.md)).
