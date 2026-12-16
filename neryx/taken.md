@@ -250,6 +250,12 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - **Daarna Losseny:** de eerste upload; de kopie uit R2 terugzetten in een aparte testdatabase; Dennie melden zodra de eerste
   geplande nachtelijke run is gelukt én getest is dat een mislukte of gemiste run een melding naar support@dztechnologies.nl stuurt.
 - **Stand 11 december 2026:** wacht op Jona (bucket en token). Termijn: niet genoemd.
+- **Voorstel Losseny, 16 december 2026:** *"kan de back taken ook worden gemaak zonder kluis dan bewaren we tijdelijk de op
+  mijn machine en als de kluis er is dan gooien we het daarin"*. **Gevonden (Claude, 16 december 2026):** de kluis houdt het
+  niet tegen; de herstelsleutel staat al alleen op de Mac van Losseny (zie taak 2). Wat ontbreekt is de R2-bucket met token
+  (Jona; Jona werkt niet op 16 december 2026). Het token kan tijdelijk op dezelfde plek. Kanttekening: Dennie vroeg token en
+  sleutel in 1Password; tijdelijk anders bewaren aan Dennie melden. Zonder bucket kan al: PRO-1405 (schijf), de melding bij
+  een mislukte of te oude back-up, de timer klaarzetten. Nog niet besloten.
 
 ## Ideeën voor later (geen taak)
 

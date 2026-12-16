@@ -48,6 +48,10 @@ ingevuld (niet bekend).
 
 Lukt Henz niet in één dag, dan schuiven 4 tot en met 7 door, niet Henz en niet de WBSO.
 
+**Besluit Losseny, 16 december 2026:** *"mijn prio is wbso afkrijgen"*. De WBSO (nummer 3) gaat **vóór** Henz (1 en 2).
+Risico (gevonden, Claude): SER-902 en SER-900 hebben ook deadline 16 december 2026 (raming portaal 5:40 uur per ticket);
+lukt Henz niet meer vandaag, dan Dennie laten weten.
+
 **Gezegd door Losseny, 16 december 2026:** *"jona werkt niet vandaag"*. Gevolg: de weegbrug van HVC niet bij Jona; ~~in het
 bericht aan de interne groep gevraagd of Mahir ernaar kan kijken~~ (geschrapt 16 december 2026, Losseny: *"laaste zin is
 niet nodig mahir heeft al wat taken"*). **Open:** wie de weegbrug van HVC (kijkpost 8) bekijkt, of wanneer; Arne is
@@ -117,3 +121,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **16 december 2026** (Claude, besluit Losseny: *"wbso, leg het vast in de planning"*): dagplan voor woensdag 16 december 2026 (portaaltaken plus de WBSO); antwoord aan Dennie over het .NET-lek naar donderdag; monk-blokken op donderdag- en vrijdagochtend als voorstel.
 - **16 december 2026** (gezegd door Losseny): Jona werkt niet op 16 december 2026; weegbrug HVC als vraag aan Mahir in het groepsbericht.
 - **16 december 2026** (besluit Losseny): weegbrug HVC niet aan Mahir vragen (hij heeft al taken); open wie of wanneer.
+- **16 december 2026** (besluit Losseny): WBSO eerst, daarna Henz; groepsbericht aangepast.
