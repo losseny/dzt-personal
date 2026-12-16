@@ -18,7 +18,7 @@ Bepaal de week (maandag tot en met vrijdag) en het ISO-weeknummer. Haal daarna o
    helemaal: daar staan vaak nieuwe opdrachten in ("Wat ik van je vraag", "zet jij ...").
 3. **Het portaal:** `mijn_werk` (tickets, projecttaken, dev-items, deadlines, "wacht"). Open elk ticket met een deadline
    in de week met `werk_lezen` om te zien wat er echt gevraagd wordt.
-4. **De dossiers:** `acties-klanten.md`, de open acties in `<klant>/<klant>.md`, en de vorige weekplanning in
+4. **De dossiers:** `klanten/acties-klanten.md`, de open acties in `klanten/<klant>/<klant>.md`, en de vorige weekplanning in
    `planning/` (wat schoof door).
 5. **Vaste afspraken:** trainingen, overleggen, bezoeken, vrije dagen. Uit mail en dossiers, maar **altijd bij Losseny
    nagaan** voordat je ze inplant: een afspraak in een oud bestand kan vervallen zijn (zo bleek KNHS op 8 december 2026
@@ -49,7 +49,7 @@ Bestand: `planning/JJJJ/<maand>/planning-week-NN.md` (maand in kleine letters, b
    ticketsleutel, "besluit Losseny, datum").
 5. **Niet deze week**, **Nog op te helderen** (genummerd, met aan wie), **Logboek**.
 
-Links naar dossiers relatief (`../../../my-sherpa/my-sherpa.md`). Wijzigt de planning een dossier (bijvoorbeeld een
+Links naar dossiers relatief (`../../../klanten/my-sherpa/my-sherpa.md`). Wijzigt de planning een dossier (bijvoorbeeld een
 andere datum voor een klus), werk dat dossier ook bij met een logboekregel.
 
 ## 4. Controleren en melden

@@ -2,7 +2,7 @@
 
 - **Wat het is:** een automatische transcriptie (spraak naar tekst) van het gesprek na afloop van de Paxton-training in
   Breda, waarin Losseny (met Jona) de vragen uit de mail van Dennie
-  ([../../../../my-sherpa/mail/2026-12-09-vragen-paxton-training-dennie.md](../../../../my-sherpa/mail/2026-12-09-vragen-paxton-training-dennie.md)) aan de
+  ([../../../../klanten/my-sherpa/mail/2026-12-09-vragen-paxton-training-dennie.md](../../../../klanten/my-sherpa/mail/2026-12-09-vragen-paxton-training-dennie.md)) aan de
   trainer stelde.
 - **Wie / wanneer:** gesprek op donderdag 10 december 2026, eind van de middag; geplakt door Losseny in de sessie met
   Claude op 10 december 2026. Naam van de trainer: [onbekend].

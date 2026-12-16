@@ -6,7 +6,7 @@
 - **Waar het origineel staat:** Gmail, onderwerp "Concept WBSO-aanvraag 2027.1 (DZ Technologies BV)", thread-id
   `1a2659054777ee16`.
 - **Bijlagen:** `WBSO aanvraag 2027.1 (DZ Technologies BV)_C01.pdf` (169 KB), opgeslagen als
-  [../2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf](../2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf) (~~nog niet gelezen
+  [../aanvraag-2027/2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf](../aanvraag-2027/2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf) (~~nog niet gelezen
   door Claude~~ gelezen op 14 december 2026); drie afbeeldingen in de handtekening.
 - **Opgehaald door:** Claude, 11 december 2026, op verzoek van Losseny ("haal mijn mails op en laten we leg vast wat nog niet is
   vastgelegd").

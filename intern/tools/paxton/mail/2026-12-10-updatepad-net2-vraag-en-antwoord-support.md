@@ -26,7 +26,7 @@
   vastleggen").
 - **Verwant:** de vragen komen uit het advies van de trainer
   ([../bronnen/2026-12-10-paxton-training-antwoorden-trainer.md](../bronnen/2026-12-10-paxton-training-antwoorden-trainer.md));
-  het plan voor de update in [../../../../my-sherpa/my-sherpa.md](../../../../my-sherpa/my-sherpa.md) §2n en §2o; de
+  het plan voor de update in [../../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-11-plan-v7-oude-nuc.md](../../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-11-plan-v7-oude-nuc.md) §2n en §2o; de
   samenvatting van wat we over Paxton weten in [../paxton.md](../paxton.md).
 - **Waarom het hier staat:** het officiële antwoord van Paxton over het updatepad, de SDK in v7 en Net2 Entry. Het geldt
   voor elke Net2-klant van DZT, niet alleen voor de Sherpa (besluit Losseny, 11 december 2026: alles over Paxton in

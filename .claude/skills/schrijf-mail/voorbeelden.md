@@ -146,7 +146,7 @@ yes bedankt! Heb er zin in.
 
 ## 6. WhatsApp aan de boot (MY Sherpa, Engels)
 
-Bron: `my-sherpa/bronnen/2026-12-11-whatsapp-entry-en-net2-vandaag.md`.
+Bron: `klanten/my-sherpa/bronnen/2026-12-11-whatsapp-entry-en-net2-vandaag.md`.
 
 Hi! Quick update on the Paxton work.
 

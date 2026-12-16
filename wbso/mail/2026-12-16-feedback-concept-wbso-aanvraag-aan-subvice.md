@@ -6,12 +6,12 @@
 - **Waar het origineel staat:** Gmail, onderwerp "Re: Concept WBSO-aanvraag 2027.1 (DZ Technologies BV)", thread-id
   `1a2659054777ee16`, bericht `1a27ece8968459ff`.
 - **Bijlage:** `Tekstvoorstellen-WBSO-aanvraag-2027.1.docx`, hier
-  [../2026-12-16-tekstvoorstellen-wbso-aanvraag-2027.1.docx](../2026-12-16-tekstvoorstellen-wbso-aanvraag-2027.1.docx)
+  [../aanvraag-2027/2026-12-16-tekstvoorstellen-wbso-aanvraag-2027.1.docx](../aanvraag-2027/2026-12-16-tekstvoorstellen-wbso-aanvraag-2027.1.docx)
   (commit `04be5b8`). In Gmail nagegaan dat de bijlage is meegestuurd [gecontroleerd].
 - **Verstuurd en vastgelegd door:** Claude, 16 december 2026, op verzoek van Losseny ("verstuur de mail en leg het vast").
 - **Weggelaten:** de geciteerde eerdere mails.
 - **Waarom het hier staat:** de WBSO-aanvraag 2027. De besluiten achter de mail staan in
-  [../mail-6-thomas-feedback-concept-aanvraag.md](../mail-6-thomas-feedback-concept-aanvraag.md).
+  [../concepten/mail-6-thomas-feedback-concept-aanvraag.md](../concepten/mail-6-thomas-feedback-concept-aanvraag.md).
 
 ---
 

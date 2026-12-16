@@ -1,0 +1,95 @@
+# Index op ticketnummer
+
+Gemaakt door `scripts/ticket-index.py`; niet met de hand aanpassen. Dossiers staan vooraan, daarna mail en bronnen,
+dan de planning. De actuele stand van een ticket staat in het portaal.
+
+| Ticket | Komt voor in |
+|---|---|
+| PRO-40 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md) |
+| PRO-63 | [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-73 | [2026-11-30-encoder-en-cameracheck](klanten/aswf/mail/2026-11-30-encoder-en-cameracheck.md) |
+| PRO-1020 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
+| PRO-1021 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
+| PRO-1024 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md), [2026-12-02-uitnodiging-voorbereiding-en-stand-van-zaken](klanten/knhs/mail/2026-12-02-uitnodiging-voorbereiding-en-stand-van-zaken.md) |
+| PRO-1025 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
+| PRO-1041 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
+| PRO-1296 | [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-1299 | [2026-11-30-encoder-en-cameracheck](klanten/aswf/mail/2026-11-30-encoder-en-cameracheck.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-1303 | [concept-reactie-dennie-roadmap-v2](wbso/concepten/concept-reactie-dennie-roadmap-v2.md), [concept-reactie-dennie-roadmap](wbso/concepten/concept-reactie-dennie-roadmap.md) |
+| PRO-1308 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md) |
+| PRO-1317 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md) |
+| PRO-1321 | [concept-antwoord-dennie-licentie](klanten/evos/concept-antwoord-dennie-licentie.md), [evos](klanten/evos/evos.md) |
+| PRO-1322 | [concept-antwoord-dennie-licentie](klanten/evos/concept-antwoord-dennie-licentie.md), [evos](klanten/evos/evos.md) |
+| PRO-1368 | [planning-week-51](planning/2026/december/planning-week-51.md) |
+| PRO-1405 | [taken](development/neryx/taken.md), [planning-week-51](planning/2026/december/planning-week-51.md), [planning-week-50](planning/2026/december/planning-week-50.md) |
+| PRO-1408 | [taken](development/neryx/taken.md) |
+| PRO-1419 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md), [2026-12-02-uitnodiging-voorbereiding-en-stand-van-zaken](klanten/knhs/mail/2026-12-02-uitnodiging-voorbereiding-en-stand-van-zaken.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-1420 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-1448 | [jakub](intern/stage/jakub/jakub.md) |
+| PRO-1449 | [2026-12-11-logboek-encodertest-mahir](klanten/aswf/mail/2026-12-11-logboek-encodertest-mahir.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-1456 | [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| PRO-1457 | [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| PRO-1458 | [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md) |
+| PRO-1459 | [taken](development/neryx/taken.md), [jakub](intern/stage/jakub/jakub.md), [planning-week-50](planning/2026/december/planning-week-50.md) |
+| PRO-1486 | [klantdocumentatie](intern/klantdocumentatie/klantdocumentatie.md) |
+| PRO-1488 | [evos](klanten/evos/evos.md) |
+| PRO-1489 | [concept-antwoord-dennie-licentie](klanten/evos/concept-antwoord-dennie-licentie.md), [evos](klanten/evos/evos.md) |
+| PRO-1490 | [concept-antwoord-dennie-licentie](klanten/evos/concept-antwoord-dennie-licentie.md), [evos](klanten/evos/evos.md) |
+| PRO-1491 | [evos](klanten/evos/evos.md) |
+| SER-6 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-72 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
+| SER-79 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-82 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-95 | [2026-12-04-ser-339-bericht-dennie](klanten/my-sea-huntress/2026-12-04-ser-339-bericht-dennie.md) |
+| SER-133 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
+| SER-162 | [2026-12-10-poe-reboot-camera-pilot-sea-huntress](development/neryx/mail/2026-12-10-poe-reboot-camera-pilot-sea-huntress.md) |
+| SER-165 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
+| SER-228 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-281 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
+| SER-323 | [henz](klanten/henz/henz.md) |
+| SER-339 | [2026-12-04-ser-339-bericht-dennie](klanten/my-sea-huntress/2026-12-04-ser-339-bericht-dennie.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-02-welcome-to-neryx-guardian](klanten/my-sea-huntress/mail/2026-12-02-welcome-to-neryx-guardian.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-356 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-752 | [jakub](intern/stage/jakub/jakub.md), [2026-12-11-neryx-red-office-desktop-7-cameras](development/neryx/mail/2026-12-11-neryx-red-office-desktop-7-cameras.md) |
+| SER-783 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-792 | [jakub](intern/stage/jakub/jakub.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-819 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-824 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-829 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-841 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-845 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-848 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-849 | [logboek](klanten/my-sherpa/logboek.md), [2026-12-03-ser-849-paxton-net2](klanten/my-sherpa/2026-12-03-ser-849-paxton-net2.md), [my-sherpa](klanten/my-sherpa/my-sherpa.md), [2026-12-06-plan-week-50](klanten/my-sherpa/net2/eerdere-plannen/2026-12-06-plan-week-50.md), [klantdocumentatie](intern/klantdocumentatie/klantdocumentatie.md), [jakub](intern/stage/jakub/jakub.md), [2026-12-08-draaiboek-overstap](klanten/my-sherpa/net2/eerdere-plannen/2026-12-08-draaiboek-overstap.md), [2026-12-09-plan-van-aanpak](klanten/my-sherpa/net2/eerdere-plannen/2026-12-09-plan-van-aanpak.md), [2026-12-09-runbook-net2-migratie-nieuwe-nuc](klanten/my-sherpa/bronnen/2026-12-09-runbook-net2-migratie-nieuwe-nuc.md), [planning-week-50](planning/2026/december/planning-week-50.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-858 | [2026-12-04-monitoringmeldingen-wie-pakt-ze-op](intern/werkwijze/mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-860 | [jakub](intern/stage/jakub/jakub.md), [2026-12-11-neryx-red-office-desktop-7-cameras](development/neryx/mail/2026-12-11-neryx-red-office-desktop-7-cameras.md) |
+| SER-862 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-863 | [2026-12-04-monitoringmeldingen-wie-pakt-ze-op](intern/werkwijze/mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md), [2026-12-11-voorstel-tickets-sluiten-jona](intern/werkwijze/mail/2026-12-11-voorstel-tickets-sluiten-jona.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-864 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [INDEX](INDEX.md), [jakub](intern/stage/jakub/jakub.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md), [planning-week-50](planning/2026/december/planning-week-50.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-870 | [teamviewer](intern/teamviewer/teamviewer.md), [2026-12-07-cctv-kijkposten-dennie](klanten/hvc/mail/2026-12-07-cctv-kijkposten-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-871 | [jakub](intern/stage/jakub/jakub.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [teamviewer](intern/teamviewer/teamviewer.md) |
+| SER-872 | [teamviewer](intern/teamviewer/teamviewer.md), [jakub](intern/stage/jakub/jakub.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-873 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](klanten/my-sherpa/logboek.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md) |
+| SER-874 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md) |
+| SER-875 | [teamviewer](intern/teamviewer/teamviewer.md), [concept-mail-dennie-ser-875-klaar](intern/teamviewer/concept-mail-dennie-ser-875-klaar.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md), [jakub](intern/stage/jakub/jakub.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-876 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [teamviewer](intern/teamviewer/teamviewer.md), [jakub](intern/stage/jakub/jakub.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md) |
+| SER-877 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md) |
+| SER-878 | [teamviewer](intern/teamviewer/teamviewer.md), [concept-mail-dennie-ser-875-klaar](intern/teamviewer/concept-mail-dennie-ser-875-klaar.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [jakub](intern/stage/jakub/jakub.md), [logboek](intern/teamviewer/logboek.md), [putten](klanten/putten/putten.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [2026-12-09-teamviewer-antwoorden-putten-henz-amara](intern/teamviewer/mail/2026-12-09-teamviewer-antwoorden-putten-henz-amara.md), [planning-week-50](planning/2026/december/planning-week-50.md) |
+| SER-879 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md) |
+| SER-880 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md) |
+| SER-881 | [teamviewer](intern/teamviewer/teamviewer.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [jakub](intern/stage/jakub/jakub.md), [circet](klanten/circet/circet.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [2026-12-10-teamviewer-circet-antwoord-aan-sanne-concept](intern/teamviewer/mail/2026-12-10-teamviewer-circet-antwoord-aan-sanne-concept.md), [2026-12-10-teamviewer-circet-antwoord-sanne](intern/teamviewer/mail/2026-12-10-teamviewer-circet-antwoord-sanne.md), [2026-12-11-teamviewer-circet-volgende-actie-en-besluit-dennie](intern/teamviewer/mail/2026-12-11-teamviewer-circet-volgende-actie-en-besluit-dennie.md), [2026-12-11-teamviewer-lv-en-chanel-dennie-aan-sanne](intern/teamviewer/mail/2026-12-11-teamviewer-lv-en-chanel-dennie-aan-sanne.md) |
+| SER-882 | [teamviewer](intern/teamviewer/teamviewer.md), [jakub](intern/stage/jakub/jakub.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md), [logboek](klanten/my-sherpa/logboek.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md) |
+| SER-883 | [logboek](intern/teamviewer/logboek.md), [teamviewer](intern/teamviewer/teamviewer.md), [henz](klanten/henz/henz.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [2026-12-09-teamviewer-antwoorden-putten-henz-amara](intern/teamviewer/mail/2026-12-09-teamviewer-antwoorden-putten-henz-amara.md) |
+| SER-884 | [jakub](intern/stage/jakub/jakub.md), [teamviewer](intern/teamviewer/teamviewer.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md) |
+| SER-885 | [jakub](intern/stage/jakub/jakub.md), [teamviewer](intern/teamviewer/teamviewer.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md) |
+| SER-886 | [teamviewer](intern/teamviewer/teamviewer.md), [jakub](intern/stage/jakub/jakub.md), [logboek](intern/teamviewer/logboek.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [2026-12-09-teamviewer-antwoorden-putten-henz-amara](intern/teamviewer/mail/2026-12-09-teamviewer-antwoorden-putten-henz-amara.md) |
+| SER-887 | [teamviewer](intern/teamviewer/teamviewer.md), [logboek](klanten/my-sherpa/logboek.md), [klantdocumentatie](intern/klantdocumentatie/klantdocumentatie.md), [logboek](intern/teamviewer/logboek.md), [my-sherpa](klanten/my-sherpa/my-sherpa.md), [2026-12-09-plan-van-aanpak](klanten/my-sherpa/net2/eerdere-plannen/2026-12-09-plan-van-aanpak.md), [verkenning](klanten/my-sherpa/net2/verkenning.md), [planning-week-50](planning/2026/december/planning-week-50.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-888 | [knhs](klanten/knhs/knhs.md), [2026-12-13-neryx-al-geinstalleerd-dennie](klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md) |
+| SER-889 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-890 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-900 | [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-901 | [2026-12-15-dotnet-framework-cve-2026-142748-dennie](intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-902 | [henz](klanten/henz/henz.md), [2026-12-15-dotnet-framework-cve-2026-142748-dennie](intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| SER-913 | [knhs](klanten/knhs/knhs.md), [2026-12-15-dotnet-framework-cve-2026-142748-dennie](intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md) |
+| SER-914 | [2026-12-15-dotnet-framework-cve-2026-142748-dennie](intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md) |
+| SER-915 | [knhs](klanten/knhs/knhs.md) |
+| SER-917 | [knhs](klanten/knhs/knhs.md) |
+| SER-1727 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md) |

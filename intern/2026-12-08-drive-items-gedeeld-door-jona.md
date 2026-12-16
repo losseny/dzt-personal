@@ -14,7 +14,7 @@ bestanden staan in die mails en niet hier.
 | 11:59 | 33 items; het eerste heet "Walrus 021 - Lesscher Henz Saasveld MY AIR Report pre-..." (de rest staat niet in het voorbeeld) | bewerken | `1a2554ef04de5aab` | Henz (Lesscher, Saasveld) [onbekend] |
 | 12:00 | Document "Handleiding - Inloggen OT-portaal Externe Gebruikers" | bewerken | `1a2554fae16dea7c` | Tata Steel (OT-portaal) [onbekend] |
 | 12:00 | Document "DMZ_MobileServer_Handleiding" | bewerken | `1a255501db1c9df2` | [onbekend] |
-| 12:01 | Spreadsheet "MY Amara Documentation" | bewerken | `1a255509e19494ae` | MY Amara (TeamViewer-ronde, [teamviewer-tv-2026-1017.md](teamviewer-tv-2026-1017.md)) |
+| 12:01 | Spreadsheet "MY Amara Documentation" | bewerken | `1a255509e19494ae` | MY Amara (TeamViewer-ronde, [teamviewer/teamviewer.md](teamviewer/teamviewer.md)) |
 | 12:01 | "Handleiding - Inloggen OT-portaal Externe Gebruikers.pdf" | [onbekend] | `1a255510ee4d81d2` | idem als de handleiding hierboven |
 
 **Open:** waarom Jona deze items deelde, staat niet in de meldingen: **[onbekend]**. Vragen aan Jona als het nodig is.

@@ -8,9 +8,9 @@ met iemand aan boord voor de tests. Wat niet getest is, staat erbij.
 
 **Waarom dit bestand bestaat:** zodat een collega die er niet bij was dezelfde update en verhuizing kan doen, met dezelfde
 stappen, controles en valkuilen. Het verloop op de Sherpa staat in het dossier
-([../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md), §2s en §2t) en in de bronnen:
-[fase C, 14 december](../../../my-sherpa/bronnen/2026-12-14-fase-c-net2.md),
-[overstap, 15 december](../../../my-sherpa/bronnen/2026-12-15-overstap-nieuwe-nuc.md).
+([../../../klanten/my-sherpa/net2/plan-update-naar-v7.md](../../../klanten/my-sherpa/net2/plan-update-naar-v7.md), §2s en §2t) en in de bronnen:
+[fase C, 14 december](../../../klanten/my-sherpa/bronnen/2026-12-14-fase-c-net2.md),
+[overstap, 15 december](../../../klanten/my-sherpa/bronnen/2026-12-15-overstap-nieuwe-nuc.md).
 
 **Twee delen:**
 - **A. Bijwerken** op de bestaande server, van een oude versie naar v7.
