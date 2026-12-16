@@ -119,7 +119,7 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 
 1. Thread en eerdere mails lezen (Gmail), ook wat Losseny zelf schreef.
 2. Vragen wat Losseny wil zeggen, als dat niet al gezegd is.
-3. Concept schrijven in een bestand in dzt-personal (bij de klant of in `intern/`), met bovenaan de kop: wat het is, aan
+3. Concept schrijven in een bestand in dzt-personal (bij de klant of in `intern/<onderwerp>/`), met bovenaan de kop: wat het is, aan
    wie, waarop het reageert (thread-id), stand (versie, niet verstuurd) en de opmerkingen van Losseny per versie,
    letterlijk.
 4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`).
@@ -136,7 +136,7 @@ kopje. Een correctie die vaker terugkomt, wordt een regel.
 
 Dit is verplicht, niet optioneel. Losseny, 12 december 2026: *"De mail skill is heel belangrijk om te blijven updaten met
 dingen dat we vinden in het opstellen van mails."* Ook wat goed werkte, mag erin: de mail over de kluis (versie 6,
-12 december 2026, `intern/concept-mail-kluis.md`) vond Losseny *"heel erg goed"*; hij volgt de opbouw: wat Losseny wil,
+12 december 2026, `intern/kluis/concept-mail-kluis.md`) vond Losseny *"heel erg goed"*; hij volgt de opbouw: wat Losseny wil,
 wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 
 ## Logboek

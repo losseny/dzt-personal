@@ -14,20 +14,30 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 
 ## 2. Indeling
 
+**Begin bij [INDEX.md](INDEX.md)**: daar staat per klant en onderwerp welk bestand je nodig hebt.
+
 | Waar | Wat |
 |---|---|
-| `<klant>/<klant>.md` | Het dossier van de klant of klus: stand, wat gevraagd is, wat bekend is, vragen, plan, acties, logboek (voorbeeld: `my-sherpa/my-sherpa.md`) |
-| `<klant>/mail/JJJJ-MM-DD-onderwerp.md` | Een mail, letterlijk (datum = datum van de mail) |
-| `<klant>/bronnen/JJJJ-MM-DD-onderwerp.md` | Andere bronnen, letterlijk: WhatsApp, geplakte tekst, ticketopmerkingen die Losseny doorgaf |
-| `<klant>/JJJJ-MM-DD-<sleutel>-onderwerp.md` | Een ticket of projecttaak uit het portaal, letterlijk (voorbeeld: `henz/2026-12-03-ser-864-flapping-issues.md`) |
-| `intern/mail/` | Interne mail die niet bij één klant hoort |
+| `INDEX.md` | Waar vind ik wat. Bijwerken bij elke nieuwe map of elk nieuw dossier |
+| `klanten/<klant>/<klant>.md` | Het begin van het dossier: stand, open acties, en waar de rest staat (voorbeeld: `klanten/my-sherpa/my-sherpa.md`) |
+| `klanten/<klant>/<klus>/` | Bij een grote klus: een map per klus, met een bestand per onderwerp (opdracht, verkenning, plan); vervangen plannen in `eerdere-plannen/` |
+| `klanten/<klant>/logboek.md` | Het logboek, zodra het dossier is opgesplitst; daarvoor onderaan het dossier |
+| `klanten/<klant>/mail/JJJJ-MM-DD-onderwerp.md` | Een mail, letterlijk (datum = datum van de mail) |
+| `klanten/<klant>/bronnen/JJJJ-MM-DD-onderwerp.md` | Andere bronnen, letterlijk: WhatsApp, geplakte tekst, ticketopmerkingen die Losseny doorgaf |
+| `klanten/<klant>/JJJJ-MM-DD-<sleutel>-onderwerp.md` | Een ticket of projecttaak uit het portaal, letterlijk (voorbeeld: `klanten/henz/2026-12-03-ser-864-flapping-issues.md`) |
+| `klanten/acties-klanten.md` | De open acties bij klanten, op één lijst |
+| `intern/<onderwerp>/` | Een intern onderwerp (`teamviewer`, `kluis`, `klantdocumentatie`, `werkwijze`, `beveiliging`, `portaal`, `opleiding`, `ideeen`), met de mail erover in `intern/<onderwerp>/mail/` |
+| `intern/mail/` | Interne mail die bij geen onderwerp hoort |
 | `intern/tools/<tool>/` | Alles over een tool of leverancier dat bij geen klant hoort: mail met support en training, documentatie, kennisdeling, met een overzicht `<tool>.md` (sinds 11 december 2026; eerste: `intern/tools/paxton/`). Het klantwerk zelf blijft bij de klant, met een link hierheen |
 | `overleg/` | Verslagen van overleggen; de mail met het verslag in `overleg/mail/` |
-| `neryx/`, `wbso/` | Eigen taken en mailconcepten over Neryx en de WBSO (de analyse zelf staat in de roadmap) |
+| `neryx/` | Eigen taken en mail over Neryx (de analyse zelf staat in de roadmap) |
+| `wbso/` | `aanvraag-2027/` (de aanvraag), `concepten/` (mails van Losseny), `mail/` (binnengekomen), `roadmap-wbso-2027/` |
 | `stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
 | `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
-| `acties-klanten.md` | De open acties bij klanten, op één lijst |
-| `mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum: wat er gevraagd is en of het op Losseny staat in het portaal |
+| `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum (skill `mails-ophalen`) |
+
+**Eén onderwerp per bestand.** Gaat een bestand over meer dan één onderwerp, of staat er een plan in dat een ouder plan
+vervangt, splits het dan (skill `dossier-opruimen`). Splitsen is verplaatsen: de tekst en de §-nummers blijven gelijk.
 
 Een nieuwe klant krijgt een map met een korte naam in kleine letters (`my-sherpa`, `tata-steel`). Is het onduidelijk waar
 iets hoort: vraag het, en zet het niet in de hoofdmap.
@@ -49,7 +59,8 @@ besloot, en **wanneer** (absolute datum). Houd de soorten uit elkaar en schrijf 
 - **Geen emoji's.** Zekerheid met tekst: `[gecontroleerd]`, `[onbekend]`, *waarschijnlijk*. Status met woorden: "open",
   "niet gestart", "klaar".
 - **Niets weggooien.** Fout of vervallen: ~~doorstrepen~~ met datum, wie en waarom.
-- Een dossier heeft bovenaan "Stand" en "Waarom dit bestand bestaat", en onderaan een **Logboek**.
+- Een dossier heeft bovenaan "Stand" en "Waarom dit bestand bestaat", en onderaan (of in `logboek.md`) een **Logboek**.
+  Verandert de stand, werk dan ook de regel "Stand" bovenaan bij, niet alleen het logboek.
 - Eén feit op één plek; verwijs met een relatieve link in plaats van te kopiëren.
 - Technische stappen uit algemene kennis (niet nagegaan voor deze klant) markeren als "algemene kennis, niet
   gecontroleerd". Kennisartikelen uit het portaal met de status "Ongetest" altijd zo noemen.
@@ -109,7 +120,7 @@ Vanuit de hoofdmap van dzt-personal:
 
 ```bash
 # links (relatieve links naar .md-bestanden)
-find . -path ./.git -prune -o -name '*.md' -print | while read f; do d=$(dirname "$f"); grep -o '](\([^)#]*\.md\)' "$f" | sed 's/](//' | while read l; do case "$l" in http*) continue;; /*) t="$l";; *) t="$d/$l";; esac; [ -f "$t" ] || echo "KAPOT: $f -> $l"; done; done; echo links-ok
+git ls-files -co --exclude-standard '*.md' | while read f; do d=$(dirname "$f"); grep -o '](\([^)#]*\.md\)' "$f" | sed 's/](//' | while read l; do case "$l" in http*) continue;; /*) t="$l";; *) t="$d/$l";; esac; [ -f "$t" ] || echo "KAPOT: $f -> $l"; done; done; echo links-ok
 
 # emoji's
 python3 -I -c "
@@ -120,8 +131,8 @@ print('emoji:', {f:c for f,c in n.items() if c})"
 ```
 
 Uitzondering: letterlijke bronnen (`*/mail/`, `*/bronnen/`, ticketkopieën) worden niet aangepast; tekens daarin tellen
-niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-sherpa-opdracht.md` (lege vakjes) en
-`port-of-rotterdam/mail/2026-12-04-incident-inc0225752-laptops-verdwenen.md`.
+niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03-ticket-sherpa-opdracht.md` (lege vakjes) en
+`klanten/port-of-rotterdam/mail/2026-12-04-incident-inc0225752-laptops-verdwenen.md`.
 
 ## 11. Skills
 
@@ -129,6 +140,10 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 |---|---|
 | `weekplanning` | "Maak de planning voor komende week", "zet de weekplanning op"; ook de **dagafsluiting** per dag (wat gedaan, deels, niet gedaan en waarom) |
 | `verwerk-klantbron` | Er komt een mail, ticket of bericht over een klant of klus binnen: "verwerk dit", "ik kreeg dit van Dennie", een ticketsleutel |
+| `mails-ophalen` | "Haal mijn mails binnen": elke mail vastleggen op de juiste plek, en per mail een reactie, een taak of geen actie |
+| `wat-staat-open` | "Wat heb ik nog open", "welke taken hadden we voor Jakub": alleen lezen, uit het portaal, de planning, de dossiers en de mail |
+| `klus-op-afstand` | Een klus bij een klant plannen, stap voor stap uitvoeren, nameten en afronden (update, installatie, verhuizing) |
+| `dossier-opruimen` | Een bestand is te lang, gaat over meerdere onderwerpen, of er moet iets verplaatst of hernoemd worden |
 | `uren-van-de-dag` | "Maak mijn uren", "wat heb ik gisteren gedaan", uren voor een dag of week (bronnen: de chats met Claude, commits, verstuurde mail, het portaal, de planning) |
 | `schrijf-mail` | Een mail, antwoord of WhatsApp-bericht namens Losseny opstellen of verbeteren, in zijn eigen stijl (niet AI-achtig); met voorbeelden van zijn eigen mails |
 
@@ -143,3 +158,4 @@ niet mee. Op 6 december 2026 gold dat voor `my-sherpa/bronnen/2026-12-03-ticket-
 - **11 december 2026** (besluit Losseny: *"maak in intern een folder genaamd tools en dan paxton. en dan alles gerelateerd aan paxton zet je daar"*; Claude schreef): `intern/tools/<tool>/` toegevoegd aan de indeling in §2.
 - **11 december 2026** (gezegd door Losseny: *"ik begeleid zijn stage"*): Losseny begeleidt de stage van Jona; map `stage/jona/` met de BPV-opdrachten.
 - **12 december 2026** (Losseny vroeg: *"eerst de skill en dan kunnen we het gelijk testen en verbeteren waar nodig"*; Claude schreef): skill `schrijf-mail` met voorbeelden van eigen mails van Losseny.
+- **16 december 2026** (Losseny vroeg om meer structuur: *"beter orgenaisern onder folders en sub folders en dingen beter groeperen"*; Claude deed het): `klanten/`, `intern/<onderwerp>/` en `INDEX.md` in §2, de regel "één onderwerp per bestand", en de skills `mails-ophalen`, `wat-staat-open`, `klus-op-afstand` en `dossier-opruimen`.

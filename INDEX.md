@@ -1,0 +1,55 @@
+# Waar vind ik wat
+
+Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin staat de stand en waar de rest staat.
+
+| Ik zoek | Ga naar |
+|---|---|
+| Wat moet ik deze week doen | [planning/2026/december/planning-week-51.md](planning/2026/december/planning-week-51.md) (per week een bestand) |
+| Open acties bij klanten | [klanten/acties-klanten.md](klanten/acties-klanten.md) |
+| Iets over een klant | `klanten/<klant>/` |
+| Mijn taken voor Neryx | [neryx/taken.md](neryx/taken.md) |
+| De WBSO | `wbso/` |
+| Een verslag van een overleg | `overleg/` |
+| Wat er in de mailbox stond op een datum | `planning/mail-overzicht/` |
+
+## Klanten
+
+| Klant | Dossier | Waarover |
+|---|---|---|
+| MY Sherpa | [my-sherpa.md](klanten/my-sherpa/my-sherpa.md) | Paxton Net2 en Entry |
+| Henz | [henz.md](klanten/henz/henz.md) | ruis in de monitoring, flapping issues (SER-864) |
+| KNHS | [knhs.md](klanten/knhs/knhs.md) | upgrade XProtect 2026 R2 |
+| Circet | [circet.md](klanten/circet/circet.md) | onderhoud Louis Vuitton en Chanel |
+| Evos | [evos.md](klanten/evos/evos.md) | camera CAM14, Milestone-licentie |
+| Harlem | [harlem.md](klanten/harlem/harlem.md) | fouten in Milestone, fobs |
+| Putten | [putten.md](klanten/putten/putten.md) | SQL-update, certificaat cameraserver |
+| Zonder dossier, alleen mail of een ticket | `klanten/aswf/`, `klanten/hvc/`, `klanten/my-sea-huntress/`, `klanten/port-of-rotterdam/`, `klanten/tata-steel/` | |
+
+## Intern
+
+| Onderwerp | Waar |
+|---|---|
+| TeamViewer-lek en toegang op afstand | [intern/teamviewer/teamviewer.md](intern/teamviewer/teamviewer.md) |
+| Kluis (Bitwarden, wachtwoorden) | [intern/kluis/onderzoek-bitwarden-en-passbolt.md](intern/kluis/onderzoek-bitwarden-en-passbolt.md), [mail van Losseny](intern/kluis/concept-mail-kluis.md) |
+| Klantdocumentatie (Drive, portaal) | [intern/klantdocumentatie/klantdocumentatie.md](intern/klantdocumentatie/klantdocumentatie.md) |
+| Werkwijze: monitoring, tickets sluiten, stand-up, coding conventions | `intern/werkwijze/` |
+| Beveiliging: ISO 27001, .NET-lek | `intern/beveiliging/` |
+| DZT-portaal: release notes, huisstijl | `intern/portaal/` |
+| Opleiding: Milestone-trainingen, workshops | `intern/opleiding/` |
+| Paxton: kennis en werkinstructies | [intern/tools/paxton/paxton.md](intern/tools/paxton/paxton.md) |
+| Ideeën | `intern/ideeen/` |
+| Overige interne mail | `intern/mail/` |
+
+## WBSO
+
+| Wat | Waar |
+|---|---|
+| De aanvraag 2027.1 en de tekstvoorstellen | `wbso/aanvraag-2027/` |
+| Mails van Losseny over de WBSO (concepten en verstuurd) | `wbso/concepten/` |
+| Binnengekomen mail | `wbso/mail/` |
+| De vraagstukken | [wbso/Neryx-WBSO-vraagstukken.md](wbso/Neryx-WBSO-vraagstukken.md) |
+| De roadmap voor SubVice | [wbso/roadmap-wbso-2027/README.md](wbso/roadmap-wbso-2027/README.md) |
+
+## Stage
+
+[Jakub](stage/jakub/jakub.md) · [Jona](stage/jona/jona.md)

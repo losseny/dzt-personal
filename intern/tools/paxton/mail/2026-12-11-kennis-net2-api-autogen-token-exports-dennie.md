@@ -15,7 +15,7 @@
 - **Verwant:** het antwoord van Paxton-support van dezelfde ochtend
   ([2026-12-10-updatepad-net2-vraag-en-antwoord-support.md](2026-12-10-updatepad-net2-vraag-en-antwoord-support.md)): de
   SDK werkt niet meer met v7. Dennie noemt hier de "OEM SDK" bij v7; wat die in v7 nog kan, staat in het eerste artikel
-  (niet gelezen door Claude op 11 december 2026). Het Sherpa-dossier: [../../../../my-sherpa/my-sherpa.md](../../../../my-sherpa/my-sherpa.md).
+  (niet gelezen door Claude op 11 december 2026). Het Sherpa-dossier: [../../../../klanten/my-sherpa/my-sherpa.md](../../../../klanten/my-sherpa/my-sherpa.md).
 - **Waarom het hier staat:** het gaat over Paxton Net2 in het algemeen, niet over één klant (besluit Losseny, 11 december
   2026: alles over Paxton in `intern/tools/paxton/`).
 

@@ -23,7 +23,7 @@
   volgende week is prima."
 - M10: Dennie, "Nieuw in het portaal: het teambord en de morning sync", 6 december 2026, 13:30.
 - Portaal: `mijn_werk` op 6 december 2026 (SER-849, SER-864 en de Neryx-taken).
-- Sherpa: [my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2e.
+- Sherpa: [../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-06-plan-week-50.md](../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-06-plan-week-50.md) §2e.
 - Gezegd door Losseny, 6 december 2026: niet naar KNHS; de Paxton-training staat los van Sherpa; de CTO zegt geen haast,
   wel deze week afronden.
 
@@ -48,7 +48,7 @@ Tijdsverschil met de MY Sherpa: Nederland min 6 uur. Contact met de boot dus van
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
 | 08:30 tot 09:00 | Dennie antwoorden op M1: ja, Sherpa vandaag gestart (verkenning), overstap woensdagavond als het klaar is. Teambord in het portaal aanzetten (proefweek) | M1; M4 (proefweek) |
-| 09:00 tot 11:00 | **WBSO:** ~~de nieuwe PDF's lezen (vooral T4, T5 en de box)~~ **klaar** (gezegd door Losseny, 7 december 2026; in de roadmap commit `54a9d8f`, bronnen B46 tot en met B48); ~~de branch `verwerking-dennie-6dec` in dzt-roadmap samenvoegen~~ **klaar** (zit in main volgens de lokale stand van de roadmap-repo, 7 december 2026); ~~Thomas mailen met de vragen voor SubVice, Dennie in cc~~ de mail aan Thomas staat klaar ([../../../wbso/mail-4-thomas-subvice-vragen.md](../../../wbso/mail-4-thomas-subvice-vragen.md)); ~~na akkoord van Dennie versturen~~ **versturen**: Dennie gaf op 7 december 2026 de vrije hand (M7); **verstuurd op 7 december 2026** | M4 (Dennie, punt 1 tot en met 3); besluit Losseny, 6 december 2026: maandagochtend |
+| 09:00 tot 11:00 | **WBSO:** ~~de nieuwe PDF's lezen (vooral T4, T5 en de box)~~ **klaar** (gezegd door Losseny, 7 december 2026; in de roadmap commit `54a9d8f`, bronnen B46 tot en met B48); ~~de branch `verwerking-dennie-6dec` in dzt-roadmap samenvoegen~~ **klaar** (zit in main volgens de lokale stand van de roadmap-repo, 7 december 2026); ~~Thomas mailen met de vragen voor SubVice, Dennie in cc~~ de mail aan Thomas staat klaar ([../../../wbso/concepten/mail-4-thomas-subvice-vragen.md](../../../wbso/concepten/mail-4-thomas-subvice-vragen.md)); ~~na akkoord van Dennie versturen~~ **versturen**: Dennie gaf op 7 december 2026 de vrije hand (M7); **verstuurd op 7 december 2026** | M4 (Dennie, punt 1 tot en met 3); besluit Losseny, 6 december 2026: maandagochtend |
 | 11:00 tot 11:45 | **Jona antwoorden** op zijn voorstel voor Bitwarden; meteen vragen waar de sleutels nu horen (1Password of Bitwarden, zie "Nog op te helderen"). Met Jona ook kort het voorstel van Dennie bespreken om Client Guardian 0.5.0 te testen (M8), en samen Dennie antwoorden | M6; besluit Losseny, 6 december 2026: naar maandag |
 | 11:45 tot 12:30 | **Neryx-back-up, alleen kijken:** loopt de back-up nog (laatste object in R2, datum, grootte); hoeveel schijfruimte is er nog en wanneer is die vol | M3 ("de back-up als eerste"); PRO-1405, PRO-1456 |
 | 13:00 tot 15:00 | **Sherpa-verkenning, alleen kijken:** via TeamViewer op beide NUC's; versies, licentie, IP-instellingen, welke ACU's online staan, stand van de nieuwe NUC; uitzoeken hoe Net2 een back-up maakt en terugzet; SER-849 bijwerken. **Geen back-up nodig zolang er niets verandert** (besluit Losseny, 6 december 2026) | §2e fase 0 |
@@ -139,7 +139,7 @@ over de regie; rollen van het team in de CLAUDE.md; de dagafsluiting in de plann
 - **TeamViewer-ronde:** Putten op klaar (SER-878); Gert-Jan van Henz geantwoord (12:31); MY Amara met Scott afgestemd
   (12:24, 14:20), besluit om te wachten.
 - **Evos CAM14:** het 48VDC-aansluitblokje gevonden (mail aan Dennie 13:00); Edwin regelt de levering. Zie
-  [../../../evos/evos.md](../../../evos/evos.md).
+  [../../../klanten/evos/evos.md](../../../klanten/evos/evos.md).
 
 **Aanvulling op de dagafsluiting van woensdag 9 december** (*opgesteld door Claude op 11 december 2026*, uit de chats van
 9 december 2026 na 14:30, de commits en de verstuurde mail; de dagafsluiting hierboven was om 14:22 geschreven):
@@ -150,7 +150,7 @@ over de regie; rollen van het team in de CLAUDE.md; de dagafsluiting in de plann
 
 **Ongepland gedaan na 14:30:**
 - **Uren van 8 en 9 december** in het portaal (tot 14:30; 14 regels).
-- **Sherpa:** zie de tabel hierboven; alles in [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2k, §2l
+- **Sherpa:** zie de tabel hierboven; alles in [../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-09-runbook-dennie-gaat-voor.md](../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-09-runbook-dennie-gaat-voor.md) §2k, §2l
   en "Zijstap C1".
 - Het adres van Evos Rotterdam opgezocht (15:27, aparte chat).
 
@@ -165,7 +165,7 @@ verstuurde mail. De training zelf staat niet in de chats.*
 
 | Gepland | Stand | Waarom niet / volgende stap |
 |---|---|---|
-| Paxton-training Net2 Lite in Breda, 08:15 tot 16:30 | **gedaan** (met Jona); na afloop de vragen van Dennie aan de trainer gesteld | De antwoorden staan in [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2m; de slides komen als pdf |
+| Paxton-training Net2 Lite in Breda, 08:15 tot 16:30 | **gedaan** (met Jona); na afloop de vragen van Dennie aan de trainer gesteld | De antwoorden staan in [../../../klanten/my-sherpa/net2/antwoorden-van-paxton.md](../../../klanten/my-sherpa/net2/antwoorden-van-paxton.md) §2m; de slides komen als pdf |
 
 **Ongepland gedaan ('s avonds, 18:59 tot 22:28):**
 - **Mail** binnengehaald en vastgelegd: de vragen voor de training, Circet (Sanne), de drempels bij Henz (HZ-02), de
@@ -180,7 +180,7 @@ verstuurde mail. De training zelf staat niet in de chats.*
 - **Henz:** de drempels van Neryx in de code uitgezocht (HZ-02); antwoord aan Dennie als concept, gepland voor 11 december
   2026, 08:00 (aparte chat).
 - **TeamViewer:** Mahir gevraagd voor de Sea Huntress; Amara zonder iemand aan boord (besluit Losseny) en Circet zodra Sanne
-  toegang geeft ook bij Mahir; concept-antwoord aan Sanne (aparte chat; [../../../intern/teamviewer-tv-2026-1017.md](../../../intern/teamviewer-tv-2026-1017.md) §1c).
+  toegang geeft ook bij Mahir; concept-antwoord aan Sanne (aparte chat; [../../../intern/teamviewer/teamviewer.md](../../../intern/teamviewer/teamviewer.md) §1c).
 
 **Nog open uit deze dagen:** de reactie op de draft-PR's van de Server Guardian (toezegging aan Dennie, M2); Neryx punt 2
 en 3 (PRO-1457); ~~de uren van 9 december na 14:30~~ ~~en van 10 december~~ (beide in het portaal gezet, 11 december 2026); de stand "nog niet verstuurd" bij bron B53 in
@@ -192,16 +192,16 @@ en 3 (PRO-1457); ~~de uren van 9 december na 14:30~~ ~~en van 10 december~~ (bei
 **Nieuw op 11 december 2026, 09:36** (antwoord Paxton-support; vastgelegd door Claude): **niet naar v7**, want de SDK, en
 daarmee CrewBoard, werkt niet met v7. Advies van Paxton: 6.00 naar 6.07.13622 naar **6.09**. G1 is daarmee beantwoord, maar
 het doel van U3 en U4 verandert. Dennie gaf op 10 december 2026 akkoord op v7, dus eerst Dennie laten weten (SH-15). Zie
-[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2o. Dennie zette een agenda-afspraak "Sherpa paxton
+[../../../klanten/my-sherpa/net2/antwoorden-van-paxton.md](../../../klanten/my-sherpa/net2/antwoorden-van-paxton.md) §2o. Dennie zette een agenda-afspraak "Sherpa paxton
 upgrade" van 12:00 tot 18:30 (uitnodiging 10 december 2026, 23:09).
 
 **Bijgesteld op 11 december 2026, rond 11:30** (gezegd door Losseny: iemand aan boord om 07:30 EST, voorbereiding nog niet
 gedaan): ga of geen ga rond 12:00; U1 tot en met U4 vóór 13:30; U5 en U6 om 13:30. Het volledige plan staat in
-[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2p; de tabel hieronder is verouderd.
+[../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-11-plan-6-09.md](../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-11-plan-6-09.md) §2p; de tabel hieronder is verouderd.
 
 **Bijgesteld op 10 december 2026** (besluit Losseny: "morgen toch updaten"; strakker gemaakt op aanwijzing van Losseny:
 "een bericht versturen gaat niet 1 uur lang duren"; de roadmap voor SubVice is al op 10 december 2026 verstuurd; uitwerking Claude, zie
-[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2n):
+[../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-11-plan-v7-oude-nuc.md](../../../klanten/my-sherpa/net2/eerdere-plannen/2026-12-11-plan-v7-oude-nuc.md) §2n):
 
 | Tijd | Wat | Toezegging of vraag |
 |---|---|---|
@@ -230,10 +230,10 @@ alles is "ongepland gedaan".
 - Openstaand werk en mail nagelopen; zes antwoorden opgesteld, samen nagelopen en aan het eind van de middag verstuurd: klantdocumentatie
   (Dennie), kluis (Jona en Dennie), monitoringmeldingen (Dennie), tickets sluiten (Jona en allen), Evos-licentie
   (Dennie), RAM-drempel Henz (Dennie).
-- Klantdocumentatie besproken en vastgelegd: [../../../intern/klantdocumentatie-bespreking.md](../../../intern/klantdocumentatie-bespreking.md).
+- Klantdocumentatie besproken en vastgelegd: [../../../intern/klantdocumentatie/klantdocumentatie.md](../../../intern/klantdocumentatie/klantdocumentatie.md).
 - Kluis onderzocht (Bitwarden, OpenBao, Passbolt, Hetzner): idem, §3e tot en met §3i.
 - Skill `schrijf-mail` gemaakt; idee interne assistent vastgelegd
-  ([../../../intern/idee-interne-assistent-agent.md](../../../intern/idee-interne-assistent-agent.md)).
+  ([../../../intern/ideeen/idee-interne-assistent-agent.md](../../../intern/ideeen/idee-interne-assistent-agent.md)).
 - Doorgeschoven naar week 51: WBSO-feedback aan SubVice, opzet Milestone-trainingen (Losseny: *"laten we dit later doen"*).
 
 **Urenvoorstel** (Claude, 12 december 2026; afgerond op kwartieren naar boven). **Nog niet in het portaal.** Het gat tussen
@@ -268,7 +268,7 @@ het portaal gezet worden, en of de klantdocumentatie en de kluis op Admin blijve
 1. **1Password of Bitwarden?** Dennie schrijft (M3, M4) dat de sleutels in de 1Password-vault van DZT komen, die Jona inricht.
    Jona stelt Bitwarden self-hosted voor (M6), en in de Sherpa-notities staat Bitwarden. Waar de TeamViewer-gegevens van de
    Sherpa en de Neryx-sleutel nu horen: vragen aan Jona op maandag.
-2. **KNHS:** Losseny gaat niet. In [knhs/knhs.md](../../../knhs/knhs.md) staan KN-03 tot en met KN-05 nog op zijn naam; weten Dennie en Mahir het?
+2. **KNHS:** Losseny gaat niet. In [../../../klanten/knhs/knhs.md](../../../klanten/knhs/knhs.md) staan KN-03 tot en met KN-05 nog op zijn naam; weten Dennie en Mahir het?
 3. **SER-864 (Henz):** staat op naam van Losseny (portaal, aangemaakt door Dennie op 3 december 2026, deadline
    8 december 2026, Care). Volgens de omschrijving gaat het om controles zonder configuratiewijzigingen (opnameregels en
    post-buffer, logs van de Recording Server, opnamegaten in de Smart Client), en "goed om even te checken / in te plannen".
@@ -283,7 +283,7 @@ het portaal gezet worden, en of de klantdocumentatie en de kluis op Admin blijve
 - **11 december 2026** (Claude, na akkoord Losseny): uren van woensdag 9 december na 14:30 in het portaal gezet: Sherpa 2:45 op Configuration (twee regels). Het opzoeken van het adres van Evos niet geschreven (besluit Losseny: "evos mag eruit"). Heel woensdag nagelopen: de ochtend stond al volledig in het portaal; woensdag nu 9:00. Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van donderdag 10 december in het portaal gezet, 13:45 in totaal (training 8:15, reistijd Breda 2:15 heen en terug, avond 3:15; gezegd door Losseny: reistijd 2:15, trainingstijd klopt, pauze niet erbij). Niet ingediend.
 - **11 december 2026** (Claude, na akkoord Losseny): uren van vrijdag 11 december in het portaal gezet, 8:15 in totaal (stand-up 0:15 op Team meeting, Sherpa 6:30, intern 1:30; pauze 11:30 tot 11:45 niet geteld, gezegd door Losseny). Niet ingediend. Voor donderdag 10 december staan nog geen uren in het portaal.
-- **11 december 2026** (Losseny, vrijdagavond): Sherpa, Entry bijgewerkt (paneel in gebruik op 4.02.16916, alles werkt); de Net2-update verschoven naar maandag 14 december 2026 (akkoord CTO gevraagd). Zie [../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2s.
+- **11 december 2026** (Losseny, vrijdagavond): Sherpa, Entry bijgewerkt (paneel in gebruik op 4.02.16916, alles werkt); de Net2-update verschoven naar maandag 14 december 2026 (akkoord CTO gevraagd). Zie [../../../klanten/my-sherpa/net2/plan-update-naar-v7.md](../../../klanten/my-sherpa/net2/plan-update-naar-v7.md) §2s.
 
 - **11 december 2026** (Claude, op verzoek van Losseny): vrijdag bijgesteld naar het plan in Sherpa §2p (6.09, iemand aan boord om 13:30).
 

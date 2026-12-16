@@ -1,0 +1,38 @@
+---
+name: mails-ophalen
+description: Haal de mailbox van Losseny binnen en geef elke mail een uitkomst. Gebruik dit bij "haal mijn mails binnen", "haal mijn mails weer op", "wat is er binnengekomen", "check mijn mail van deze week". Legt elke werkmail letterlijk vast in de juiste map van dzt-personal, kijkt of het in het portaal op zijn naam staat, en bepaalt per mail reageren, taak voor later of geen actie. Voor één geplakte mail of één ticket is er verwerk-klantbron.
+---
+
+# Mails ophalen
+
+Volg altijd `CLAUDE.md`. Vastleggen is niet het doel: elke mail krijgt een **uitkomst**. Losseny, 15 december 2026: *"je moet
+mails niet alleen vast leggen het doel is ook om erop te reageren en als er niet gelijk op gereageerd kan worden moet het
+als taak worden opgeslagen voor later"*.
+
+## Stappen
+
+1. **Vanaf wanneer?** Het nieuwste bestand in `planning/mail-overzicht/` zegt tot welk moment de mail is opgehaald. Noemt Losseny
+   een periode, dan geldt die.
+2. **Ophalen:** Gmail `search_threads` op de inbox én `in:sent` (waar heeft Losseny al op gereageerd, wat zegde hij toe), daarna
+   `get_thread` per draad. Reclame en automatische mail overslaan, maar wel noemen wat is overgeslagen.
+3. **Vastleggen:** per mail volgens skill `verwerk-klantbron` (stap 1 tot en met 5). Waar:
+   - over een klant: `klanten/<klant>/mail/`;
+   - over een intern onderwerp: `intern/<onderwerp>/mail/`, of `intern/tools/<tool>/mail/`;
+   - over Neryx of de WBSO: `neryx/mail/` of `wbso/mail/`;
+   - anders: `intern/mail/`.
+   Een nieuw bericht in een draad die al vastligt, komt in het bestaande bestand als dat kan, anders met een link naar het eerste.
+4. **Portaal:** staat het gevraagde op naam van Losseny (`mijn_werk`, `werk_zoeken`)? Niet nagekeken: zeg dat.
+5. **Uitkomst per mail:**
+   - **reageren:** vraag Losseny wat hij wil zeggen, als dat nog niet bekend is; concept met skill `schrijf-mail`;
+   - **taak voor later:** in de weekplanning of het dossier, met de termijn uit de mail;
+   - **geen actie:** alleen als er niets gevraagd wordt, met de reden.
+   De uitkomst is een *voorstel* tot Losseny het besluit.
+6. **Overzicht:** `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md`, met tot welk moment is opgehaald, "Gevraagd aan Losseny",
+   "Ter informatie", "Tegenstrijdig of onduidelijk" en een logboek. Voorbeeld:
+   `planning/mail-overzicht/mail-overzicht-2026-12-15.md`.
+7. **Controleren en committen** (`CLAUDE.md` §9 en §10).
+
+## Antwoord aan Losseny
+
+Eén tabel, dringendste eerst: mail, wat er gevraagd wordt, termijn, uitkomst. Daaronder alleen de vragen die hij moet beantwoorden.
+Niets versturen zonder zijn akkoord.

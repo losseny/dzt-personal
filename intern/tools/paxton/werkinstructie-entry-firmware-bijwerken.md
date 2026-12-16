@@ -6,7 +6,7 @@ van 2.18.6912 naar 4.02.16916, vanaf een Net2-server met Windows 10 via TeamView
 
 **Waarom dit bestand bestaat:** zodat een collega die er niet bij was dezelfde update kan doen, met dezelfde stappen,
 controles en valkuilen. Het verloop op de Sherpa staat in het dossier:
-[../../../my-sherpa/my-sherpa.md](../../../my-sherpa/my-sherpa.md) §2s en de bronnen van 11 december 2026.
+[../../../klanten/my-sherpa/net2/plan-update-naar-v7.md](../../../klanten/my-sherpa/net2/plan-update-naar-v7.md) §2s en de bronnen van 11 december 2026.
 
 **Waarom de update nodig kan zijn:** Paxton-support (11 december 2026): bij Net2 6.09 en nieuwer (ook v7) moeten de
 Entry-toestellen minimaal op firmware **3.0 SR4** staan. Eerst Entry bijwerken, daarna Net2.
@@ -172,12 +172,12 @@ een aparte vraag.
 
 - De mails met Paxton-support: [mail/2026-12-10-updatepad-net2-vraag-en-antwoord-support.md](mail/2026-12-10-updatepad-net2-vraag-en-antwoord-support.md)
 - Overzicht Paxton: [paxton.md](paxton.md)
-- De Sherpa, 11 december 2026: [../../../my-sherpa/bronnen/2026-12-11-entry-instellingen-voor.md](../../../my-sherpa/bronnen/2026-12-11-entry-instellingen-voor.md),
-  [../../../my-sherpa/bronnen/2026-12-11-entry-b1.md](../../../my-sherpa/bronnen/2026-12-11-entry-b1.md),
-  [../../../my-sherpa/bronnen/2026-12-11-entry-b2-b4.md](../../../my-sherpa/bronnen/2026-12-11-entry-b2-b4.md),
-  [../../../my-sherpa/bronnen/2026-12-11-whatsapp-entry-panelen-cto-en-dennie.md](../../../my-sherpa/bronnen/2026-12-11-whatsapp-entry-panelen-cto-en-dennie.md)
+- De Sherpa, 11 december 2026: [../../../klanten/my-sherpa/bronnen/2026-12-11-entry-instellingen-voor.md](../../../klanten/my-sherpa/bronnen/2026-12-11-entry-instellingen-voor.md),
+  [../../../klanten/my-sherpa/bronnen/2026-12-11-entry-b1.md](../../../klanten/my-sherpa/bronnen/2026-12-11-entry-b1.md),
+  [../../../klanten/my-sherpa/bronnen/2026-12-11-entry-b2-b4.md](../../../klanten/my-sherpa/bronnen/2026-12-11-entry-b2-b4.md),
+  [../../../klanten/my-sherpa/bronnen/2026-12-11-whatsapp-entry-panelen-cto-en-dennie.md](../../../klanten/my-sherpa/bronnen/2026-12-11-whatsapp-entry-panelen-cto-en-dennie.md)
 
 ## Logboek
 
 - **11 december 2026** (Losseny vroeg; Claude schreef): versie 1, op basis van de update op de MY Sherpa.
-- **15 december 2026** (Claude): tweede keer gebruikt, voor het reservepaneel van de MY Sherpa (2.18 naar 4.02.16916, vanaf de oude server na het verwijderen van de utility 4.3 en het installeren van 2.19). Ervaring: met Net2 v7 belde het paneel op 2.19 wel maar ontgrendelde het de deur niet; na 4.3 wel ([bron](../../../my-sherpa/bronnen/2026-12-15-reservepaneel.md)).
+- **15 december 2026** (Claude): tweede keer gebruikt, voor het reservepaneel van de MY Sherpa (2.18 naar 4.02.16916, vanaf de oude server na het verwijderen van de utility 4.3 en het installeren van 2.19). Ervaring: met Net2 v7 belde het paneel op 2.19 wel maar ontgrendelde het de deur niet; na 4.3 wel ([bron](../../../klanten/my-sherpa/bronnen/2026-12-15-reservepaneel.md)).
