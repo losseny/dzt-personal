@@ -26,6 +26,35 @@ vaste afspraken**; de volledige weekplanning nog maken (skill `weekplanning`).
 | Dennie op- en aanmerkingen geven op de opzet van eigen Milestone-trainingen (M9) | "volgende week is prima" | [../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md](../../../intern/mail/2026-12-07-eigen-milestone-trainingen-opzet-dennie.md) |
 | **Mail van Dennie "Planning volgende week" bekijken:** beslissen of Losseny hier in week 51 aan wil werken (LV PC Hooftstraat al in week 51, Sherpa 2 middagen, DSV, Walrus, Neryx) en Dennie antwoorden. Besluit Losseny, 12 december 2026: *"Leg dit vast als taak dat ik volgende week even naar moet kijken of ik hier wil werken"* | week 51; Dennie is donderdagmiddag 17 december niet bereikbaar | [../../../intern/mail/2026-12-11-planning-volgende-week-lv-dsv-sherpa-walrus-dennie.md](../../../intern/mail/2026-12-11-planning-volgende-week-lv-dsv-sherpa-walrus-dennie.md) |
 
+## Woensdag 16 december: dagplan
+
+Opgesteld door Claude op 16 december 2026, op verzoek van Losseny (*"laten we eerst een plan opstellen voor vandaag"*;
+*"als we het houden op specifiek op taken hoe ziet mijn dag er dan uit??"*). Bronnen: het portaal (`mijn_werk`, 16 december
+2026: 19 tickets en 32 projecttaken op naam van Losseny), de mail tot 08:29 en deze planning. **Besluit Losseny,
+16 december 2026:** de taken uit het portaal plus de WBSO (*"wbso, leg het vast in de planning"*). Geen tijden per taak
+ingevuld (niet bekend).
+
+| Volgorde | Wat | Deadline | Wat je doet |
+|---|---|---|---|
+| vast, 09:30 tot 09:45 | Stand-up | | afstemmen: wie doet SER-902 en SER-900 (in de tickets staat Jona; Dennie wees ze op 15 december 2026 aan Losseny toe en schreef bij Henz *"doe ik wel nu"*); pakt Jona vanmiddag de weegbrug van HVC op (SER-870; Arne vanmiddag bereikbaar, mail Dennie 16 december 2026, 08:29); heeft Jona de bucket en het token voor de Neryx-back-up; wie doet het certificaat van Putten; gaat Harlem (PRO-1296) nog door |
+| 1 | **SER-902**: Henz, .NET-lek (CVE-2026-142748) | 16 december 2026 | op 7 apparaten (5 servers, 2 clients) de versie nakijken en in het portaal invullen (Software), zo nodig updaten, daarna opnames en diensten controleren |
+| 2 | **SER-900**: Henz, IIS-lek (CVE-2026-105519) | 16 december 2026 | zelfde apparaten; per apparaat samen met SER-902 (voorstel Claude); nakijken of IIS er staat. Raming portaal: 5:40 uur per ticket |
+| 3 | **WBSO**: feedback op het concept van SubVice | SubVice dient uiterlijk 17 december 2026 in | [../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md](../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md) |
+| 4 | **SER-864**: Henz, flapping issues | 8 december 2026 (voorbij) | bekijken in dezelfde sessie bij Henz, of een nieuwe datum zetten (voorstel Claude) |
+| 5 | **PRO-1368**: eerste bezoek school plannen (stage) | 18 december 2026 | afspraak met student, begeleider en Rick Mussche |
+| 6 | **SER-887**, **SER-872**, **PRO-63** opruimen | | dichtzetten als ze klaar zijn (Losseny bevestigt) |
+| 7 | **SER-888**: KNHS, Neryx installeren | geen | eerst de documentatie van Neryx lezen |
+| eind van de dag | Uren in het portaal | | |
+
+Lukt Henz niet in één dag, dan schuiven 4 tot en met 7 door, niet Henz en niet de WBSO.
+
+**Schuift naar donderdag 17 december 2026** (voorstel Claude): het antwoord aan Dennie over het .NET-lek (drie vragen en de
+stand bij Henz), vóór de middag, omdat Dennie donderdagmiddag niet bereikbaar is.
+
+**Neryx, monk-blokken deze week** (voorstel Claude; in week 51 nog geen blok gedaan): donderdag 17 december 2026 's ochtends
+de databaseback-up naar R2 (PRO-1405, PRO-1456; als de bucket er niet is: PRO-1405, de schijf die volloopt); vrijdag
+18 december 2026 's ochtends PRO-1457 op de testopstelling.
+
 ## Mail van 14 en 15 december 2026: reageren of taak
 
 Opgesteld door Claude op 15 december 2026, na de opmerking van Losseny: *"je moet mails niet alleen vast leggen het doel is
@@ -79,3 +108,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **15 december 2026** (gezegd door Losseny: *"sea huntress was een uur rond 10:00"*): 1:00 bijgeschreven op Milestone upgrade + Care (MY Sea Huntress), Project Management: TeamViewer bijgewerkt met Mahir, SER-875 op klaar. Dinsdag nu 7:00 in het portaal; de week 14:45. Niet ingediend.
 - **15 december 2026** (Claude, na het ophalen van de mail): taak voor later: certificaat cameraserver Putten koppelen en testen ([../../../putten/putten.md](../../../putten/putten.md)); kerstkaart van Dennie: geen antwoord nodig (besluit Losseny).
 - **15 december 2026** (Claude, na de opmerking van Losseny dat een mail een reactie of een taak moet krijgen): per mail van 14 en 15 december 2026 de uitkomst vastgelegd (reageren, taak of geen actie).
+- **16 december 2026** (Claude, besluit Losseny: *"wbso, leg het vast in de planning"*): dagplan voor woensdag 16 december 2026 (portaaltaken plus de WBSO); antwoord aan Dennie over het .NET-lek naar donderdag; monk-blokken op donderdag- en vrijdagochtend als voorstel.
