@@ -273,6 +273,24 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   - Een account-token maken vraagt de rol Super Administrator of het recht om tokens te maken; R2 moet eerst aan staan.
   - De hersteltest in `infra/backup/README.md` (neryx) gebruikt `postgres:16`. Het geslaagde herstel van 9 december 2026
     gebruikte TimescaleDB 2.25.2 met `timescaledb_pre_restore()` en `timescaledb_post_restore()`. README aanpassen: open.
+- **Onderzoek naar de bucket (Gevonden, Claude, 16 december 2026; op verzoek van Losseny: *"eerst onderzoek dan een mail naar
+  dennie"*; niets getest of in Cloudflare zelf bekeken):**
+  - **Welk account:** volgens `docs/tailscale-out.md` (neryx, 13 november 2026) en `plans/operator-online.md` (neryx-plans) staan
+    `dztechnologies.dev` en `neryx.io` in het account met de login `amine@dztechnologies.nl`. Amine schreef op 24 november 2026
+    dat het plan van neryx.io op het account van Dennie staat en dat Dennie Cloudflare overzet (thread `1a208dbaecb4b173`).
+    *Waarschijnlijk* is het "DZT-account" dus hetzelfde account. Wie er nu beheerder is: [onbekend], vragen aan Dennie.
+  - **Toegang:** volgens Amine (17 november 2026, thread `1a1e9711f0c592e7`) loopt Cloudflare via Dennie. In de mailbox van
+    Losseny is geen uitnodiging voor het account gevonden, alleen inlogcodes van Cloudflare Access.
+  - **Rol:** leden beheren kan alleen een Super Administrator; een token op naam van het account vraagt Super Administrator of het
+    recht om tokens te maken.
+  - **Kosten:** acht dumps van 492 MB zijn samen ongeveer 4 GB; tot 10 GB per maand is gratis. R2 moet wel als abonnement
+    aangezet worden. Voor aankopen vraagt Cloudflare een betaalmethode; of dat ook geldt binnen het gratis deel: niet vermeld.
+  - **Beveiliging:** een token dat mag schrijven kan oude back-ups *waarschijnlijk* ook wissen of overschrijven; een token zonder
+    wisrecht staat niet in de documentatie. Een bucket lock houdt dat tegen. **Voorstel Claude:** 7 dagen vastzetten op het
+    voorvoegsel `supportplus-`. Let op: `db-backup.sh` hernoemt een `.partial`-bestand met hetzelfde voorvoegsel en wist het
+    daarna; met de lock mislukt dat. Het tijdelijke bestand moet dan een ander voorvoegsel krijgen.
+  - **Melding:** de server kan een mislukte run zelf mailen, maar niet melden dat hij zelf uitstaat. **Voorstel Claude:** de
+    controle op een gemiste run buiten de server laten draaien. Waar: nog niet besloten.
 
 ## Ideeën voor later (geen taak)
 
