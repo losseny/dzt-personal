@@ -263,6 +263,16 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   (Jona; Jona werkt niet op 16 december 2026). Het token kan tijdelijk op dezelfde plek. Kanttekening: Dennie vroeg token en
   sleutel in 1Password; tijdelijk anders bewaren aan Dennie melden. Zonder bucket kan al: PRO-1405 (schijf), de melding bij
   een mislukte of te oude back-up, de timer klaarzetten. Nog niet besloten.
+- **Besluit Losseny, 16 december 2026:** *"laten we de bucket zelf oppapkken"*. Losseny maakt de bucket en het token zelf, in
+  plaats van Jona. Nog niet gemeld aan Dennie en Jona. Of Losseny toegang heeft tot het DZT-account in Cloudflare: [onbekend].
+- **Kluis:** Dennie koos op 16 december 2026 voor Bitwarden EU ([mail](../intern/mail/2026-12-16-bitwarden-eu-besluit-en-lokale-back-up.md)),
+  in plaats van 1Password uit de mail van 11 december 2026.
+- **Gevonden (Claude, 16 december 2026, documentatie van Cloudflare, niet getest):**
+  - Voorstel: de bucket `neryx-db-backup` in de EU-jurisdictie. Dat is later niet te wijzigen. Het adres wordt dan
+    `https://<account-id>.eu.r2.cloudflarestorage.com`; `r2.env.example` in neryx heeft het adres zonder `.eu`.
+  - Een account-token maken vraagt de rol Super Administrator of het recht om tokens te maken; R2 moet eerst aan staan.
+  - De hersteltest in `infra/backup/README.md` (neryx) gebruikt `postgres:16`. Het geslaagde herstel van 9 december 2026
+    gebruikte TimescaleDB 2.25.2 met `timescaledb_pre_restore()` en `timescaledb_post_restore()`. README aanpassen: open.
 
 ## Ideeën voor later (geen taak)
 
