@@ -70,6 +70,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   bedankt. Vier of vijf korte zinnen.)
 - **Geen opsomming van losse namen als een verzamelwoord genoeg is.** (Correctie 15 december 2026, bericht aan de boot:
   *"je hoeft ze niet individueel te noemen"*.)
+- **Bericht aan de interne groep over je dag: alleen wat Losseny gaat doen**, in twee of drie zinnen, zonder vragen aan
+  collega's. Afstemmen gebeurt bij de stand-up of apart. (Correcties 16 december 2026: *"laaste zin is niet nodig mahir
+  heeft al wat taken"*; *"de zin van dennie is niet nodig"*.)
 - **Geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.** Ook niet als voorstel in een
   groepsbericht. (Correctie 16 december 2026, bericht aan de interne groep: *"laaste zin is niet nodig mahir heeft al wat
   taken"*.)
@@ -144,3 +147,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **14 december 2026** (correcties Losseny bij de berichten aan de CTO van de Sherpa): gedaan werk niet als nog te doen; stappen kort maar krachtig; geen vraag waarvan het antwoord bekend is.
 - **15 december 2026** (correctie Losseny): geen losse namen opsommen als een verzamelwoord genoeg is.
 - **16 december 2026** (correctie Losseny): geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.
+- **16 december 2026** (correctie Losseny): bericht aan de interne groep over de dag: alleen wat Losseny gaat doen, geen vragen.
