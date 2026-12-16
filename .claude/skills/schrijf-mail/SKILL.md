@@ -60,6 +60,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
 - **Afsluiting:** "Groet,\nLosseny". Geen "Met vriendelijke groet" naar het eigen team; geen handtekening toevoegen.
 - **Lengte:** zo kort als het kan. Een bevestiging is één of twee zinnen ("Dank, helder. ...").
+- **Veel tekstvoorstellen of lange stukken: in een bijlage, niet in de mail.** De mail zegt wat er anders moet en waarom; de
+  over te nemen teksten staan in de bijlage. (16 december 2026, mail aan SubVice: versie 1 had alles in de mail en een kopje
+  per onderwerp; de korte versie met bijlage vond Losseny *"goed"*.)
 
 - **Laat gedaan werk niet klinken als nog te doen.** Begin niet met "Next step is ..." over iets waarvoor al werk is
   gedaan; zeg wat al klaar is en wat er overblijft. (Correctie 14 december 2026, bericht aan de CTO: *"lijkt alsof ik nog
@@ -77,7 +80,8 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   groepsbericht. (Correctie 16 december 2026, bericht aan de interne groep: *"laaste zin is niet nodig mahir heeft al wat
   taken"*.)
 - **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
-  alleen op de oude nuc"*.)
+  alleen op de oude nuc"*.; opnieuw 16 december 2026: *"de loondiesnt info komt direct
+  van dennie, dus je hoeft niet nog een ker te vragen"*.)
 
 ## Te vermijden (AI-stijl)
 
@@ -148,3 +152,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **15 december 2026** (correctie Losseny): geen losse namen opsommen als een verzamelwoord genoeg is.
 - **16 december 2026** (correctie Losseny): geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.
 - **16 december 2026** (correctie Losseny): bericht aan de interne groep over de dag: alleen wat Losseny gaat doen, geen vragen.
+- **16 december 2026** (correctie Losseny bij de mail aan SubVice): lange tekstvoorstellen in een bijlage; niet vragen wat al bevestigd is.
