@@ -1,5 +1,8 @@
 # MY Sherpa, eerdere stand: v7 en de installateurscode
 
+> **Status:** vervangen (niet meer uitvoeren). De laatste plannen: [update naar v7](../plan-update-naar-v7.md) en
+> [verhuizing naar de nieuwe NUC](../plan-verhuizing-nieuwe-nuc.md).
+>
 > Afgesplitst van [my-sherpa.md](../../my-sherpa.md) op 16 december 2026; daar staat welk §-nummer in welk bestand
 > staat. De tekst hieronder is ongewijzigd.
 

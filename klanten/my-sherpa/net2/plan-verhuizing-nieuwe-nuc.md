@@ -1,5 +1,8 @@
 # MY Sherpa, Net2: plan voor de verhuizing naar de nieuwe NUC
 
+> **Status:** deels uitgevoerd: fase M1 klaar op 15 december 2026. Open uit fase M2: wat er met de oude NUC gebeurt
+> ([logboek](../logboek.md)).
+>
 > Afgesplitst van [my-sherpa.md](../my-sherpa.md) op 16 december 2026; daar staat welk §-nummer in welk bestand
 > staat. De tekst hieronder is ongewijzigd.
 

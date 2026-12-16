@@ -1,5 +1,7 @@
 # MY Sherpa, Net2: plan voor Entry en de update naar v7
 
+> **Status:** uitgevoerd: Net2 op v7 op 14 december 2026, het reservepaneel op 15 december 2026 ([logboek](../logboek.md)).
+>
 > Afgesplitst van [my-sherpa.md](../my-sherpa.md) op 16 december 2026; daar staat welk §-nummer in welk bestand
 > staat. De tekst hieronder is ongewijzigd.
 

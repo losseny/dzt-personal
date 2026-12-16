@@ -6,6 +6,8 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 |---|---|
 | Wat moet ik deze week doen | [planning/2026/december/planning-week-51.md](planning/2026/december/planning-week-51.md) (per week een bestand) |
 | Open acties bij klanten | [klanten/acties-klanten.md](klanten/acties-klanten.md) |
+| Een ticketnummer (SER of PRO) | [INDEX-tickets.md](INDEX-tickets.md) |
+| Een leeg dossier, plan of werkinstructie | `_sjablonen/` |
 | Iets over een klant | `klanten/<klant>/` |
 | Mijn taken voor Neryx | [neryx/taken.md](neryx/taken.md) |
 | De WBSO | `wbso/` |

@@ -45,8 +45,8 @@ Volg altijd `CLAUDE.md` (herkomstregel, geen emoji's, niets weggooien, geheimen)
 6. **Is het een taak van Losseny?** Nagaan in het portaal (`mijn_werk` of `werk_lezen`): staat het op zijn naam? Zo niet,
    zeg dat erbij.
 
-7. **Dossier bijwerken** (`klanten/<klant>/<klant>.md`; bestaat het niet, maak het met "Stand", "Waarom dit bestand bestaat",
-   de secties die nodig zijn, en een logboek):
+7. **Dossier bijwerken** (`klanten/<klant>/<klant>.md`; bestaat het niet, maak het met
+   `_sjablonen/klantdossier.md` en laat lege secties weg):
    - wat er nieuw is, met de bron als relatieve link en wie/wanneer;
    - nieuwe vragen en acties (met eigenaar en datum);
    - een logboekregel (in `logboek.md` als het dossier is opgesplitst, anders onderaan het dossier);
@@ -57,7 +57,7 @@ Volg altijd `CLAUDE.md` (herkomstregel, geen emoji's, niets weggooien, geheimen)
    wat het ticket anders noemt dan het werk echt is.
    Nieuwe acties ook in `klanten/acties-klanten.md`; raakt het de lopende week, ook de weekplanning in `planning/`.
 
-8. **Controleren en committen:** de controles uit `CLAUDE.md` §10, `git diff --cached` nalopen op geheimen, dan commit
+8. **Controleren en committen:** `python3 -I scripts/ticket-index.py` als er een ticket in voorkomt, de controles uit `CLAUDE.md` §10, `git diff --cached` nalopen op geheimen, dan commit
    met een korte boodschap ("<klant>: <onderwerp>").
 
 9. **Antwoord aan Losseny:** wat er gevraagd wordt en door wie, of het op zijn naam staat, wat nieuw of tegenstrijdig is,

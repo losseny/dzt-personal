@@ -26,7 +26,7 @@ Volg altijd `CLAUDE.md` §2 (indeling). Doel: in twee stappen bij het goede best
 5. **Links:** alle relatieve links naar en vanuit de verplaatste bestanden. In letterlijke bronnen alleen de links in de kop.
    Zoek ook op het oude pad in `.claude/skills/`, `CLAUDE.md` en `INDEX.md`.
 6. **Controle op verlies:** elke regel van vóór het splitsen staat er daarna nog, links niet meegerekend. Daarna `CLAUDE.md` §10.
-7. **`INDEX.md`** bijwerken, een logboekregel, en committen. Verplaatsen en inhoud wijzigen in aparte commits als dat kan.
+7. **`INDEX.md`** bijwerken, `python3 -I scripts/ticket-index.py` draaien, een logboekregel, en committen. Verplaatsen en inhoud wijzigen in aparte commits als dat kan.
 
 Andere repo's (`~/Projects/roadmap`) verwijzen soms naar dzt-personal: zoek op `dzt-personal/<oud pad>` en meld wat je vindt; daar niets
 wijzigen zonder akkoord.

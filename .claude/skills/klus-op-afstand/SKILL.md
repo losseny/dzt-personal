@@ -27,6 +27,7 @@ die je na afloop herhaalt.
 
 ## 3. Plan
 
+- Begin met `_sjablonen/plan.md`; houd de **Status** bovenaan bij, ook tijdens de uitvoering.
 - Fasen met genummerde stappen: `| Stap | Wat je doet | Klaar als |`.
 - Daarnaast: voorwaarden om te beginnen, terugvallen per fase (en vanaf welke stap dat niet meer kan), risico's, wie er bij de klant
   aanwezig moet zijn.
@@ -56,7 +57,7 @@ wat je ziet als het goed is, wat misging en hoe het is opgelost. Foto's en scher
 - [ ] Nieuwe back-up na de wijziging, ook buiten de machine
 - [ ] Stand bovenaan het dossier, de acties en het logboek bijgewerkt
 - [ ] Documentatie per apparaat in het portaal, zonder geheimen
-- [ ] Kennisartikel en werkinstructie aangevuld (in `intern/tools/<tool>/`)
+- [ ] Kennisartikel en werkinstructie aangevuld (in `intern/tools/<tool>/`; nieuw: `_sjablonen/werkinstructie.md`)
 - [ ] Rapport voor de klant als dat gevraagd is (`document_maken`); een opgelost punt niet als risico tonen
 - [ ] Ticket: Gedaan / Status / Kennisbank; op klaar na akkoord van Losseny
 - [ ] Dennie en de klant ingelicht (skill `schrijf-mail`); uren geschreven (skill `uren-van-de-dag`)

@@ -36,6 +36,11 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
 | `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum (skill `mails-ophalen`) |
 
+**Sjablonen:** een nieuw dossier, plan of nieuwe werkinstructie begint met een kopie uit `_sjablonen/`. Een plan heeft bovenaan
+altijd een **Status**: voorstel, besloten, deels uitgevoerd, uitgevoerd, of vervangen (met een link naar het plan dat geldt).
+
+**Zoeken op ticket:** [INDEX-tickets.md](INDEX-tickets.md), opnieuw te maken met `python3 -I scripts/ticket-index.py`.
+
 **Eén onderwerp per bestand.** Gaat een bestand over meer dan één onderwerp, of staat er een plan in dat een ouder plan
 vervangt, splits het dan (skill `dossier-opruimen`). Splitsen is verplaatsen: de tekst en de §-nummers blijven gelijk.
 
@@ -92,6 +97,17 @@ skill `verwerk-klantbron`.
 | Neryx, WBSO, roadmap | `~/Projects/roadmap` (alleen lezen vanuit hier) |
 
 Teams-meetings zijn niet leesbaar met deze sessie (de Meetings-koppeling mist de rechten); vraag Losseny om het verslag.
+
+**Spreken bronnen elkaar tegen** (*voorstel* Claude, 16 december 2026), dan gaat dit voor:
+
+1. Wat Losseny in deze sessie zegt.
+2. Het portaal, voor de stand, de eigenaar en de deadline van een ticket; de uitgevoerde controle of nameting, voor hoe een
+   systeem er nu bij staat.
+3. De letterlijke bron (mail, ticket, WhatsApp); de nieuwste gaat voor.
+4. Het logboek van het dossier.
+5. De samenvatting in het dossier en de planning.
+
+Meld de tegenspraak altijd en verbeter de lagere bron.
 
 ## 8. Vaste gegevens
 
@@ -159,3 +175,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **11 december 2026** (gezegd door Losseny: *"ik begeleid zijn stage"*): Losseny begeleidt de stage van Jona; map `stage/jona/` met de BPV-opdrachten.
 - **12 december 2026** (Losseny vroeg: *"eerst de skill en dan kunnen we het gelijk testen en verbeteren waar nodig"*; Claude schreef): skill `schrijf-mail` met voorbeelden van eigen mails van Losseny.
 - **16 december 2026** (Losseny vroeg om meer structuur: *"beter orgenaisern onder folders en sub folders en dingen beter groeperen"*; Claude deed het): `klanten/`, `intern/<onderwerp>/` en `INDEX.md` in §2, de regel "één onderwerp per bestand", en de skills `mails-ophalen`, `wat-staat-open`, `klus-op-afstand` en `dossier-opruimen`.
+- **16 december 2026** (Losseny gaf de opbouw van de Logidon-documentatie opnieuw als inspiratie: *"je kan hier ook wat inspiratie uit halen"*, [bron](intern/klantdocumentatie/bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md); Claude schreef): `_sjablonen/`, de status bovenaan een plan, de rangorde van bronnen in §7 en `INDEX-tickets.md`. Niet overgenomen: genummerde hoofdmappen, een README per map en dagelijkse statusbestanden.
