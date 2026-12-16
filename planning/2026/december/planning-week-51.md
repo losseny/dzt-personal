@@ -39,7 +39,7 @@ ingevuld (niet bekend).
 | vast, 09:30 tot 09:45 | Stand-up | | afstemmen: wie doet SER-902 en SER-900 (in de tickets staat Jona; Dennie wees ze op 15 december 2026 aan Losseny toe en schreef bij Henz *"doe ik wel nu"*); pakt Jona vanmiddag de weegbrug van HVC op (SER-870; Arne vanmiddag bereikbaar, mail Dennie 16 december 2026, 08:29); heeft Jona de bucket en het token voor de Neryx-back-up; wie doet het certificaat van Putten; gaat Harlem (PRO-1296) nog door |
 | 1 | **SER-902**: Henz, .NET-lek (CVE-2026-142748) | 16 december 2026 | op 7 apparaten (5 servers, 2 clients) de versie nakijken en in het portaal invullen (Software), zo nodig updaten, daarna opnames en diensten controleren |
 | 2 | **SER-900**: Henz, IIS-lek (CVE-2026-105519) | 16 december 2026 | zelfde apparaten; per apparaat samen met SER-902 (voorstel Claude); nakijken of IIS er staat. Raming portaal: 5:40 uur per ticket |
-| 3 | **WBSO**: feedback op het concept van SubVice | SubVice dient uiterlijk 17 december 2026 in | [../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md](../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md) |
+| 3 | ~~**WBSO**: feedback op het concept van SubVice~~ **klaar**, verstuurd 16 december 2026, 13:23. Daarna: de aangepaste versie van Thomas nalezen zodra die er is | SubVice dient uiterlijk 17 december 2026 in | [../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md](../../../wbso/mail/2026-12-11-concept-wbso-aanvraag-2027-subvice.md) |
 | 4 | **SER-864**: Henz, flapping issues | 8 december 2026 (voorbij) | bekijken in dezelfde sessie bij Henz, of een nieuwe datum zetten (voorstel Claude) |
 | 5 | **PRO-1368**: eerste bezoek school plannen (stage) | 18 december 2026 | afspraak met student, begeleider en Rick Mussche |
 | 6 | **SER-887**, **SER-872**, **PRO-63** opruimen | | dichtzetten als ze klaar zijn (Losseny bevestigt) |
@@ -122,3 +122,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **16 december 2026** (gezegd door Losseny): Jona werkt niet op 16 december 2026; weegbrug HVC als vraag aan Mahir in het groepsbericht.
 - **16 december 2026** (besluit Losseny): weegbrug HVC niet aan Mahir vragen (hij heeft al taken); open wie of wanneer.
 - **16 december 2026** (besluit Losseny): WBSO eerst, daarna Henz; groepsbericht aangepast.
+- **16 december 2026** (Claude, op verzoek van Losseny): feedback op de WBSO-aanvraag om 13:23 verstuurd aan SubVice; vastgelegd in `wbso/mail/`. Open: de aangepaste versie van Thomas nalezen vóór het indienen.

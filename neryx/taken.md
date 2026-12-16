@@ -224,7 +224,14 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 
 **Daarna:**
 
-- [ ] Met Thomas bepalen hoeveel uur er wordt begroot. Thomas: minder maken dan begroot heeft geen gevolgen; later bijvragen
+- [x] Feedback geven op het concept van SubVice. **Verstuurd op 16 december 2026, 13:23**
+      ([mail](../wbso/mail/2026-12-16-feedback-concept-wbso-aanvraag-aan-subvice.md)).
+- [ ] De aangepaste versie van Thomas nalezen zodra die er is, vóór het indienen (SubVice wil uiterlijk 17 december 2026
+      indienen; deadline 18 december 2026). Nagaan: 4 medewerkers, 1 S&O-medewerker, 920 uur, alle vijf de vraagstukken, het
+      uurloon en de contactpersonen.
+- [ ] Eind Q1 2027: contact met Thomas over uren voor Jona, zodra Jona in dienst is (advies Thomas, 11 december 2026).
+- [x] ~~Met Thomas bepalen hoeveel uur er wordt begroot.~~ Besluit Losseny, 16 december 2026: 920 uur (20 uur per week), geen
+      uren voor Mahir. Eerdere tekst: Thomas: minder maken dan begroot heeft geen gevolgen; later bijvragen
       kan, met meer controle. Ik heb bij 20 uur per week ongeveer 920 uur per jaar, en niet alles daarvan is onderzoek.
 - [ ] Vóór 1 januari 2027: de urenadministratie (per dag, per project, per medewerker) en de projectadministratie
       (commits, testverslagen, ontwerpen) inrichten. Thomas helpt daar in januari mee. Het wordt één WBSO-project.
