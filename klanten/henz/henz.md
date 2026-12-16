@@ -1,7 +1,7 @@
 # Klant Henz: ruis in de monitoring (181 losse meldingen)
 
 **Stand:** 3 december 2026 · **Bron:** B28 (verslag van het teamoverleg,
-[../../overleg/2026-12-03-verslag-teamoverleg.md](../../overleg/2026-12-03-verslag-teamoverleg.md)), B02 (dzt-docs
+[../../intern/overleg/2026-12-03-verslag-teamoverleg.md](../../intern/overleg/2026-12-03-verslag-teamoverleg.md)), B02 (dzt-docs
 `f25b58c`, `src/content/docs/klanten/henz.md`). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
 
 **Waarom dit bestand bestaat:** in het teamoverleg kwam naar voren dat bij deze klant zoveel losse meldingen binnenkomen

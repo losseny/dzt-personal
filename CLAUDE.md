@@ -29,7 +29,7 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `intern/<onderwerp>/` | Een intern onderwerp (`teamviewer`, `kluis`, `klantdocumentatie`, `werkwijze`, `beveiliging`, `portaal`, `opleiding`, `ideeen`), met de mail erover in `intern/<onderwerp>/mail/` |
 | `intern/mail/` | Interne mail die bij geen onderwerp hoort |
 | `intern/tools/<tool>/` | Alles over een tool of leverancier dat bij geen klant hoort: mail met support en training, documentatie, kennisdeling, met een overzicht `<tool>.md` (sinds 11 december 2026; eerste: `intern/tools/paxton/`). Het klantwerk zelf blijft bij de klant, met een link hierheen |
-| `overleg/` | Verslagen van overleggen; de mail met het verslag in `overleg/mail/` |
+| `intern/overleg/` | Verslagen van overleggen; de mail met het verslag in `intern/overleg/mail/` |
 | `neryx/` | Eigen taken en mail over Neryx (de analyse zelf staat in de roadmap) |
 | `wbso/` | `aanvraag-2027/` (de aanvraag), `concepten/` (mails van Losseny), `mail/` (binnengekomen), `roadmap-wbso-2027/` |
 | `stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
@@ -176,3 +176,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **12 december 2026** (Losseny vroeg: *"eerst de skill en dan kunnen we het gelijk testen en verbeteren waar nodig"*; Claude schreef): skill `schrijf-mail` met voorbeelden van eigen mails van Losseny.
 - **16 december 2026** (Losseny vroeg om meer structuur: *"beter orgenaisern onder folders en sub folders en dingen beter groeperen"*; Claude deed het): `klanten/`, `intern/<onderwerp>/` en `INDEX.md` in §2, de regel "één onderwerp per bestand", en de skills `mails-ophalen`, `wat-staat-open`, `klus-op-afstand` en `dossier-opruimen`.
 - **16 december 2026** (Losseny gaf de opbouw van de Logidon-documentatie opnieuw als inspiratie: *"je kan hier ook wat inspiratie uit halen"*, [bron](intern/klantdocumentatie/bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md); Claude schreef): `_sjablonen/`, de status bovenaan een plan, de rangorde van bronnen in §7 en `INDEX-tickets.md`. Niet overgenomen: genummerde hoofdmappen, een README per map en dagelijkse statusbestanden.
+- **16 december 2026** (Losseny: *"moet dat niet naar intern dan??"*; Claude deed het): `overleg/` verplaatst naar `intern/overleg/`. Een overleg over één klant komt bij die klant in `bronnen/` (voorstel Claude).

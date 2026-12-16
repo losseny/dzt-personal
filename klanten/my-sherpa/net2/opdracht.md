@@ -12,7 +12,7 @@
 ticketopmerkingen over de IT-documentatie van het schip,
 [../bronnen/2026-12-03-ticket-sherpa-it-documentatie.md](../bronnen/2026-12-03-ticket-sherpa-it-documentatie.md)), B27 (ticketomschrijving met
 opdracht en checklist, [../bronnen/2026-12-03-ticket-sherpa-opdracht.md](../bronnen/2026-12-03-ticket-sherpa-opdracht.md)), B28 (verslag van het
-teamoverleg, [../../../overleg/2026-12-03-verslag-teamoverleg.md](../../../overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
+teamoverleg, [../../../intern/overleg/2026-12-03-verslag-teamoverleg.md](../../../intern/overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
 
 **Waarom dit bestand bestaat:** Dennie stelt voor dat Losseny deze klus volgende week (week van 7 december 2026) doet
 (B24). Hier staan wat er gevraagd is, wat DZT al weet over Paxton Net2, en de vragen die vóór het inplannen beantwoord moeten

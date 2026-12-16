@@ -6,7 +6,7 @@
 - **Waar het origineel staat:** Gmail van Losseny, onderwerp "Invitation: KNHS Ermelo: voorbereiding en stand van zaken @ Thu Dec 3, 2026 4:30pm - 5:15pm (CET) (Losseny Diaby)", thread-id `1a23564e5001b6d6`.
 - **Bijlagen:** `invite.ics` en `invite.ics` (twee keer, als text/calendar en application/ics; de inhoud is niet opgehaald).
 - **Opgehaald door:** Claude (agent), op verzoek van Losseny, 4 december 2026.
-- **Verwante bestanden:** [../bronnen/2026-12-03-mail-knhs-taken.md](../bronnen/2026-12-03-mail-knhs-taken.md) (de mail met de taakverdeling, "Morgen om 16:30 bespreken we het") en [../../../overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md](../../../overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md) (verslag van het overleg van 3 december 2026).
+- **Verwante bestanden:** [../bronnen/2026-12-03-mail-knhs-taken.md](../bronnen/2026-12-03-mail-knhs-taken.md) (de mail met de taakverdeling, "Morgen om 16:30 bespreken we het") en [../../../intern/overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md](../../../intern/overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md) (verslag van het overleg van 3 december 2026).
 
 ## De mail (letterlijk)
 

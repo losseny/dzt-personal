@@ -11,7 +11,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Iets over een klant | `klanten/<klant>/` |
 | Mijn taken voor Neryx | [neryx/taken.md](neryx/taken.md) |
 | De WBSO | `wbso/` |
-| Een verslag van een overleg | `overleg/` |
+| Een verslag van een overleg | `intern/overleg/` |
 | Wat er in de mailbox stond op een datum | `planning/mail-overzicht/` |
 
 ## Klanten

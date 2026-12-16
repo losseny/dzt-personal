@@ -17,7 +17,7 @@
 
 | Portaal | Wat | Deadline | Mail erover |
 |---|---|---|---|
-| SER-849 | M/Y Sherpa: Paxton Net2 op de nieuwe NUC | 3 december 2026 (verstreken) | Verslag teamoverleg: "(Losseny) Morgenmiddag (4 december) met de CTO van Sherpa afstemmen en dit documenteren in het portaal" en "Eventueel vandaag Sherpa-ticketdata checken, inloggen op de NUC, gegevens verifiëren en back-up maken" ([overleg/mail](../../overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md)) |
+| SER-849 | M/Y Sherpa: Paxton Net2 op de nieuwe NUC | 3 december 2026 (verstreken) | Verslag teamoverleg: "(Losseny) Morgenmiddag (4 december) met de CTO van Sherpa afstemmen en dit documenteren in het portaal" en "Eventueel vandaag Sherpa-ticketdata checken, inloggen op de NUC, gegevens verifiëren en back-up maken" ([overleg/mail](../../intern/overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md)) |
 | SER-864 | Henz: "Flapping Issues" | 8 december 2026 | [henz/mail](../../klanten/henz/mail/2026-12-03-henz-issues-inplannen.md): de mail ging aan vier mensen zonder naam erbij; dat het van jou is, staat alleen in het portaal |
 | SER-339 | Sea Huntress: Client Guardian op de Smart Client, en de remote toegang naar de Neryx-box herstellen | 15 januari 2027 | Geen mail; wel de opmerkingen van Dennie in het ticket ([my-sea-huntress](../../klanten/my-sea-huntress/2026-12-04-ser-339-bericht-dennie.md)) |
 | PRO-1420 | Neryx koppelen aan het portaal | geen | Mail van Dennie van 1 december 2026 (staat in de roadmap als bron B05): "Laat me weten hoe jij het aan de Neryx-kant zou doen, dan plannen we het samen." Die slotzin ontbrak in de bron |
@@ -41,7 +41,7 @@ dus **niet officieel jouw taak**. Bij elk staat wie het vroeg en wat er in het p
 | 6 | Reactie op het voorstel: proef met de box als enige weg naar de recorder | Dennie, 29 november 2026 ("een voorstel, geen opdracht") | geen | niets | [neryx/mail](../../neryx/mail/2026-11-29-proef-box-enige-weg-naar-recorder.md) |
 | 7 | Voorkeur doorgeven: wie pakt de monitoringmeldingen op (drie opties) | Dennie, 4 december 2026 | **vóór maandag 7 december 2026** | SER-858 tot en met SER-863 hebben geen eigenaar | [intern/mail](../../intern/werkwijze/mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md) |
 | 8 | KNHS: hostnaam van het certificaat bepalen en aan Martin bevestigen; draaiboek van Mahir meelezen | Dennie, 2 december 2026 | **vrijdag 4 december 2026** | SER-6 en PRO-1419 staan op Mahir; niets op jouw naam | [knhs/bronnen](../../klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
-| 9 | KNHS: met Mahir de upgrade doornemen | Dennie (verslag teamoverleg), 3 december 2026 | zondag 6 december 2026 | niets op jouw naam | [overleg/mail](../../overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md) |
+| 9 | KNHS: met Mahir de upgrade doornemen | Dennie (verslag teamoverleg), 3 december 2026 | zondag 6 december 2026 | niets op jouw naam | [overleg/mail](../../intern/overleg/mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md) |
 | 10 | KNHS: op afstand meekijken, eerste escalatie | Dennie, 2 december 2026 | dinsdag 8 december 2026, 09:00 | niets op jouw naam | [knhs/bronnen](../../klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
 | 11 | HVC-tender: handboek en beleid reviewen, en de nieuwe stukken van Edwin toetsen aan de praktijk | Dennie, 30 november 2026; Edwin, 4 december 2026 | **vóór 11 december 2026** | het project staat wel op jouw naam (8 taken), maar deze review niet | [hvc/mail](../../klanten/hvc/mail/2026-11-30-tender-kwaliteitshandboek-informatiebeveiligingsbeleid.md) |
 | 12 | HVC: mening over het storingsrapport, toevoegingen | Dennie, 4 december 2026 | geen | niets | [hvc/mail](../../klanten/hvc/mail/2026-12-04-storingsrapport-hvc-smart-client.md) |
@@ -95,7 +95,7 @@ roadmap zijn niet aangepast**; dat kan op verzoek.
 | Server Guardian x Neryx | roadmap, bron B21 | Woensdag 2 december 2026, 14:23. De twee links naar de PR's ontbraken |
 | Technology Roadmap en WBSO | roadmap, bron B22 | Woensdag 2 december 2026, 13:12. Bijlage: "Neryx-Technology-Roadmap.pdf". SubVice: Arjan Kroes en Thomas Boerrigter |
 | KNHS: wat vóór vrijdag klaar moet | `klanten/knhs/bronnen/` (was B23) | Woensdag 2 december 2026, 09:58 |
-| Verslag teamoverleg | `overleg/` (was B28) | Afzender Dennie, aan jou en Jona, 3 december 2026, 18:19. De mail heeft een extra openingsalinea en een onderdeel over de begeleiding van een stagiair dat in het eerdere bestand ontbrak |
+| Verslag teamoverleg | `intern/overleg/` (was B28) | Afzender Dennie, aan jou en Jona, 3 december 2026, 18:19. De mail heeft een extra openingsalinea en een onderdeel over de begeleiding van een stagiair dat in het eerdere bestand ontbrak |
 
 ## 6. Wat opvalt
 

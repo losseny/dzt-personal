@@ -3,7 +3,7 @@
 **Stand:** 11 december 2026: **de upgrade is op 8 december 2026 afgerond** door Mahir, zonder rollback ([mail](mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)); nog open: Neryx bij KNHS installeren (Mahir met Jona, op afstand). Eerste stand: 3 december 2026 · **Bron:** B23 (mail van Dennie,
 [bronnen/2026-12-03-mail-knhs-taken.md](bronnen/2026-12-03-mail-knhs-taken.md)), B02 (dzt-docs, runbook
 `mobile-server-certificaat.md`), B28 (verslag van het teamoverleg van *waarschijnlijk* 3 december 2026,
-[../../overleg/2026-12-03-verslag-teamoverleg.md](../../overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
+[../../intern/overleg/2026-12-03-verslag-teamoverleg.md](../../intern/overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
 
 **Waarom dit bestand bestaat:** Losseny heeft in dit project drie taken met harde data, en is op dinsdag 8 december 2026
 de eerste escalatie terwijl Dennie in het buitenland is. Hier staan de taken, de data en de vragen die vóór dinsdag

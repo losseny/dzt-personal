@@ -16,8 +16,8 @@
   onderdeel over de begeleiding van een stagiair die in de tekst hieronder ontbreken; de volledige mail staat in
   [mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md](mail/2026-12-03-meeting-notes-knhs-en-andere-projecten.md).
 - **Waarom het hier staat:** bron van de stand en de acties in
-  [../klanten/knhs/knhs.md](../klanten/knhs/knhs.md), `~/Projects/dzt-personal/klanten/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026),
-  [../klanten/henz/henz.md](../klanten/henz/henz.md), [../klanten/harlem/harlem.md](../klanten/harlem/harlem.md)
+  [../../klanten/knhs/knhs.md](../../klanten/knhs/knhs.md), `~/Projects/dzt-personal/klanten/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026),
+  [../../klanten/henz/henz.md](../../klanten/henz/henz.md), [../../klanten/harlem/harlem.md](../../klanten/harlem/harlem.md)
   en [../internal/dzt-portal.md](/Users/losseny/Projects/roadmap/internal/dzt-portal.md).
 
 De tekst hieronder is ongewijzigd.
