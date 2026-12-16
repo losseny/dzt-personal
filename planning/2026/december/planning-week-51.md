@@ -48,9 +48,10 @@ ingevuld (niet bekend).
 
 Lukt Henz niet in één dag, dan schuiven 4 tot en met 7 door, niet Henz en niet de WBSO.
 
-**Gezegd door Losseny, 16 december 2026:** *"jona werkt niet vandaag"*. Gevolg: de weegbrug van HVC niet bij Jona; in het
-bericht aan de interne groep gevraagd of Mahir ernaar kan kijken (voorstel, Mahir stond in de doorgestuurde mail van
-Dennie). De vraag naar de bucket en het token voor de Neryx-back-up schuift naar het moment dat Jona er weer is; tot dan kan
+**Gezegd door Losseny, 16 december 2026:** *"jona werkt niet vandaag"*. Gevolg: de weegbrug van HVC niet bij Jona; ~~in het
+bericht aan de interne groep gevraagd of Mahir ernaar kan kijken~~ (geschrapt 16 december 2026, Losseny: *"laaste zin is
+niet nodig mahir heeft al wat taken"*). **Open:** wie de weegbrug van HVC (kijkpost 8) bekijkt, of wanneer; Arne is
+16 december 2026 alleen 's middags bereikbaar. De vraag naar de bucket en het token voor de Neryx-back-up schuift naar het moment dat Jona er weer is; tot dan kan
 het monk-blok van donderdag *waarschijnlijk* alleen met PRO-1405 (de schijf) beginnen.
 
 **Schuift naar donderdag 17 december 2026** (voorstel Claude): het antwoord aan Dennie over het .NET-lek (drie vragen en de
@@ -115,3 +116,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **15 december 2026** (Claude, na de opmerking van Losseny dat een mail een reactie of een taak moet krijgen): per mail van 14 en 15 december 2026 de uitkomst vastgelegd (reageren, taak of geen actie).
 - **16 december 2026** (Claude, besluit Losseny: *"wbso, leg het vast in de planning"*): dagplan voor woensdag 16 december 2026 (portaaltaken plus de WBSO); antwoord aan Dennie over het .NET-lek naar donderdag; monk-blokken op donderdag- en vrijdagochtend als voorstel.
 - **16 december 2026** (gezegd door Losseny): Jona werkt niet op 16 december 2026; weegbrug HVC als vraag aan Mahir in het groepsbericht.
+- **16 december 2026** (besluit Losseny): weegbrug HVC niet aan Mahir vragen (hij heeft al taken); open wie of wanneer.

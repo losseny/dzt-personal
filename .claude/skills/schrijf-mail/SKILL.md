@@ -70,6 +70,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   bedankt. Vier of vijf korte zinnen.)
 - **Geen opsomming van losse namen als een verzamelwoord genoeg is.** (Correctie 15 december 2026, bericht aan de boot:
   *"je hoeft ze niet individueel te noemen"*.)
+- **Geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.** Ook niet als voorstel in een
+  groepsbericht. (Correctie 16 december 2026, bericht aan de interne groep: *"laaste zin is niet nodig mahir heeft al wat
+  taken"*.)
 - **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
   alleen op de oude nuc"*.)
 
@@ -140,3 +143,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **12 december 2026** (Losseny: *"pas die vier punten aan in de concepten en verbeter de mail skill zo nodig"*): regels over voorbeelden, bedragen en samenhang tussen mails; stap om concepten samen na te lopen.
 - **14 december 2026** (correcties Losseny bij de berichten aan de CTO van de Sherpa): gedaan werk niet als nog te doen; stappen kort maar krachtig; geen vraag waarvan het antwoord bekend is.
 - **15 december 2026** (correctie Losseny): geen losse namen opsommen als een verzamelwoord genoeg is.
+- **16 december 2026** (correctie Losseny): geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.
