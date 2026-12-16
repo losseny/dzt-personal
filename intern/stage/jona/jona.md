@@ -4,7 +4,7 @@
 
 **Waarom dit bestand bestaat:** Losseny begeleidt de stage van Jona (gezegd door Losseny, 11 december 2026: *"ik begeleid
 zijn stage"*). Hier staat wat Losseny daarvoor moet weten: de opdrachten, wat er wanneer bij hem wordt ingeleverd en wat
-hij beoordeelt. Jona van der Kroon is stagiair, support en junior developer ([../../CLAUDE.md](../../CLAUDE.md) §8).
+hij beoordeelt. Jona van der Kroon is stagiair, support en junior developer ([../../../CLAUDE.md](../../../CLAUDE.md) §8).
 Volgens §6 van de CLAUDE.md horen beoordelingen en persoonlijke zaken niet verder dan de bron; dit bestand houdt alleen
 bij wat er is ingeleverd en wanneer.
 
@@ -49,5 +49,5 @@ De weken en lesdagen verwijzen naar het lesprogramma van het blok; welke kalende
 
 ## Logboek
 
-- **11 december 2026** (gezegd door Losseny; Claude schreef): map `stage/jona/` met de doorgestuurde mail en het overzicht
+- **11 december 2026** (gezegd door Losseny; Claude schreef): map `intern/stage/jona/` met de doorgestuurde mail en het overzicht
   van de BPV-opdrachten (Word-bestand en tekst).

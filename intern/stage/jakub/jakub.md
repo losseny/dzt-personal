@@ -7,7 +7,7 @@ besloten. Later verder bekijken (besluit Losseny, 15 december 2026: *"leg dit va
 **Waarom dit bestand bestaat:** Losseny vroeg op 9 december 2026 of er tickets zijn die makkelijk genoeg zijn voor Jakub
 om op te pakken (*"zijn er nog tickets die ammeklijk genoeg zijn voor jakub om op te pakken"*), en daarna om het hier vast
 te leggen (*"leg dit vast in dzt personal in een stage map met folder jakub"*). Jakub Wieczorek is stagiair, allround, en
-mag taken krijgen ([../../CLAUDE.md](../../CLAUDE.md) §8, gezegd door Losseny op 8 december 2026).
+mag taken krijgen ([../../../CLAUDE.md](../../../CLAUDE.md) §8, gezegd door Losseny op 8 december 2026).
 
 **Hoe de lijst is gemaakt** (Gevonden, Claude, 9 december 2026): uit de open tickets in het DZT-portaal (`werk_zoeken`,
 soort ticket) en het eigen werk van Losseny (`mijn_werk`). Beoordeeld op **titel en status alleen**; de inhoud van de

@@ -5,7 +5,7 @@ pdf is gemaakt (`Neryx-Roadmap-WBSO-2027.pdf`, versie 4) en de opmaak is in orde
 tekst van T4 en T5, de tijdlijn en de twee nieuwe zinnen nog niet bevestigd.
 
 **Waarom deze map bestaat:** Dennie legde de WBSO op 7 december 2026 bij Losseny; Losseny rondt de Technology Roadmap voor
-2027 af en stuurt hem naar Thomas van SubVice (taak 6 in [../../neryx/taken.md](../../neryx/taken.md)). Het bronbestand
+2027 af en stuurt hem naar Thomas van SubVice (taak 6 in [../../development/neryx/taken.md](../../development/neryx/taken.md)). Het bronbestand
 van de versie van 6 december 2026 staat bij Dennie; hier staat een nieuwe versie die Losseny zelf kan aanpassen. Gemaakt
 door Claude op 9 december 2026, nadat Losseny vroeg wat de volgende stap was. Eerst geprobeerd via het portaal; dat
 weigerde het document ("Een klantdocument noemt geen leverancier", *waarschijnlijk* om het woord Milestone) en Losseny

@@ -11,9 +11,9 @@ Alleen lezen. Volg `CLAUDE.md` (herkomst, geen schattingen).
 
 | Vraag | Bronnen |
 |---|---|
-| Alles wat openstaat | `mijn_werk` in het portaal; `planning/JJJJ/<maand>/planning-week-NN.md` van deze week; `klanten/acties-klanten.md`; de acties in elk dossier van `INDEX.md`; `neryx/taken.md`; mail zonder antwoord (inbox tegenover `in:sent`) |
+| Alles wat openstaat | `mijn_werk` in het portaal; `planning/JJJJ/<maand>/planning-week-NN.md` van deze week; `klanten/acties-klanten.md`; de acties in elk dossier van `INDEX.md`; `development/neryx/taken.md` en "Open" in `development/<project>/<project>.md`; mail zonder antwoord (inbox tegenover `in:sent`) |
 | Eén klant | `klanten/<klant>/<klant>.md`, het logboek, en de tickets van die klant in het portaal |
-| Een stagiair | `stage/<naam>/<naam>.md`, en zijn tickets in het portaal |
+| Een stagiair | `intern/stage/<naam>/<naam>.md`, en zijn tickets in het portaal |
 
 ## Regels
 

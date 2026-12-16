@@ -9,7 +9,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Een ticketnummer (SER of PRO) | [INDEX-tickets.md](INDEX-tickets.md) |
 | Een leeg dossier, plan of werkinstructie | `_sjablonen/` |
 | Iets over een klant | `klanten/<klant>/` |
-| Mijn taken voor Neryx | [neryx/taken.md](neryx/taken.md) |
+| Mijn taken voor Neryx | [development/neryx/taken.md](development/neryx/taken.md) |
 | De WBSO | `wbso/` |
 | Een verslag van een overleg | `intern/overleg/` |
 | Wat er in de mailbox stond op een datum | `planning/mail-overzicht/` |
@@ -34,13 +34,19 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | TeamViewer-lek en toegang op afstand | [intern/teamviewer/teamviewer.md](intern/teamviewer/teamviewer.md) |
 | Kluis (Bitwarden, wachtwoorden) | [intern/kluis/onderzoek-bitwarden-en-passbolt.md](intern/kluis/onderzoek-bitwarden-en-passbolt.md), [mail van Losseny](intern/kluis/concept-mail-kluis.md) |
 | Klantdocumentatie (Drive, portaal) | [intern/klantdocumentatie/klantdocumentatie.md](intern/klantdocumentatie/klantdocumentatie.md) |
-| Werkwijze: monitoring, tickets sluiten, stand-up, coding conventions | `intern/werkwijze/` |
+| Werkwijze: monitoring, tickets sluiten, stand-up | `intern/werkwijze/` |
 | Beveiliging: ISO 27001, .NET-lek | `intern/beveiliging/` |
-| DZT-portaal: release notes, huisstijl | `intern/portaal/` |
 | Opleiding: Milestone-trainingen, workshops | `intern/opleiding/` |
 | Paxton: kennis en werkinstructies | [intern/tools/paxton/paxton.md](intern/tools/paxton/paxton.md) |
+| Stage | [Jakub](intern/stage/jakub/jakub.md) · [Jona](intern/stage/jona/jona.md) |
 | Ideeën | `intern/ideeen/` |
 | Overige interne mail | `intern/mail/` |
+
+## Development
+
+Wat we over de eigen projecten bespreken. Overzicht: [development/development.md](development/development.md).
+
+[Neryx](development/neryx/taken.md) · [DZT-portaal](development/dzt-portal/dzt-portal.md) · [Huisstijl](development/dzt-style/dzt-style.md) · [DZT-docs](development/dzt-docs/dzt-docs.md) · [Milestone Toolkit](development/milestone-toolkit/milestone-toolkit.md) · [Coding conventions](development/coding-conventions/coding-conventions.md) · [Roadmap](development/roadmap/roadmap.md)
 
 ## WBSO
 
@@ -51,7 +57,3 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Binnengekomen mail | `wbso/mail/` |
 | De vraagstukken | [wbso/Neryx-WBSO-vraagstukken.md](wbso/Neryx-WBSO-vraagstukken.md) |
 | De roadmap voor SubVice | [wbso/roadmap-wbso-2027/README.md](wbso/roadmap-wbso-2027/README.md) |
-
-## Stage
-
-[Jakub](stage/jakub/jakub.md) · [Jona](stage/jona/jona.md)

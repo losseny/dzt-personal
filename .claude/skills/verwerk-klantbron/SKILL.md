@@ -10,7 +10,8 @@ Volg altijd `CLAUDE.md` (herkomstregel, geen emoji's, niets weggooien, geheimen)
 ## Stappen
 
 1. **Klant en map bepalen.** Welke klant of klus is het? Bestaande map gebruiken; nieuwe map alleen met een korte naam in
-   kleine letters, en noem dat in het antwoord. Hoort het bij geen klant: de map van het
+   kleine letters, en noem dat in het antwoord. Gaat het over een eigen project (Neryx,
+   portaal, ...): `development/<project>/`. Hoort het bij geen klant: de map van het
    onderwerp in `intern/<onderwerp>/` (zie `INDEX.md`), anders `intern/mail/` of `intern/overleg/`.
 
 2. **Ophalen** als Losseny alleen verwijst:

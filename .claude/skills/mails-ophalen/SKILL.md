@@ -18,7 +18,7 @@ als taak worden opgeslagen voor later"*.
 3. **Vastleggen:** per mail volgens skill `verwerk-klantbron` (stap 1 tot en met 5). Waar:
    - over een klant: `klanten/<klant>/mail/`;
    - over een intern onderwerp: `intern/<onderwerp>/mail/`, of `intern/tools/<tool>/mail/`;
-   - over Neryx of de WBSO: `neryx/mail/` of `wbso/mail/`;
+   - over een eigen project (Neryx, portaal, huisstijl, ...): `development/<project>/mail/`; over de WBSO: `wbso/mail/`;
    - anders: `intern/mail/`.
    Een nieuw bericht in een draad die al vastligt, komt in het bestaande bestand als dat kan, anders met een link naar het eerste.
 4. **Portaal:** staat het gevraagde op naam van Losseny (`mijn_werk`, `werk_zoeken`)? Niet nagekeken: zeg dat.

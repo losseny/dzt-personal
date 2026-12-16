@@ -95,7 +95,7 @@ gedeelde wachtwoorden kan het wel.
 - Voor beide: alleen de gedeelde wachtwoorden bereikbaar voor het portaal; kort en eenmalig; na de klus het wachtwoord wijzigen.
 
 **Gevraagd door Losseny, 12 december 2026:** *"de secrets manager kan ook voor neryx gebruikt wordden toch??"* Ja: zie
-[../../neryx/taken.md](../../neryx/taken.md), Ideeën voor later. **Argument voor één kluis** (Claude, 12 december 2026): één
+[../../development/neryx/taken.md](../../development/neryx/taken.md), Ideeën voor later. **Argument voor één kluis** (Claude, 12 december 2026): één
 Bitwarden met Password Manager en Secrets Manager dekt drie dingen: de interne wachtwoorden, het delen via het portaal en de
 geheimen van Neryx. Losseny: *"ja voeg het toe aan beide"*.
 

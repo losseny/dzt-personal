@@ -46,7 +46,7 @@ schermprogramma (AnyDesk, Splashtop) heeft hetzelfde zwakke punt als TeamViewer.
   ([mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md](mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md)). Of dat ook
   als algemene werkwijze geldt: [onbekend], vragen aan Dennie.
 - **Kosten en licenties:** [onbekend]; niet uitgezocht.
-- **Verwant:** het idee dat Neryx bewaakt of TeamViewer werkt ([../../neryx/taken.md](../../neryx/taken.md), "Ideeën voor later").
+- **Verwant:** het idee dat Neryx bewaakt of TeamViewer werkt ([../../development/neryx/taken.md](../../development/neryx/taken.md), "Ideeën voor later").
 
 ## 4. Open vragen
 

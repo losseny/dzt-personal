@@ -38,4 +38,4 @@
   cybersecurity-specialist aan; Dennie vindt dat een goed idee.
 - Dennie oppert een idee: de Neryx Guardian-server als toegangspoort naar internet voor het securitysysteem, met een
   poortwachter. Een idee, geen besluit. Het sluit aan op zijn mail van dezelfde dag over de proef met de box
-  ([../../../neryx/mail/2026-11-29-proef-box-enige-weg-naar-recorder.md](../../../neryx/mail/2026-11-29-proef-box-enige-weg-naar-recorder.md)).
+  ([../../../development/neryx/mail/2026-11-29-proef-box-enige-weg-naar-recorder.md](../../../development/neryx/mail/2026-11-29-proef-box-enige-weg-naar-recorder.md)).

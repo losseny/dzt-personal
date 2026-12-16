@@ -135,7 +135,7 @@ over de regie; rollen van het team in de CLAUDE.md; de dagafsluiting in de plann
 **Ongepland gedaan** (tijden uit de verstuurde mail en de commits):
 - **Neryx-back-up** (stond op dinsdag): eigen SSH-sleutel op prod, die van Amine eraf; vastgesteld dat de nachtelijke
   back-up nooit draaide; handmatige versleutelde back-up naar de Mac (13:18) en een geslaagde hersteltest; uitkomst gemaild
-  aan Dennie; opmerking op PRO-1456. Zie [../../../neryx/2026-12-09-back-up-controle.md](../../../neryx/2026-12-09-back-up-controle.md).
+  aan Dennie; opmerking op PRO-1456. Zie [../../../development/neryx/2026-12-09-back-up-controle.md](../../../development/neryx/2026-12-09-back-up-controle.md).
 - **TeamViewer-ronde:** Putten op klaar (SER-878); Gert-Jan van Henz geantwoord (12:31); MY Amara met Scott afgestemd
   (12:24, 14:20), besluit om te wachten.
 - **Evos CAM14:** het 48VDC-aansluitblokje gevonden (mail aan Dennie 13:00); Edwin regelt de levering. Zie

@@ -200,7 +200,7 @@ mogen naar buiten.
   van Thomas in `~/Projects/roadmap/bronnen/2026-12-09-mail-subvice-antwoorden-thomas.md` (bron B52).
 
 **Stand 9 december 2026** (Claude, nadat Losseny vroeg wat de volgende stap was): de tekst is bijgewerkt en staat als
-pagina klaar in [../wbso/roadmap-wbso-2027/README.md](../wbso/roadmap-wbso-2027/README.md), met de acht wijzigingen ten
+pagina klaar in [../../wbso/roadmap-wbso-2027/README.md](../../wbso/roadmap-wbso-2027/README.md), met de acht wijzigingen ten
 opzichte van de versie van Dennie. Lokaal gemaakt met de huisstijl; niet via het portaal (dat weigerde het document, en
 Losseny vroeg waarom het daar moest). De pdf is nog niet gemaakt: Chrome stopte met een fout in de sessie van Claude. De
 eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen door Losseny.
@@ -225,7 +225,7 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 **Daarna:**
 
 - [x] Feedback geven op het concept van SubVice. **Verstuurd op 16 december 2026, 13:23**
-      ([mail](../wbso/mail/2026-12-16-feedback-concept-wbso-aanvraag-aan-subvice.md)).
+      ([mail](../../wbso/mail/2026-12-16-feedback-concept-wbso-aanvraag-aan-subvice.md)).
 - [ ] De aangepaste versie van Thomas nalezen zodra die er is, vóór het indienen (SubVice wil uiterlijk 17 december 2026
       indienen; deadline 18 december 2026). Nagaan: 4 medewerkers, 1 S&O-medewerker, 920 uur, alle vijf de vraagstukken, het
       uurloon en de contactpersonen.
@@ -269,7 +269,7 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 ### Secrets Manager van Bitwarden voor de geheimen van Neryx
 
 - **Herkomst:** gevraagd door Losseny, 12 december 2026 (*"de secrets manager kan ook voor neryx gebruikt wordden toch??"*),
-  tijdens de bespreking van de klantdocumentatie en de kluis ([../intern/kluis/onderzoek-bitwarden-en-passbolt.md](../intern/kluis/onderzoek-bitwarden-en-passbolt.md) §3h).
+  tijdens de bespreking van de klantdocumentatie en de kluis ([../../intern/kluis/onderzoek-bitwarden-en-passbolt.md](../../intern/kluis/onderzoek-bitwarden-en-passbolt.md) §3h).
   Losseny: *"ja voeg het toe aan beide"*. Een idee, geen besluit.
 - **Nu** (README van `~/Projects/neryx`, gelezen door Claude op 12 december 2026): de wachtwoordkluis van Bitwarden,
   collectie Neryx, item `neryx-prod-env` met één verborgen veld per variabele; de waarden worden met de hand in de
@@ -291,8 +291,8 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   besluit om het te bouwen.
 - **Aanleiding** (gezegd door Losseny, 11 december 2026): TeamViewer valt vaker weg, ook bij de Sherpa (op 11 december 2026 geen
   toegang tot de oude NUC tot de CTO aan boord is); de oorzaak is nooit onderzocht. Eerdere voorvallen: 7 december 2026
-  "toegang geblokkeerd" op beide NUC's van de Sherpa ([../klanten/my-sherpa/net2/verkenning.md](../klanten/my-sherpa/net2/verkenning.md) §2g); de
-  ronde TV-2026-1017 ([../intern/teamviewer/teamviewer.md](../intern/teamviewer/teamviewer.md)).
+  "toegang geblokkeerd" op beide NUC's van de Sherpa ([../../klanten/my-sherpa/net2/verkenning.md](../../klanten/my-sherpa/net2/verkenning.md) §2g); de
+  ronde TV-2026-1017 ([../../intern/teamviewer/teamviewer.md](../../intern/teamviewer/teamviewer.md)).
 - **Past bij:** "Monitoring van andere beveiligingsplatformen, niet alleen Milestone" hieronder.
 - **Nog uit te zoeken:** wat Neryx precies zou meten (draait de dienst, is het apparaat online in TeamViewer) en of dat kan
   zonder de TeamViewer-API; [onbekend].
@@ -308,7 +308,7 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   concreet over Milestone gaan; voor andere platformen zijn er nog geen eigen metingen of knelpunten; en volgens Thomas
   (SubVice, 7 december 2026) kan er later in 2027 een vraagstuk worden bijgevraagd, met meer controle.
 - **Wat het kan onderbouwen:** de ervaring met de Net2-overstap bij de MY Sherpa (december 2026: diensten, koppelingen
-  zoals CrewBoard, back-up en terugzetten, firmware). Zie [../klanten/my-sherpa/my-sherpa.md](../klanten/my-sherpa/my-sherpa.md).
+  zoals CrewBoard, back-up en terugzetten, firmware). Zie [../../klanten/my-sherpa/my-sherpa.md](../../klanten/my-sherpa/my-sherpa.md).
 - **Nog doen:** in een sessie in `~/Projects/roadmap` opnemen als toekomstbeeld (met herkomst per item), en in 2027 bekijken
   of er genoeg knelpunten zijn voor een extra WBSO-vraagstuk.
 
@@ -316,9 +316,9 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 
 - **Wat:** *"als iets over 80% RAM heen gaat en vervolgens beweegt naar de 90% wil je een alarm. Als iets 80% is maar stabiel,
   dan 1x notice, en dat we dan kunnen zeggen "normal situation""* (Dennie, mail van 11 december 2026, 08:51,
-  [../klanten/henz/mail/2026-12-11-drempels-neryx-reactie-dennie.md](../klanten/henz/mail/2026-12-11-drempels-neryx-reactie-dennie.md)).
+  [../../klanten/henz/mail/2026-12-11-drempels-neryx-reactie-dennie.md](../../klanten/henz/mail/2026-12-11-drempels-neryx-reactie-dennie.md)).
 - **Stand:** idee, geen taak en geen besluit. Vastgelegd door Claude, 11 december 2026. Het concrete deel (Henz op 85%) is
-  HZ-03 in [../klanten/henz/henz.md](../klanten/henz/henz.md).
+  HZ-03 in [../../klanten/henz/henz.md](../../klanten/henz/henz.md).
 - **Nog doen:** bekijken of het in het portaal als dev-item of in de idee-intake moet.
 
 ## Klaar

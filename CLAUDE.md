@@ -26,13 +26,13 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `klanten/<klant>/bronnen/JJJJ-MM-DD-onderwerp.md` | Andere bronnen, letterlijk: WhatsApp, geplakte tekst, ticketopmerkingen die Losseny doorgaf |
 | `klanten/<klant>/JJJJ-MM-DD-<sleutel>-onderwerp.md` | Een ticket of projecttaak uit het portaal, letterlijk (voorbeeld: `klanten/henz/2026-12-03-ser-864-flapping-issues.md`) |
 | `klanten/acties-klanten.md` | De open acties bij klanten, op één lijst |
-| `intern/<onderwerp>/` | Een intern onderwerp (`teamviewer`, `kluis`, `klantdocumentatie`, `werkwijze`, `beveiliging`, `portaal`, `opleiding`, `ideeen`), met de mail erover in `intern/<onderwerp>/mail/` |
+| `intern/<onderwerp>/` | Een intern onderwerp (`teamviewer`, `kluis`, `klantdocumentatie`, `werkwijze`, `beveiliging`, `opleiding`, `ideeen`), met de mail erover in `intern/<onderwerp>/mail/` |
 | `intern/mail/` | Interne mail die bij geen onderwerp hoort |
 | `intern/tools/<tool>/` | Alles over een tool of leverancier dat bij geen klant hoort: mail met support en training, documentatie, kennisdeling, met een overzicht `<tool>.md` (sinds 11 december 2026; eerste: `intern/tools/paxton/`). Het klantwerk zelf blijft bij de klant, met een link hierheen |
 | `intern/overleg/` | Verslagen van overleggen; de mail met het verslag in `intern/overleg/mail/` |
-| `neryx/` | Eigen taken en mail over Neryx (de analyse zelf staat in de roadmap) |
+| `development/<project>/` | Wat we bespreken over een eigen project in `~/Projects` (Neryx, portaal, huisstijl, docs, Milestone Toolkit, coding conventions, roadmap): vragen, ideeën, besluiten, taken en mail. Begin: `<project>.md`, bij Neryx `taken.md`; overzicht in `development/development.md`. De code en technische documentatie blijven in de repo, de analyse voor de roadmap en de WBSO in `~/Projects/roadmap` |
 | `wbso/` | `aanvraag-2027/` (de aanvraag), `concepten/` (mails van Losseny), `mail/` (binnengekomen), `roadmap-wbso-2027/` |
-| `stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
+| `intern/stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `intern/stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
 | `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
 | `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum (skill `mails-ophalen`) |
 
@@ -177,3 +177,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **16 december 2026** (Losseny vroeg om meer structuur: *"beter orgenaisern onder folders en sub folders en dingen beter groeperen"*; Claude deed het): `klanten/`, `intern/<onderwerp>/` en `INDEX.md` in §2, de regel "één onderwerp per bestand", en de skills `mails-ophalen`, `wat-staat-open`, `klus-op-afstand` en `dossier-opruimen`.
 - **16 december 2026** (Losseny gaf de opbouw van de Logidon-documentatie opnieuw als inspiratie: *"je kan hier ook wat inspiratie uit halen"*, [bron](intern/klantdocumentatie/bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md); Claude schreef): `_sjablonen/`, de status bovenaan een plan, de rangorde van bronnen in §7 en `INDEX-tickets.md`. Niet overgenomen: genummerde hoofdmappen, een README per map en dagelijkse statusbestanden.
 - **16 december 2026** (Losseny: *"moet dat niet naar intern dan??"*; Claude deed het): `overleg/` verplaatst naar `intern/overleg/`. Een overleg over één klant komt bij die klant in `bronnen/` (voorstel Claude).
+- **16 december 2026** (Losseny: *"alles wat we bespreken dat over die projecten gaan dan in development map"*; Claude schreef): `neryx/` naar `development/neryx/`, een map per project in `development/`; ook `stage/` naar `intern/stage/` (*"stage mag ook naar intern"*).
