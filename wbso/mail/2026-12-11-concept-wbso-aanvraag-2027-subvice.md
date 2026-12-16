@@ -6,8 +6,8 @@
 - **Waar het origineel staat:** Gmail, onderwerp "Concept WBSO-aanvraag 2027.1 (DZ Technologies BV)", thread-id
   `1a2659054777ee16`.
 - **Bijlagen:** `WBSO aanvraag 2027.1 (DZ Technologies BV)_C01.pdf` (169 KB), opgeslagen als
-  [../2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf](../2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf) (nog niet gelezen
-  door Claude); drie afbeeldingen in de handtekening.
+  [../2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf](../2026-12-11-concept-wbso-aanvraag-2027.1-C01.pdf) (~~nog niet gelezen
+  door Claude~~ gelezen op 14 december 2026); drie afbeeldingen in de handtekening.
 - **Opgehaald door:** Claude, 11 december 2026, op verzoek van Losseny ("haal mijn mails op en laten we leg vast wat nog niet is
   vastgelegd").
 - **Weggelaten:** de handtekening en de geciteerde eerdere mails (staan al vast).
@@ -40,4 +40,5 @@
 **17 december 2026** (deadline 18 december). Concreet: (1) het aantal medewerkers en S&O-medewerkers op pagina 1 nakijken;
 (2) de 1.200 S&O-uren (Losseny 20 uur per week, circa 920 per jaar); (3) worden voor Mahir uren aangevraagd (verloond via DZT,
 lost hij programmeertechnische knelpunten op)? Zo ja, een schatting geven; (4) de tweede ontwikkelaar: advies wachten tot eind
-Q1 2027; (5) beschrijvingen die "wat creatief" zijn: zeggen wat niet klopt. Antwoord: [onbekend] op 11 december 2026.
+Q1 2027; (5) beschrijvingen die "wat creatief" zijn: zeggen wat niet klopt. Antwoord: ~~[onbekend] op 11 december 2026~~
+verstuurd op 16 december 2026, 13:23: [2026-12-16-feedback-concept-wbso-aanvraag-aan-subvice.md](2026-12-16-feedback-concept-wbso-aanvraag-aan-subvice.md).
