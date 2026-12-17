@@ -114,6 +114,21 @@ Het probleem van de wisselende bemanning bestaat daar dus ook. Verschil: een acc
 **Besluit Losseny, 17 december 2026:** ordenen is geen argument voor Dennie: *"Dat ordenen kan opgelost worden binnen het portaal als we toch voor 1password
 kiezen."*
 
+### Portaal onbereikbaar, en hoe veilig is opslag in de browser? (17 december 2026, open)
+
+**Gezegd door Losseny:** *"ik ben nog niet zeker over dat bellen. Misschien een link versturen, maar nogmaals in het geval van offline gaat dat niet werken."*
+*"Hoe veilig is het versleuteln van die wachtwoorden op apparaat? Wordt volgen mij opgelagen in de browser toch??"*
+
+- **Portaal eruit, wel internet:** een link vanuit de kluis. 1Password kan een link beperken tot e-mailadressen, met een code per mail, een verloopdatum en een keer
+  bekijken, zonder account (support.1password.com/share-items). Bitwarden: Send.
+- **Opslag:** ja, in de browser (IndexedDB), op het apparaat. De beveiliging hangt af van waar de sleutel staat:
+  - *Sleutel naast de gegevens:* zwak; wie het apparaat kan openen of code in de pagina krijgt, kan hem gebruiken.
+  - *Korte pincode:* te raden als iemand de bestanden kopieert (algemene kennis).
+  - *Passkey (vingerafdruk of gezicht, WebAuthn PRF):* sterkste optie in een browser. My DZT heeft al passkeys, maar gebruikt ze alleen om in te loggen. Werkt niet overal:
+    Chrome ja; Windows Hello vanaf een update van februari 2026; Safari vanaf iOS 18 met fouten; Firefox onzeker (zoekresultaten, niet getest).
+- **Alleen invullen** kan met een publieke sleutel: het apparaat kan het dan zelf niet teruglezen. Veel veiliger dan bekijken (algemene kennis).
+- **Blijft altijd:** kwaadaardige software op een geopend apparaat ziet wat de engineer ziet. Dat geldt ook voor 1Password.
+
 ## Bespreking per punt
 
 Nog te doen; per punt het standpunt van Losseny.
