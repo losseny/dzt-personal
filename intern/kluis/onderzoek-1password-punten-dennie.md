@@ -88,9 +88,13 @@ uitgewerkt). Dan bouwen we geen eigen kluis. Losseny wilde op 12 december 2026 g
 - **Portaal voor het team:** werkt offline als app op het beginscherm. Een kopie per project en een wachtrij; foto's, documentatie, meetings en notities wachten
   tot er verbinding is, met een keuze bij een conflict (`werk/offline.js`).
 - **Wachtwoorden zijn daar bewust uitgesloten:** *"Nooit een login of wachtwoord"* op het toestel, en een wijziging met een nieuw wachtwoord wacht nooit.
-- **My DZT (klantportaal):** eigen login; geen offline gevonden. Een klant krijgt een wachtwoord te zien na een code (`mijnwachtwoord`); zelf wijzigen niet gevonden.
+- **My DZT (klantportaal):** eigen login; niet offline, op een ding na: een offerte als webpagina kan op het apparaat bewaard worden om te bekijken
+  (`webofferte/webofferte.mjs`, `/offerte-sw.js`). Het portaal zelf en de wachtwoorden niet. Een klant krijgt een wachtwoord te zien na een code (`mijnwachtwoord`); zelf wijzigen niet gevonden.
 
 **Gevolg:** de techniek (kopie, wachtrij, conflicten) is er al, maar niet voor de klant en bewust niet voor wachtwoorden.
+
+**Gezegd door Losseny, 17 december 2026**, op de vraag of een nieuw wachtwoord versleuteld op het apparaat mag wachten: *"Dit valt te overwegen en waard om uit
+te testen"*. Geen besluit; wel een proef waard.
 
 ### Abonnementen als de engineer van het schip in 1Password werkt
 
