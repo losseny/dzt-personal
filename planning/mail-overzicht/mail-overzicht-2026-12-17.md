@@ -58,6 +58,8 @@ De uitkomsten zijn een **voorstel van Claude**, tenzij er "besluit" staat.
 
 ## 4. Nieuw sinds 16:38 (opgehaald om 21:13)
 
+Alle vier staan als taak in de [planning](../2026/december/planning-week-51.md) voor vrijdag 18 december 2026 (besluit Losseny).
+
 | Mail | Gevraagd | Uitkomst (voorstel Claude) |
 |---|---|---|
 | [My DZT en het portaal testen](../../development/dzt-portal/mail/2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie.md) (Dennie, 17:34) | prompt uitvoeren op de nieuwe Windows-machine, met Jona testen, verslag sturen | **taak**; kort **reageren** |

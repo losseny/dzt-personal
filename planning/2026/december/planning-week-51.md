@@ -102,6 +102,30 @@ Opgesteld door Claude, 17 december 2026 (*voorstel*); alles in [../../mail-overz
 | **Beantwoord 17 december 2026** ([mail](../../../intern/kluis/concept-bericht-dennie-1password-of-portaal.md)), wacht op Dennie. Daarna: prijs van Secrets Manager bij Keeper opvragen en de proef verdelen met Jona. **1Password:** de proef met een testschip verdelen met Jona ([mail](../../../intern/kluis/mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)) | niet genoemd |
 | **Klaar**, verstuurd 17 december 2026 ([antwoord](../../../intern/teamviewer/concept-antwoord-dennie-4g-router.md)), wacht op Dennie en Jona. **4G-router:** mening geven aan Dennie ([mail](../../../intern/mail/2026-12-17-4g-toegang-bij-servermigraties-dennie.md)) | niet genoemd |
 
+## Vrijdag 18 december: op te pakken
+
+Nieuwe taken uit de mail van donderdagavond: **besluit Losseny, 17 december 2026:** *"leg dit allemaal vast als taak om morgen op te pakken"* (1 tot en met 4).
+Wat er al voor vrijdag stond, staat eronder. De volgorde is een voorstel van Claude; geen tijden ingevuld.
+
+| | Wat | Bron |
+|---|---|---|
+| [ ] 1 | **GitHub-token "dzt portaal"** (17 december, 17:34, account `lossenydzt`): nagaan of Losseny dit zelf maakte. Zo niet, meteen verwijderen. Zo ja, kijken of de rechten (`repo`, `workflow`) kleiner kunnen | thread `1a284db0f2c9cee8` |
+| [ ] 2 | **Dennie antwoorden over Mahir als update master**, Jona als vervanger; en opnieuw vragen of de **Sea Huntress** al is bijgewerkt (.NET) | [mail](../../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md) |
+| [ ] 3 | **My DZT en het portaal testen:** uitzoeken welke machine de nieuwe Windows-machine is en een moment kiezen; de prompt uitvoeren, Jona laten testen, samen een verslag aan Dennie. Nakijken hoe dit past bij PRO-1503 en PRO-1504 | [mail](../../../development/dzt-portal/mail/2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie.md) |
+| [ ] 4 | **Uitnodiging strategiesessie accepteren** (8 januari 2027, 10:00 tot 15:10, kantoor) | [voorbereiding](../../../intern/overleg/2027-01-08-strategiesessie-voorbereiding.md) |
+
+**Stond al voor vrijdag of heeft een termijn:**
+
+| | Wat | Termijn |
+|---|---|---|
+| [ ] | **WBSO:** nagaan of Thomas heeft bevestigd dat de aanvraag is ingediend; zo niet, bellen | 18 december 2026, deadline |
+| [ ] | **VPN (Headscale):** nakijken of Amine nog beheerder is ([taak 9](../../../development/neryx/taken.md)) | 18 december 2026 (voorstel Claude) |
+| [ ] | **PRO-1368:** eerste bezoek van school plannen (stage) | 18 december 2026 (portaal) |
+| [ ] | **Cloudflare:** uitnodiging accepteren | 19 december 2026, 15:26 |
+
+**Nog te bespreken uit de mail van deze week:** HVC-stukken van Edwin, onderhoud LV en Chanel in januari, de coach, en het concept aan Dennie over TeamViewer
+van 15 december dat nog niet is verstuurd.
+
 ## Maandag 14 december: de Sherpa
 
 *Voorstel Claude; volgorde uit §2s.*
@@ -139,3 +163,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **16 december 2026** (besluit Losseny): WBSO eerst, daarna Henz; groepsbericht aangepast.
 - **16 december 2026** (Claude, op verzoek van Losseny): feedback op de WBSO-aanvraag om 13:23 verstuurd aan SubVice; vastgelegd in `wbso/mail/`. Open: de aangepaste versie van Thomas nalezen vóór het indienen.
 - **17 december 2026** (Claude, na het ophalen van de mail op verzoek van Losseny): wat nu eerst moet uit de mail toegevoegd; weegbrug HVC ligt bij Mahir (SER-870), SER-902 klaar, SER-901 geannuleerd.
+- **17 december 2026** (besluit Losseny; Claude schreef): taken voor vrijdag 18 december uit de mail van donderdagavond.
