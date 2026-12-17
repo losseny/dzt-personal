@@ -129,6 +129,31 @@ kiezen."*
 - **Alleen invullen** kan met een publieke sleutel: het apparaat kan het dan zelf niet teruglezen. Veel veiliger dan bekijken (algemene kennis).
 - **Blijft altijd:** kwaadaardige software op een geopend apparaat ziet wat de engineer ziet. Dat geldt ook voor 1Password.
 
+### Alternatieven voor 1Password en Bitwarden (17 december 2026, open)
+
+**Gevraagd door Losseny:** *"misschien zijn we ook te gefocust op alleen bitwarden en 1password, check online of er alternatieven zijn voor de case of dat er al
+manieren zijn die andere hebben gedaan"*. **Gevonden** (Claude, uit documentatie van de leveranciers; niets getest):
+
+| | Offline wijzigen | Lezen en schrijven vanuit ons portaal | Tijdelijke toegang | Versleutelde back-up | Let op |
+|---|---|---|---|---|---|
+| 1Password | ja (forum) | ja | niet gevonden voor gasten; link wel | nee | |
+| Bitwarden | nee | ja, via Secrets Manager, los van de gewone kluis | niet gevonden; Send wel | ja | |
+| **Keeper** | **ja** (nieuw en wijzigen; 1 tot 30 dagen) | **ja** (SDK: maken en wijzigen) | **ja** (map of wachtwoord met einddatum; link zonder account) | **ja** (KeePass-bestand met wachtwoord); automatisch: niet gevonden | 2FA geldt offline niet; prijs niet gevonden; logs van bekijken zijn een betaalde extra; EU-datacenter |
+| **Devolutions** | desktop ja, mobiel alleen lezen (documentatie spreekt zichzelf deels tegen) | API bij de eigen server | delen met tijdslimiet, binnen de eigen gebruikers | back-up van de database | zelf hosten mogelijk; prijs niet gevonden |
+| Passwork | nee, alleen lezen | API | niet gevonden | niet gevonden | Spaans bedrijf, zelf hosten mogelijk |
+
+**Klantportalen die dit al doen:**
+- **MyGlue** (IT Glue, Kaseya): klanten beheren zelf wachtwoorden in een portaal van hun IT-beheerder. Offline voor de klant: niet gevonden. Geen API voor MyGlue; IT Glue vanaf
+  5 gebruikers met een contract van 36 maanden.
+- **Hudu:** klantportaal is alleen lezen; zelf hosten kan.
+
+**Werkwijzen van anderen:** noodaccount buiten het systeem om ("break glass"), bijvoorbeeld een verzegelde envelop, gelogd en na gebruik gewijzigd; wachtwoord
+automatisch wijzigen zodra het apparaat weer verbinding heeft; een eigen account per persoon in plaats van een gedeeld wachtwoord. Dat laatste past volgens blogs over
+IACS UR E27 bij de regels voor nieuwe schepen; de officiele tekst is niet gelezen [onbekend].
+
+Bronnen: docs.keeper.io (vault-offline-access, one-time-share, time-limited-access, vault-export, javascript-sdk, event-descriptions); docs.devolutions.net;
+passwork.pro; help.itglue.kaseya.com (myglue-faq); itglue.com/pricing; hudu.com/pricing; ssh.com/academy (break glass).
+
 ## Bespreking per punt
 
 Nog te doen; per punt het standpunt van Losseny.
