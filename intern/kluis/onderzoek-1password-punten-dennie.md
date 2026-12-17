@@ -138,7 +138,7 @@ manieren zijn die andere hebben gedaan"*. **Gevonden** (Claude, uit documentatie
 |---|---|---|---|---|---|
 | 1Password | ja (forum) | ja | niet gevonden voor gasten; link wel | nee | |
 | Bitwarden | nee | ja, via Secrets Manager, los van de gewone kluis | niet gevonden; Send wel | ja | |
-| **Keeper** | **ja** (nieuw en wijzigen; 1 tot 30 dagen) | **ja** (SDK: maken en wijzigen) | **ja** (map of wachtwoord met einddatum; link zonder account) | **ja** (KeePass-bestand met wachtwoord); automatisch: niet gevonden | 2FA geldt offline niet; prijs niet gevonden; logs van bekijken zijn een betaalde extra; EU-datacenter |
+| **Keeper** | **ja** (nieuw en wijzigen; 1 tot 30 dagen) | **ja** (SDK: maken en wijzigen) | **ja** (map of wachtwoord met einddatum; link zonder account) | **ja** (KeePass-bestand met wachtwoord); automatisch: niet gevonden | 2FA geldt offline niet; prijs: zie hieronder; logs van bekijken zijn een betaalde extra; EU-datacenter |
 | **Devolutions** | desktop ja, mobiel alleen lezen (documentatie spreekt zichzelf deels tegen) | API bij de eigen server | delen met tijdslimiet, binnen de eigen gebruikers | back-up van de database | zelf hosten mogelijk; prijs niet gevonden |
 | Passwork | nee, alleen lezen | API | niet gevonden | niet gevonden | Spaans bedrijf, zelf hosten mogelijk |
 
@@ -153,6 +153,32 @@ IACS UR E27 bij de regels voor nieuwe schepen; de officiele tekst is niet geleze
 
 Bronnen: docs.keeper.io (vault-offline-access, one-time-share, time-limited-access, vault-export, javascript-sdk, event-descriptions); docs.devolutions.net;
 passwork.pro; help.itglue.kaseya.com (myglue-faq); itglue.com/pricing; hudu.com/pricing; ssh.com/academy (break glass).
+
+### Keeper: prijs en veiligheid (17 december 2026)
+
+**Gevraagd door Losseny:** *"hoe veilig en betrouwbaar is keeper??"*, met de prijspagina. **Gevonden** (Claude, niets getest):
+
+**Prijs** (keepersecurity.com/nl_NL/pricing/business-and-enterprise.html, 17 december 2026; per gebruiker per maand, per jaar betaald, excl. btw):
+
+| | Per maand | 5 gebruikers per jaar | 10 gebruikers per jaar |
+|---|---|---|---|
+| Business Starter (5 tot 10 gebruikers; geen gedeelde teammappen genoemd) | 2,00 euro | 120 euro | 240 euro |
+| Business (gedeelde teammappen) | 4,00 euro | 240 euro | 480 euro |
+| Enterprise (SSO, rechten per rol, developer-API's) | 5,50 euro | 330 euro | 660 euro |
+
+Betaalde extra's zonder vermelde prijs: Secrets Manager (nodig voor ons portaal) en uitgebreide logs (ARAM). KeeperMSP: prijs op aanvraag.
+
+**Veiligheid:**
+- Zero-knowledge, AES-256; ISO 27001, 27017 en 27018, SOC 2, FedRAMP High; pentest elk kwartaal en een bug bounty (volgens Keeper). EU-datacenter.
+- Offline kopie versleuteld met een sleutel uit het hoofdwachtwoord. 2FA geldt offline niet.
+- Geen bevestigde inbraak in kluizen gevonden. Wel kwetsbaarheden: 2017 browserextensie (volgens Keeper binnen 24 uur hersteld; Keeper klaagde daarna de journalist aan),
+  2023 wachtwoord leesbaar in het geheugen (CVE-2023-36266), 2025 clickjacking (ook bij de andere geteste managers).
+- ETH Zurich, februari 2026: aanvallen bij een gehackte server op Bitwarden (12), LastPass (7), Dashlane (6) en ook 1Password onderzocht. Keeper is niet onderzocht; dat is
+  geen bewijs dat het veilig is. Bitwarden zegt alles te hebben opgelost; geen misbruik bekend.
+- Storingen, 17 september tot 17 december 2026: een, ongeveer 50 minuten, in het Amerikaanse datacenter (statuspagina). Uptimepercentage niet gevonden.
+
+Bronnen: keepersecurity.com/security.html; docs.keeper.io (encryption model, security advisories); statuspage.keeper.io; nvd.nist.gov; securityweek.com, techdirt.com (2017);
+itnews.com.au, heise.de, thehackernews.com (ETH).
 
 ## Bespreking per punt
 
