@@ -1,6 +1,6 @@
 # Concept: bericht aan Dennie, werkt de engineer in 1Password of in ons portaal?
 
-- **Wat het is:** concept, opgesteld door Claude op 17 december 2026. **Niet verstuurd.** Losseny over versie 1: *"ja klopt, maar nog 1 ding"* (groeperen).
+- **Wat het is:** concept, opgesteld door Claude op 17 december 2026. **Versie 6 staat als concept in Gmail** (concept-id `r-2411421597153771266`, aan Dennie en Jona). **Niet verstuurd.** Losseny over versie 1: *"ja klopt, maar nog 1 ding"* (groeperen).
 - **Aan:** Dennie, cc Jona; per mail of WhatsApp: nog te kiezen
 - **Reageert op:** thread-id `1a27e21fbe6f9286`, bericht `1a27efaed887778b` ([mail](mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md))
 - **Nog apart te melden voor de keuze:** de back-up van 1Password is niet versleuteld ([onderzoek](onderzoek-1password-punten-dennie.md), punt 6)
