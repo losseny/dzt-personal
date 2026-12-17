@@ -36,6 +36,8 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | PRO-1489 | [concept-antwoord-dennie-licentie](klanten/evos/concept-antwoord-dennie-licentie.md), [evos](klanten/evos/evos.md) |
 | PRO-1490 | [concept-antwoord-dennie-licentie](klanten/evos/concept-antwoord-dennie-licentie.md), [evos](klanten/evos/evos.md) |
 | PRO-1491 | [evos](klanten/evos/evos.md) |
+| PRO-1503 | [2027-01-08-strategiesessie-voorbereiding](intern/overleg/2027-01-08-strategiesessie-voorbereiding.md) |
+| PRO-1504 | [2027-01-08-strategiesessie-voorbereiding](intern/overleg/2027-01-08-strategiesessie-voorbereiding.md) |
 | SER-6 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | SER-72 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
 | SER-79 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |

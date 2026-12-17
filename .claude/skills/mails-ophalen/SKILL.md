@@ -36,3 +36,11 @@ als taak worden opgeslagen voor later"*.
 
 Eén tabel, dringendste eerst: mail, wat er gevraagd wordt, termijn, uitkomst. Daaronder alleen de vragen die hij moet beantwoorden.
 Niets versturen zonder zijn akkoord.
+
+## Mails een voor een bespreken
+
+- **Vertel eerst wat er in de mail staat**, daarna pas wat Losseny moet antwoorden of beslissen: van wie, waarom de mail er is, de inhoud per
+  onderdeel en wat er gevraagd wordt. Losseny, 17 december 2026: *"Als we mails bespreken wil ik ook weten wat de mail inhoud en niet alleen
+  wat mijn antwooden zijn"*. Ga er niet van uit dat Losseny de mail al heeft gelezen.
+- Een mail per keer; daarna de volgende.
+- Wat Losseny alleen tussen ons wil houden ("dit is ons"), komt als taak in dzt-personal en niet in de mail.

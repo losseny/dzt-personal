@@ -12,6 +12,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Mijn taken voor Neryx | [development/neryx/taken.md](development/neryx/taken.md) |
 | De WBSO | `wbso/` |
 | Een verslag van een overleg | `intern/overleg/` |
+| De strategiesessie van 8 januari 2027 voorbereiden | [intern/overleg/2027-01-08-strategiesessie-voorbereiding.md](intern/overleg/2027-01-08-strategiesessie-voorbereiding.md) |
 | Wat er in de mailbox stond op een datum | `planning/mail-overzicht/` |
 
 ## Klanten
