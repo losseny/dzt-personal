@@ -9,7 +9,7 @@
 
 Gelijk aan versie 2, behalve: "Twee dingen moeten nog worden aangepast"; "Met deze aanpassingen"; en in plaats van de zin over Dennie als contactpersoon:
 
-Daarnaast word ik de contactpersoon voor de WBSO, in plaats van Dennie. Kun je dat op het formulier aanpassen? Dennie betrek ik erbij als er iets getekend moet worden of als het dringend is.
+Daarnaast word ik de contactpersoon voor de WBSO, in plaats van Dennie. Kun je dat op het formulier aanpassen? Mijn nummer is [staat in de mail] en mijn mailadres is losseny@dztechnologies.nl. Dennie betrek ik erbij als er iets getekend moet worden of als het dringend is.
 
 ## Versie 2 (vervangen)
 
