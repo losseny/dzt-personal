@@ -1,13 +1,13 @@
-# Concept: antwoord aan Dennie over de strategiesessie
+# Mail: antwoord aan Dennie over de strategiesessie
 
-- **Wat het is:** concept, opgesteld door Claude op 17 december 2026. **Niet verstuurd**, niet in Gmail gezet.
+- **Wat het is:** concept, opgesteld door Claude op 17 december 2026. **Verstuurd** door Claude op 17 december 2026 als antwoord in de thread (bericht `1a284eb570fc5a51`), na akkoord van Losseny: *"je kan gelijk versturen"*.
 - **Aan / cc:** Dennie; cc Jona (de mail ging aan beiden)
 - **Reageert op:** thread-id `1a27038b63fc873b` ([mail](../mail/2026-12-13-strategiesessie-8-januari-dennie.md)); antwoord gevraagd vóór 18 december 2026
 - **Gezegd door Losseny, 17 december 2026:** *"1. ja 2. oke das goed en uitleggen waarom die erbij moeten 3. ja moet erbij en uitleggen
   waarom 4. op kantoor met zijn allen beneden vind ik goed."* Punt 2 gaat over twee voorstellen van Claude: de WBSO-uren en vaste tijd voor Neryx.
 - **Niet in de mail:** dat Losseny zich met Claude voorbereidt.
 
-## Versie 1
+## Versie 1 (verstuurd)
 
 Hoi Dennie,
 
