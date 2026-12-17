@@ -16,7 +16,7 @@ De uitkomsten zijn een **voorstel van Claude**, tenzij er "besluit" staat.
 
 | Mail | Wat er gevraagd wordt | Termijn | Uitkomst |
 |---|---|---|---|
-| [WBSO, tweede concept](../../wbso/mail/2026-12-16-tweede-concept-en-antwoorden-subvice.md) (Thomas, 16 december) | akkoord, en wie contactpersoon wordt | deadline aanvraag **18 december 2026** | **reageren**: T2 en T4 zijn verwisseld ten opzichte van de fasering; [concept](../../wbso/concepten/mail-7-thomas-akkoord-tweede-concept.md) klaar, niet verstuurd |
+| [WBSO, tweede concept](../../wbso/mail/2026-12-16-tweede-concept-en-antwoorden-subvice.md) (Thomas, 16 december) | akkoord, en wie contactpersoon wordt | deadline aanvraag **18 december 2026** | **beantwoord** op 17 december 2026 ([antwoord](../../wbso/concepten/mail-7-thomas-akkoord-tweede-concept.md)); wacht op de bevestiging van het indienen |
 | [Strategiesessie 8 januari](../../intern/mail/2026-12-13-strategiesessie-8-januari-dennie.md) (Dennie, 13 december) | vier vragen: datum, agendapunten, Mahir erbij, plek | **vóór vrijdag 18 december 2026** | **beantwoord** op 17 december 2026 ([antwoord](../../intern/overleg/concept-antwoord-dennie-strategiesessie.md)) |
 | [Cloudflare, uitnodiging](../../development/neryx/mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md) (Dennie en Cloudflare, 16 december) | accepteren | verloopt **zaterdag 19 december 2026, 15:26** | **taak**: accepteren, rol nakijken, daarna de R2-bucket (Neryx taak 8) |
 | [.NET-lek](../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md) (Dennie, 15 december) | input op drie vragen over een vast ritme | geen aparte termijn voor de input | **reageren**: antwoorden van Losseny nodig. Het oppakken van SER-901 vervalt, zie §2 |

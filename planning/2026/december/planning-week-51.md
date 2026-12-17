@@ -93,7 +93,7 @@ Opgesteld door Claude, 17 december 2026 (*voorstel*); alles in [../../mail-overz
 
 | Wat | Termijn |
 |---|---|
-| **WBSO:** Thomas antwoorden op het tweede concept ([concept](../../../wbso/concepten/mail-7-thomas-akkoord-tweede-concept.md)) | 18 december 2026, deadline van de aanvraag |
+| **Verstuurd 17 december 2026.** Nog te doen op 18 december: nagaan of Thomas heeft bevestigd dat de aanvraag is ingediend; zo niet, bellen. **WBSO:** Thomas antwoorden op het tweede concept ([mail](../../../wbso/concepten/mail-7-thomas-akkoord-tweede-concept.md)) | 18 december 2026, deadline van de aanvraag |
 | **Klaar**, verstuurd 17 december 2026: **Strategiesessie 8 januari:** de vier vragen van Dennie beantwoorden ([mail](../../../intern/mail/2026-12-13-strategiesessie-8-januari-dennie.md)) | vóór 18 december 2026 |
 | **Strategiesessie voorbereiden**, Losseny samen met Claude, alleen voor onszelf (besluit Losseny, 17 december 2026); ook overnemen in de planning van de volgende weken ([voorbereiding](../../../intern/overleg/2027-01-08-strategiesessie-voorbereiding.md)) | vóór 8 januari 2027 |
 | **Cloudflare:** de uitnodiging accepteren, daarna de R2-bucket ([mail](../../../development/neryx/mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)) | 19 december 2026, 15:26 |

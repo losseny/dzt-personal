@@ -56,5 +56,5 @@ looptijd tot 31 december 2028, blokkeren bij onbekende impact als onderzoeksvraa
 2. **Uurloon:** p. 1 noemt nog 29 euro ("wijzigingen voorbehouden"). Thomas bevestigde 33 euro. Of het formulier dit zelf invult: [onbekend].
 3. **Contactpersoon:** er kan er maar een op het formulier; er staat nu Dennie. Thomas vraagt wie het wordt. **Besloten 17 december 2026:** Losseny ([WhatsApp](../bronnen/2026-12-17-whatsapp-dennie-contactpersoon.md)).
 
-**Stand 17 december 2026:** geen antwoord gevonden in `in:sent`. Of Dennie zelf akkoord gaf: [onbekend].
-Concept-antwoord: [../concepten/mail-7-thomas-akkoord-tweede-concept.md](../concepten/mail-7-thomas-akkoord-tweede-concept.md).
+**Stand 17 december 2026:** akkoord verstuurd, onder voorwaarde van de aanpassingen. **Wacht op Thomas:** bevestiging dat de aanvraag is ingediend (deadline 18 december 2026).
+Antwoord: [../concepten/mail-7-thomas-akkoord-tweede-concept.md](../concepten/mail-7-thomas-akkoord-tweede-concept.md).
