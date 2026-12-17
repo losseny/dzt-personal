@@ -33,7 +33,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Onderwerp | Waar |
 |---|---|
 | TeamViewer-lek en toegang op afstand | [intern/teamviewer/teamviewer.md](intern/teamviewer/teamviewer.md) |
-| Kluis (Bitwarden, wachtwoorden) | [intern/kluis/onderzoek-bitwarden-en-passbolt.md](intern/kluis/onderzoek-bitwarden-en-passbolt.md), [mail van Losseny](intern/kluis/concept-mail-kluis.md) |
+| Kluis (Bitwarden, wachtwoorden) | [1Password of Bitwarden, per punt](intern/kluis/onderzoek-1password-punten-dennie.md), [intern/kluis/onderzoek-bitwarden-en-passbolt.md](intern/kluis/onderzoek-bitwarden-en-passbolt.md), [mail van Losseny](intern/kluis/concept-mail-kluis.md) |
 | Klantdocumentatie (Drive, portaal) | [intern/klantdocumentatie/klantdocumentatie.md](intern/klantdocumentatie/klantdocumentatie.md) |
 | Werkwijze: monitoring, tickets sluiten, stand-up | `intern/werkwijze/` |
 | Beveiliging: ISO 27001, .NET-lek | `intern/beveiliging/` |

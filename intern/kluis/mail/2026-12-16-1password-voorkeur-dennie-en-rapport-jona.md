@@ -4,7 +4,7 @@
 - **Van / aan / cc:** 1) tot en met 3) van Jona aan Dennie en Losseny; 4) van Dennie aan Losseny en Jona
 - **Datum en tijd:** woensdag 16 december 2026: 1) 09:18 (08:18 UTC); 2) 10:14 (09:14 UTC); 3) 10:57 (09:57 UTC); 4) 14:11 (13:11 UTC)
 - **Waar het origineel staat:** Gmail: 1) "Fwd: [#964877] - Questions on self-hosted Enterprise with Secrets Manager (small team, NL)", thread-id `1a27deeda7b37ecb`; 2) tot en met 4) "Re: Concept voorstel Bitwarden", thread-id `1a27e21fbe6f9286`
-- **Bijlagen:** bij 2) "Onderzoek wachtwoordbeheer DZT v2.0.pdf" (niet geopend)
+- **Bijlagen:** bij 2) "Onderzoek wachtwoordbeheer DZT v2.0.pdf" (hier [../bijlagen/2026-12-16-onderzoek-wachtwoordbeheer-dzt-v2.0-jona.pdf](../bijlagen/2026-12-16-onderzoek-wachtwoordbeheer-dzt-v2.0-jona.pdf))
 - **Verwant:** [2026-12-16-bitwarden-eu-besluit-en-lokale-back-up.md](2026-12-16-bitwarden-eu-besluit-en-lokale-back-up.md) (het akkoord van Dennie om 11:15 en het antwoord van Losseny om 13:33, tussen 3 en 4)
 - **Opgehaald door:** Claude, 17 december 2026, op verzoek van Losseny (*"haal mijn mails van deze week op"*)
 - **Weggelaten:** handtekeningen en geciteerde eerdere mails
