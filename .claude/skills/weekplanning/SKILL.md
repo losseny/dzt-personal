@@ -20,7 +20,8 @@ Bepaal de week (maandag tot en met vrijdag) en het ISO-weeknummer. Haal daarna o
    in de week met `werk_lezen` om te zien wat er echt gevraagd wordt.
 4. **De dossiers:** `klanten/acties-klanten.md`, de open acties in `klanten/<klant>/<klant>.md`, en de vorige weekplanning in
    `planning/` (wat schoof door).
-5. **Vaste afspraken:** trainingen, overleggen, bezoeken, vrije dagen. Uit mail en dossiers, maar **altijd bij Losseny
+5. **De prioriteiten:** `planning/prioriteiten.md`; begin met de bovenste taken met "Start: ja" (skill `prioriteiten`).
+6. **Vaste afspraken:** trainingen, overleggen, bezoeken, vrije dagen. Uit mail en dossiers, maar **altijd bij Losseny
    nagaan** voordat je ze inplant: een afspraak in een oud bestand kan vervallen zijn (zo bleek KNHS op 8 december 2026
    niet meer te gelden).
 

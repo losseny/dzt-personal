@@ -33,6 +33,7 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `development/<project>/` | Wat we bespreken over een eigen project in `~/Projects` (Neryx, portaal, huisstijl, docs, Milestone Toolkit, coding conventions, roadmap): vragen, ideeën, besluiten, taken en mail. Begin: `<project>.md`, bij Neryx `taken.md`; overzicht in `development/development.md`. De code en technische documentatie blijven in de repo, de analyse voor de roadmap en de WBSO in `~/Projects/roadmap` |
 | `wbso/` | `aanvraag-2027/` (de aanvraag), `concepten/` (mails van Losseny), `mail/` (binnengekomen), `roadmap-wbso-2027/` |
 | `intern/stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `intern/stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
+| `planning/prioriteiten.md` | Alle taken op prioriteit, met wat er eerst nodig is (skill `prioriteiten`) |
 | `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
 | `planning/JJJJ/<maand>/uren/JJJJ-MM-DD.md` | Het urenlog van een dag: log, groepen, en wat er in het portaal staat (skill `uren-van-de-dag`) |
 | `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum (skill `mails-ophalen`) |
@@ -159,6 +160,7 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 | `verwerk-klantbron` | Er komt een mail, ticket of bericht over een klant of klus binnen: "verwerk dit", "ik kreeg dit van Dennie", een ticketsleutel |
 | `mails-ophalen` | "Haal mijn mails binnen": elke mail vastleggen op de juiste plek, en per mail een reactie, een taak of geen actie |
 | `wat-staat-open` | "Wat heb ik nog open", "welke taken hadden we voor Jakub": alleen lezen, uit het portaal, de planning, de dossiers en de mail |
+| `prioriteiten` | "Zet mijn taken op prio", "waar kan ik nu aan beginnen": alle taken op volgorde in `planning/prioriteiten.md`, Neryx eerst, met per taak wat er eerst nodig is |
 | `klus-op-afstand` | Een klus bij een klant plannen, stap voor stap uitvoeren, nameten en afronden (update, installatie, verhuizing) |
 | `dossier-opruimen` | Een bestand is te lang, gaat over meerdere onderwerpen, of er moet iets verplaatst of hernoemd worden |
 | `uren-van-de-dag` | "Log vandaag", "log: gebeld met Dennie", "maak mijn uren": Claude houdt per dag een log bij, groepeert wat bij elkaar hoort en zet het na akkoord in het portaal |
@@ -180,3 +182,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **16 december 2026** (Losseny: *"moet dat niet naar intern dan??"*; Claude deed het): `overleg/` verplaatst naar `intern/overleg/`. Een overleg over één klant komt bij die klant in `bronnen/` (voorstel Claude).
 - **16 december 2026** (Losseny: *"alles wat we bespreken dat over die projecten gaan dan in development map"*; Claude schreef): `neryx/` naar `development/neryx/`, een map per project in `development/`; ook `stage/` naar `intern/stage/` (*"stage mag ook naar intern"*).
 - **17 december 2026** (besluit Losseny: *"jij logt"*; Claude schreef): urenlog per dag in `planning/JJJJ/<maand>/uren/`, skill `uren-van-de-dag` uitgebreid.
+- **17 december 2026** (Losseny: *"laten we dit in prios opzetten en dan een skill voor maken"*; Claude schreef): `planning/prioriteiten.md` en de skill `prioriteiten`.

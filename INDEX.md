@@ -4,6 +4,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 
 | Ik zoek | Ga naar |
 |---|---|
+| Al mijn taken op prioriteit, en wat ik eerst nodig heb | [planning/prioriteiten.md](planning/prioriteiten.md) |
 | Wat moet ik deze week doen | [planning/2026/december/planning-week-51.md](planning/2026/december/planning-week-51.md) (per week een bestand) |
 | Mijn urenlog per dag | `planning/JJJJ/<maand>/uren/` (skill `uren-van-de-dag`) |
 | Open acties bij klanten | [klanten/acties-klanten.md](klanten/acties-klanten.md) |
