@@ -100,7 +100,7 @@ Opgesteld door Claude, 17 december 2026 (*voorstel*); alles in [../../mail-overz
 | **Cloudflare:** de uitnodiging accepteren, daarna de R2-bucket ([mail](../../../development/neryx/mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)) | 19 december 2026, 15:26 |
 | **Klaar**, verstuurd 17 december 2026 ([mail](../../../intern/beveiliging/concept-antwoord-dennie-dotnet-ritme.md)); wacht op antwoord over de Sea Huntress. **.NET:** Dennie input geven op zijn drie vragen; SER-901 oppakken vervalt (geannuleerd) | niet genoemd |
 | **Beantwoord 17 december 2026** ([mail](../../../intern/kluis/concept-bericht-dennie-1password-of-portaal.md)), wacht op Dennie. Daarna: prijs van Secrets Manager bij Keeper opvragen en de proef verdelen met Jona. **1Password:** de proef met een testschip verdelen met Jona ([mail](../../../intern/kluis/mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)) | niet genoemd |
-| **4G-router:** mening geven aan Dennie ([mail](../../../intern/mail/2026-12-17-4g-toegang-bij-servermigraties-dennie.md)) | niet genoemd |
+| **Klaar**, verstuurd 17 december 2026 ([antwoord](../../../intern/teamviewer/concept-antwoord-dennie-4g-router.md)), wacht op Dennie en Jona. **4G-router:** mening geven aan Dennie ([mail](../../../intern/mail/2026-12-17-4g-toegang-bij-servermigraties-dennie.md)) | niet genoemd |
 
 ## Maandag 14 december: de Sherpa
 
