@@ -1,0 +1,62 @@
+Je bent Claude Code op de nieuwe Windows-testmachine van Losseny. Installeer en test MyDZT (klant) en DZT Portal (team) vanuit dezelfde privérepository. Voer de stappen zelf uit en controleer de resultaten. Gebruik alleen fictieve gegevens. Eindig bij de lokale demo, zonder livegang.
+
+GRENZEN
+Controleer eerst de computernaam, gebruiker, beschikbare ruimte, RAM en lokale poorten. Stop als dit DenniesLoop is, de machine productie draait of de scheiding niet zeker is. Gebruik een afgeschermde testmachine zonder andere gebruikers. Stop geen bestaande processen. Raak C:\dzt-uren, bestaande databases, back-ups, DPAPI, Windows-taken, DNS, Cloudflare en firewallinstellingen niet aan. Gebruik geen --project en importeer geen echte gegevens. Geen git push, wijzigingen in broncode, migratie van bestaande gegevens, start bij aanmelding of externe berichten.
+
+Gebruik je eigen aangemelde Claude Code-sessie als installatiehulp. Activeer geen DZT-connector, geen MCP-server, geen server-AI, Bedrock, externe API's, Google-koppelingen of SMTP. Gebruik voor GitHub het eigen account van Losseny met leesrecht. Laat hem zo nodig zelf interactief aanmelden. Vraag geen wachtwoorden, sleutels of tokens in de chat. Alleen de installatietools en je eigen Claude Code-sessie hebben externe toegang nodig. Laat de proefprocessen uitsluitend lokaal werken. Als dat niet veilig kan, meld de blokkade vóór je de proef start.
+
+1. VOORBEREIDEN
+Controleer Git, GitHub CLI, Node.js 24 met npm, PostgreSQL 17 (initdb, pg_ctl, psql in C:\Program Files\PostgreSQL\17\bin), Chrome in Program Files en Python 3.12 met pip. Installeer wat ontbreekt uit officiële bronnen, zonder bestaande installaties te vervangen. Gebruik alleen de PostgreSQL-binaries, zonder een permanente service aan te maken. Vraag Losseny om eventuele beheerdersbevestiging. Start geen productiecommando's.
+
+2. VASTE BRONVERSIE
+Werk met PowerShell in een nieuwe map. Controleer bij elke stap de uitkomst en stop bij fouten. Maak bij een al bestaande map niets ongedaan.
+$map = Join-Path $env:USERPROFILE 'MyDZT-proef'
+if (Test-Path $map) { throw 'Doelmap bestaat al' }
+gh repo clone dz-technologies-dev/dzt-portal $map -- --branch module-1-uren
+if ($LASTEXITCODE) { throw 'Clone mislukt' }
+Set-Location $map
+$basis = 'd8cef2f3eca2c16691532fed909d38aaef28dfc7'
+git switch --detach $basis
+if ($LASTEXITCODE -or (git rev-parse HEAD) -ne $basis) { throw 'Verkeerde versie' }
+
+Lees CLAUDE.md, AGENTS.md, docs/ARCHITECTURE.md, docs/AI_COLLABORATION.md, package.json, productieslot.mjs, toetsdb.mjs en beide proefscripts. Noteer of de GitHub-branch verder is dan de gekozen testversie. Behoud de pin. Gebruik npm ci --ignore-scripts --no-audit --no-fund en Python 3.12 met pip om PyMuPDF alleen in offertekit/pylib te installeren. Gebruik voor UREN_PYTHON het absolute pad van de geverifieerde Python 3.12-interpreter op deze machine.
+
+3. AFSCHERMING
+Voer vóór de allereerste test uit. Controleer ook dat poort 8096 en 5432 niet voor productie gebruikt worden. Bij een conflict stoppen.
+$cluster = Join-Path $env:USERPROFILE 'MyDZT-proefcluster'
+if (Test-Path $cluster) { throw 'Kies geen bestaand cluster' }
+if (Get-NetTCPConnection -State Listen -LocalPort 55433,8311,8312 -ErrorAction SilentlyContinue) { throw 'Testpoort bezet' }
+
+Gebruik in ELK testvenster de checkout als werkmap en onderstaande variabelen, uitsluitend voor dat proces en zijn kinderen. Zet ook UREN_PYTHON zoals hierboven. De letterlijke waarde 'codex' hieronder activeert het ingebouwde productieslot van deze versie. Laat die waarde staan terwijl jij als Claude Code werkt.
+$env:DZT_AGENT = 'codex'
+$env:UREN_TOETS_CLUSTER = Join-Path $env:USERPROFILE 'MyDZT-proefcluster'
+$env:UREN_TOETS_POORT = '55433'
+$env:PROEF_POORT = '8311'
+Remove-Item Env:UREN_PG,Env:UREN_PG_EIGENAAR -ErrorAction SilentlyContinue
+
+Laat toetsdb.mjs het eigen lokale testcluster aanmaken. Controleer daarna dat poort 55433 bij dit cluster hoort en alleen op de lokale machine luistert. Gebruik geen andere database. Nooit npm start, node server.mjs, setup, eerste-keer, taak, herstart, backup, bijwerken of uitrollen uitvoeren. De toepassing mag alleen via de proefscripts starten.
+
+4. TESTS
+Draai afzonderlijk npm run toets:productieslot, npm run toets:klantportaal en node ai-route.mjs --toets. De AI-toets simuleert modelroutes zonder echte sleutels. Bij een mislukte toets onderzoek en rapporteer je de oorzaak. Omzeil geen controles en pas geen tests aan.
+
+5. TWEE DEMO'S VOOR JONA
+Gebruik twee afzonderlijke PowerShell-processen met de instellingen uit stap 3. Hergebruik het zojuist geverifieerde testcluster. Start geen tweede PostgreSQL-cluster.
+
+Venster A, klant
+node klantportaal/proef.mjs 8312
+Open http://127.0.0.1:8312/mijn op deze machine. Controleer overzicht, een document, een offerte-PDF en een fictief ticket dat na herladen nog zichtbaar is. Controleer desktop en een smalle weergave.
+
+Venster B, team
+$env:PROEF_WERK = '1'
+$env:PROEF_SERVICE = '1'
+$env:PROEF_LINEAR = '1'
+npm run proef
+Open http://127.0.0.1:8311/portaal op deze machine. Controleer navigatie, voorbeeldprojecten, servicetickets en werkvoorraad. Deze vlaggen horen bij de demo, zonder echte Linear-koppeling.
+
+Controleer per server de HTTP-respons, zichtbare pagina, browserfouten en binding op 127.0.0.1. Stop uitsluitend de zelf gestarte proefprocessen als ze toch extern luisteren. Beide demo's hebben een aparte wegwerpdatabase. Een ticket van A verschijnt dus niet in B. Echte klantmail, MFA, Cloudflare, AI en overdracht tussen portalen zijn niet bewezen. Laat alleen geslaagde lokale demo's gedurende de testsessie beschikbaar voor Jona.
+
+6. OPLEVERING
+Schrijf buiten Git, in een nieuwe rapportmap, een Nederlands verslag met datum, hostnaam, versies, commit, paden, lokale links, poorten, git status, per test de uitslag en resterende controles. Noteer expliciet wat je niet kon testen. Geen gevoelige gegevens. Vermeld hoe Losseny de demo's opnieuw start met hetzelfde geverifieerde eigen cluster en hoe Jona ze test. Leg uit dat Ctrl+C in beide vensters de demo's stopt en tijdelijke gegevens verdwijnen. Laat Losseny na afloop alleen na verificatie van het eigen clusterpad en de poort dit cluster stoppen met
+& 'C:\Program Files\PostgreSQL\17\bin\pg_ctl.exe' -D (Join-Path $env:UREN_TOETS_CLUSTER 'data') stop -m smart
+
+Geef in Claude Code een korte overdracht met uitslagen, open punten en de locatie van het verslag. Geen livegang, uitnodigingen, echte migratie of verzending.

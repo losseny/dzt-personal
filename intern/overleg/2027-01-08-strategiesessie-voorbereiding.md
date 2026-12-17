@@ -6,6 +6,7 @@
 niet in de mail. Zet het als taak in dzt personal"*. **Alleen voor onszelf**: niet noemen in de mail aan Dennie.
 
 - **Wanneer en waar:** vrijdag 8 januari 2027, 10:00 tot 15:00, met lunch. Losseny wil op kantoor, beneden, met z'n allen.
+- **Agenda-uitnodiging:** 17 december 2026, 17:54, van Dennie aan Losseny, Jona, Mahir en Sunna: vrijdag 8 januari 2027, 10:00 tot 15:10, op kantoor; "Agenda volgt" (thread `1a284ed697d6dd61`). Nog accepteren.
 - **Uitnodiging en agenda:** [../mail/2026-12-13-strategiesessie-8-januari-dennie.md](../mail/2026-12-13-strategiesessie-8-januari-dennie.md)
 - **Antwoord aan Dennie:** [concept-antwoord-dennie-strategiesessie.md](concept-antwoord-dennie-strategiesessie.md)
 

@@ -54,3 +54,13 @@ De uitkomsten zijn een **voorstel van Claude**, tenzij er "besluit" staat.
 ## Logboek
 
 - **17 december 2026** (Losseny vroeg; Claude haalde op en schreef): eerste versie; 8 bestanden met nieuwe mail, een aangevuld.
+- **17 december 2026, 21:15** (Losseny: *"haal mijn mail op eerst"*; Claude haalde op): vier nieuwe mails.
+
+## 4. Nieuw sinds 16:38 (opgehaald om 21:13)
+
+| Mail | Gevraagd | Uitkomst (voorstel Claude) |
+|---|---|---|
+| [My DZT en het portaal testen](../../development/dzt-portal/mail/2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie.md) (Dennie, 17:34) | prompt uitvoeren op de nieuwe Windows-machine, met Jona testen, verslag sturen | **taak**; kort **reageren** |
+| [Mahir als "update master"](../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md) (Dennie, 20:29) | akkoord of niet | **reageren** |
+| Uitnodiging strategiesessie 8 januari, 10:00 tot 15:10 (Dennie, 17:54) | accepteren | **taak**: accepteren |
+| GitHub: nieuw token "dzt portaal" op het account lossenydzt (17:34, thread `1a284db0f2c9cee8`) | nagaan of Losseny dit zelf was | **taak**: bevestigen |
