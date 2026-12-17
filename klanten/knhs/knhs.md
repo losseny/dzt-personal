@@ -1,6 +1,6 @@
 # Klant KNHS: upgrade naar XProtect 2026 R2 (8 december 2026)
 
-**Stand:** 11 december 2026: **de upgrade is op 8 december 2026 afgerond** door Mahir, zonder rollback ([mail](mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)); nog open: Neryx bij KNHS installeren (Mahir met Jona, op afstand). Eerste stand: 3 december 2026 · **Bron:** B23 (mail van Dennie,
+**Stand:** 17 december 2026: Windows-updates (.NET, IIS) op 16 december 2026 geïnstalleerd ([mail](mail/2026-12-16-windows-updates-cameraserver-mahir.md)); Neryx installeren (SER-888) staat op naam van Losseny. Stand 11 december 2026: **de upgrade is op 8 december 2026 afgerond** door Mahir, zonder rollback ([mail](mail/2026-12-08-upgrade-xprotect-2026-r2-afgerond-mahir.md)); nog open: Neryx bij KNHS installeren (Mahir met Jona, op afstand). Eerste stand: 3 december 2026 · **Bron:** B23 (mail van Dennie,
 [bronnen/2026-12-03-mail-knhs-taken.md](bronnen/2026-12-03-mail-knhs-taken.md)), B02 (dzt-docs, runbook
 `mobile-server-certificaat.md`), B28 (verslag van het teamoverleg van *waarschijnlijk* 3 december 2026,
 [../../intern/overleg/2026-12-03-verslag-teamoverleg.md](../../intern/overleg/2026-12-03-verslag-teamoverleg.md)). · **Opgesteld door:** Claude, op verzoek van Losseny (3 december 2026).
@@ -144,3 +144,4 @@ nog niet gecontroleerd voor deze installatie.
   KN-05 op naam van Losseny staan daarmee ter discussie; wie ze overneemt en of Dennie dat weet: [onbekend].
 - **11 december 2026** (mail van Mahir van 8 december 2026, opgehaald door Claude op verzoek van Losseny): upgrade naar 2026 R2 afgerond, geen rollback, eindtest met Piet doorgelopen. KN-01 tot en met KN-06 en KN-08 vervallen. Nog open bij anderen: Neryx bij KNHS installeren (Mahir met Jona). KN-07 (datum in B23) blijft open.
 - **15 december 2026** (opgehaald door Claude op verzoek van Losseny): Dennie vraagt Jona of Neryx al staat (SER-888, todo sinds 8 december 2026) en vraagt Losseny Jona te helpen ([mail 13 december](mail/2026-12-13-neryx-al-geinstalleerd-dennie.md)). Bij KNHS ook .NET-tickets SER-913, SER-915 en SER-917 in Triage; volgens Dennie is KNHS een klant zonder contract (eerst akkoord).
+- **17 december 2026** (opgehaald door Claude op verzoek van Losseny): Windows-updates op KNHS-VIDEO-1 uitgevoerd door Martin en gecontroleerd door Mahir, 16 december 2026 ([mail](mail/2026-12-16-windows-updates-cameraserver-mahir.md)). SER-913 geannuleerd (één ticket per update). SER-888 (Neryx) staat sinds 15 december 2026 op naam van Losseny [gecontroleerd in het portaal].

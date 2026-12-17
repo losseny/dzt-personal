@@ -1,0 +1,24 @@
+# Concept: antwoord aan Thomas op het tweede concept (C02)
+
+- **Wat het is:** concept-antwoord, opgesteld door Claude op 17 december 2026. **Niet verstuurd**, niet in Gmail gezet.
+- **Aan / cc:** Thomas Boerrigter; cc Dennie en Arjan Kroes
+- **Reageert op:** thread-id `1a2659054777ee16`, bericht `1a27f47b8914a07f` ([mail](../mail/2026-12-16-tweede-concept-en-antwoorden-subvice.md))
+- **Nog te besluiten door Losseny:** akkoord ja of nee; wie contactpersoon wordt (in het concept: Dennie, zoals het nu in C02 staat)
+
+## Versie 1
+
+Dag Thomas,
+
+Het ziet er goed uit, alle vijf de vraagstukken staan er nu in. Eén ding moet nog worden aangepast voordat je indient.
+
+In de tekst zijn T2 en T4 omgewisseld ten opzichte van de roadmap: T2 gaat nu over de opname op beweging en T4 over het herstel. In de fasering staan nog de oude nummers, waardoor het herstel eerder klaar zou zijn dan de opname. Dat moet andersom zijn. Kun je in de fasering T1, T2 en T3 op 30-09-2027 zetten en T4 en T5 op 31-12-2027? Dan kan de tekst zo blijven.
+
+Op pagina 1 staat nog een uurloon van € 29. Wordt dat bij het indienen vanzelf € 33 of moet dat nog worden aangepast?
+
+Dennie kan als contactpersoon blijven staan.
+
+Met die aanpassing is het voor mij akkoord en kun je hem indienen. Laat je het weten als het gelukt is?
+
+Met vriendelijke groet,
+Losseny Diaby
+DZ Technologies

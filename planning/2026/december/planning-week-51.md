@@ -87,6 +87,19 @@ tenzij er "besluit Losseny" staat.
 | Gert-Jan: "Het is gelukt bij iedereen" | niets | geen actie | | [../../../klanten/henz/mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md](../../../klanten/henz/mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md) |
 | Dennie: release notes portaal; kerstgroet aan klanten | niets (informatie) | geen actie | | [../../../development/dzt-portal/mail/2026-12-14-dzt-portaal-release-notes-14-december.md](../../../development/dzt-portal/mail/2026-12-14-dzt-portaal-release-notes-14-december.md) |
 
+## Mail tot en met 17 december 2026: wat nu eerst moet
+
+Opgesteld door Claude, 17 december 2026 (*voorstel*); alles in [../../mail-overzicht/mail-overzicht-2026-12-17.md](../../mail-overzicht/mail-overzicht-2026-12-17.md).
+
+| Wat | Termijn |
+|---|---|
+| **WBSO:** Thomas antwoorden op het tweede concept ([concept](../../../wbso/concepten/mail-7-thomas-akkoord-tweede-concept.md)) | 18 december 2026, deadline van de aanvraag |
+| **Strategiesessie 8 januari:** de vier vragen van Dennie beantwoorden ([mail](../../../intern/mail/2026-12-13-strategiesessie-8-januari-dennie.md)) | vóór 18 december 2026 |
+| **Cloudflare:** de uitnodiging accepteren, daarna de R2-bucket ([mail](../../../development/neryx/mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)) | 19 december 2026, 15:26 |
+| **.NET:** Dennie input geven op zijn drie vragen; SER-901 oppakken vervalt (geannuleerd) | niet genoemd |
+| **1Password:** de proef met een testschip verdelen met Jona ([mail](../../../intern/kluis/mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)) | niet genoemd |
+| **4G-router:** mening geven aan Dennie ([mail](../../../intern/mail/2026-12-17-4g-toegang-bij-servermigraties-dennie.md)) | niet genoemd |
+
 ## Maandag 14 december: de Sherpa
 
 *Voorstel Claude; volgorde uit §2s.*
@@ -123,3 +136,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **16 december 2026** (besluit Losseny): weegbrug HVC niet aan Mahir vragen (hij heeft al taken); open wie of wanneer.
 - **16 december 2026** (besluit Losseny): WBSO eerst, daarna Henz; groepsbericht aangepast.
 - **16 december 2026** (Claude, op verzoek van Losseny): feedback op de WBSO-aanvraag om 13:23 verstuurd aan SubVice; vastgelegd in `wbso/mail/`. Open: de aangepaste versie van Thomas nalezen vóór het indienen.
+- **17 december 2026** (Claude, na het ophalen van de mail op verzoek van Losseny): wat nu eerst moet uit de mail toegevoegd; weegbrug HVC ligt bij Mahir (SER-870), SER-902 klaar, SER-901 geannuleerd.

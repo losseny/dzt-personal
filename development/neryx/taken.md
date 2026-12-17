@@ -267,8 +267,13 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   plaats van Jona. ~~Nog niet gemeld aan Dennie en Jona.~~ Gemeld op 16 december 2026
   ([mail](mail/2026-12-16-r2-bucket-zelf-en-toegang-cloudflare.md)). **Wacht op Dennie:** toegang tot Cloudflare als Super
   Administrator, op wiens naam het account staat, akkoord om R2 aan te zetten. Of Losseny toegang heeft tot het DZT-account in Cloudflare: [onbekend].
+- **Stand 17 december 2026:** Dennie antwoordde op 16 december 2026, 15:35 (*"Wat moet dat moet"*) en nodigde Losseny uit
+  ([mail](mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)). **Nu eerst:** de uitnodiging accepteren, hij verloopt zaterdag
+  19 december 2026, 15:26; daarna nakijken of de rol Super Administrator is.
 - **Kluis:** Dennie koos op 16 december 2026 voor Bitwarden EU ([mail](../../intern/kluis/mail/2026-12-16-bitwarden-eu-besluit-en-lokale-back-up.md)),
   in plaats van 1Password uit de mail van 11 december 2026.
+  **Teruggedraaid door Dennie**, 16 december 2026, 14:11: Bitwarden on hold, voorkeur 1Password Business EU, eerst een proef
+  ([mail](../../intern/kluis/mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)).
 - **Gevonden (Claude, 16 december 2026, documentatie van Cloudflare, niet getest):**
   - Voorstel: de bucket `neryx-db-backup` in de EU-jurisdictie. Dat is later niet te wijzigen. Het adres wordt dan
     `https://<account-id>.eu.r2.cloudflarestorage.com`; `r2.env.example` in neryx heeft het adres zonder `.eu`.

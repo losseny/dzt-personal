@@ -32,3 +32,20 @@
 
 **Gevraagd** (Dennie aan Losseny): kijken of de animatie afspeelt in de mail en op de telefoon, en of de groet subtiel genoeg
 is. **Besluit Losseny, 15 december 2026:** geen antwoord nodig (*"1. is niet nodig"*).
+
+**19:09, Dennie aan Losseny** ("Test mobiele kerstkaart – speelt hij vanzelf af?", thread-id `1a27ae54c6e2e40c`, bijlage `DZT-mobiel.gif`, niet
+geopend; toegevoegd door Claude, 17 december 2026), letterlijk:
+
+> Hoi Losseny,
+>
+> Wil je deze mail op je telefoon openen en kijken of de kerstkaart vanzelf
+> afspeelt, zonder erop te tikken? Neryx maakt de rode kerstbal groen. Begint
+> de animatie daarna vanzelf opnieuw?
+> [image: Merry Christmas and a happy 2027 – From all of us at DZT]
+>
+> Laat je even weten wat je ziet en welke mailapp je gebruikt?
+>
+> Dank je!
+> Dennie
+
+Het besluit "geen antwoord" (Losseny, 15 december 2026) ging over de twee eerdere mails; of het ook voor deze geldt: [onbekend].
