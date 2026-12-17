@@ -17,7 +17,39 @@
 - **Nagelopen met de skill door Claude:** kopjes als gewone regel; begint bij wat Losseny wil; "maar bij een kluis" eruit, want Dennie wil juist een kluis per schip; de vraag van Dennie
   over een onbereikbaar portaal beantwoord.
 
-## Versie 5
+- **Besluit Losseny, 17 december 2026** (link bij een storing, offline bekijken als open vraag): *"ja eens, zet het in de mail"*.
+
+## Versie 6
+
+Hallo Dennie en Jona,
+
+Het liefst laat ik de klant alleen in My DZT werken. De engineer op het schip ziet daar de wachtwoorden en past ze daar ook aan, met 1Password of Bitwarden als kluis erachter. Zo staat elk wachtwoord maar op één plek en werken de engineer en het portaal met hetzelfde wachtwoord, zoals jij ook wilt, Dennie.
+
+De engineer in 1Password
+Met de 1Password-app kan de engineer offline een wachtwoord invullen, dat klopt. Maar in diezelfde app staan dan ook de andere wachtwoorden van het schip. De engineer kan daar alles zien en aanpassen en hoeft er dus niet meer voor naar My DZT. De klant heeft dan twee plekken, 1Password voor de wachtwoorden en My DZT voor de rest.
+
+Elke engineer heeft dan ook een account in 1Password nodig en daar wordt het rommelig. Neemt de klant zelf een abonnement, dan moeten wij bij elke klant apart toegang krijgen en moet de klant een koppeling maken voor ons portaal, anders kunnen we de wachtwoorden niet lezen. Zetten we de engineers als gast in ons account, dan zitten er 20 gasten bij voor alle schepen samen en betalen we daarna bij. Wisselt de bemanning, dan moeten we dat op twee plekken aanpassen. In My DZT is het één account voor alles. Omdat het ons eigen portaal is, kunnen we het later ook zo maken dat de klant de bemanning zelf toevoegt en weghaalt.
+
+Zonder internet in My DZT
+My DZT is nu een website die alleen met internet opent. We kunnen er een app van maken die de engineer op een laptop of telefoon zet, net als ons eigen portaal. De engineer meldt zich aan terwijl er nog internet is. Valt het internet daarna weg, dan blijft de app werken. Een nieuw wachtwoord wordt op het apparaat zo versleuteld dat het apparaat het zelf niet meer kan lezen en de engineer ziet dat het nog niet is verstuurd. Zodra er weer internet is en de app open staat, gaat het vanzelf naar de kluis en verdwijnt het van het apparaat. Heeft iemand anders hetzelfde wachtwoord intussen ook gewijzigd, dan laat de app beide zien en kies je welke klopt.
+
+In ons eigen portaal werkt dit al zo voor documentatie en notities, dus we beginnen niet vanaf nul. Wat erbij moet komen is een scherm waar de klant een wachtwoord kan toevoegen en wijzigen. Ook het versleuteld bewaren moeten we nog maken, want wachtwoorden doen nu bewust niet mee met offline. Het nadeel is dat een nieuw wachtwoord weg is als het apparaat kwijtraakt voordat er internet is.
+
+Als het portaal onbereikbaar is
+Je vroeg hoe de engineer dan bij een wachtwoord komt. Ligt alleen het portaal eruit, dan kunnen we vanuit de kluis een link sturen die na één keer bekijken verloopt. Heeft het schip zelf geen internet, dan werkt dat niet en heb ik nog geen goede oplossing. We kunnen een paar wachtwoorden versleuteld op het apparaat zetten, maar dan moet dat apparaat ze ook kunnen openen. Dat is een groter risico dan alleen invullen en ik wil eerst testen of we dat veilig genoeg krijgen. Hoe belangrijk is het voor jou dat de engineer ze ook zonder internet kan bekijken?
+
+De back-up
+1Password heeft geen versleutelde export en ook geen automatische back-up. Een medewerker schreef in oktober op hun forum dat er geen plannen voor bekend zijn. We kunnen de export wel zelf versleutelen, maar dat is handwerk en tot die tijd is het bestand gewoon leesbaar. Bitwarden kan het wel versleuteld, ook met een script.
+
+Allebei testen
+Ik zou allebei testen voor één testschip, met een testwachtwoord. De proef met 1Password doen we zoals jij die beschrijft, met de installateur en de log erbij. Daarnaast doen we een kleine proef in My DZT, waarin we ook kijken hoe veilig we wachtwoorden op het apparaat kunnen zetten. In allebei wijzigen we offline een wachtwoord en kijken we of het daarna goed aankomt. Bij 1Password wil ik ook weten of we een back-up echt kunnen terugzetten en of een gast offline kan wijzigen, want dat laatste kon ik niet terugvinden. Daarna kiezen we op basis van wat werkt.
+
+Dennie, wat vind jij? En is het goed als een testwachtwoord tijdens de proef versleuteld op het apparaat staat?
+
+Groet,
+Losseny
+
+## Versie 5 (vervangen)
 
 Hallo Dennie en Jona,
 
