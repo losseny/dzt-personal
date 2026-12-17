@@ -33,6 +33,11 @@ Losseny, 17 december 2026, op de [mail van Jona](mail/2026-12-14-coding-conventi
 | 13 | akkoord |
 | 14 | akkoord (nog niet afdwingen met ruff) |
 
+**Branches** (besluit Losseny, 17 december 2026): *"een branch mag je niet verwijderen. Dat blijft zo. Ook gaan we werken in master, develop, hotfixes, feat/XXXXX. feat
+gaat naar develop en op mijn akkoord doen we develop naar master"*. De termijn van een week (voorstel Claude) staat niet meer in de mail.
+
+Nog te regelen (Claude): een hotfix gaat naar master en moet daarna ook naar develop, anders verdwijnt hij bij de volgende versie. Onze repos heten nu `main`, niet `master`.
+
 Antwoord aan Jona, cc Dennie: concept in Gmail (thread `1a274d86a0eb65a0`), 17 december 2026; nog niet verstuurd.
 
 ## Verschillen tussen de besluiten en het [besluitdocument](bronnen/2026-12-14-besluitdocument-jona.md) (Claude, 17 december 2026; nog te bespreken)
