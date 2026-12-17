@@ -16,6 +16,7 @@ Losseny, 17 december 2026: *"nee laten we dit eerst even onderzoeken en bespreke
 | 4 | Installateur alleen tijdens de klus | Gast: een kluis tegelijk, 20 gasten inbegrepen, einddatum niet gevonden | Einddatum op een collectie niet gevonden | Moet bij beide via het portaal |
 | 5 | Wie heeft wat opgevraagd | Gebruiksrapport: tonen, kopieren, invullen en ophalen door een service account; tot 12 maanden. Alleen bekijken niet altijd (rapport Jona, forum) | Eventlog: bekeken en gekopieerd, onbeperkt bewaard; niet als de app geen verbinding heeft | Kan bij beide, niet sluitend |
 | 6 | Versleutelde lokale back-up, aantoonbaar terug te zetten | **Niet ingebouwd.** Export (1PUX) is onversleuteld en met de hand. Medewerker 1Password, 23 februari 2026: geen versleutelde export en geen automatische back-up; 29 oktober 2026: geen plannen bekend | Ja: export met wachtwoord, ook met een script | **Hier zit de beperking van 1Password** |
+| 7 | Groeperen en ordenen (ingebracht door Losseny, 17 december 2026: *"bitwarden kan makkelijk wachtwoorden groeperen en organiseren 1password niet zo goed"*) | Een laag kluizen, niet te nesten; binnen een kluis tags, die wel te nesten zijn | Collecties te nesten (klant, dan systeem); rechten lopen niet door en moeten per collectie | Niet door Dennie genoemd; voordeel Bitwarden (rapport Jona) |
 
 ## Verder gevonden
 
@@ -90,6 +91,7 @@ Nog te doen; per punt het standpunt van Losseny.
 - [ ] 4. Installateur alleen tijdens de klus
 - [ ] 5. Logs
 - [ ] 6. Back-up
+- [ ] 7. Groeperen en ordenen
 
 ## Bronnen
 
