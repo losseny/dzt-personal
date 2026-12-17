@@ -108,6 +108,9 @@ Ingebracht door Losseny, 17 december 2026 (*"Dit is best rommel"*). Bron: helppa
 
 Kluizen delen tussen twee bedrijfsaccounts: niet gevonden. Meer accounts in een app: kan wel.
 
+**My DZT ter vergelijking** (code, `klantportaal/routes.mjs`, 17 december 2026): ook een account per persoon; alleen de eigenaar (Dennie) geeft toegang en trekt die in.
+Het probleem van de wisselende bemanning bestaat daar dus ook. Verschil: een account voor alles, geen abonnement per persoon, en zelf aan te passen.
+
 **Besluit Losseny, 17 december 2026:** ordenen is geen argument voor Dennie: *"Dat ordenen kan opgelost worden binnen het portaal als we toch voor 1password
 kiezen."*
 
