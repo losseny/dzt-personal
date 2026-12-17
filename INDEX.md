@@ -5,6 +5,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Ik zoek | Ga naar |
 |---|---|
 | Wat moet ik deze week doen | [planning/2026/december/planning-week-51.md](planning/2026/december/planning-week-51.md) (per week een bestand) |
+| Mijn urenlog per dag | `planning/JJJJ/<maand>/uren/` (skill `uren-van-de-dag`) |
 | Open acties bij klanten | [klanten/acties-klanten.md](klanten/acties-klanten.md) |
 | Een ticketnummer (SER of PRO) | [INDEX-tickets.md](INDEX-tickets.md) |
 | Een leeg dossier, plan of werkinstructie | `_sjablonen/` |

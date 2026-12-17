@@ -8,6 +8,10 @@ pauze van meer dan --pauze minuten.
 
 Alleen lezen. Schrijft niets weg. Gebruik:
     python3 -I dag-uit-transcripties.py 2026-12-07 [--pauze 30] [--tekens 120]
+    python3 -I dag-uit-transcripties.py 2026-12-07 --log
+
+Met --log: een regel per stuk aaneengesloten werk in één chat. Een regel loopt tot de
+volgende regel; de laatste regel van een blok stopt bij het laatste bericht.
 """
 import argparse
 import glob
@@ -70,7 +74,39 @@ def lees(dag, root):
                     continue
                 berichten.append((t, sessie, d.get("cwd", ""), tekst.strip()))
     berichten.sort(key=lambda b: b[0])
-    return berichten, titels
+    uniek, gezien = [], set()
+    for b in berichten:
+        sleutel = (b[1], b[0].strftime("%H:%M"), b[3])
+        if sleutel in gezien or b[3].startswith(("[Request interrupted", "<command-", "<local-command")):
+            continue
+        gezien.add(sleutel)
+        uniek.append(b)
+    return uniek, titels
+
+
+def duur_tekst(d):
+    m = int(d.total_seconds() // 60)
+    return f"{m // 60}:{m % 60:02d}"
+
+
+def toon_log(blokken, titels, tekens):
+    """Een regel per stuk aaneengesloten werk in één chat, met de gaten ertussen."""
+    print("| Van | Tot | Duur | Chat | Eerste bericht |\n|---|---|---|---|---|")
+    vorige_eind = None
+    for blok in blokken:
+        if vorige_eind:
+            print(f"| {vorige_eind:%H:%M} | {blok[0][0]:%H:%M} | {duur_tekst(blok[0][0] - vorige_eind)} | GAT | |")
+        stukken = []
+        for b in blok:
+            if not stukken or stukken[-1][1] != b[1]:
+                stukken.append(b)
+        # hele minuten, zodat de regels samen het totaal van het blok geven
+        grenzen = [b[0].replace(second=0, microsecond=0) for b in stukken + [blok[-1]]]
+        for b, begin, eind in zip(stukken, grenzen, grenzen[1:]):
+            kort = " ".join(b[3].split()).replace("|", "/")[:tekens]
+            titel = (titels.get(b[1]) or "[geen titel]").replace("|", "/")
+            print(f"| {begin:%H:%M} | {eind:%H:%M} | {duur_tekst(eind - begin)} | {titel} ({(b[1] or '')[:8]}) | {kort} |")
+        vorige_eind = grenzen[-1]
 
 
 def main():
@@ -79,6 +115,7 @@ def main():
     p.add_argument("--pauze", type=int, default=30, help="minuten zonder bericht voor een nieuw blok")
     p.add_argument("--tekens", type=int, default=120, help="hoeveel tekens per bericht tonen")
     p.add_argument("--root", default=os.path.expanduser("~/.claude/projects"))
+    p.add_argument("--log", action="store_true", help="toon een log met tijden in plaats van alle berichten")
     a = p.parse_args()
     dag = datetime.strptime(a.dag, "%Y-%m-%d").date()
 
@@ -93,6 +130,10 @@ def main():
             blokken[-1].append(b)
         else:
             blokken.append([b])
+
+    if a.log:
+        toon_log(blokken, titels, a.tekens)
+        return
 
     totaal = timedelta()
     print(f"# Chats op {dag} (Nederlandse tijd), pauze-grens {a.pauze} minuten\n")
