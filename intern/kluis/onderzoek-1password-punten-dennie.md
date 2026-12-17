@@ -48,6 +48,28 @@ meekijkt. Dat de klant zelf 1Password koopt, staat er niet in. Of Dennie dat mon
 **Voor B en C:** de invoer kan als brievenbus werken: alleen erin stoppen, niet teruglezen (versleuteld met een publieke sleutel; algemene kennis, niet
 uitgewerkt). Dan bouwen we geen eigen kluis. Losseny wilde op 12 december 2026 geen eigen kluis maken ([concept-mail-kluis.md](concept-mail-kluis.md)).
 
+### Antwoorden van Losseny (17 december 2026)
+
+1. Wie wijzigt aan boord: *"dat staat niet altijd vast kan de baas zijn, kan ook een engineer zijn of cto. dus verschilt maar volgens mij ook niet zo
+   belangrijk"*
+2. Wat de klant in het portaal moet kunnen: *"crud"* (toevoegen, zien, wijzigen, verwijderen)
+3. *"neryx is niet standaard bij elke klant. Pas als ze het willen en we zijn nog bezig met het maken."*
+
+**Wat dat betekent** (Claude, voorstel, niet besloten):
+
+- A alleen is niet genoeg: de invuller heeft niet altijd een kluisaccount.
+- C kan niet de basis zijn; hooguit later een extra voor klanten met Neryx.
+- B wordt de kern, met D als gewone werkwijze bij een oplevering. Een brievenbus alleen is te weinig, want de klant moet ook zien en wijzigen.
+- Het portaal moet dan ook in de kluis kunnen **schrijven**. 1Password (service account met `write_items`) en Bitwarden (machine-account, lezen en
+  schrijven) kunnen dat allebei, volgens de documentatie.
+
+**Botst met:**
+
+- Dennie, 16 december 2026: het portaal krijgt *"alleen leesrechten"* op een aparte kluis per schip of locatie.
+- Beleid van 13 december 2026, volgens het rapport van Jona: een klant krijgt een wachtwoord alleen op schriftelijk verzoek, via My DZT.
+
+**Open:** op welke wachtwoorden de klant CRUD krijgt; wat er offline moet kunnen.
+
 ## Bespreking per punt
 
 Nog te doen; per punt het standpunt van Losseny.
