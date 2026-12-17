@@ -13,7 +13,38 @@
 - **Feedback Losseny op versie 3** (17 december 2026): uitleggen waarom My DZT dan niet meer nodig is, *"want dat leid ook tot de account problemen"*; *"nog een keer hoe
   de offline functie zou moeten werken"*.
 
-## Versie 4
+- **Besluit Losseny, 17 december 2026** (My DZT wordt een app zoals het teamportaal): *"ja akkoord, ga nog een keer met de mail skill erlangs"*.
+- **Nagelopen met de skill door Claude:** kopjes als gewone regel; begint bij wat Losseny wil; "maar bij een kluis" eruit, want Dennie wil juist een kluis per schip; de vraag van Dennie
+  over een onbereikbaar portaal beantwoord.
+
+## Versie 5
+
+Hallo Dennie en Jona,
+
+Het liefst laat ik de klant alleen in My DZT werken. De engineer op het schip ziet daar de wachtwoorden en past ze daar ook aan, met 1Password of Bitwarden als kluis erachter. Zo staat elk wachtwoord maar op één plek en werken de engineer en het portaal met hetzelfde wachtwoord, zoals jij ook wilt, Dennie.
+
+De engineer in 1Password
+Met de 1Password-app kan de engineer offline een wachtwoord invullen, dat klopt. Maar in diezelfde app staan dan ook de andere wachtwoorden van het schip. De engineer kan daar alles zien en aanpassen en hoeft er dus niet meer voor naar My DZT. De klant heeft dan twee plekken, 1Password voor de wachtwoorden en My DZT voor de rest.
+
+Elke engineer heeft dan ook een account in 1Password nodig en daar wordt het rommelig. Neemt de klant zelf een abonnement, dan moeten wij bij elke klant apart toegang krijgen en moet de klant een koppeling maken voor ons portaal, anders kunnen we de wachtwoorden niet lezen. Zetten we de engineers als gast in ons account, dan zitten er 20 gasten bij voor alle schepen samen en betalen we daarna bij. Wisselt de bemanning, dan moeten we dat op twee plekken aanpassen. In My DZT is het één account voor alles. Omdat het ons eigen portaal is, kunnen we het later ook zo maken dat de klant de bemanning zelf toevoegt en weghaalt.
+
+Zonder internet in My DZT
+My DZT is nu een website die alleen met internet opent. We kunnen er een app van maken die de engineer op een laptop of telefoon zet, net als ons eigen portaal. De engineer meldt zich aan terwijl er nog internet is. Valt het internet daarna weg, dan blijft de app werken. Een nieuw wachtwoord wordt versleuteld op het apparaat bewaard, met de melding dat het nog niet is verstuurd. Zodra er weer internet is en de app open staat, gaat het vanzelf naar de kluis en verdwijnt het van het apparaat. Heeft iemand anders hetzelfde wachtwoord intussen ook gewijzigd, dan laat de app beide zien en kies je welke klopt.
+
+In ons eigen portaal werkt dit al zo voor documentatie en notities, dus we beginnen niet vanaf nul. Wat erbij moet komen is het versleuteld bewaren, want wachtwoorden doen nu bewust niet mee met offline, en een scherm waar de klant een wachtwoord kan toevoegen en wijzigen. Er zijn ook twee nadelen. Raakt het apparaat kwijt voordat er internet is, dan is het nieuwe wachtwoord weg. En je vroeg hoe de engineer bij een wachtwoord komt als het portaal onbereikbaar is. Dat is hiermee nog niet opgelost, want offline kun je alleen invullen. Willen we bestaande wachtwoorden ook offline laten zien, dan staan ze allemaal op het apparaat van de engineer.
+
+De back-up
+1Password heeft geen versleutelde export en ook geen automatische back-up. Een medewerker schreef in oktober op hun forum dat er geen plannen voor bekend zijn. We kunnen de export wel zelf versleutelen, maar dat is handwerk en tot die tijd is het bestand gewoon leesbaar. Bitwarden kan het wel versleuteld, ook met een script.
+
+Allebei testen
+Ik zou allebei testen voor één testschip, met een testwachtwoord. De proef met 1Password doen we zoals jij die beschrijft, met de installateur en de log erbij. Daarnaast doen we een kleine proef in My DZT. In allebei wijzigen we offline een wachtwoord en kijken we of het daarna goed aankomt. Bij 1Password wil ik ook weten of een gast offline kan wijzigen, want dat kon ik niet terugvinden, en of we een back-up echt kunnen terugzetten. Daarna kiezen we op basis van wat werkt.
+
+Dennie, wat vind jij? En is het goed als een testwachtwoord tijdens de proef versleuteld op het apparaat staat?
+
+Groet,
+Losseny
+
+## Versie 4 (vervangen)
 
 Hallo Dennie en Jona,
 
