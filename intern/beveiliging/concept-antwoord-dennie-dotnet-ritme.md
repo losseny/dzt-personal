@@ -7,11 +7,14 @@
 - **Toegevoegd door Claude, nog te bevestigen:** de vraag of de Sea Huntress al is bijgewerkt. In het portaal zijn SER-899, SER-901, SER-903 en SER-905 geannuleerd; een
   nieuw ticket niet gevonden (17 december 2026)
 
-## Versie 1
+- **Correctie Losseny op versie 1:** *"misschien niet gelijk updaten maar even kijken bij wie we moeten updaten en bespreken bij wie we gelijk moeten doen."* De stand-up als
+  plek is een voorstel van Claude.
+
+## Versie 2
 
 Hoi Dennie,
 
-Gewone updates zou ik op een vaste dag in de week doen. Dan weet iedereen wanneer het gebeurt en kunnen we het op tijd met de klant afspreken. Bij een lek dat al wordt misbruikt, zoals nu, zou ik niet op die dag wachten maar het meteen doen.
+Gewone updates zou ik op een vaste dag in de week doen. Dan weet iedereen wanneer het gebeurt en kunnen we het op tijd met de klant afspreken. Bij een lek dat al wordt misbruikt, zoals nu, zou ik niet op die dag wachten. We kijken dan eerst bij welke klanten de update echt nodig is en bespreken samen bij wie het meteen moet en bij wie het tot de vaste dag kan wachten, bijvoorbeeld in de stand-up.
 
 Degene die de update uitvoert, controleert daarna ook of de opnames en alle diensten weer draaien. Het beste is een vaste korte controlelijst in het ticket, zodat we overal hetzelfde nakijken. Pas als die is ingevuld, gaat het ticket op klaar en kunnen we het aan de klant melden.
 

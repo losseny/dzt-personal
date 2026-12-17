@@ -356,6 +356,19 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   HZ-03 in [../../klanten/henz/henz.md](../../klanten/henz/henz.md).
 - **Nog doen:** bekijken of het in het portaal als dev-item of in de idee-intake moet.
 
+### Neryx vindt beveiligingslekken bij klanten zo snel mogelijk
+
+- **Van wie en wanneer:** idee van Losseny, 17 december 2026, bij de mail van Dennie over het .NET-lek: *"los hiervan moeten we ook in neryx security achtige dingen
+  zoals deze lek bijvoorbeeld zo snel mogelijk proberen te vinden. Details en hoe en wat komen later"*. Geen besluit, geen taak.
+- **Gevonden** (Claude, 17 december 2026, in de code; niet getest):
+  - De agent van Neryx leest al de geinstalleerde Windows-updates (KB-nummers met datum) en programma's uit (`agent/agent/collectors/changes.py`).
+  - De securitybot van het portaal haalt lekken op bij Microsoft, CVE.org en CISA en vergelijkt ze met de **documentatie** in het portaal
+    (`beveiliging/bot.mjs`). Daarom staat er vaak "versie onbekend" in het ticket.
+  - Een koppeling tussen die twee: niet gevonden.
+- **Mogelijke richting** (Claude, voorstel): Neryx geeft door wat er echt geinstalleerd is, de securitybot vergelijkt. Dan is per server te zien of een update nodig is en of die daarna
+  is gelukt. Zo bouwen we niet twee keer hetzelfde.
+- **Let op:** alleen bij klanten met Neryx; een ontbrekend KB-nummer is geen bewijs dat de update ontbreekt (een latere update kan hem vervangen, algemene kennis).
+
 ## Klaar
 
 - **Thomas van SubVice gemaild met de vragen** (onderdeel van taak 4): verstuurd op mijn verzoek op 7 december 2026, 11:24;
