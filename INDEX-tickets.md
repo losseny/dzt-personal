@@ -15,6 +15,7 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | PRO-1041 | [knhs](klanten/knhs/knhs.md), [2026-12-03-mail-knhs-taken](klanten/knhs/bronnen/2026-12-03-mail-knhs-taken.md) |
 | PRO-1296 | [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | PRO-1299 | [2026-11-30-encoder-en-cameracheck](klanten/aswf/mail/2026-11-30-encoder-en-cameracheck.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| PRO-1302 | [voorstel-toegang-op-afstand](intern/teamviewer/voorstel-toegang-op-afstand.md) |
 | PRO-1303 | [concept-reactie-dennie-roadmap-v2](wbso/concepten/concept-reactie-dennie-roadmap-v2.md), [concept-reactie-dennie-roadmap](wbso/concepten/concept-reactie-dennie-roadmap.md) |
 | PRO-1308 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md) |
 | PRO-1317 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md) |

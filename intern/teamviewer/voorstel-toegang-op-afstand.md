@@ -57,6 +57,29 @@ schermprogramma (AnyDesk, Splashtop) heeft hetzelfde zwakke punt als TeamViewer.
 | TA-3 | Zijn de computers gekoppeld aan een TeamViewer-bedrijfsaccount van DZT, of loggen we in met ID en wachtwoord? | Losseny of Dennie |
 | TA-4 | Wil Dennie een VPN met springplank als hoofdweg voor Care-klanten? | Dennie |
 
+## 5. 4G-router bij servermigraties: uitgezocht (17 december 2026)
+
+**Aanleiding:** mail van Dennie ([mail](../mail/2026-12-17-4g-toegang-bij-servermigraties-dennie.md)). Losseny over de eerste antwoorden van Claude: *"ik vind deze antwoorden nog best
+oppervlakkig en algemeen [...] Ik denk dat we nog een laagje dieper moeten"*. **Gevonden door Claude**, niets getest.
+
+**Onze servers** (documentatie in het portaal): Putten Dell PowerEdge R240; Henz heeft een IPMI-adres, dat in het netwerk van de klant hangt; Sea Huntress Supermicro; KNHS is een
+virtuele machine (geen eigen beheerpoort, de host is van hun IT); Sherpa een NUC (geen beheerpoort). Evos nieuwe server: model niet gevonden.
+
+**Beheerpoort:** scherm op afstand en een aparte poort vragen bij Dell de iDRAC Enterprise-licentie en bij HPE iLO Advanced (Dell-forum en NetApp; HPE-documentatie). Welke
+licentie onze R240 heeft: [onbekend].
+
+**Wat we al hebben** (code van Neryx, branch van 27 november 2026; of het zo in productie staat: niet gecontroleerd):
+- Headscale (eigen VPN) met regels die standaard alles dichthouden (`infra/headscale/config/acl.hujson`).
+- Een RDP-viewer met tijdelijke toegang en een map voor opnames (`server/routers/access.py`, `infra/guacamole/`); MFA voor accounts van Neryx.
+
+**RUT241:** 2 netwerkpoorten, 4G, 1 simkaart; SSH en web op afstand standaard uit; 2FA mogelijk maar standaard uit (wiki Teltonika). Tailscale met een eigen server (Headscale) kan volgens een
+medewerker op hun forum; bij iemand werden de routes niet geaccepteerd. Of het op de RUT241 past: niet bevestigd. Lekken in 2026: CVE-2026-82104 (opgelost in 7.24.6 en 7.25.2 volgens
+Action1; Teltonika noemt 7.24.3) en andere.
+
+**Evos (project 10):** Inter regelt de 4G-router (afspraak 26 oktober 2026). Remote toegang is een voorwaarde voor de nazorg tot 2 weken na oplevering. Leider: Jona.
+
+**Los gevonden, belangrijk:** in de repo staat alleen `amine@` als beheerder in de VPN-regels. Amine is sinds 30 november 2026 weg. Hoort bij PRO-1302 (overdracht Headscale).
+
 ## Logboek
 
 - **11 december 2026** (Losseny: "ja leg het vast"; Claude schreef): eerste versie.
