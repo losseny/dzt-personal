@@ -36,7 +36,8 @@ Losseny, 17 december 2026, op de [mail van Jona](mail/2026-12-14-coding-conventi
 **Branches** (besluit Losseny, 17 december 2026): *"een branch mag je niet verwijderen. Dat blijft zo. Ook gaan we werken in master, develop, hotfixes, feat/XXXXX. feat
 gaat naar develop en op mijn akkoord doen we develop naar master"*. De termijn van een week (voorstel Claude) staat niet meer in de mail.
 
-Nog te regelen (Claude): een hotfix gaat naar master en moet daarna ook naar develop, anders verdwijnt hij bij de volgende versie. Onze repos heten nu `main`, niet `master`.
+Aangevuld door Losseny, 17 december 2026: *"ja voeg hotfix naar develop toe, bedoel hoofdbranch, rest klopt"*. Dus: een hotfix gaat naar main en daarna ook naar develop;
+"master" is de hoofdbranch (`main`); Losseny is voor GitHub Team; de huidige Neryx blijft zoals die is.
 
 Antwoord aan Jona, cc Dennie: concept in Gmail (thread `1a274d86a0eb65a0`), 17 december 2026; nog niet verstuurd.
 
