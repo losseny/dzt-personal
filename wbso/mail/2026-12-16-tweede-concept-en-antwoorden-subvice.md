@@ -54,7 +54,7 @@ looptijd tot 31 december 2028, blokkeren bij onbekende impact als onderzoeksvraa
    en de opname op beweging op 31 december 2027: omgekeerd aan de bedoeling. Oplossing: de nummers in de tekst terugzetten, of de
    fasering wijzigen in T1, T2 en T3 (30-09-2027) en T4 en T5 (31-12-2027).
 2. **Uurloon:** p. 1 noemt nog 29 euro ("wijzigingen voorbehouden"). Thomas bevestigde 33 euro. Of het formulier dit zelf invult: [onbekend].
-3. **Contactpersoon:** er kan er maar een op het formulier; er staat nu Dennie. Thomas vraagt wie het wordt.
+3. **Contactpersoon:** er kan er maar een op het formulier; er staat nu Dennie. Thomas vraagt wie het wordt. **Besloten 17 december 2026:** Losseny ([WhatsApp](../bronnen/2026-12-17-whatsapp-dennie-contactpersoon.md)).
 
 **Stand 17 december 2026:** geen antwoord gevonden in `in:sent`. Of Dennie zelf akkoord gaf: [onbekend].
 Concept-antwoord: [../concepten/mail-7-thomas-akkoord-tweede-concept.md](../concepten/mail-7-thomas-akkoord-tweede-concept.md).
