@@ -81,6 +81,32 @@ uitgewerkt). Dan bouwen we geen eigen kluis. Losseny wilde op 12 december 2026 g
 - **Gevolg:** voor de engineer van het schip is het een van de twee: de 1Password-app (dan voegt het portaal voor wachtwoorden niets toe) of het portaal
   (dan blijft 1Password of Bitwarden onzichtbaar op de achtergrond, en is offline invullen nog niet opgelost).
 
+### Wat het portaal nu al kan (Gevonden, Claude, 17 december 2026, in de code van `~/Projects/dzt-portal`, branch `module-1-uren`, commit `9961c99b`)
+
+**Correctie:** Claude zei eerder op 17 december 2026 dat het portaal zonder internet niets kan. Dat klopt niet voor het deel van het team.
+
+- **Portaal voor het team:** werkt offline als app op het beginscherm. Een kopie per project en een wachtrij; foto's, documentatie, meetings en notities wachten
+  tot er verbinding is, met een keuze bij een conflict (`werk/offline.js`).
+- **Wachtwoorden zijn daar bewust uitgesloten:** *"Nooit een login of wachtwoord"* op het toestel, en een wijziging met een nieuw wachtwoord wacht nooit.
+- **My DZT (klantportaal):** eigen login; geen offline gevonden. Een klant krijgt een wachtwoord te zien na een code (`mijnwachtwoord`); zelf wijzigen niet gevonden.
+
+**Gevolg:** de techniek (kopie, wachtrij, conflicten) is er al, maar niet voor de klant en bewust niet voor wachtwoorden.
+
+### Abonnementen als de engineer van het schip in 1Password werkt
+
+Ingebracht door Losseny, 17 december 2026 (*"Dit is best rommel"*). Bron: helppagina's guests-teams, multiple-accounts en service accounts.
+
+| | Wie betaalt | Hoe DZT erbij komt | Lastig |
+|---|---|---|---|
+| 1. Klant heeft een eigen abonnement | klant | Klant nodigt DZT uit als lid of gast; voor het portaal moet een beheerder van de klant een service account maken | Per klant een account en een token om bij te houden |
+| 2. Klant als gast bij DZT | DZT | Eigen kluizen | Een gast kan maar in een kluis tegelijk; 20 inbegrepen, daarna bijbetalen; wisselt de bemanning, dan zelf bijhouden; mag een gast wijzigen en werkt de app offline voor gasten: niet gevonden |
+| 3. Klant als gewoon lid bij DZT | DZT | Eigen kluizen | 7,99 euro per gebruiker per maand (per jaar betaald); klanten in het account van DZT |
+
+Kluizen delen tussen twee bedrijfsaccounts: niet gevonden. Meer accounts in een app: kan wel.
+
+**Besluit Losseny, 17 december 2026:** ordenen is geen argument voor Dennie: *"Dat ordenen kan opgelost worden binnen het portaal als we toch voor 1password
+kiezen."*
+
 ## Bespreking per punt
 
 Nog te doen; per punt het standpunt van Losseny.

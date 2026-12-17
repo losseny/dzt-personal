@@ -5,7 +5,10 @@
 - **Reageert op:** thread-id `1a27e21fbe6f9286`, bericht `1a27efaed887778b` ([mail](mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md))
 - **Nog apart te melden voor de keuze:** de back-up van 1Password is niet versleuteld ([onderzoek](onderzoek-1password-punten-dennie.md), punt 6)
 
-## Versie 2
+- **Feedback Losseny op versie 2** (17 december 2026): meer context bij bouwen en oplossen; back-up erbij; uitleggen waarom de offline functie van 1Password
+  niet past (abonnementen); ordenen eruit. Eerst bespreken, dan versie 3.
+
+## Versie 2 (vervangen)
 
 Hoi Dennie,
 

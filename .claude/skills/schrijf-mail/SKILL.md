@@ -53,6 +53,13 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   onderzocht om tot deze info te komen"*.)
 - **Geef context bij een feit**: waarom doet het ertoe, voor wie, wat volgt eruit. Een los feit zonder reden is
   "random".
+- **Noem je een oplossing of iets dat gebouwd moet worden, leg dan uit hoe.** Wat er al is, wat erbij moet komen en wat het nadeel is. "Daar moeten we iets voor
+  bouwen" is te vaag. (Correctie 17 december 2026: *"geef wat meer info en context bij het bouwen en oplossen"*.)
+- **Past het voorstel van de ander niet, laat dan zien wat het in de praktijk betekent**: wie heeft een account of abonnement nodig, wie betaalt en wie
+  houdt het bij. Niet alleen dat het niet past. (Correctie 17 december 2026, over 1Password bij de klant: *"Dit is best rommel"*.)
+- **Zet alles wat de ander nodig heeft om te kiezen in dezelfde mail**, ook een beperking die je vond. Niet bewaren voor later. (Correctie 17 december 2026:
+  *"voeg ook gelijk de back up onderdeel toe"*.)
+- **Geen bezwaar noemen dat het eigen voorstel al oplost.** (Correctie 17 december 2026: het ordenen *"kan opgelost worden binnen het portaal"*.)
 - **Werk voor een ander als voorstel, niet als besluit.** Wijst Losseny iemand anders een taak toe die nog niet is
   afgesproken, schrijf dan "Jona zou maandag kunnen beginnen", niet "Jona begint maandag". (Correctie 12 december 2026:
   *"'jona zou maandag kunnen beginnen..'"*.)
@@ -119,6 +126,8 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 
 1. Thread en eerdere mails lezen (Gmail), ook wat Losseny zelf schreef.
 2. Vragen wat Losseny wil zeggen, als dat niet al gezegd is.
+   Bij een inhoudelijke keuze eerst de punten met Losseny bespreken, daarna pas het concept (17 december 2026: *"Voordat je de concept schrijft wil deze punten
+   ook even bespreken"*). Gaat het over eigen software, kijk dan eerst in de code wat er al is.
 3. Concept schrijven in een bestand in dzt-personal (bij de klant of in `intern/<onderwerp>/`), met bovenaan de kop: wat het is, aan
    wie, waarop het reageert (thread-id), stand (versie, niet verstuurd) en de opmerkingen van Losseny per versie,
    letterlijk.
@@ -153,3 +162,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **16 december 2026** (correctie Losseny): geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.
 - **16 december 2026** (correctie Losseny): bericht aan de interne groep over de dag: alleen wat Losseny gaat doen, geen vragen.
 - **16 december 2026** (correctie Losseny bij de mail aan SubVice): lange tekstvoorstellen in een bijlage; niet vragen wat al bevestigd is.
+- **17 december 2026** (feedback Losseny bij het bericht over 1Password en het portaal; *"Verwerk alleen de essenties"*): oplossingen uitleggen, gevolgen in de praktijk, alles voor de keuze in een mail, geen bezwaar dat al is opgelost, eerst bespreken en dan schrijven.
