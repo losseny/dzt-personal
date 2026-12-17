@@ -35,6 +35,15 @@ Losseny, 17 december 2026, op de [mail van Jona](mail/2026-12-14-coding-conventi
 
 Antwoord aan Jona, cc Dennie: concept in Gmail (thread `1a274d86a0eb65a0`), 17 december 2026; nog niet verstuurd.
 
+## Verschillen tussen de besluiten en het [besluitdocument](bronnen/2026-12-14-besluitdocument-jona.md) (Claude, 17 december 2026; nog te bespreken)
+
+- Nummers vanaf 7 verschillen tussen de mail en het document: antwoorden met de naam van het onderwerp.
+- Het document stelt voor *"Elke wijziging bevat tests"*; dat botst met het besluit van Losseny over tests.
+- Conventional Commits: het document raadt ze alleen aan bij automatische changelogs of versies.
+- Branch: het document noemt uren tot hooguit een dag (DORA); gekozen is een week.
+- Logs: 90 dagen past bij technische logs. Opnames van sessies kunnen camerabeelden laten zien; die vallen mogelijk onder een kortere termijn [onbekend].
+- TypeScript staat op "later"; Losseny heeft al een template.
+
 ## Al vastgelegd
 
 - Mail: [open keuzes voor Losseny](mail/2026-12-14-coding-conventions-open-keuzes-jona.md); de keuzes staan als taak in [planning week 51](../../planning/2026/december/planning-week-51.md)
