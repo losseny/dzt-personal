@@ -25,6 +25,29 @@ Losseny, 17 december 2026: *"nee laten we dit eerst even onderzoeken en bespreke
 - **Regio:** een bestaand account verhuist niet naar de EU; nieuw account op 1password.eu en items kopieren. Bestanden gaan niet mee.
 - **Offline en logs:** hoe 1Password gebruik zonder internet vastlegt: niet gevonden.
 
+## Breder denken: hoe komt een wachtwoord zonder internet in de kluis?
+
+**Gezegd door Losseny, 17 december 2026:** *"laten we niet gelijk op conclusies springen. laten we out of the box denken en kijken wat we nog meer
+kunnen doen. wat als we het portaal zo maken dat we een klanten portaal hebben waar ze offline die dingen kunnen invullen, want hoe gaan ze anders
+uberhaupt de wachtwoord invullen?? Hoe ik het verneem is dat de klant zelf de 1password gaat aanschaffen, maar het idee is dat ze dat doen via een
+platform van ons. En neryx moet soort van ook offline kunnen werken, dus we kunnen neryx zelfs ook gebruiken."*
+
+**Wat de mail zegt:** Dennie schrijft over "de engineer" die de 1Password-app gebruikt, en over een installateur die via vrijgegeven gegevens
+meekijkt. Dat de klant zelf 1Password koopt, staat er niet in. Of Dennie dat mondeling anders bedoelde: [onbekend].
+
+**Ideeen** (A volgt uit de mail van Dennie; B en C van Losseny, uitgewerkt door Claude; D en E van Claude). Niets besloten, niets getest:
+
+| | Idee | Voordeel | Vraag of risico |
+|---|---|---|---|
+| A | Engineer vult het in de kluis-app in, offline | Bestaat al | Alleen voor mensen met een account; bij Bitwarden kan het niet |
+| B | Portaal met een offline formulier; versleuteld op het apparaat, later naar de kluis | Ook voor installateur of klant, zonder kluisaccount | Apparaat kwijt voor de synchronisatie is wachtwoord kwijt; zelf bouwen |
+| C | Invullen op de Neryx-box aan boord; die stuurt het door zodra er internet is | Blijft aan boord bewaard | Box moet er al staan en bereikbaar zijn; gevoelige gegevens in het netwerk van de klant |
+| D | Wachtwoord vooraf in de kluis maken; aan boord alleen instellen | Offline hoeft er niets opgeslagen te worden; lezen kan offline in beide | Klopt niet meer als iemand er aan boord van afwijkt |
+| E | Tijdelijk wachtwoord bij de oplevering; het definitieve zetten zodra er internet is, eventueel door Neryx | Niemand hoeft het definitieve te kennen | Tot dan is er een tijdelijk wachtwoord; Neryx zou wachtwoorden moeten wijzigen |
+
+**Voor B en C:** de invoer kan als brievenbus werken: alleen erin stoppen, niet teruglezen (versleuteld met een publieke sleutel; algemene kennis, niet
+uitgewerkt). Dan bouwen we geen eigen kluis. Losseny wilde op 12 december 2026 geen eigen kluis maken ([concept-mail-kluis.md](concept-mail-kluis.md)).
+
 ## Bespreking per punt
 
 Nog te doen; per punt het standpunt van Losseny.
