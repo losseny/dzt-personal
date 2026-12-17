@@ -1,9 +1,15 @@
 # Concept: antwoord aan Thomas op het tweede concept (C02)
 
-- **Wat het is:** concept-antwoord, opgesteld door Claude op 17 december 2026. **Niet verstuurd**, niet in Gmail gezet.
+- **Wat het is:** concept-antwoord, opgesteld door Claude op 17 december 2026. **Versie 2 staat sinds 17 december 2026 als concept in Gmail** (concept-id `r-885343643944143618`). **Niet verstuurd.**
 - **Aan / cc:** Thomas Boerrigter; cc Dennie en Arjan Kroes
 - **Reageert op:** thread-id `1a2659054777ee16`, bericht `1a27f47b8914a07f` ([mail](../mail/2026-12-16-tweede-concept-en-antwoorden-subvice.md))
-- **Nog te besluiten door Losseny:** akkoord ja of nee; wie contactpersoon wordt (in het concept: Dennie, zoals het nu in C02 staat)
+- **Besluit Losseny, 17 december 2026:** *"ja dennie is er akkoord mee als wj er akkoord mee zijn, maak de concept"*. Dennie blijft contactpersoon.
+
+## Versie 2 (in Gmail)
+
+Gelijk aan versie 1, behalve de laatste alinea:
+
+Met die aanpassing zijn Dennie en ik akkoord en kun je de aanvraag indienen. Laat je het weten als het gelukt is?
 
 ## Versie 1
 
