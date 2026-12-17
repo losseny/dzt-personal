@@ -98,7 +98,7 @@ Opgesteld door Claude, 17 december 2026 (*voorstel*); alles in [../../mail-overz
 | **Strategiesessie voorbereiden**, Losseny samen met Claude, alleen voor onszelf (besluit Losseny, 17 december 2026); ook overnemen in de planning van de volgende weken ([voorbereiding](../../../intern/overleg/2027-01-08-strategiesessie-voorbereiding.md)) | vóór 8 januari 2027 |
 | **Cloudflare:** de uitnodiging accepteren, daarna de R2-bucket ([mail](../../../development/neryx/mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)) | 19 december 2026, 15:26 |
 | **.NET:** Dennie input geven op zijn drie vragen; SER-901 oppakken vervalt (geannuleerd) | niet genoemd |
-| **1Password:** de proef met een testschip verdelen met Jona ([mail](../../../intern/kluis/mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)) | niet genoemd |
+| **Beantwoord 17 december 2026** ([mail](../../../intern/kluis/concept-bericht-dennie-1password-of-portaal.md)), wacht op Dennie. Daarna: prijs van Secrets Manager bij Keeper opvragen en de proef verdelen met Jona. **1Password:** de proef met een testschip verdelen met Jona ([mail](../../../intern/kluis/mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)) | niet genoemd |
 | **4G-router:** mening geven aan Dennie ([mail](../../../intern/mail/2026-12-17-4g-toegang-bij-servermigraties-dennie.md)) | niet genoemd |
 
 ## Maandag 14 december: de Sherpa

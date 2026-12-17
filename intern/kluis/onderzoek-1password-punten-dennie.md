@@ -1,6 +1,6 @@
 # De kluis: 1Password tegenover Bitwarden, langs de punten van Dennie
 
-**Stand:** 17 december 2026: uitgezocht, nog te bespreken per punt. Geen besluit. Nog niets geantwoord aan Dennie.
+**Stand:** 17 december 2026: uitgezocht, nog te bespreken per punt. Geen besluit. **Antwoord verstuurd** op 17 december 2026 ([mail](concept-bericht-dennie-1password-of-portaal.md), versie 7); wacht op Dennie.
 
 **Waarom dit bestand bestaat:** Dennie kwam op 16 december 2026 terug op Bitwarden EU ([mail](mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md)).
 Losseny, 17 december 2026: *"nee laten we dit eerst even onderzoeken en bespreken per pnt"*.
