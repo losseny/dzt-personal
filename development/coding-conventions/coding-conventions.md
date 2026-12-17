@@ -39,7 +39,7 @@ gaat naar develop en op mijn akkoord doen we develop naar master"*. De termijn v
 Aangevuld door Losseny, 17 december 2026: *"ja voeg hotfix naar develop toe, bedoel hoofdbranch, rest klopt"*. Dus: een hotfix gaat naar main en daarna ook naar develop;
 "master" is de hoofdbranch (`main`); Losseny is voor GitHub Team; de huidige Neryx blijft zoals die is.
 
-Antwoord aan Jona, cc Dennie: concept in Gmail (thread `1a274d86a0eb65a0`), 17 december 2026; nog niet verstuurd.
+Antwoord aan Jona, cc Dennie: **verstuurd** op 17 december 2026 (bericht `1a285a34a4047141`, thread `1a274d86a0eb65a0`), na akkoord van Losseny: *"ja verstuur hem, en dan de volgende mail"*. Wacht op Dennie over GitHub Team.
 
 ## Verschillen tussen de besluiten en het [besluitdocument](bronnen/2026-12-14-besluitdocument-jona.md) (Claude, 17 december 2026; nog te bespreken)
 
