@@ -34,6 +34,7 @@ daar. Concepten van mails over de WBSO aan Dennie of SubVice staan wel hier, in 
 | `wbso/` | `aanvraag-2027/` (de aanvraag), `concepten/` (mails van Losseny), `mail/` (binnengekomen), `roadmap-wbso-2027/` |
 | `intern/stage/<naam>/<naam>.md` | Per stagiair: werk dat hij kan oppakken en wat ermee is gedaan (sinds 9 december 2026; eerste: `intern/stage/jakub/jakub.md`). Geen beoordelingen of persoonlijke zaken (§6) |
 | `planning/JJJJ/<maand>/planning-week-NN.md` | De weekplanning (skill `weekplanning`) |
+| `planning/JJJJ/<maand>/uren/JJJJ-MM-DD.md` | Het urenlog van een dag: log, groepen, en wat er in het portaal staat (skill `uren-van-de-dag`) |
 | `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md` | Overzicht van de mailbox op een datum (skill `mails-ophalen`) |
 
 **Sjablonen:** een nieuw dossier, plan of nieuwe werkinstructie begint met een kopie uit `_sjablonen/`. Een plan heeft bovenaan
@@ -160,7 +161,7 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 | `wat-staat-open` | "Wat heb ik nog open", "welke taken hadden we voor Jakub": alleen lezen, uit het portaal, de planning, de dossiers en de mail |
 | `klus-op-afstand` | Een klus bij een klant plannen, stap voor stap uitvoeren, nameten en afronden (update, installatie, verhuizing) |
 | `dossier-opruimen` | Een bestand is te lang, gaat over meerdere onderwerpen, of er moet iets verplaatst of hernoemd worden |
-| `uren-van-de-dag` | "Maak mijn uren", "wat heb ik gisteren gedaan", uren voor een dag of week (bronnen: de chats met Claude, commits, verstuurde mail, het portaal, de planning) |
+| `uren-van-de-dag` | "Log vandaag", "log: gebeld met Dennie", "maak mijn uren": Claude houdt per dag een log bij, groepeert wat bij elkaar hoort en zet het na akkoord in het portaal |
 | `schrijf-mail` | Een mail, antwoord of WhatsApp-bericht namens Losseny opstellen of verbeteren, in zijn eigen stijl (niet AI-achtig); met voorbeelden van zijn eigen mails |
 
 ## Logboek
@@ -178,3 +179,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **16 december 2026** (Losseny gaf de opbouw van de Logidon-documentatie opnieuw als inspiratie: *"je kan hier ook wat inspiratie uit halen"*, [bron](intern/klantdocumentatie/bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md); Claude schreef): `_sjablonen/`, de status bovenaan een plan, de rangorde van bronnen in §7 en `INDEX-tickets.md`. Niet overgenomen: genummerde hoofdmappen, een README per map en dagelijkse statusbestanden.
 - **16 december 2026** (Losseny: *"moet dat niet naar intern dan??"*; Claude deed het): `overleg/` verplaatst naar `intern/overleg/`. Een overleg over één klant komt bij die klant in `bronnen/` (voorstel Claude).
 - **16 december 2026** (Losseny: *"alles wat we bespreken dat over die projecten gaan dan in development map"*; Claude schreef): `neryx/` naar `development/neryx/`, een map per project in `development/`; ook `stage/` naar `intern/stage/` (*"stage mag ook naar intern"*).
+- **17 december 2026** (besluit Losseny: *"jij logt"*; Claude schreef): urenlog per dag in `planning/JJJJ/<maand>/uren/`, skill `uren-van-de-dag` uitgebreid.

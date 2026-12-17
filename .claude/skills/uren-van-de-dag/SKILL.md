@@ -1,6 +1,6 @@
 ---
 name: uren-van-de-dag
-description: Zoek uit wat Losseny op een dag heeft gedaan en maak er een urenvoorstel van voor het DZT-portaal. Gebruik dit als Losseny vraagt "wat heb ik vandaag/gisteren gedaan", "maak mijn uren", "schrijf mijn uren voor <dag>", of de uren van een week wil bijwerken. Haalt de dag uit de transcripties van de chats met Claude, commits, verstuurde mail, het portaal en de weekplanning, koppelt elk blok aan een project of ticket, en schrijft pas na akkoord.
+description: Houd het urenlog van Losseny bij en maak er uren van. Gebruik dit bij "log vandaag", "werk mijn log bij", "log: gebeld met Dennie", "wat heb ik vandaag of gisteren gedaan", "maak mijn uren", "schrijf mijn uren voor <dag>", of als hij de uren van een week wil bijwerken. Claude logt met tijden uit de chats, commits, verstuurde mail en het portaal, groepeert wat bij elkaar hoort, en schrijft pas na akkoord in het portaal.
 ---
 
 # Uren van de dag
@@ -8,6 +8,23 @@ description: Zoek uit wat Losseny op een dag heeft gedaan en maak er een urenvoo
 Volg altijd `CLAUDE.md` (herkomstregel, geen emoji's, geheimen). Doel: per dag een urenvoorstel waarin elke regel zegt
 **hoe lang**, **waarop** (project, taak of ticket) en **waar het uit blijkt**. Er wordt niets in het portaal gezet zonder
 akkoord van Losseny, en het **indienen** van de week doet hij zelf in de Uren-app.
+
+## Hoe het werkt
+
+*Besluit Losseny, 17 december 2026:* een log van zijn taken, *"en dat dan groepeer door te kijken naar de tijd en de taken die bij
+elkaar horen"*. **Claude logt** (*"jij logt"*). Hoe er gegroepeerd wordt staat nog niet vast: *"ik denk dat we het moeten doen en
+dan kan ik feedback geven om het rond te krijgen"*.
+
+Drie stappen: **log** (wat en wanneer), **groeperen** (wat hoort bij elkaar), **uren** (in het portaal, na akkoord).
+
+| Losseny zegt | Wat je doet |
+|---|---|
+| "log vandaag", "werk mijn log bij" | Stap 1 en 2: het dagbestand maken of aanvullen tot nu |
+| "log: gebeld met Dennie, 10:00 tot 10:20" | Eén regel erbij, bron "gezegd door Losseny". Geen tijd genoemd: neem de tijd van zijn bericht als begin, en vraag alleen wat echt ontbreekt |
+| "maak mijn uren", "uren voor <dag>" | Alle stappen |
+
+**Bestand:** `planning/JJJJ/<maand>/uren/JJJJ-MM-DD.md`, naar `_sjablonen/urenlog.md`. Eén per dag. Bestaat het al, vul dan aan en
+laat staan wat Losseny heeft gezegd of verbeterd.
 
 ## 1. Verzamelen (alles van die ene dag, Nederlandse tijd)
 
@@ -17,6 +34,9 @@ akkoord van Losseny, en het **indienen** van de week doet hij zelf in de Uren-ap
    ```
    Het script leest `~/.claude/projects/*/*.jsonl`, toont de berichten van Losseny met tijd, map en chattitel, en groepeert
    ze in blokken (nieuw blok na 30 minuten stilte; aan te passen met `--pauze`). Alleen lezen.
+   - **Voor het log:** dezelfde opdracht met `--log` geeft per stuk werk de begin- en eindtijd, met de gaten ertussen. Een regel
+     loopt tot de volgende regel. Eén chat kan over meer taken gaan en één taak over meer chats: kijk dus naar de berichten
+     zelf en splits of hernoem de regel.
    - **Privé eruit:** chats die niet over werk gaan (bijvoorbeeld een muis repareren) tellen niet. Twijfel: vragen.
    - De tijd tussen het eerste en laatste bericht van een blok is een **ondergrens**: werk vóór het eerste bericht,
      na het laatste, en werk buiten de chat (bellen, inloggen bij een klant, lezen) zie je niet.
@@ -32,15 +52,30 @@ akkoord van Losseny, en het **indienen** van de week doet hij zelf in de Uren-ap
    **al** geschreven zijn (nooit dubbel schrijven).
 5. **Weekplanning:** `planning/JJJJ/<maand>/planning-week-NN.md`, het blok van die dag en de logboekregels.
 
-## 2. Indelen
+## 2. Log en groepen
+
+1. **Log:** een regel per stuk werk, op volgorde van tijd. Schrijf op wat Losseny **deed**, niet de titel van de chat. Zet het ticket
+   erbij als dat uit een bron blijkt; anders leeg laten.
+2. **Chats door elkaar:** een minuut telt maar één keer, ook als er meerdere chats tegelijk liepen. De tijd gaat naar de chat waarin
+   hij op dat moment schreef.
+3. **Groeperen** (*voorstel* Claude, tot Losseny het vaststelt), in deze volgorde:
+   1. zelfde ticket;
+   2. geen ticket: zelfde klant of project **en** hetzelfde doel (WBSO-feedback lezen, bespreken en mailen is één taak);
+   3. korte handelingen bij de taak waar ze uit voortkomen.
+   Verschillende doelen binnen één project blijven apart, ook als ze op dezelfde plek in het portaal komen.
+4. **Tijd van een groep:** tel de regels op en rond daarna pas af, niet per regel. Stukken met een gat ertussen mogen samen in één
+   groep; het gat telt niet mee.
+5. **Gaten** van 30 minuten of meer, en de tijd na de laatste regel, komen in "Gaten en vragen". Alles in één keer vragen.
+6. **Twijfel** over een groep: kies, en noem de andere mogelijkheid in één zin. Dan kan Losseny verbeteren.
+
+## 2a. Indelen voor het portaal
 
 - **Alleen volwaardige taken** (besluit Losseny, 8 december 2026: "dingen zoals een merge hoeven niet. moeten
   volwaardige taken zijn"). Een regel is een inhoudelijke taak: een klus bij een klant, een mail opstellen, een
   onderzoek, een verkenning, een overleg. **Geen eigen regel** voor kleine handelingen zoals een merge, een commit,
   "verstuur maar", een bestand verplaatsen, of een korte losse vraag. Hoort zo'n handeling bij een taak, dan valt de tijd
   onder die taak; staat hij los (bijvoorbeeld een merge laat op de avond), dan valt hij weg.
-- Maak per blok één of meer **regels**: begin, eind, taak. Splits een blok als de taak duidelijk wisselt
-  (bijvoorbeeld WBSO, daarna Sherpa).
+- Maak per **groep** uit het log één regel. Beslaat een groep meerdere delen van de dag, dan is dat nog steeds één regel.
 - **Koppelen:** haal met `mijn_projecten` de projecten en taken op waarop Losseny mag schrijven (met `project_id` en
   `taak_id`). Kies per regel de beste plek: een ticket (bijvoorbeeld SER-849 Sherpa), een projecttaak, of het interne
   project. Past niets: zeg dat, en stel voor waar het heen kan.
@@ -51,9 +86,9 @@ akkoord van Losseny, en het **indienen** van de week doet hij zelf in de Uren-ap
 
 ## 3. Voorstel aan Losseny
 
-Eén tabel per dag:
+De tabel "Gegroepeerd" uit het dagbestand, met de tijden uit het log erbij, zodat hij kan zien waar de duur vandaan komt:
 
-| Van | Tot | Duur | Waarop (project, taak of ticket) | Omschrijving | Bron |
+| Taak | Uit het log | Samen | Voor het portaal | Waarop (project, taak) | Omschrijving |
 |---|---|---|---|---|---|
 
 Daaronder: het totaal, wat er al in het portaal stond, wat eruit is gelaten (privé), en de vragen over de gaten.
@@ -68,9 +103,24 @@ Vraag: "Klopt dit? Dan zet ik het in het portaal."
 
 ## 5. Vastleggen
 
+- De **status** van het dagbestand: "in het portaal (<datum>)", met wat Losseny veranderde aan het voorstel.
 - Een korte regel in het logboek van de weekplanning: welke dag, het totaal, en dat het in het portaal staat (niet
   ingediend).
 - **De dagafsluiting** voor die dag in de weekplanning invullen of bijwerken (skill `weekplanning`, §4a): per geplande taak
   gedaan, deels of niet gedaan, waarom niet (*voorstel* tot Losseny bevestigt), en "Ongepland gedaan" uit de urenregels die
   niet in de planning stonden.
 - Commit met "Uren <dag>".
+
+## Deze skill verbeteren
+
+Verbetert Losseny een groep, een duur of een omschrijving, zet dat dan hier neer: letterlijk, met datum. Komt dezelfde verbetering
+terug, maak er dan een regel van in §2 en haal "voorstel" weg zodra hij de regel bevestigt.
+
+| Datum | Wat Losseny zei | Wat er nu geldt |
+|---|---|---|
+
+## Logboek
+
+- **8 december 2026** (Losseny vroeg; Claude schreef): eerste versie.
+- **17 december 2026** (Losseny: *"laten we eerst de skill afronden en echt in praktijk geef ik wel feedback"*; Claude schreef): log per dag,
+  groeperen en het script met `--log`.
