@@ -26,6 +26,17 @@ Drie stappen: **log** (wat en wanneer), **groeperen** (wat hoort bij elkaar), **
 **Bestand:** `planning/JJJJ/<maand>/uren/JJJJ-MM-DD.md`, naar `_sjablonen/urenlog.md`. Eén per dag. Bestaat het al, vul dan aan en
 laat staan wat Losseny heeft gezegd of verbeterd.
 
+**Automatisch (sinds 17 december 2026):** Losseny: *"log wel automatisch, want anders missen we sws veel"*. Een Stop-hook in
+`~/.claude/settings.json` schrijft na elk antwoord van Claude, in elke map, het ruwe log van die dag naar
+`~/.claude/urenlog/JJJJ-MM-DD.md` (alleen op deze Mac, niet in git; de berichten staan er ingekort in). Gaat het mis, dan staat dat in
+`~/.claude/urenlog/fouten.txt`.
+
+- **Begin bij dat ruwe log.** Het blijft bestaan als oude chats worden opgeruimd; Claude Code bewaart die standaard 30 dagen.
+  Heb je de hele berichten nodig, gebruik dan het script van stap 1.
+- **Wat er niet in staat:** werk buiten de chat (bellen, op locatie, vergaderen). Dat blijft een vraag aan Losseny.
+- **Gemiste dagen:** kijk bij elke vraag over uren of er werkdagen zijn met een ruw log maar zonder uren in het portaal
+  (`mijn_week_lezen`), deze en vorige week. Noem ze in één regel; werk ze pas uit als Losseny dat wil.
+
 ## 1. Verzamelen (alles van die ene dag, Nederlandse tijd)
 
 1. **Chats met Claude** (de ruggengraat: hier staan de tijden):
@@ -124,3 +135,5 @@ terug, maak er dan een regel van in §2 en haal "voorstel" weg zodra hij de rege
 - **8 december 2026** (Losseny vroeg; Claude schreef): eerste versie.
 - **17 december 2026** (Losseny: *"laten we eerst de skill afronden en echt in praktijk geef ik wel feedback"*; Claude schreef): log per dag,
   groeperen en het script met `--log`.
+- **17 december 2026** (Losseny: *"log wel automatisch"*; Claude deed het): Stop-hook met het ruwe log per dag; 1 tot en met 16 december 2026
+  aangevuld uit de chats.
