@@ -1,16 +1,16 @@
 # Concept: antwoord aan Dennie over een vast ritme voor beveiligingsupdates
 
-- **Wat het is:** concept, opgesteld door Claude op 17 december 2026; staat in Gmail. **Niet verstuurd.**
+- **Wat het is:** concept, opgesteld door Claude. **Verstuurd** op 17 december 2026 (bericht `1a2857828a499b65`), na akkoord van Losseny: *"ja verstuur hem, en dan de volgende mail"*.
 - **Aan / cc:** Dennie; cc Jona, Mahir en Edwin
 - **Reageert op:** thread-id `1a279257f308b13d` ([mail](mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md))
 - **Gezegd door Losseny, 17 december 2026,** op drie voorstellen van Claude: *"ja eens met alle drie, maak het concept"*
-- **Toegevoegd door Claude, nog te bevestigen:** de vraag of de Sea Huntress al is bijgewerkt. In het portaal zijn SER-899, SER-901, SER-903 en SER-905 geannuleerd; een
+- **Toegevoegd door Claude, meegestuurd na akkoord:** de vraag of de Sea Huntress al is bijgewerkt. In het portaal zijn SER-899, SER-901, SER-903 en SER-905 geannuleerd; een
   nieuw ticket niet gevonden (17 december 2026)
 
 - **Correctie Losseny op versie 1:** *"misschien niet gelijk updaten maar even kijken bij wie we moeten updaten en bespreken bij wie we gelijk moeten doen."* De stand-up als
   plek is een voorstel van Claude.
 
-## Versie 2
+## Versie 2 (verstuurd)
 
 Hoi Dennie,
 
