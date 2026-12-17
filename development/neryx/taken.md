@@ -306,6 +306,7 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - **Gevonden in de repo** (`infra/headscale/config/acl.hujson`, commit `c4df0cb` van 27 november 2026): `group:admins` en `group:operators` bevatten alleen `amine@`. Die mag met SSH op
   productie en met SSH en RDP op de klantlocaties. Amine is sinds 30 november 2026 weg.
 - **Niet gecontroleerd:** hoe het nu op de server staat.
+- **Besloten op 12 november 2026:** Losseny is beheerder na 30 november (dzt-docs, `src/content/docs/overdracht/tailscale-eruit.md`). Of dat is uitgevoerd: [onbekend].
 - **Termijn:** vrijdag 18 december 2026 nakijken (voorstel Claude).
 
 - [ ] Op productie nakijken: gebruikers, machines en de regels die nu gelden.

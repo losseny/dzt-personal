@@ -9,11 +9,31 @@ technische documentatie blijven in de repo.
 
 ## Open
 
-Nog niets vastgelegd.
+- [ ] 1: mappenstructuur. Losseny komt erop terug zodra de taal gekozen is; er is een template voor TypeScript en een half werkende voor C#.
+- [ ] 3, 8 en 9: voorlopig akkoord, niet definitief.
+- [ ] 6: hoe kleine taken worden gereviewd.
+- [ ] GitHub Team: nodig voor branch protection op private repos (mail van Jona); besluit bij Dennie.
 
 ## Besluiten
 
-Nog niets vastgelegd.
+Losseny, 17 december 2026, op de [mail van Jona](mail/2026-12-14-coding-conventions-open-keuzes-jona.md) (zijn woorden, met de nummers uit de mail):
+
+| # | Besluit |
+|---|---|
+| 1 | *"Ik heb al een mappen structuur in gedachte maar dat hangt ook een beetje vanaf welke taal we gebruiken [...] Wanneer ik heb besloten welke taal we waren gaan gebruiken kom hier op terug."* |
+| 2 | akkoord (pyright) |
+| 3 | *"akkoord denk ik, kan nu niet iets definitiefs zeggen hierop"* (88) |
+| 4 | akkoord (.slnx) |
+| 5 | *"ja gelijk op de neryx 2.0 en nieuwe producten"* |
+| 6 | *"ja hotfixes mogen, we gaan wel branch protection werken en belangrijke features review ik en de kleine taken moet ik dan nog zien"* |
+| 7 | *"test zijn niet per se verplicht. Je wilt niet tests gaan schrijven puur om tests te gaan schrijven. belangrijke en kritieke wil je wel een aantal tests voor schrijven, zoals automatisch herstel"* |
+| 8 | *"akkoord, maar niet per se defintief voor nu"* (xUnit met NSubstitute, voorstel Claude) |
+| 9 | *"akkoord maar dit kan nog meer worden en staat nu niet vast"* (Conventional Commits; merge commit in plaats van squash, vanwege de WBSO; branch hooguit een week; Jona vervangt bij kleine dingen; voorstel Claude) |
+| 10 | *"ja 90 is goed"* (90 dagen, tenzij het contract iets anders zegt) |
+| 13 | akkoord |
+| 14 | akkoord (nog niet afdwingen met ruff) |
+
+Antwoord aan Jona, cc Dennie: concept in Gmail (thread `1a274d86a0eb65a0`), 17 december 2026; nog niet verstuurd.
 
 ## Al vastgelegd
 
@@ -22,3 +42,4 @@ Nog niets vastgelegd.
 ## Logboek
 
 - **16 december 2026** (Losseny: *"alles wat we bespreken dat over die projecten gaan dan in development map"*; Claude schreef): startbestand.
+- **17 december 2026** (besluiten Losseny; Claude schreef): keuzes 1 tot en met 10, 13 en 14.
