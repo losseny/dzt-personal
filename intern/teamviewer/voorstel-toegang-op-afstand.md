@@ -78,7 +78,7 @@ Action1; Teltonika noemt 7.24.3) en andere.
 
 **Evos (project 10):** Inter regelt de 4G-router (afspraak 26 oktober 2026). Remote toegang is een voorwaarde voor de nazorg tot 2 weken na oplevering. Leider: Jona.
 
-**Los gevonden, belangrijk:** in de repo staat alleen `amine@` als beheerder in de VPN-regels. Amine is sinds 30 november 2026 weg. Hoort bij PRO-1302 (overdracht Headscale).
+**Los gevonden, belangrijk:** in de repo staat alleen `amine@` als beheerder in de VPN-regels. Amine is sinds 30 november 2026 weg. Hoort bij PRO-1302 (overdracht Headscale). Taak: [../../development/neryx/taken.md](../../development/neryx/taken.md), taak 9.
 
 ## Logboek
 

@@ -299,6 +299,20 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
   - **Melding:** de server kan een mislukte run zelf mailen, maar niet melden dat hij zelf uitstaat. **Voorstel Claude:** de
     controle op een gemiste run buiten de server laten draaien. Waar: nog niet besloten.
 
+### 9. Nakijken of Amine nog beheerder is van onze VPN (Headscale)
+
+- **Van wie en wanneer:** gevonden door Claude, 17 december 2026, bij het uitzoeken van de 4G-router; taak op vraag van Losseny (*"heb je dit ergens vast gelegd??"*).
+  Hoort bij **PRO-1302** (overdracht van het Headscale-beheer).
+- **Gevonden in de repo** (`infra/headscale/config/acl.hujson`, commit `c4df0cb` van 27 november 2026): `group:admins` en `group:operators` bevatten alleen `amine@`. Die mag met SSH op
+  productie en met SSH en RDP op de klantlocaties. Amine is sinds 30 november 2026 weg.
+- **Niet gecontroleerd:** hoe het nu op de server staat.
+- **Termijn:** vrijdag 18 december 2026 nakijken (voorstel Claude).
+
+- [ ] Op productie nakijken: gebruikers, machines en de regels die nu gelden.
+- [ ] Losseny als beheerder toevoegen en testen dat het werkt, **voordat** Amine eruit gaat.
+- [ ] De laptop en de gebruiker van Amine verwijderen; ook zijn SSH-sleutel in `authorized_keys` op productie.
+- [ ] De repo gelijk maken aan de server en PRO-1302 bijwerken.
+
 ## Ideeën voor later (geen taak)
 
 ### Secrets Manager van Bitwarden voor de geheimen van Neryx

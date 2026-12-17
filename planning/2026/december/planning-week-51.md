@@ -95,6 +95,7 @@ Opgesteld door Claude, 17 december 2026 (*voorstel*); alles in [../../mail-overz
 |---|---|
 | **Verstuurd 17 december 2026.** Nog te doen op 18 december: nagaan of Thomas heeft bevestigd dat de aanvraag is ingediend; zo niet, bellen. **WBSO:** Thomas antwoorden op het tweede concept ([mail](../../../wbso/concepten/mail-7-thomas-akkoord-tweede-concept.md)) | 18 december 2026, deadline van de aanvraag |
 | **Klaar**, verstuurd 17 december 2026: **Strategiesessie 8 januari:** de vier vragen van Dennie beantwoorden ([mail](../../../intern/mail/2026-12-13-strategiesessie-8-januari-dennie.md)) | vóór 18 december 2026 |
+| **VPN (Headscale): nakijken of Amine nog beheerder is** en zo ja overzetten; hoort bij PRO-1302 ([taak 9](../../../development/neryx/taken.md)) | vrijdag 18 december 2026 (voorstel Claude) |
 | **Strategiesessie voorbereiden**, Losseny samen met Claude, alleen voor onszelf (besluit Losseny, 17 december 2026); ook overnemen in de planning van de volgende weken ([voorbereiding](../../../intern/overleg/2027-01-08-strategiesessie-voorbereiding.md)) | vóór 8 januari 2027 |
 | **Cloudflare:** de uitnodiging accepteren, daarna de R2-bucket ([mail](../../../development/neryx/mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)) | 19 december 2026, 15:26 |
 | **Klaar**, verstuurd 17 december 2026 ([mail](../../../intern/beveiliging/concept-antwoord-dennie-dotnet-ritme.md)); wacht op antwoord over de Sea Huntress. **.NET:** Dennie input geven op zijn drie vragen; SER-901 oppakken vervalt (geannuleerd) | niet genoemd |
