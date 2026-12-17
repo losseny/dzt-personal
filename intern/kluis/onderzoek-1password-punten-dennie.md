@@ -70,6 +70,15 @@ uitgewerkt). Dan bouwen we geen eigen kluis. Losseny wilde op 12 december 2026 g
 
 **Open:** op welke wachtwoorden de klant CRUD krijgt; wat er offline moet kunnen.
 
+### Wie is "de engineer"? (17 december 2026)
+
+- **Gezegd door Losseny:** *"nee is de engineer op de boot zelf he, want als hij alles al kan invullen en zien op de 1password app waarom zou hij dan
+  interacten met het portaal"*. Claude las "de engineer" in de mail van Dennie als een engineer van DZT. De mail zegt: *"Als we aan boord zonder internet
+  een server opleveren en het beheerderswachtwoord wijzigen, wil ik dat de engineer het nieuwe wachtwoord direct veilig kan opslaan."* Wie Dennie bedoelt:
+  [onbekend], **vragen aan Dennie**.
+- **Gevolg:** voor de engineer van het schip is het een van de twee: de 1Password-app (dan voegt het portaal voor wachtwoorden niets toe) of het portaal
+  (dan blijft 1Password of Bitwarden onzichtbaar op de achtergrond, en is offline invullen nog niet opgelost).
+
 ## Bespreking per punt
 
 Nog te doen; per punt het standpunt van Losseny.
