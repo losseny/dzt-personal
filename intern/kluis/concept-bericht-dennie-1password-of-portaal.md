@@ -1,6 +1,6 @@
 # Concept: bericht aan Dennie, werkt de engineer in 1Password of in ons portaal?
 
-- **Wat het is:** concept, opgesteld door Claude op 17 december 2026. **Versie 6 staat als concept in Gmail** (concept-id `r-2411421597153771266`, aan Dennie en Jona). **Niet verstuurd; aangehouden** (17 december 2026): Losseny wil eerst naar alternatieven kijken. Losseny over versie 1: *"ja klopt, maar nog 1 ding"* (groeperen).
+- **Wat het is:** concept, opgesteld door Claude op 17 december 2026. **Versie 7 staat als concept in Gmail** (concept-id `r-2411421597153771266`, aan Dennie en Jona). **Niet verstuurd.** Losseny over versie 1: *"ja klopt, maar nog 1 ding"* (groeperen).
 - **Aan:** Dennie, cc Jona; per mail of WhatsApp: nog te kiezen
 - **Reageert op:** thread-id `1a27e21fbe6f9286`, bericht `1a27efaed887778b` ([mail](mail/2026-12-16-1password-voorkeur-dennie-en-rapport-jona.md))
 - **Nog apart te melden voor de keuze:** de back-up van 1Password is niet versleuteld ([onderzoek](onderzoek-1password-punten-dennie.md), punt 6)
@@ -19,7 +19,35 @@
 
 - **Besluit Losseny, 17 december 2026** (link bij een storing, offline bekijken als open vraag): *"ja eens, zet het in de mail"*.
 
-## Versie 6
+- **Besluit Losseny, 17 december 2026** (eigen accounts met envelop, en Keeper in de proef): *"ja allebei, schrijf versie 7 van de mail"*.
+
+## Versie 7
+
+Hallo Dennie en Jona,
+
+Het liefst laat ik de klant alleen in My DZT werken. De engineer op het schip ziet daar de wachtwoorden en past ze daar ook aan, met een kluis erachter waar de klant niets van merkt. Zo staat elk wachtwoord maar op één plek en werken de engineer en het portaal met hetzelfde wachtwoord, zoals jij ook wilt, Dennie.
+
+De engineer in de 1Password-app
+Met de app kan de engineer offline een wachtwoord invullen, dat klopt. Maar in diezelfde app staan dan ook alle andere wachtwoorden van het schip, dus voor wachtwoorden hoeft de engineer dan niet meer naar My DZT. De klant heeft dan twee plekken en elke engineer heeft ook een account in 1Password nodig. Neemt de klant zelf een abonnement, dan moeten wij bij elke klant apart toegang krijgen, anders kunnen we de wachtwoorden niet lezen. Zetten we de engineers als gast in ons account, dan zitten er 20 gasten bij voor alle schepen samen en betalen we daarna bij. Bij elke wissel van de bemanning moeten we het dan op twee plekken aanpassen.
+
+Zonder internet een wachtwoord invullen
+My DZT is nu een website die alleen met internet opent. We kunnen er een app van maken die de engineer op een laptop of telefoon zet, net als ons eigen portaal. De engineer meldt zich aan terwijl er nog internet is. Valt het internet daarna weg, dan blijft de app werken. Een nieuw wachtwoord wordt zo versleuteld dat het apparaat het zelf niet meer kan lezen en gaat naar de kluis zodra er weer internet is. In ons eigen portaal werkt dit al zo voor documentatie en notities. Voor wachtwoorden moeten we het versleutelen nog maken, net als een scherm waar de klant een wachtwoord kan toevoegen en wijzigen. Het nadeel is dat een nieuw wachtwoord weg is als het apparaat kwijtraakt voordat er internet is.
+
+Zonder internet bij een wachtwoord komen
+Je vroeg hoe de engineer bij een wachtwoord komt als het portaal onbereikbaar is. Ik zou ervoor zorgen dat dat bijna nooit nodig is, door elke engineer een eigen account op de server te geven. Daarmee kan die ook zonder internet inloggen, want de server controleert dat zelf. Gaat iemand van boord, dan zetten we alleen dat account uit. Voor nood ligt het beheerderswachtwoord in een dichte envelop in de kluis van de kapitein. Is die open geweest, dan wijzigen we het wachtwoord zodra er weer internet is en komt er een nieuwe envelop. Zo hoeven we geen wachtwoorden leesbaar te maken op het apparaat van de engineer. Apparaten met maar één account, zoals sommige camera's en switches, houden wel een gedeeld wachtwoord. Dat kan ook in de envelop. Ligt alleen ons portaal eruit, dan kunnen we vanuit de kluis een link sturen die na een tijd verloopt.
+
+Welke kluis
+Ik heb ook verder gekeken dan 1Password en Bitwarden. 1Password heeft geen versleutelde export en geen automatische back-up, dus dan moeten we die zelf versleutelen. Bij Bitwarden kun je offline niets wijzigen. Keeper kan het allebei. Je kunt er offline in wijzigen, een export met een wachtwoord versleutelen, toegang geven met een einddatum en ons portaal kan er wachtwoorden in lezen en schrijven. Keeper Business kost € 4 per gebruiker per maand, 1Password Business € 7,99. Voor de koppeling met ons portaal hebben we bij Keeper nog wel een betaalde extra nodig en die prijs moeten we opvragen. Er zijn ook minpunten. Offline vraagt Keeper geen tweede inlogstap en in 2017 zat er een ernstig lek in de browserextensie, dat wel snel is hersteld.
+
+Testen voor we kiezen
+Ik zou 1Password en Keeper allebei testen voor één testschip, met een testwachtwoord. Dat doen we met de stappen die jij beschrijft, dus offline wijzigen, kijken of het portaal daarna de nieuwe waarde leest, de toegang van de installateur en de log. Ik wil er ook bij testen of we een back-up echt kunnen terugzetten. Daarnaast doen we een kleine proef met offline invullen in My DZT. Daarna kiezen we op basis van wat werkt.
+
+Dennie, wat vind jij van deze aanpak, vooral van de eigen accounts en de envelop? En is het goed als een testwachtwoord tijdens de proef versleuteld op het apparaat staat?
+
+Groet,
+Losseny
+
+## Versie 6 (vervangen)
 
 Hallo Dennie en Jona,
 
