@@ -270,6 +270,21 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
 - **Stand 17 december 2026:** Dennie antwoordde op 16 december 2026, 15:35 (*"Wat moet dat moet"*) en nodigde Losseny uit
   ([mail](mail/2026-12-16-cloudflare-toegang-antwoord-dennie.md)). **Nu eerst:** de uitnodiging accepteren, hij verloopt zaterdag
   19 december 2026, 15:26; daarna nakijken of de rol Super Administrator is.
+- **Stand 18 december 2026** (Losseny voerde uit, Claude stelde de stappen op en las de uitvoer; besluit Losseny: *"ik wil de neryx back up oppakken vadaag dat heeft hoogste prio"*):
+  - **Cloudflare** [gecontroleerd]: Cloudflare-uitnodiging geaccepteerd (gezegd door Losseny). Rol: geen "Members" onder Manage account; Super Administrator *waarschijnlijk* niet. In het account
+    "Dennie@dztechnologies.nl's Account" R2 aangezet: $0 per maand, kosten alleen boven het gratis deel, op de kaart die al op het account
+    stond (akkoord Dennie, 16 december 2026, op de vraag die de betaalmethode noemde). Let op: Cloudflare opende eerst het eigen account van
+    Losseny ("Default account"); daar is niets aangezet.
+  - **Bucket** `neryx-db-backup`: EU-jurisdictie (besluit Losseny: *"ja eu"*; het adres heeft `.eu`), Standard, Public Access uit.
+  - **Token** `neryx-db-backup-prod` (Object Read & Write, alleen deze bucket) staat **alleen** in `~/backups/r2.env` op prod, rechten 600;
+    niet op de Mac en niet in de kluis (voorstel Claude, uitgevoerd door Losseny). Kwijt: in Cloudflare een nieuw token maken.
+    Bij het plakken in nano kwamen er 31 spaties achter de Access Key ID; weggehaald met `sed`. Verbinding getest: gelukt.
+  - **Server** [gecontroleerd]: `db-backup.sh`, `.service` en `.timer` gelijk aan neryx `61a3cd6` (sha256); publieke sleutel begint met
+    `age1gw6s`, gelijk aan de sleutel op de Mac; tijdzone UTC (de timer draait om 03:10 UTC); database `live-db-1`.
+  - **Eerste back-up met de hand** [gecontroleerd]: 18 december 2026, 14:55:01 tot 14:58:51 UTC, `exit 0`;
+    `supportplus-2026-12-18.dump.age`, 607.955.621 bytes, staat in R2. pg_dump gaf dezelfde waarschuwingen als op 9 december 2026.
+  - **Open:** de timer aanzetten vraagt `sudo`; het wachtwoord van `administrator` staat nergens beschreven (gezocht in dzt-personal,
+    roadmap, neryx-plans en de docs van neryx). Verder: de terugzet-test uit R2, de melding naar support@, de eerste nachtrun, Dennie melden.
 - **Kluis:** Dennie koos op 16 december 2026 voor Bitwarden EU ([mail](../../intern/kluis/mail/2026-12-16-bitwarden-eu-besluit-en-lokale-back-up.md)),
   in plaats van 1Password uit de mail van 11 december 2026.
   **Teruggedraaid door Dennie**, 16 december 2026, 14:11: Bitwarden on hold, voorkeur 1Password Business EU, eerst een proef
