@@ -145,6 +145,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 |---|---|---|---|
 | 58 | **PRO-1510** BACnet-patch bij Tata Steel | Tata, via Edwin | Upgrade van Milestone bij Tata |
 | | Kluis, 4G-router bij Evos, GitHub Team | Dennie | Antwoord op de mails van 17 december 2026 |
+| | **eSIM** via de provider regelen; **uitnodiging voor het TC1-examen** | Dennie | Mail van 18 december 2026, 13:27 ([mail](../intern/mail/2026-12-18-esim-en-tc1-examen-dennie.md)) |
 
 ## Waarschijnlijk klaar, te bevestigen
 
@@ -165,3 +166,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **17 december 2026** (Losseny gaf de regels en labels; Claude schreef): eerste versie met 60 punten.
 - **18 december 2026** (gezegd door Losseny: *"github token was ik en cloudflare heb ik al geaccepteerd"*; Claude schreef): nr 3 en nr 28 klaar; nr 28 geldt ook voor het tweede token "dzt port" (17 december 2026, 22:31); nr 4 op nakijken.
 - **18 december 2026** (Claude): nr 29 klaar; antwoord aan Dennie verstuurd om 09:28.
+- **18 december 2026** (Losseny vroeg: *"stuur hem nu een mail"*; Claude verstuurde om 13:27): Dennie gevraagd de provider te bellen voor de eSIM en een uitnodiging te sturen voor het TC1-examen; staat bij "Wacht op een ander".
