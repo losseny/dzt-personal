@@ -38,7 +38,7 @@ Contacten bij Conexao: Gautam (sales), Shripad (developer), Kamal (leidinggevend
 | | Actie | Waarom | Eigenaar | Details |
 |---|---|---|---|---|
 | [ ] | **MY Sherpa: de ETO benaderen en voorstellen, daarna een WhatsApp-groep met Dennie; de vragen later** (B25) | Werkwijze van Dennie; nodig vóór het inplannen | Losseny | SH-01; `~/Projects/dzt-personal/klanten/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026) |
-| [ ] | **MY Sherpa: wachtwoorden uit de IT-documentatie opvragen bij Dennie** (in Bitwarden, niet in de repo) (B26) | Nodig voor de controles; de documentatie is mogelijk verouderd | Losseny | SH-03; `~/Projects/dzt-personal/klanten/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026) |
+| [x] | **MY Sherpa: wachtwoorden uit de IT-documentatie opvragen bij Dennie** (in Bitwarden, niet in de repo) (B26). **Klaar** (gemeld door Losseny, 18 december 2026: *"SH-03, SH-15 zijn al gereled"*) | Nodig voor de controles; de documentatie is mogelijk verouderd | Losseny | SH-03; `~/Projects/dzt-personal/klanten/my-sherpa/my-sherpa.md` (buiten deze repo, sinds 4 december 2026) |
 | [ ] | **MY Sherpa: vóór het installeren controleren** wat er echt staat (Paxton-NUC op .80, controllers, VLAN 33, vrij adres, wachtwoorden) en vastleggen (B26) | Yacht Living Solutions kan niet bevestigen dat de documentatie klopt | Losseny en Jona | SH-04 |
 | [ ] | **MY Sherpa: ticketgegevens nalopen, inloggen op de NUC, gegevens verifiëren, back-up maken** ("eventueel vandaag", 3 december 2026) | Afspraak uit het teamoverleg (B28) | Losseny | SH-05 |
 | [ ] | **MY Sherpa: met de CTO afstemmen (haast? oude NUC kapot?) en documenteren in het portaal** (4 december 2026, middag) | Afspraak uit het teamoverleg (B28) | Losseny | SH-06 |
@@ -50,7 +50,7 @@ Contacten bij Conexao: Gautam (sales), Shripad (developer), Kamal (leidinggevend
 
 | | Actie | Waarom | Eigenaar | Details |
 |---|---|---|---|---|
-| [ ] | **MY Sherpa: Dennie laten weten dat het 6.09 wordt in plaats van v7** en zijn akkoord vragen | Paxton: de SDK (CrewBoard) werkt niet met v7 | Losseny | SH-15 |
+| [x] | **MY Sherpa: Dennie laten weten dat het 6.09 wordt in plaats van v7** en zijn akkoord vragen. **Klaar**: verstuurd 11 december 2026, 10:48; akkoord Dennie 11:56 ([logboek](my-sherpa/logboek.md)); hier afgevinkt op 18 december 2026 | Paxton: de SDK (CrewBoard) werkt niet met v7 | Losseny | SH-15 |
 | [ ] | **MY Sherpa: firmware van de Entry-apparaten nakijken** | Paxton noemt eisen aan Entry bij nieuwe Net2-versies | Losseny en Jona | SH-16 |
 | [ ] | **MY Sherpa: 6.09 op Windows 11 24H2 nakijken** | Nodig voor de verhuizing naar de nieuwe NUC | Losseny | SH-17 |
 | [ ] | **MY Sherpa: IntoAccess vragen naar een CrewBoard-versie voor v7** | Later toch naar v7 | [onbekend] | SH-18 |

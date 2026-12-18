@@ -140,3 +140,4 @@
   - Volgende: 2 (nieuwe kennisartikelen) en 1 (artikelen van Dennie aanvullen).
 - **15 december 2026**: stap 2 en 1 van de kennis naar het portaal: 3 nieuwe artikelen, 4 artikelen van Dennie aangevuld, alle Geverifieerd (besluit Losseny: getest). Overzicht en links: [../../intern/tools/paxton/paxton.md](../../intern/tools/paxton/paxton.md) §3a. **Alle vier stappen klaar.**
 - **16 december 2026** (Losseny vroeg om meer structuur: *"beter orgenaisern onder folders en sub folders en dingen beter groeperen"*; Claude deed het): dossier opgesplitst per onderwerp, map verplaatst naar `klanten/my-sherpa/`. Tekst ongewijzigd; de stand bovenaan `my-sherpa.md` is nieuw.
+- **18 december 2026** (gemeld door Losseny: *"SH-03, SH-15 zijn al gereled"*; Claude legde vast): SH-03 klaar. SH-15 was al klaar op 11 december 2026 (akkoord Dennie 11:56); in `../acties-klanten.md` stond het nog open en is nu afgevinkt.

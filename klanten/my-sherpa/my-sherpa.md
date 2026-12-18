@@ -44,7 +44,7 @@ Verwijst een oud bestand naar "§2s" of een ander nummer, zoek het hier op.
 | Id | Actie | Wanneer | Eigenaar | Stand |
 |---|---|---|---|---|
 | SH-01 | ~~Bij Dennie de vragen P-1 tot en met P-5 en P-7 navragen~~ De ETO benaderen, de groep aanmaken en daarna de vragen stellen (zie "Contact met de klant") | deze week | Losseny | open |
-| SH-03 | De wachtwoorden uit de IT-documentatie opvragen bij Dennie en in Bitwarden zetten (niet in deze repo) | vóór de klus | Losseny | open |
+| SH-03 | De wachtwoorden uit de IT-documentatie opvragen bij Dennie en in Bitwarden zetten (niet in deze repo) | vóór de klus | Losseny | klaar (gemeld door Losseny, 18 december 2026) |
 | SH-04 | Controles C-1 tot en met C-4 (§2a) doen vóór het installeren; uitkomst in de tabel van §2a (C-5) | vóór de klus | Losseny en Jona | open |
 | SH-05 | Ticketgegevens nalopen, inloggen op de NUC, gegevens verifiëren en een back-up maken (B28, "eventueel vandaag") | 3 december 2026 | Losseny | open |
 | SH-06 | Met de CTO afstemmen (P-11) en dit documenteren in het portaal (B28); op 6 december 2026 nog niet gebeurd (Losseny) | ~~4 december 2026, middag~~ 7 december 2026 | Losseny | open |
