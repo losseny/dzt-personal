@@ -24,8 +24,8 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 |---|---|---|---|---|
 | 1 | **PRO-1405** Schijf van de database loopt vol: groei meten, ruimte maken, voorstel voor een vaste plek aan Dennie | urgent | Niets. Het terugzetten testen kan pas na nr 4 | ja |
 | 2 | **PRO-1302** VPN: is Amine nog beheerder? Losseny toevoegen, dan Amine eruit | 18 dec 2026 | Niets. Volgorde: eerst Losseny, dan Amine | ja |
-| 3 | **Cloudflare** uitnodiging accepteren | 19 dec 2026, 15:26 | Niets | ja |
-| 4 | **PRO-1456** Nachtelijke back-up opzetten, terugzetten testen, Dennie melden | | nr 3, met de rol Super Administrator | nee |
+| 3 | ~~**Cloudflare** uitnodiging accepteren~~ **klaar** (gezegd door Losseny, 18 dec 2026) | 19 dec 2026, 15:26 | Niets | klaar |
+| 4 | **PRO-1456** Nachtelijke back-up opzetten, terugzetten testen, Dennie melden | | nr 3 is klaar. Nakijken of de rol Super Administrator is gegeven | nakijken |
 | 5 | **PRO-1457** Houdt een uitgeschakelde gebruiker toegang? Kan een klant een herstart klaarzetten? | | Testopstelling met een klantaccount | nakijken |
 | 6 | **DZT-30** Controle op toegang per klant en de database, 2 kritieke punten | | Eerst nakijken wat al is opgelost; de toegangscontrole is in de code intussen gebouwd | ja |
 
@@ -71,7 +71,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
-| 28 | **GitHub-token "dzt portaal"**: zelf gemaakt? Anders verwijderen | 18 dec 2026 | Niets | ja |
+| 28 | ~~**GitHub-tokens "dzt portaal" en "dzt port"**: zelf gemaakt? Anders verwijderen~~ **klaar**: door Losseny zelf gemaakt (gezegd door Losseny, 18 dec 2026) | 18 dec 2026 | Niets | klaar |
 
 ### Klanten
 
@@ -156,10 +156,11 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 ## Wat maakt het meeste los
 
 - **nr 2** (VPN) maakt nr 8 en 12 mogelijk.
-- **nr 3** (Cloudflare) maakt nr 4 mogelijk, en daarmee het testen van het terugzetten bij nr 1.
+- **nr 3** (Cloudflare, klaar op 18 december 2026) maakt nr 4 mogelijk, en daarmee het testen van het terugzetten bij nr 1.
 - **nr 25** (playbooks) maakt nr 15 mogelijk.
 - **6 januari 2027** (uitslag van de HVC-tender) bepaalt nr 14, 23, 43 tot en met 47 en 57.
 
 ## Logboek
 
 - **17 december 2026** (Losseny gaf de regels en labels; Claude schreef): eerste versie met 60 punten.
+- **18 december 2026** (gezegd door Losseny: *"github token was ik en cloudflare heb ik al geaccepteerd"*; Claude schreef): nr 3 en nr 28 klaar; nr 28 geldt ook voor het tweede token "dzt port" (17 december 2026, 22:31); nr 4 op nakijken.
