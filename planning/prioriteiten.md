@@ -77,7 +77,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
-| 29 | **Dennie antwoorden**: Mahir als update master; is de Sea Huntress bijgewerkt? | 18 dec 2026 | Niets | ja |
+| 29 | ~~**Dennie antwoorden**: Mahir als update master~~ **klaar**, verstuurd 18 dec 2026. De vraag over de Sea Huntress niet gesteld (besluit Losseny) | 18 dec 2026 | Niets | klaar |
 | 30 | **Louis Vuitton en Chanel**: een dag in januari, doorgeven aan Jona | voor januari 2027 | Agenda van Jona en Mahir; niet op 8 januari | ja |
 | 31 | **PRO-1275** HVC: kwaliteitshandboek en de stukken 10 tot en met 12 van Edwin | 6 jan 2027 | De concepten in Drive | ja |
 | 32 | **PRO-1276** HVC: informatiebeveiligingsbeleid | 6 jan 2027 | Het concept in Drive | ja |
@@ -164,3 +164,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 
 - **17 december 2026** (Losseny gaf de regels en labels; Claude schreef): eerste versie met 60 punten.
 - **18 december 2026** (gezegd door Losseny: *"github token was ik en cloudflare heb ik al geaccepteerd"*; Claude schreef): nr 3 en nr 28 klaar; nr 28 geldt ook voor het tweede token "dzt port" (17 december 2026, 22:31); nr 4 op nakijken.
+- **18 december 2026** (Claude): nr 29 klaar; antwoord aan Dennie verstuurd om 09:28.
