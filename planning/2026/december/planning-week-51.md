@@ -110,7 +110,7 @@ Wat er al voor vrijdag stond, staat eronder. De volgorde is een voorstel van Cla
 | | Wat | Bron |
 |---|---|---|
 | [x] 1 | **Klaar** (gezegd door Losseny, 18 december 2026: zelf gemaakt; geldt ook voor het tweede token "dzt port" van 22:31). **GitHub-token "dzt portaal"** (17 december, 17:34, account `lossenydzt`): nagaan of Losseny dit zelf maakte. Zo niet, meteen verwijderen. Zo ja, kijken of de rechten (`repo`, `workflow`) kleiner kunnen | thread `1a284db0f2c9cee8` |
-| [ ] 2 | **Dennie antwoorden over Mahir als update master**, Jona als vervanger; en opnieuw vragen of de **Sea Huntress** al is bijgewerkt (.NET) | [mail](../../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md) |
+| [ ] 2 | **Concept in Gmail** (18 december 2026, [concept](../../../intern/beveiliging/concept-antwoord-dennie-mahir-update-master.md)), nog versturen; de vraag over de Sea Huntress staat er niet in. **Dennie antwoorden over Mahir als update master**, Jona als vervanger; en opnieuw vragen of de **Sea Huntress** al is bijgewerkt (.NET) | [mail](../../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md) |
 | [ ] 3 | **My DZT en het portaal testen:** uitzoeken welke machine de nieuwe Windows-machine is en een moment kiezen; de prompt uitvoeren, Jona laten testen, samen een verslag aan Dennie. Nakijken hoe dit past bij PRO-1503 en PRO-1504 | [mail](../../../development/dzt-portal/mail/2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie.md) |
 | [ ] 4 | **Uitnodiging strategiesessie accepteren** (8 januari 2027, 10:00 tot 15:10, kantoor) | [voorbereiding](../../../intern/overleg/2027-01-08-strategiesessie-voorbereiding.md) |
 
@@ -165,3 +165,4 @@ Of U1 tot en met U4 vóór 13:30 af zijn: [onbekend]; de duur is niet gemeten.
 - **17 december 2026** (Claude, na het ophalen van de mail op verzoek van Losseny): wat nu eerst moet uit de mail toegevoegd; weegbrug HVC ligt bij Mahir (SER-870), SER-902 klaar, SER-901 geannuleerd.
 - **17 december 2026** (besluit Losseny; Claude schreef): taken voor vrijdag 18 december uit de mail van donderdagavond.
 - **18 december 2026** (gezegd door Losseny: *"github token was ik en cloudflare heb ik al geaccepteerd"*; Claude schreef): GitHub-tokens en de uitnodiging van Cloudflare klaar. Nieuw in de mail: Dennie heeft geen mening over de coding conventions (keuze bij Losseny en Jona); geen bericht van Thomas over het indienen van de WBSO.
+- **18 december 2026** (Losseny gaf de tekst; Claude schreef): antwoord aan Dennie over Mahir als update master als concept in Gmail gezet, niet verstuurd.
