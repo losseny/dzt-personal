@@ -21,7 +21,7 @@ Map: `modules/platform/`
 
 | Module | Code | Wat | Mappen van de repo | Losse bestanden |
 |---|---|---|---|---|
-| `server` | SRV | de server, de hosts, statische bestanden en de router |  | `server.mjs`, `hulp.mjs`, `db.mjs`, `package.json`, `package-lock.json`, `.nvmrc`, `.gitignore` |
+| `server` | SRV | de server, de hosts, statische bestanden en de router |  | `server.mjs`, `hulp.mjs`, `db.mjs`, `adresteller.mjs`, `package.json`, `package-lock.json`, `.nvmrc`, `.gitignore` |
 | `identiteit` | IDT | inloggen, rollen, rechten en het tweede slot van de eigenaar | `eigenaarslot/` | `access.mjs`, `google-login.mjs`, `login.html`, `opslot.js` |
 | `achtergrond-en-ai` | ACH | het raamwerk voor achtergrondtaken, de AI-route, het privacyfilter en push |  | `achtergrond.mjs`, `ai-route.mjs`, `privacyfilter.mjs`, `push.mjs` |
 | `geheimen-en-koppelingen` | GEH | de geheimenstore, de sleutelscripts, de Notion-koppeling en Drive |  | `geheimen.mjs`, `koppeling.mjs`, `drive.mjs`, `sleutel-backup.mjs`, `sleutel-drive-amex.mjs`, `sleutel-drive-docmap.mjs`, `sleutel-drive-lezen.mjs`, `sleutel-drive.mjs`, `sleutel-harvest.mjs`, `sleutel-notion-schrijven.mjs`, `sleutel-notion.mjs`, `sleutel-openai.mjs`, `sleutel-routes.mjs` |
@@ -50,7 +50,7 @@ Map: `modules/uren-en-reizen/`
 |---|---|---|---|---|
 | `uren` | URN | uren schrijven, weken, indienen en goedkeuren, de Uren-app | `urenapp/` | `uren.mjs`, `urenimport.mjs`, `toets-uren-reis-agenda.mjs` |
 | `uren-mcp` | MCP | de team-MCP: de koppeling van Claude voor het team, met zijn groepen tools | `urenmcp/` |  |
-| `ritten-en-reiskosten` | RIT | ritten, het vertrekadres, de routeberekening en reiskosten | `ritten/` | `ritten.mjs`, `ritnalopen.mjs`, `vertrekadres.mjs`, `reiskosten.mjs`, `reiskosten-toets.mjs`, `adresteller.mjs` |
+| `ritten-en-reiskosten` | RIT | ritten, het vertrekadres, de routeberekening en reiskosten | `ritten/` | `ritten.mjs`, `ritnalopen.mjs`, `vertrekadres.mjs`, `reiskosten.mjs`, `reiskosten-toets.mjs` |
 | `declaraties` | DEC | declaraties en bonnen | `declaraties/` | `declaraties.mjs` |
 | `verlof` | VRL | verlof, vrije uren en overwerk | `verlof/` |  |
 | `payroll` | PAY | uren naar payroll | `payroll/` |  |

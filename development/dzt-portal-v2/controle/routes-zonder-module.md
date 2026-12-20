@@ -2,7 +2,7 @@
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/controle.py`; overzicht in [controle.md](controle.md).
 
-Routes in de code: 749. Niet teruggevonden in een module: 394.
+Routes in de code: 749. Niet teruggevonden in een module: 372.
 
 Gezocht is op de letterlijke tekst van de route, of op het pad alleen. Een route die anders is opgeschreven telt hier als gemist.
 
@@ -91,12 +91,10 @@ Gezocht is op de letterlijke tekst van de route, of op het pad alleen. Een route
 - `GET /api/bonopslag`
 - `GET /api/declaraties/:id/bon`
 - `POST /api/declaraties/:id/correctie`
-- `POST /api/declaraties/:id/rit`
 - `PUT /api/bonopslag`
 
 ## `declaraties/bundel.mjs`
 
-- `GET /api/bonakkoord`
 - `POST /api/bonakkoord/:id`
 
 ## `deel/routes.mjs`
@@ -391,35 +389,6 @@ Gezocht is op de letterlijke tekst van de route, of op het pad alleen. Een route
 
 - `GET /api/regels`
 - `POST /api/regels`
-
-## `reiskosten.mjs`
-
-- `GET /api/projectreiskosten/:id`
-- `GET /api/projectreiskosten/:id/overzicht`
-- `POST /api/projectreiskosten/:id/gepland`
-- `POST /api/projectreiskosten/:id/gepland-weg`
-- `PUT /api/projectreiskosten/:id`
-
-## `ritnalopen.mjs`
-
-- `GET /api/ritnalopen`
-
-## `ritten.mjs`
-
-- `DELETE /api/ritten/:id`
-- `GET /api/ritdoorbelasting`
-- `GET /api/ritexport`
-- `GET /api/ritexport/:id/csv`
-- `GET /api/rittarieven`
-- `GET /api/rittenoverzicht`
-- `GET /api/ritvergoeding`
-- `POST /api/amexkoppel`
-- `POST /api/ritdoorbelasting`
-- `POST /api/ritexport`
-- `POST /api/ritexport/:id/verwerkt`
-- `POST /api/rittarieven`
-- `POST /api/ritten/:id/correctie`
-- `PUT /api/ritten/:id`
 
 ## `sales.mjs`
 

@@ -3,9 +3,9 @@
 > **Status:** bezig, fase 1 (in kaart brengen van v1)
 > **Bijgewerkt tot:** 20 december 2026
 
-**Stand:** 15 van de 55 modules zijn geschreven (heel Platform, heel Schil en Home, Uren en de team-MCP): 596 functionaliteiten in
-800 bestanden. De overige 40 modules zijn niet geschreven; twee rondes met agents zijn op 20 december 2026 afgebroken door de
-gebruikslimiet. Er loopt een proef om één module (`ritten-en-reiskosten`) met het model Opus te schrijven. De uitkomst van de
+**Stand:** 16 van de 55 modules zijn geschreven (heel Platform, heel Schil en Home, Uren, de team-MCP en ritten en reiskosten): 627
+functionaliteiten in 843 bestanden. De overige 39 modules zijn niet geschreven; twee rondes met agents zijn op 20 december 2026 afgebroken door de
+gebruikslimiet. De module `ritten-en-reiskosten` is als proef met het model Opus geschreven (de zestiende module). De uitkomst van de
 mechanische controle staat in [controle/controle.md](controle/controle.md).
 
 **Waarom dit bestand bestaat:** Losseny wil van het DZT-portaal een v2 maken en daarvoor eerst de code van v1 helemaal ontleden
@@ -70,3 +70,5 @@ Geen open vragen op 20 december 2026.
   de functionaliteiten en elf voor de onderwerpen, de inventaris verdeeld (routes per map), de indeling als script
   (`scripts/indeling.py`) met `mail/`, `kantoor/` en `werk/` over meer modules verdeeld.
 - **20 december 2026** (Losseny: *"ga verder met een zo'n module af te maken met opus, zodat we kunnen kijken of upus het ook aan kan en we daardoor wat token kunnen sparen. niet gelijk verder gaan naar een ander module"*; Claude deed het): twee rondes met agents, 14 modules erbij; `scripts/controle.py`; proef met Opus op `ritten-en-reiskosten`.
+- **20 december 2026** (gevonden door Claude): `adresteller.mjs` telt verzoeken per host voor de server (`adresteller.mjs:1-4`, `server.mjs:1769-1773`) en hoort niet bij ritten; in `scripts/indeling.py` verplaatst naar `platform/server`. De module `server` noemt het bestand alleen als verkeerd ingedeeld en beschrijft het nog niet als functionaliteit.
+- **20 december 2026** (proef op verzoek van Losseny): `ritten-en-reiskosten` geschreven met het model Opus: 31 functionaliteiten in 43 bestanden, 421.563 tokens. Claude liep 13 vindplaatsen na in de code; ze klopten alle 13.

@@ -28,7 +28,7 @@ def m(naam, code, wat, mappen=(), bestanden=(), delen=None, let_op=""):
 DOMEINEN = [
     ("platform", "Platform", [
         m("server", "SRV", "de server, de hosts, statische bestanden en de router",
-          bestanden=["server.mjs", "hulp.mjs", "db.mjs", "package.json", "package-lock.json", ".nvmrc", ".gitignore"],
+          bestanden=["server.mjs", "hulp.mjs", "db.mjs", "adresteller.mjs", "package.json", "package-lock.json", ".nvmrc", ".gitignore"],
           let_op="`server.mjs` start bijna alle achtergrondtaken en bevat routes van andere modules; beschrijf hier de server zelf en wat bij geen andere module hoort."),
         m("identiteit", "IDT", "inloggen, rollen, rechten en het tweede slot van de eigenaar",
           mappen=["eigenaarslot"], bestanden=["access.mjs", "google-login.mjs", "login.html", "opslot.js"],
@@ -69,7 +69,7 @@ DOMEINEN = [
           mappen=["urenapp"], bestanden=["uren.mjs", "urenimport.mjs", "toets-uren-reis-agenda.mjs"], let_op="De proefmodule; al geschreven."),
         m("uren-mcp", "MCP", "de team-MCP: de koppeling van Claude voor het team, met zijn groepen tools", mappen=["urenmcp"]),
         m("ritten-en-reiskosten", "RIT", "ritten, het vertrekadres, de routeberekening en reiskosten",
-          mappen=["ritten"], bestanden=["ritten.mjs", "ritnalopen.mjs", "vertrekadres.mjs", "reiskosten.mjs", "reiskosten-toets.mjs", "adresteller.mjs"]),
+          mappen=["ritten"], bestanden=["ritten.mjs", "ritnalopen.mjs", "vertrekadres.mjs", "reiskosten.mjs", "reiskosten-toets.mjs"]),
         m("declaraties", "DEC", "declaraties en bonnen", mappen=["declaraties"], bestanden=["declaraties.mjs"]),
         m("verlof", "VRL", "verlof, vrije uren en overwerk", mappen=["verlof"]),
         m("payroll", "PAY", "uren naar payroll", mappen=["payroll"]),
