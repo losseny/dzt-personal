@@ -1,0 +1,94 @@
+# Nachtelijke back-up van Neryx naar R2 inrichten (18 tot en met 20 december 2026)
+
+- **Wat het is:** het verslag van het inrichten van de nachtelijke databaseback-up van Neryx naar Cloudflare R2 (PRO-1456,
+  taak 8 in [taken.md](taken.md)), met de stappen zo dat een collega ze kan herhalen.
+- **Wie:** Losseny voerde alles uit (Cloudflare, de server, zijn Mac); Claude stelde de stappen op en las de uitvoer.
+- **Wanneer:** vrijdag 18 december 2026 (fase 1 en 2) en zondag 20 december 2026 (fase 3).
+- **Opdracht:** mail van Dennie, 11 december 2026 ([mail](mail/2026-12-11-nachtelijke-databaseback-up-dennie.md)).
+- **Waarom dit bestand bestaat:** vastleggen wat er is ingericht en bewezen, en hoe, voordat het aan Dennie wordt gemeld.
+- **Voorganger:** de controle van 9 december 2026 ([2026-12-09-back-up-controle.md](2026-12-09-back-up-controle.md)).
+
+## Stand
+
+- **Fase 1 tot en met 3 klaar** [gecontroleerd]: bucket en token in Cloudflare, de timer staat aan, de eerste back-up van
+  18 december 2026 staat in R2 en is met succes teruggezet.
+- **Open:** de nachtruns van 19 en 20 december 2026 nakijken; de melding naar support@ (fase 4); Dennie melden (fase 5);
+  de README van de back-up in neryx aanpassen (zie "Wat nog moet").
+
+## Fase 1: Cloudflare
+
+| Stap | Wat | Uitkomst |
+|---|---|---|
+| 1.1 | Rol nakijken | Onder Manage account staan alleen "Abuse & enforcement" en "Settings", geen "Members". Super Administrator *waarschijnlijk* niet [onbekend] |
+| 1.2 | R2 aanzetten in **"Dennie@dztechnologies.nl's Account"** | Aan, $0 per maand; kosten alleen boven het gratis deel (10 GB opslag), op de kaart die al op het account stond. Akkoord Dennie, 16 december 2026 (*"Wat moet dat moet"*), op de vraag die de betaalmethode noemde ([mail](mail/2026-12-16-r2-bucket-zelf-en-toegang-cloudflare.md)) |
+| 1.3 | Bucket `neryx-db-backup` | EU-jurisdictie (besluit Losseny, 18 december 2026: *"ja eu"*), storage class Standard, Public Access uit |
+| 1.4 | Token `neryx-db-backup-prod` | Object Read & Write, alleen deze bucket, TTL Forever |
+
+**Let op bij herhalen:** Cloudflare springt bij R2 naar het eigen account van de gebruiker ("Default account"). Kijk in de
+tab of linksboven of er "Dennie@dztechnologies.nl's Account" staat voordat je iets aanzet.
+
+## Fase 2: de server (prod, `administrator@100.64.0.2`)
+
+- **2.1 Nagekeken** [gecontroleerd]: `db-backup.sh`, `db-backup.service` en `db-backup.timer` in `~/support+/live/infra/backup/`
+  zijn gelijk aan neryx `61a3cd6` (sha256); de publieke sleutel in `~/backups/age-recipient.txt` begint met `age1gw6s`, gelijk aan de
+  sleutel op de Mac van Losseny (`~/.config/neryx-backup.key`); tijdzone `Etc/UTC`; database-container `live-db-1`.
+- **2.2 Het token** staat alleen in `~/backups/r2.env` op prod (rechten 600), met het adres `https://<account-id>.eu.r2.cloudflarestorage.com`.
+  Niet op de Mac en niet in de kluis (voorstel Claude, 18 december 2026, uitgevoerd door Losseny). Kwijt: in Cloudflare een nieuw token maken.
+  - **Valkuil:** bij het plakken in nano kwamen er 31 spaties achter de Access Key ID (rclone: *"Credential access key has length 63,
+    should be 32"*). Nakijken zonder de sleutels te tonen: `awk -F= '/^RCLONE/{print $1, length($2)}' ~/backups/r2.env`
+    (verwacht: ENDPOINT 68, ACCESS_KEY_ID 32, SECRET_ACCESS_KEY 64). Spaties weghalen:
+    `sed -i '/^RCLONE_CONFIG_R2_ACCESS_KEY_ID=/s/ //g' ~/backups/r2.env`.
+  - Verbinding testen: `docker run --rm --env-file ~/backups/r2.env rclone/rclone:1.68 lsf r2:neryx-db-backup && echo VERBINDING-OK`.
+- **2.3 Eerste back-up met de hand** (zonder sudo): `~/support+/live/infra/backup/db-backup.sh`. Uitkomst [gecontroleerd]: 18 december 2026,
+  14:55:01 tot 14:58:51 UTC, `exit 0`, `supportplus-2026-12-18.dump.age`, 607.955.621 bytes. pg_dump gaf dezelfde waarschuwingen over
+  "circular foreign-key constraints" (hypertable, chunk, continuous_agg) als op 9 december 2026.
+- **2.4 De timer** (met sudo): `db-backup.service` en `.timer` naar `/etc/systemd/system/`, `systemctl daemon-reload`,
+  `systemctl enable --now db-backup.timer`. Uitkomst [gecontroleerd]: `enabled`, eerste run zaterdag 19 december 2026, 03:10 UTC.
+  - Het sudo-wachtwoord van `administrator` stond nergens beschreven (gezocht in dzt-personal, roadmap, neryx-plans en de docs van
+    neryx). Losseny vond het op 18 december 2026 (gezegd door Losseny: *"ik heb de sudo wachtwoord"*). Waar het staat: [onbekend].
+
+## Fase 3: terugzetten uit R2 (Mac van Losseny, 20 december 2026)
+
+Zonder token op de Mac: de back-up komt via SSH van de server en wordt op de Mac ontsleuteld; niets ontsleuteld op schijf.
+
+```
+docker run -d --name neryx-hersteltest -e POSTGRES_USER=supportplus -e POSTGRES_PASSWORD=test timescale/timescaledb:2.25.2-pg16
+docker exec neryx-hersteltest psql -U supportplus -d supportplus -c "CREATE EXTENSION IF NOT EXISTS timescaledb; SELECT timescaledb_pre_restore();"
+ssh administrator@100.64.0.2 'docker run --rm --env-file ~/backups/r2.env rclone/rclone:1.68 cat r2:neryx-db-backup/supportplus-2026-12-18.dump.age' \
+  | age -d -i ~/.config/neryx-backup.key \
+  | docker exec -i neryx-hersteltest pg_restore -U supportplus -d supportplus 2> ~/hersteltest-fouten.txt
+docker exec neryx-hersteltest psql -U supportplus -d supportplus -c "SELECT timescaledb_post_restore();"
+```
+
+Daarna per tabel `count(*)` op de test en op prod, met dezelfde query (alle tabellen in `public`, via `query_to_xml`).
+
+**Uitkomst** [gecontroleerd]:
+
+- **Fouten bij het terugzetten: 0**; `exit 0`; pre- en post-restore gaven `t`.
+- **65 tabellen**, op de test en op prod evenveel; geen tabel ontbreekt. (Op 9 december 2026 werden er 66 genoemd; het verschil is niet
+  uitgezocht [onbekend]. Beide tellingen van 20 december 2026 gebruiken dezelfde query.)
+- **45 tabellen precies gelijk**, onder meer `sites` 11, `users` 8, `organizations` 5, `cameras` 237.
+- **18 tabellen op prod groter**: prod liep door na de back-up van 18 december 2026, 14:55 UTC, tot de telling op 20 december 2026
+  (onder meer `camera_statuses` +203.513, `log_entries` +196.289, `service_statuses` +23.132, `tickets` +1).
+- **2 tabellen op prod kleiner**, door opruimen in de code:
+
+| Tabel | Hersteld | Prod | Verschil | Verklaring |
+|---|---|---|---|---|
+| raid_snapshots | 21.908 | 21.886 | -22 | Elk uur weg na 7 dagen (`server/tasks/background.py`, `ai_analysis_sweep`); op 9 december 2026 op prod nagekeken |
+| agent_events | 105.052 | 95.867 | -9.185 | `neryx_trim_events` in `server/tasks/background.py` haalt `agent_events` ouder dan 8 dagen weg (Gevonden, Claude, 20 december 2026, in de lokale code). Op prod niet nagekeken: *waarschijnlijk* |
+
+## Wat nog moet
+
+- [ ] De nachtruns van 19 en 20 december 2026 nakijken (journal en R2).
+- [ ] Opruimen op de Mac: container `neryx-hersteltest`, image `timescale/timescaledb:2.25.2-pg16`, `~/hersteltest-fouten.txt`,
+      `~/telling-hersteld.txt`, `~/telling-prod.txt`.
+- [ ] Fase 4: een melding naar support@ als de back-up mislukt of niet draait; testen met een mislukte en een gemiste run.
+- [ ] Fase 5: Dennie melden (R2 aan op de kaart van het account; token alleen op prod; sleutel om te ontsleutelen alleen op de Mac).
+- [ ] README van de back-up in neryx aanpassen: terugzetten met `timescale/timescaledb:2.25.2-pg16` en pre/post-restore in plaats van
+      `postgres:16`; het adres met `.eu`; de sleutel staat op de Mac van Losseny, niet van Amine.
+- [ ] De sleutel om te ontsleutelen en de plek van het sudo-wachtwoord in de kluis, zodra die er is.
+
+## Logboek
+
+- **18 december 2026** (Losseny voerde uit, Claude schreef): fase 1 en 2.
+- **20 december 2026** (Losseny voerde uit, Claude vergeleek de tellingen en schreef): fase 3, terugzetten uit R2 geslaagd.

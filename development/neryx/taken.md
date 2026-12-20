@@ -283,8 +283,10 @@ eerste twee punten hieronder zijn daarmee gedaan door Claude en nog na te lezen 
     `age1gw6s`, gelijk aan de sleutel op de Mac; tijdzone UTC (de timer draait om 03:10 UTC); database `live-db-1`.
   - **Eerste back-up met de hand** [gecontroleerd]: 18 december 2026, 14:55:01 tot 14:58:51 UTC, `exit 0`;
     `supportplus-2026-12-18.dump.age`, 607.955.621 bytes, staat in R2. pg_dump gaf dezelfde waarschuwingen als op 9 december 2026.
-  - **Open:** de timer aanzetten vraagt `sudo`; het wachtwoord van `administrator` staat nergens beschreven (gezocht in dzt-personal,
-    roadmap, neryx-plans en de docs van neryx). Verder: de terugzet-test uit R2, de melding naar support@, de eerste nachtrun, Dennie melden.
+  - **Timer aan** (18 december 2026, met sudo) en **terugzetten uit R2 geslaagd** (20 december 2026, 0 fouten). Alles in
+    [2026-12-18-back-up-naar-r2-inrichten.md](2026-12-18-back-up-naar-r2-inrichten.md). Hieronder: ~~open~~ timer klaar.
+  - ~~**Open:** de timer aanzetten vraagt `sudo`; het wachtwoord van `administrator` staat nergens beschreven (gezocht in dzt-personal,
+    roadmap, neryx-plans en de docs van neryx).~~ (vervallen 18 december 2026: Losseny vond het wachtwoord.) Nog open: de nachtruns nakijken, de melding naar support@, Dennie melden.
 - **Kluis:** Dennie koos op 16 december 2026 voor Bitwarden EU ([mail](../../intern/kluis/mail/2026-12-16-bitwarden-eu-besluit-en-lokale-back-up.md)),
   in plaats van 1Password uit de mail van 11 december 2026.
   **Teruggedraaid door Dennie**, 16 december 2026, 14:11: Bitwarden on hold, voorkeur 1Password Business EU, eerst een proef
