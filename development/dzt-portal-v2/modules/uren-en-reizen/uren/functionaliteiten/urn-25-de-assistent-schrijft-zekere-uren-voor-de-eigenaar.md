@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** elk uur schrijft het systeem de zekere agendavoorstellen van gisteren en eerder deze week in de open week van de eigenaar, met bron `assistent`. Met de vlag uit draait dezelfde ronde en wordt hij teruggedraaid.
+- **Stand in v1:** schaduw: achter de flag `uren.automatisch`, beginwaarde false (`migraties/029-uren-assistent.sql:20-21`). Met de flag uit draait de ronde, eindigt de transactie met `ROLLBACK` en is de stand `schaduw` (`uren.mjs:693`, `uren.mjs:700`, `uren.mjs:724`). De taak wordt niet aangemaakt als de omgevingsvariabele `UREN_PG` gezet is (`server.mjs:2262`, `server.mjs:2393`). `[gecontroleerd]`; de stand van de flag in productie is `[onbekend]`.
 - **Wie:** alleen het account van de eigenaar, met `uur.eigen` (`uren.mjs:694-698`).
 - **Schermen:** geen scherm; de regels zijn in Command herkenbaar aan de tag assistent en de knop Ongedaan (`app.js:708`, `app.js:913`, `app.js:1091-1093`).
 - **Routes, functie of taak:** geen route; de taak `uren-automaat` (`server.mjs:2393-2398`); functie `urenAutomaat` (`uren.mjs:691-727`).

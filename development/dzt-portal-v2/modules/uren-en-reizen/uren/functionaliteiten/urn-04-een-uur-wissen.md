@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een regel verwijderen; de rit die de Uren-app bij dat uur schreef gaat mee weg.
+- **Stand in v1:** aan; geen flag in de code van de route (`server.mjs:721-731`). De knop in Command hoort bij het scherm `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** als bij URN-03.
 - **Schermen:** Command (knop Wissen of Ongedaan, `app.js:1090-1093`); de Uren-app via URN-29.
 - **Routes, functie of taak:** `DELETE /api/uren/:id?row_version=` (`server.mjs:721-731`).

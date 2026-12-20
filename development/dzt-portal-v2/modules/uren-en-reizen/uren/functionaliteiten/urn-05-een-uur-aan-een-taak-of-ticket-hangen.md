@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een uur hangt aan hooguit één projecttaak (`PRO-…`) of één ticket (`SER-…`); de Uren-app biedt een keuzelijst per project.
+- **Stand in v1:** aan; geen flag in `koppelTaak` (`uren.mjs:74-96`) of in `GET /api/urentaken` (`urenapp/routes.mjs:163-174`). De toets zet eerst de flag `werk` aan (`urenapp/toets.mjs:856`); waar die flag in de code van de module Werk voor dient, is niet onderzocht `[onbekend]`. Verder `[gecontroleerd]`.
 - **Wie:** wie het uur mag schrijven; zonder `werk.gebruiken` alleen een taak of ticket op de eigen naam.
 - **Schermen:** Uren-app, veld Taak of ticket (`urenapp/urenapp.js:852-861`, `urenapp/urenapp.js:1152`); geen veld in het venster van Command (`app.js:1063`).
 - **Routes, functie of taak:** `GET /api/urentaken?project=` (`urenapp/routes.mjs:163-174`); het schrijven loopt via `koppel` in `POST /api/uren` en `PUT /api/uren/:id` (`server.mjs:703-704`, `server.mjs:715-717`).

@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** bij een klantuur zonder reis staat één regel Reis naar …? met knoppen; één tik schrijft heen en terug met de voorgestelde reistijd of legt vast dat er geen reis of geen reisuur was.
+- **Stand in v1:** achter de flag `uren.reisrij`, beginwaarde false (`migraties/1185-reisrij.sql:27`); voor anderen dan de eigenaar ook achter `uren.reisrij.team`, beginwaarde false (`migraties/1185-reisrij.sql:28`). De controle staat op `urenapp/routes.mjs:50` en `urenapp/routes.mjs:376`; het scherm toont de vraag alleen met de reisrij aan (`urenapp/urenapp.js:468`). `[gecontroleerd]`; de stand van de flags in productie is `[onbekend]`.
 - **Wie:** `uur.eigen` en `rit.eigen`, niet het agent-account, reisrij aan (`urenapp/routes.mjs:372`, `urenapp/routes.mjs:376`).
 - **Schermen:** Uren-app, bij Te bevestigen en in het venster van de dag (`reisVraagRij`, `urenapp/urenapp.js:469-490`).
 - **Routes, functie of taak:** `POST /api/urenreis` (`urenapp/routes.mjs:371-410`).

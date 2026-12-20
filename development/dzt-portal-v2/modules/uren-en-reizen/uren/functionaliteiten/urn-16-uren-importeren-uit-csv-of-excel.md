@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een bestand met uren inlezen in twee stappen: eerst een voorbeeld dat niets schrijft, daarna de import van de geldige nieuwe regels.
+- **Stand in v1:** aan voor de routes; geen flag in `urenimport.mjs` (`urenimport.mjs:195-216`). Het enige scherm, de knop Importeer, hoort bij Command `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.eigen` of `uur.alle.schrijven` (`urenimport.mjs:192`); voor een ander is `uur.alle.schrijven` nodig (`urenimport.mjs:168`). De knop is verborgen voor de rol stagiair (`app.js:722`).
 - **Schermen:** Command, knop Importeer op `#uren` (`importVenster`, `app.js:614-643`); er is een sjabloon als CSV (`app.js:613`, `app.js:632`).
 - **Routes, functie of taak:** `POST /api/urenvoorbeeld` (`urenimport.mjs:195-199`), `POST /api/urenimport` (`urenimport.mjs:201-216`).

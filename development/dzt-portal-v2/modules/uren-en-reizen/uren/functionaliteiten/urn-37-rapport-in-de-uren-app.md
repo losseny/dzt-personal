@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** per persoon en periode de uren per dag en project, het aantal kantoor-, klant- en thuisdagen, de ritten en km, de km per klant en signalen; als bestand een CSV. Wie mag goedkeuren ziet hier ook de weken die wachten (URN-09).
+- **Stand in v1:** aan; geen flag in de code van de route (`urenapp/routes.mjs:201-281`). Dit is het scherm waar Command `#beoordelen` en `#overzicht` naar doorsturen (`app.js:122`). `[gecontroleerd]`.
 - **Wie:** iedereen zichzelf; met `uur.alle.lezen` iedereen of één persoon (`urenapp/routes.mjs:222-224`).
 - **Schermen:** Uren-app, scherm Rapport (`toonRapport`, `urenapp/urenapp.js:1185-1250`); afdrukken via de browser (`urenapp/urenapp.js:1236`).
 - **Routes, functie of taak:** `GET /api/urenrapport?van=&tot=&gebruiker=` en met `csv` (`urenapp/routes.mjs:201-281`).

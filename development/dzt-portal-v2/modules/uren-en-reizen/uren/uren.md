@@ -83,54 +83,54 @@ Routes zonder eigen rechtencontrole die alleen gegevens van de aanvrager geven: 
 
 Eén bestand per functionaliteit, in `functionaliteiten/`.
 
-| Code | Functionaliteit | Bestand |
-|---|---|---|
-| URN-01 | Uren van een periode lezen | [urn-01-uren-van-een-periode-lezen.md](functionaliteiten/urn-01-uren-van-een-periode-lezen.md) |
-| URN-02 | Een uur schrijven | [urn-02-een-uur-schrijven.md](functionaliteiten/urn-02-een-uur-schrijven.md) |
-| URN-03 | Een uur wijzigen | [urn-03-een-uur-wijzigen.md](functionaliteiten/urn-03-een-uur-wijzigen.md) |
-| URN-04 | Een uur wissen | [urn-04-een-uur-wissen.md](functionaliteiten/urn-04-een-uur-wissen.md) |
-| URN-05 | Een uur aan een taak of ticket hangen | [urn-05-een-uur-aan-een-taak-of-ticket-hangen.md](functionaliteiten/urn-05-een-uur-aan-een-taak-of-ticket-hangen.md) |
-| URN-06 | Weekstatus en weekoverzicht lezen | [urn-06-weekstatus-en-weekoverzicht-lezen.md](functionaliteiten/urn-06-weekstatus-en-weekoverzicht-lezen.md) |
-| URN-07 | Een week indienen | [urn-07-een-week-indienen.md](functionaliteiten/urn-07-een-week-indienen.md) |
-| URN-08 | Een week intrekken of terugsturen | [urn-08-een-week-intrekken-of-terugsturen.md](functionaliteiten/urn-08-een-week-intrekken-of-terugsturen.md) |
-| URN-09 | Een week goedkeuren | [urn-09-een-week-goedkeuren.md](functionaliteiten/urn-09-een-week-goedkeuren.md) |
-| URN-10 | Melding bij een beoordeelde week | [urn-10-melding-bij-een-beoordeelde-week.md](functionaliteiten/urn-10-melding-bij-een-beoordeelde-week.md) |
-| URN-11 | Een goedgekeurde regel corrigeren | [urn-11-een-goedgekeurde-regel-corrigeren.md](functionaliteiten/urn-11-een-goedgekeurde-regel-corrigeren.md) |
-| URN-12 | Timer | [urn-12-timer.md](functionaliteiten/urn-12-timer.md) |
-| URN-13 | Tarieven per uur | [urn-13-tarieven-per-uur.md](functionaliteiten/urn-13-tarieven-per-uur.md) |
-| URN-14 | Overzicht van uren en CSV | [urn-14-overzicht-van-uren-en-csv.md](functionaliteiten/urn-14-overzicht-van-uren-en-csv.md) |
-| URN-15 | Beoordelen: de lijst van ingediende weken | [urn-15-beoordelen-de-lijst-van-ingediende-weken.md](functionaliteiten/urn-15-beoordelen-de-lijst-van-ingediende-weken.md) |
-| URN-16 | Uren importeren uit CSV of Excel | [urn-16-uren-importeren-uit-csv-of-excel.md](functionaliteiten/urn-16-uren-importeren-uit-csv-of-excel.md) |
-| URN-17 | De eigen Google-agenda koppelen en ontkoppelen | [urn-17-de-eigen-google-agenda-koppelen-en-ontkoppelen.md](functionaliteiten/urn-17-de-eigen-google-agenda-koppelen-en-ontkoppelen.md) |
-| URN-18 | Agendasuggesties lezen | [urn-18-agendasuggesties-lezen.md](functionaliteiten/urn-18-agendasuggesties-lezen.md) |
-| URN-19 | Project- en taakvoorstel bij een titel | [urn-19-project-en-taakvoorstel-bij-een-titel.md](functionaliteiten/urn-19-project-en-taakvoorstel-bij-een-titel.md) |
-| URN-20 | Agenda overnemen op eigen klik | [urn-20-agenda-overnemen-op-eigen-klik.md](functionaliteiten/urn-20-agenda-overnemen-op-eigen-klik.md) |
-| URN-21 | Agenda automatisch overnemen per medewerker | [urn-21-agenda-automatisch-overnemen-per-medewerker.md](functionaliteiten/urn-21-agenda-automatisch-overnemen-per-medewerker.md) |
-| URN-22 | Urenvoorstellen per dag of periode | [urn-22-urenvoorstellen-per-dag-of-periode.md](functionaliteiten/urn-22-urenvoorstellen-per-dag-of-periode.md) |
-| URN-23 | Een voorstel wegvegen | [urn-23-een-voorstel-wegvegen.md](functionaliteiten/urn-23-een-voorstel-wegvegen.md) |
-| URN-24 | De reisvraag uit de agenda (achter een vlag) | [urn-24-de-reisvraag-uit-de-agenda-achter-een-vlag.md](functionaliteiten/urn-24-de-reisvraag-uit-de-agenda-achter-een-vlag.md) |
-| URN-25 | De assistent schrijft zekere uren voor de eigenaar | [urn-25-de-assistent-schrijft-zekere-uren-voor-de-eigenaar.md](functionaliteiten/urn-25-de-assistent-schrijft-zekere-uren-voor-de-eigenaar.md) |
-| URN-26 | De Uren-app als eigen schil | [urn-26-de-uren-app-als-eigen-schil.md](functionaliteiten/urn-26-de-uren-app-als-eigen-schil.md) |
-| URN-27 | Mijn week: het weekbeeld | [urn-27-mijn-week-het-weekbeeld.md](functionaliteiten/urn-27-mijn-week-het-weekbeeld.md) |
-| URN-28 | Een stuk schrijven of aanpassen in de Uren-app | [urn-28-een-stuk-schrijven-of-aanpassen-in-de-uren-app.md](functionaliteiten/urn-28-een-stuk-schrijven-of-aanpassen-in-de-uren-app.md) |
-| URN-29 | Een stuk weghalen in de Uren-app | [urn-29-een-stuk-weghalen-in-de-uren-app.md](functionaliteiten/urn-29-een-stuk-weghalen-in-de-uren-app.md) |
-| URN-30 | Zoals gisteren en Zoals vorige keer | [urn-30-zoals-gisteren-en-zoals-vorige-keer.md](functionaliteiten/urn-30-zoals-gisteren-en-zoals-vorige-keer.md) |
-| URN-31 | Ja, Aanpassen of Nee op een voorstel in de Uren-app | [urn-31-ja-aanpassen-of-nee-op-een-voorstel-in-de-uren-app.md](functionaliteiten/urn-31-ja-aanpassen-of-nee-op-een-voorstel-in-de-uren-app.md) |
-| URN-32 | Zeg het | [urn-32-zeg-het.md](functionaliteiten/urn-32-zeg-het.md) |
-| URN-33 | Ik ben bij… en Klaar | [urn-33-ik-ben-bij-en-klaar.md](functionaliteiten/urn-33-ik-ben-bij-en-klaar.md) |
-| URN-34 | De reisrij: soort reis en reisuur bij een klantuur (achter een vlag) | [urn-34-de-reisrij-soort-reis-en-reisuur-bij-een-klantuur-achter-een.md](functionaliteiten/urn-34-de-reisrij-soort-reis-en-reisuur-bij-een-klantuur-achter-een.md) |
-| URN-35 | De reisvraag achteraf op de dag | [urn-35-de-reisvraag-achteraf-op-de-dag.md](functionaliteiten/urn-35-de-reisvraag-achteraf-op-de-dag.md) |
-| URN-36 | Het adres van een plek vastleggen | [urn-36-het-adres-van-een-plek-vastleggen.md](functionaliteiten/urn-36-het-adres-van-een-plek-vastleggen.md) |
-| URN-37 | Rapport in de Uren-app | [urn-37-rapport-in-de-uren-app.md](functionaliteiten/urn-37-rapport-in-de-uren-app.md) |
-| URN-38 | Uren per project exporteren | [urn-38-uren-per-project-exporteren.md](functionaliteiten/urn-38-uren-per-project-exporteren.md) |
-| URN-39 | Herinnering bij een lege dag | [urn-39-herinnering-bij-een-lege-dag.md](functionaliteiten/urn-39-herinnering-bij-een-lege-dag.md) |
-| URN-40 | Meldingen per toestel aan- en uitzetten | [urn-40-meldingen-per-toestel-aan-en-uitzetten.md](functionaliteiten/urn-40-meldingen-per-toestel-aan-en-uitzetten.md) |
-| URN-41 | Offline in de Uren-app: kopie en wachtrij (achter een vlag) | [urn-41-offline-in-de-uren-app-kopie-en-wachtrij-achter-een-vlag.md](functionaliteiten/urn-41-offline-in-de-uren-app-kopie-en-wachtrij-achter-een-vlag.md) |
-| URN-42 | Offline in Command: uren in de wachtrij | [urn-42-offline-in-command-uren-in-de-wachtrij.md](functionaliteiten/urn-42-offline-in-command-uren-in-de-wachtrij.md) |
-| URN-43 | Instellingen in de Uren-app | [urn-43-instellingen-in-de-uren-app.md](functionaliteiten/urn-43-instellingen-in-de-uren-app.md) |
-| URN-44 | Hulp, feedback en links naar andere schillen | [urn-44-hulp-feedback-en-links-naar-andere-schillen.md](functionaliteiten/urn-44-hulp-feedback-en-links-naar-andere-schillen.md) |
-| URN-45 | Het scherm Uren in Command | [urn-45-het-scherm-uren-in-command.md](functionaliteiten/urn-45-het-scherm-uren-in-command.md) |
-| URN-46 | De schakelaars van Uren zetten op de server | [urn-46-de-schakelaars-van-uren-zetten-op-de-server.md](functionaliteiten/urn-46-de-schakelaars-van-uren-zetten-op-de-server.md) |
+| Code | Functionaliteit | Stand in v1 | Bestand |
+|---|---|---|---|
+| URN-01 | Uren van een periode lezen | aan | [urn-01-uren-van-een-periode-lezen.md](functionaliteiten/urn-01-uren-van-een-periode-lezen.md) |
+| URN-02 | Een uur schrijven | aan | [urn-02-een-uur-schrijven.md](functionaliteiten/urn-02-een-uur-schrijven.md) |
+| URN-03 | Een uur wijzigen | aan; scherm doorgestuurd | [urn-03-een-uur-wijzigen.md](functionaliteiten/urn-03-een-uur-wijzigen.md) |
+| URN-04 | Een uur wissen | aan | [urn-04-een-uur-wissen.md](functionaliteiten/urn-04-een-uur-wissen.md) |
+| URN-05 | Een uur aan een taak of ticket hangen | aan | [urn-05-een-uur-aan-een-taak-of-ticket-hangen.md](functionaliteiten/urn-05-een-uur-aan-een-taak-of-ticket-hangen.md) |
+| URN-06 | Weekstatus en weekoverzicht lezen | aan | [urn-06-weekstatus-en-weekoverzicht-lezen.md](functionaliteiten/urn-06-weekstatus-en-weekoverzicht-lezen.md) |
+| URN-07 | Een week indienen | aan | [urn-07-een-week-indienen.md](functionaliteiten/urn-07-een-week-indienen.md) |
+| URN-08 | Een week intrekken of terugsturen | aan | [urn-08-een-week-intrekken-of-terugsturen.md](functionaliteiten/urn-08-een-week-intrekken-of-terugsturen.md) |
+| URN-09 | Een week goedkeuren | aan | [urn-09-een-week-goedkeuren.md](functionaliteiten/urn-09-een-week-goedkeuren.md) |
+| URN-10 | Melding bij een beoordeelde week | aan | [urn-10-melding-bij-een-beoordeelde-week.md](functionaliteiten/urn-10-melding-bij-een-beoordeelde-week.md) |
+| URN-11 | Een goedgekeurde regel corrigeren | aan; scherm doorgestuurd | [urn-11-een-goedgekeurde-regel-corrigeren.md](functionaliteiten/urn-11-een-goedgekeurde-regel-corrigeren.md) |
+| URN-12 | Timer | aan | [urn-12-timer.md](functionaliteiten/urn-12-timer.md) |
+| URN-13 | Tarieven per uur | aan | [urn-13-tarieven-per-uur.md](functionaliteiten/urn-13-tarieven-per-uur.md) |
+| URN-14 | Overzicht van uren en CSV | aan; scherm doorgestuurd | [urn-14-overzicht-van-uren-en-csv.md](functionaliteiten/urn-14-overzicht-van-uren-en-csv.md) |
+| URN-15 | Beoordelen: de lijst van ingediende weken | doorgestuurd | [urn-15-beoordelen-de-lijst-van-ingediende-weken.md](functionaliteiten/urn-15-beoordelen-de-lijst-van-ingediende-weken.md) |
+| URN-16 | Uren importeren uit CSV of Excel | aan; scherm doorgestuurd | [urn-16-uren-importeren-uit-csv-of-excel.md](functionaliteiten/urn-16-uren-importeren-uit-csv-of-excel.md) |
+| URN-17 | De eigen Google-agenda koppelen en ontkoppelen | aan | [urn-17-de-eigen-google-agenda-koppelen-en-ontkoppelen.md](functionaliteiten/urn-17-de-eigen-google-agenda-koppelen-en-ontkoppelen.md) |
+| URN-18 | Agendasuggesties lezen | aan; scherm doorgestuurd | [urn-18-agendasuggesties-lezen.md](functionaliteiten/urn-18-agendasuggesties-lezen.md) |
+| URN-19 | Project- en taakvoorstel bij een titel | aan | [urn-19-project-en-taakvoorstel-bij-een-titel.md](functionaliteiten/urn-19-project-en-taakvoorstel-bij-een-titel.md) |
+| URN-20 | Agenda overnemen op eigen klik | aan; scherm doorgestuurd | [urn-20-agenda-overnemen-op-eigen-klik.md](functionaliteiten/urn-20-agenda-overnemen-op-eigen-klik.md) |
+| URN-21 | Agenda automatisch overnemen per medewerker | aan | [urn-21-agenda-automatisch-overnemen-per-medewerker.md](functionaliteiten/urn-21-agenda-automatisch-overnemen-per-medewerker.md) |
+| URN-22 | Urenvoorstellen per dag of periode | aan; reisvraag achter flag | [urn-22-urenvoorstellen-per-dag-of-periode.md](functionaliteiten/urn-22-urenvoorstellen-per-dag-of-periode.md) |
+| URN-23 | Een voorstel wegvegen | aan | [urn-23-een-voorstel-wegvegen.md](functionaliteiten/urn-23-een-voorstel-wegvegen.md) |
+| URN-24 | De reisvraag uit de agenda (achter een vlag) | flag `uren.reisvraag` (false); scherm doorgestuurd | [urn-24-de-reisvraag-uit-de-agenda-achter-een-vlag.md](functionaliteiten/urn-24-de-reisvraag-uit-de-agenda-achter-een-vlag.md) |
+| URN-25 | De assistent schrijft zekere uren voor de eigenaar | schaduw (flag `uren.automatisch`, false) | [urn-25-de-assistent-schrijft-zekere-uren-voor-de-eigenaar.md](functionaliteiten/urn-25-de-assistent-schrijft-zekere-uren-voor-de-eigenaar.md) |
+| URN-26 | De Uren-app als eigen schil | aan | [urn-26-de-uren-app-als-eigen-schil.md](functionaliteiten/urn-26-de-uren-app-als-eigen-schil.md) |
+| URN-27 | Mijn week: het weekbeeld | aan | [urn-27-mijn-week-het-weekbeeld.md](functionaliteiten/urn-27-mijn-week-het-weekbeeld.md) |
+| URN-28 | Een stuk schrijven of aanpassen in de Uren-app | aan; reis achter flag | [urn-28-een-stuk-schrijven-of-aanpassen-in-de-uren-app.md](functionaliteiten/urn-28-een-stuk-schrijven-of-aanpassen-in-de-uren-app.md) |
+| URN-29 | Een stuk weghalen in de Uren-app | aan | [urn-29-een-stuk-weghalen-in-de-uren-app.md](functionaliteiten/urn-29-een-stuk-weghalen-in-de-uren-app.md) |
+| URN-30 | Zoals gisteren en Zoals vorige keer | aan | [urn-30-zoals-gisteren-en-zoals-vorige-keer.md](functionaliteiten/urn-30-zoals-gisteren-en-zoals-vorige-keer.md) |
+| URN-31 | Ja, Aanpassen of Nee op een voorstel in de Uren-app | aan; reis achter flag | [urn-31-ja-aanpassen-of-nee-op-een-voorstel-in-de-uren-app.md](functionaliteiten/urn-31-ja-aanpassen-of-nee-op-een-voorstel-in-de-uren-app.md) |
+| URN-32 | Zeg het | aan | [urn-32-zeg-het.md](functionaliteiten/urn-32-zeg-het.md) |
+| URN-33 | Ik ben bij… en Klaar | aan; reis achter flag | [urn-33-ik-ben-bij-en-klaar.md](functionaliteiten/urn-33-ik-ben-bij-en-klaar.md) |
+| URN-34 | De reisrij: soort reis en reisuur bij een klantuur (achter een vlag) | flag `uren.reisrij` (false) | [urn-34-de-reisrij-soort-reis-en-reisuur-bij-een-klantuur-achter-een.md](functionaliteiten/urn-34-de-reisrij-soort-reis-en-reisuur-bij-een-klantuur-achter-een.md) |
+| URN-35 | De reisvraag achteraf op de dag | flag `uren.reisrij` (false) | [urn-35-de-reisvraag-achteraf-op-de-dag.md](functionaliteiten/urn-35-de-reisvraag-achteraf-op-de-dag.md) |
+| URN-36 | Het adres van een plek vastleggen | flag `uren.reisrij` (false) | [urn-36-het-adres-van-een-plek-vastleggen.md](functionaliteiten/urn-36-het-adres-van-een-plek-vastleggen.md) |
+| URN-37 | Rapport in de Uren-app | aan | [urn-37-rapport-in-de-uren-app.md](functionaliteiten/urn-37-rapport-in-de-uren-app.md) |
+| URN-38 | Uren per project exporteren | aan | [urn-38-uren-per-project-exporteren.md](functionaliteiten/urn-38-uren-per-project-exporteren.md) |
+| URN-39 | Herinnering bij een lege dag | schaduw (flag `uren.herinnering`, false) | [urn-39-herinnering-bij-een-lege-dag.md](functionaliteiten/urn-39-herinnering-bij-een-lege-dag.md) |
+| URN-40 | Meldingen per toestel aan- en uitzetten | aan | [urn-40-meldingen-per-toestel-aan-en-uitzetten.md](functionaliteiten/urn-40-meldingen-per-toestel-aan-en-uitzetten.md) |
+| URN-41 | Offline in de Uren-app: kopie en wachtrij (achter een vlag) | flag `uren.offline` (false) | [urn-41-offline-in-de-uren-app-kopie-en-wachtrij-achter-een-vlag.md](functionaliteiten/urn-41-offline-in-de-uren-app-kopie-en-wachtrij-achter-een-vlag.md) |
+| URN-42 | Offline in Command: uren in de wachtrij | aan; scherm doorgestuurd | [urn-42-offline-in-command-uren-in-de-wachtrij.md](functionaliteiten/urn-42-offline-in-command-uren-in-de-wachtrij.md) |
+| URN-43 | Instellingen in de Uren-app | aan | [urn-43-instellingen-in-de-uren-app.md](functionaliteiten/urn-43-instellingen-in-de-uren-app.md) |
+| URN-44 | Hulp, feedback en links naar andere schillen | aan | [urn-44-hulp-feedback-en-links-naar-andere-schillen.md](functionaliteiten/urn-44-hulp-feedback-en-links-naar-andere-schillen.md) |
+| URN-45 | Het scherm Uren in Command | doorgestuurd | [urn-45-het-scherm-uren-in-command.md](functionaliteiten/urn-45-het-scherm-uren-in-command.md) |
+| URN-46 | De schakelaars van Uren zetten op de server | aan | [urn-46-de-schakelaars-van-uren-zetten-op-de-server.md](functionaliteiten/urn-46-de-schakelaars-van-uren-zetten-op-de-server.md) |
 
 ## De andere bestanden van deze module
 

@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** bovenaan de uren van vandaag en de week tegen het doel, een vorm van de laatste vijf werkdagen, de week als strip en als agenda met de dagen als kolommen (geschreven uren en voorstellen op hun tijd), meldingen over lege dagen en een niet ingediende vorige week.
+- **Stand in v1:** aan; geen flag voor het scherm (`urenapp/urenapp.js:278-647`). Onderdelen ervan staan achter een flag: de reisrij (`uren.reisrij`, zie URN-34) en de kopie zonder verbinding (`uren.offline`, zie URN-41). `[gecontroleerd]`.
 - **Wie:** `uur.eigen` voor schrijven; de week is alleen te bewerken als hij niet ingediend of goedgekeurd is (`urenapp/urenapp.js:312`).
 - **Schermen:** Uren-app, scherm Mijn week (`toonWeek`, `urenapp/urenapp.js:278-647`).
 - **Routes, functie of taak:** leest `GET /api/uren`, `GET /api/weken`, `GET /api/urenvoorstel?geboekt=1`, `GET /api/urenkopie`, `GET /api/urenbij`, `GET /api/urenreis` en uit andere modules `GET /api/ritten`, `GET /api/mijnvertrekadres`, `GET /api/verlof`, `GET /api/declaraties` (`urenapp/urenapp.js:287-302`).

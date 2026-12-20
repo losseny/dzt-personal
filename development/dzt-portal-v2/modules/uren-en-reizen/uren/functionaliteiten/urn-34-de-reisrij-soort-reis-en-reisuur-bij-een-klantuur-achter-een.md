@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** bij een stuk bij een klant kiest de medewerker de soort reis (heen en terug, alleen heen, vanuit hotel naar huis, vanuit hotel nog een nacht, geen reis). De reistijd wordt een eigen uur op de taak `travel hours` van hetzelfde project, gekoppeld aan het klantuur.
+- **Stand in v1:** achter de flag `uren.reisrij`, beginwaarde false (`migraties/1185-reisrij.sql:27`); voor anderen dan de eigenaar ook achter `uren.reisrij.team`, beginwaarde false (`migraties/1185-reisrij.sql:28`). De controle staat op `urenapp/routes.mjs:50`, `urenapp/routes.mjs:58` en `urenapp/routes.mjs:346`; het scherm volgt het antwoord van de server (`urenapp/urenapp.js:729`). `[gecontroleerd]`; de stand van de flags in productie is `[onbekend]`.
 - **Wie:** `uur.eigen` en `rit.eigen`; met `uren.reisrij` aan en `uren.reisrij.team` uit alleen de eigenaar (`urenapp/routes.mjs:50`).
 - **Schermen:** Uren-app: de rij Reis in het stukvenster en in Klaar (`urenapp/urenapp.js:723-756`, `urenapp/urenapp.js:886-991`, `urenapp/urenapp.js:1378-1407`).
 - **Routes, functie of taak:** `GET /api/urenreis?van=` (`urenapp/routes.mjs:342-368`); het schrijven zit in `POST /api/urenstuk` en `POST /api/urenklaar` via `schrijfReis` (`urenapp/routes.mjs:57-71`).

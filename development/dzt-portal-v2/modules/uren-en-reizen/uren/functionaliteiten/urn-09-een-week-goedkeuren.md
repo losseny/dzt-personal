@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een beoordelaar keurt een ingediende week goed, met een optionele opmerking die de medewerker bij die week ziet. De regels worden vergrendeld en krijgen het tarief van die dag.
+- **Stand in v1:** aan; geen flag in de code van de route (`uren.mjs:825-836`). De knop in Command hoort bij het scherm `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.goedkeuren`; niet de eigen week, behalve de eigenaar; bij een stagiair alleen de eigenaar of de begeleider.
 - **Schermen:** Command (`app.js:744-747`); Uren-app Rapport, blok Wacht op goedkeuring (`urenapp/urenapp.js:1195-1211`, `urenapp/urenapp.js:1244`).
 - **Routes, functie of taak:** `POST /api/goedkeuren` (`uren.mjs:825-836`).

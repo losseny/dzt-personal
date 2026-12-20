@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** totalen in minuten per klant, project, medewerker en taak, met het factureerbare en het inbegrepen deel; als CSV een regel per uur.
+- **Stand in v1:** aan voor de route; geen flag in de code van de route (`server.mjs:732-743`, `server.mjs:1624-1633`). Het scherm Overzicht in Command is doorgestuurd: `overzicht` opent `/urenapp#rapport` (`app.js:122`, `app.js:389-390`); `app.dztechnologies.dev` stuurt de eigenaar altijd en een ander zonder eigen Google-sessie naar het portaal, alleen met verbinding en een lege wachtrij (`app.js:129-143`, `app.js:6478`). `[gecontroleerd]`.
 - **Wie:** iedereen zijn eigen uren; met `rapport.alle` alle medewerkers.
 - **Schermen:** Command, scherm Overzicht (`app.js:1653-1677`); op het portaal stuurt `#overzicht` door naar `/urenapp#rapport` (`app.js:121-122`).
 - **Routes, functie of taak:** `GET /api/rapport?van=&tot=` (`server.mjs:732-743`); `GET /api/rapport?van=&tot=&csv` wordt buiten de routetabel afgehandeld (`server.mjs:1624-1633`).

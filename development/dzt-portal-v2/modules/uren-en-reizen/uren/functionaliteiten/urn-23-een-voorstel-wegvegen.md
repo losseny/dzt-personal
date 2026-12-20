@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de medewerker zegt nee op een voorstel; het komt daarna niet meer terug.
+- **Stand in v1:** aan; geen flag in de code van de route (`uren.mjs:988-992`). De knop in Command hoort bij het scherm `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.eigen`.
 - **Schermen:** Command (`app.js:1178-1181`, `app.js:1116`); Uren-app (`urenapp/urenapp.js:396-399`, `urenapp/urenapp.js:1138`).
 - **Routes, functie of taak:** `POST /api/urenvoorstel` met `nee` en `datum` (`uren.mjs:988-992`).

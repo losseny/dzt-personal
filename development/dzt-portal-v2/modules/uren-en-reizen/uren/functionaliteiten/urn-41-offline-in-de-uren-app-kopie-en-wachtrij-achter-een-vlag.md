@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** zonder verbinding tekent Mijn week met de laatst bewaarde antwoorden; een geschreven of aangepast stuk en een Nee op een voorstel wachten op het toestel en gaan weg zodra er verbinding is. De schil opent ook zonder verbinding.
+- **Stand in v1:** achter de flag `uren.offline`, beginwaarde false (`migraties/1188-uren-offline.sql:6`); voor anderen dan de eigenaar ook achter `uren.offline.team`, beginwaarde false (`migraties/1188-uren-offline.sql:7`). De controle staat op `urenapp/routes.mjs:52` en `urenapp/routes.mjs:341`; het toestel volgt het antwoord van de server en houdt zonder antwoord de stand die het al wist (`urenapp/urenapp.js:1687-1690`). `[gecontroleerd]`; de stand van de flags in productie is `[onbekend]`.
 - **Wie:** met `uren.offline` aan en `uren.offline.team` uit alleen de eigenaar (`urenapp/routes.mjs:52`).
 - **Schermen:** Uren-app: de kaart bovenaan Mijn week (`offlineKaart`, `urenapp/urenapp.js:189-206`) en regels in het venster van de dag (`urenapp/urenapp.js:507-508`).
 - **Routes, functie of taak:** `GET /api/urenoffline` (`urenapp/routes.mjs:341`); de wachtrij speelt `POST /api/urenstuk` en `POST /api/urenvoorstel` af met de koppen `idempotency-key` en `x-dzt-als` (`urenapp/offline.js:163`).

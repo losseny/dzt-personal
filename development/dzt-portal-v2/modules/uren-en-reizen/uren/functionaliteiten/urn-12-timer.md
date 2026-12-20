@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** één lopende timer per medewerker op een project en taak; stoppen schrijft één urenregel op de startdag; weggooien schrijft niets.
+- **Stand in v1:** aan; geen flag in de code van de routes (`uren.mjs:881-910`). Het timervenster en de timerkaart horen bij Command `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45); de Uren-app gebruikt de timer via URN-33. `[gecontroleerd]`.
 - **Wie:** wie een uur voor zichzelf mag schrijven (de keuring van URN-02 loopt bij start en stop).
 - **Schermen:** Command (`timerVenster` op `app.js:1258-1270`, de timerkaart op `app.js:761-763`); de Uren-app gebruikt de timer via URN-33.
 - **Routes, functie of taak:** `GET /api/timer` (`uren.mjs:881-883`), `POST /api/timer` met `actie` `start`, `stop` of `weg` (`uren.mjs:884-910`).

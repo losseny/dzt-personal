@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** één nieuwe urenregel op een datum, een project en een taak, met duur in minuten, een notitie en een kwalificatie.
+- **Stand in v1:** aan; geen flag in de code van de route (`server.mjs:699-707`) of van `uurInvoer` (`uren.mjs:47-66`). Het venster Uren schrijven staat in Command op het scherm `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.eigen` of `uur.alle.schrijven` voor zichzelf; `uur.alle.schrijven` voor een ander.
 - **Schermen:** Command (venster Uren schrijven, `app.js:912`); alle andere schrijfwegen roepen deze route of `uurInvoer` aan (Uren-app, import, timer, automaten, MCP, Werk, Mail).
 - **Routes, functie of taak:** `POST /api/uren` (`server.mjs:699-707`).

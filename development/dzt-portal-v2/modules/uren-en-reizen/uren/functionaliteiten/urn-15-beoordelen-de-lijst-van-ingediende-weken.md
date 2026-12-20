@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een lijst van de weken die op goedkeuring wachten en de overige weken van de laatste periode, met uren, norm en verschil; een tik opent de week van die medewerker. In het menu staat een teller.
+- **Stand in v1:** doorgestuurd: `beoordelen` opent `/urenapp#rapport` (`app.js:122`, `app.js:389-390`); `app.dztechnologies.dev` stuurt de eigenaar altijd en een ander zonder eigen Google-sessie naar het portaal, alleen met verbinding en een lege wachtrij (`app.js:129-143`, `app.js:6478`). De route erachter is aan (URN-06). `[gecontroleerd]`.
 - **Wie:** `uur.goedkeuren` (menu-item, `app.js:249`).
 - **Schermen:** Command `#beoordelen` (`app.js:1587-1604`); teller (`app.js:343-344`); op het portaal stuurt het door naar `/urenapp#rapport` (`app.js:121-122`).
 - **Routes, functie of taak:** `GET /api/weken?gebruiker=alle` (URN-06).

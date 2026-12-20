@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een losse app met de schermen Mijn week, Rapport en Instellingen. Daarbij komen Ritten en bonnen, Ritten nalopen en Verlof uit andere modules. Te zetten op het beginscherm.
+- **Stand in v1:** aan; geen flag voor de schil (`server.mjs:1215-1218`, `server.mjs:1583`). De Uren-app is het scherm waar Command `#uren`, `#beoordelen` en `#overzicht` naar doorsturen (`app.js:121-122`). `[gecontroleerd]`.
 - **Wie:** iedere ingelogde gebruiker; zonder `uur.eigen` opent Rapport en zijn Mijn week en Instellingen verborgen (`urenapp/urenapp.js:1710`, `urenapp/urenapp.js:1715`).
 - **Schermen:** `/urenapp` op elke host; op `uren.dztechnologies.dev` is `/` de Uren-app (`server.mjs:1583`); op het portaal hoort `/urenapp` bij de schil (`server.mjs:268`).
 - **Routes, functie of taak:** statisch: `/urenapp`, `/urenapp.js`, `/urenapp-logica.js`, `/uren-offline.js`, `/uren-sw.js`, `/urenapp.webmanifest` (`server.mjs:1215-1218`); start met `GET /api/ik`, `GET /api/lijsten` en `GET /api/urenoffline` (`urenapp/urenapp.js:1687`).

@@ -1,0 +1,16 @@
+# Controle van de modules
+
+**Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/controle.py`.
+
+Dit is een mechanische controle: tellen en zoeken. Hij zegt of iets genoemd wordt en of een vindplaats bestaat, niet of de beschrijving klopt.
+
+Bestanden in `modules/`: 71. Modules met bestanden: 1.
+
+| Controle | Wat | Uitkomst |
+|---|---|---|
+| [opbouw.md](opbouw.md) | hoofdbestand en functionaliteiten per module; lange bestanden | 0 ontbreekt, 0 lang |
+| [vindplaatsen.md](vindplaatsen.md) | elke `bestand:regel` wijst naar een bestaande regel | 1356 goed, 0 niet gevonden |
+| [routes-zonder-module.md](routes-zonder-module.md) | elke route uit de code staat in een module | 55 van 749 |
+| [tabellen-zonder-module.md](tabellen-zonder-module.md) | elke tabel uit de migraties staat in een module | 38 van 349 |
+| [achtergrondtaken-zonder-module.md](achtergrondtaken-zonder-module.md) | elke achtergrondtaak staat in een module | 4 van 93 |
+| [taal.md](taal.md) | komma voor "en", emoji's, e-mailadressen | 0 bevindingen |

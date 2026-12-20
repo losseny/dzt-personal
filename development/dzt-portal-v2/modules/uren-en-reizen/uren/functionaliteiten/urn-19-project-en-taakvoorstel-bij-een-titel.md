@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** bij een afspraak, een ticket of een losse titel stelt het systeem een project en een taak voor, met `zeker` (waar of niet waar) en een tot drie kandidaten. Een regel, geen model.
+- **Stand in v1:** aan; geen flag in `projectVoorstellen` of `projectUitTitel` (`uren.mjs:217-404`). Geen eigen scherm. `[gecontroleerd]`.
 - **Wie:** geen eigen recht; werkt op de eigen uren van de gebruiker.
 - **Schermen:** geen scherm; onderdeel van URN-18, URN-20, URN-21, URN-22 en URN-25. `projectUitTitel` wordt ook door Notities en Wispr gebruikt.
 - **Routes, functie of taak:** geen eigen route. Functies: `projectVoorstellen` (`uren.mjs:231-404`), `projectUitTitel` (`uren.mjs:217-227`), `patroon` (`uren.mjs:180-184`), `kaleTitel` (`uren.mjs:211`).

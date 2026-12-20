@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een beoordelaar geeft het nieuwe totaal van een vergrendelde regel; er komt een correctieregel met het verschil bij en de oorspronkelijke regel blijft staan.
+- **Stand in v1:** aan voor de route; geen flag in de code van de route (`uren.mjs:855-878`). Het enige scherm, `correctieVenster`, hoort bij Command `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.goedkeuren`; niet de eigen uren, behalve de eigenaar; bij een stagiair de keurder-regel.
 - **Schermen:** Command (`correctieVenster`, `app.js:1241-1256`); geen scherm in de Uren-app.
 - **Routes, functie of taak:** `POST /api/uren/:id/correctie` (`uren.mjs:855-878`).

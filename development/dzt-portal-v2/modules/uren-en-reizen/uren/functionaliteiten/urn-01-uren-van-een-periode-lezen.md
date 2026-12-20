@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de urenregels in een periode, met klant, project, taak, duur, notitie, kwalificatie, weekstatus, bron, taakkoppeling en reiskoppeling.
+- **Stand in v1:** aan; geen flag in de code van de route (`server.mjs:698`, `server.mjs:564-582`). Van de schermen is Command `#uren` doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** iedereen zijn eigen regels; met `uur.alle.lezen` die van een ander of van iedereen.
 - **Schermen:** Command `#uren`; Uren-app Mijn week; ook de bron van `GET /api/rapport?csv`.
 - **Routes, functie of taak:** `GET /api/uren?van=&tot=&gebruiker=` (`server.mjs:698`, functie `uren` op `server.mjs:564-582`).

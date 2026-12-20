@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de afspraken uit de eigen gekoppelde agenda als suggestie voor uren, met een voorstel voor project en taak.
+- **Stand in v1:** aan voor de route; geen flag in de code van de route (`uren.mjs:935-946`). De schermen zijn doorgestuurd: Command `#uren` opent `/urenapp` en `jedag` en `vandaag` openen `/` (`app.js:117`, `app.js:121`, `app.js:389-390`, `app.js:129-143`). `[gecontroleerd]`.
 - **Wie:** de ingelogde gebruiker, alleen zijn eigen agenda.
 - **Schermen:** Command `#uren` (lijst en raster, `app.js:665`, `app.js:697-705`, `app.js:794-798`); Je dag en Home met `?werktijd=1` (`app.js:1312`, `app.js:7876`).
 - **Routes, functie of taak:** `GET /api/agenda?van=&tot=&werktijd=` (`uren.mjs:935-946`).

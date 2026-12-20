@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** per medewerker en per week de status, de reden of opmerking, wie beoordeelde, het totaal en de normuren.
+- **Stand in v1:** aan; geen flag in de code van de route (`uren.mjs:789-806`). Van de schermen zijn Command `#uren` en `#beoordelen` doorgestuurd (`app.js:121-122`, `app.js:389-390`, `app.js:129-143`). `[gecontroleerd]`.
 - **Wie:** iedereen voor zichzelf; met `uur.alle.lezen` voor een ander of voor iedereen.
 - **Schermen:** Command (`#uren`, `#beoordelen`, Je dag, teller in het menu); Uren-app (Mijn week, Rapport).
 - **Routes, functie of taak:** `GET /api/weken?van=&tot=&gebruiker=` (`uren.mjs:789-806`).

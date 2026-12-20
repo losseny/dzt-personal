@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** één stuk van de dag in één keer: waar (kantoor, klant, thuis, beurs of reis), project en taak, duur of van–tot, wat gedaan, taak of ticket en bij een plek de rit met bestemming, vervoer en km. Aanpassen vervangt het oude stuk.
+- **Stand in v1:** aan; geen flag in de code van de route (`urenapp/routes.mjs:112-160`). Alleen het deel `reis` in het verzoek staat achter de flag `uren.reisrij`, beginwaarde false (`migraties/1185-reisrij.sql:27`, `urenapp/routes.mjs:50`, `urenapp/routes.mjs:58`; zie URN-34). `[gecontroleerd]`.
 - **Wie:** `uur.eigen` voor het uur (altijd het eigen uur, `urenapp/routes.mjs:81`); de rit alleen met `rit.eigen` (`urenapp/routes.mjs:85`).
 - **Schermen:** Uren-app, `stukVenster` (`urenapp/urenapp.js:761-1175`).
 - **Routes, functie of taak:** `POST /api/urenstuk` (`urenapp/routes.mjs:112-160`); binnen dezelfde transactie roept de route `POST /api/uren`, `POST /api/ritten` en bij vervangen `DELETE /api/uren/:id` aan (`urenapp/routes.mjs:44`, `urenapp/routes.mjs:82-86`).

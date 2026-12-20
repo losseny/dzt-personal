@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de medewerker start de tijd met waar hij is en op welk project; Klaar stopt de tijd en schrijft het uur en de rit in één keer; Weggooien schrijft niets.
+- **Stand in v1:** aan; geen flag in de code van de routes (`urenapp/routes.mjs:308-334`). Alleen het deel `reis` bij Klaar staat achter de flag `uren.reisrij`, beginwaarde false (`migraties/1185-reisrij.sql:27`, `urenapp/routes.mjs:50`, `urenapp/routes.mjs:58`; zie URN-34). `[gecontroleerd]`.
 - **Wie:** wie een eigen uur mag schrijven; de rit alleen met `rit.eigen`.
 - **Schermen:** Uren-app, held-kaart (`heldActies` op `urenapp/urenapp.js:1310-1320`, `bijVenster` op `urenapp/urenapp.js:1323-1359`, `klaarVenster` op `urenapp/urenapp.js:1362-1464`).
 - **Routes, functie of taak:** `GET /api/urenbij` (`urenapp/routes.mjs:308-309`), `POST /api/urenbij` (`urenapp/routes.mjs:310-316`), `POST /api/urenklaar` (`urenapp/routes.mjs:317-334`); Weggooien via `POST /api/timer` met `actie: 'weg'` (`urenapp/urenapp.js:1461`).

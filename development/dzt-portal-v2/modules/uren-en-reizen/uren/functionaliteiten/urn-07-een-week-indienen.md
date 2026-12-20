@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de medewerker legt zijn week vast; het scherm stuurt de id's van de regels die het liet zien.
+- **Stand in v1:** aan; geen flag in de code van de route (`uren.mjs:809-823`). Het venster in Command hoort bij het scherm `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.eigen` voor de eigen week; `uur.alle.schrijven` voor de week van een ander.
 - **Schermen:** Command (`indienVenster`, `app.js:1212-1227`); Uren-app (`urenapp/urenapp.js:567-572`).
 - **Routes, functie of taak:** `POST /api/indienen` (`uren.mjs:809-823`).

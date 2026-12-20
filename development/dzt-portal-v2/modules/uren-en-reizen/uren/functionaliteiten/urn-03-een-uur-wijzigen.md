@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een bestaande regel aanpassen (medewerker, project, taak, datum, duur, notitie, kwalificatie, taakkoppeling).
+- **Stand in v1:** aan voor de route; geen flag in de code van de route (`server.mjs:708-720`). Het enige scherm, het venster Uren bijwerken, hoort bij Command `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** als bij URN-02; een regel van een ander die je niet mag wijzigen geeft 404.
 - **Schermen:** Command (venster Uren bijwerken, `app.js:1070`). De Uren-app gebruikt deze route niet (zie URN-28).
 - **Routes, functie of taak:** `PUT /api/uren/:id` (`server.mjs:708-720`).

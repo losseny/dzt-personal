@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de medewerker trekt zijn ingediende week in, of een beoordelaar stuurt hem terug met een reden. De week is daarna weer te wijzigen.
+- **Stand in v1:** aan; geen flag in de code van de route (`uren.mjs:839-852`). De knoppen in Command horen bij het scherm `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** de medewerker zelf met `uur.eigen`; een ander met `uur.goedkeuren`.
 - **Schermen:** Command (`app.js:743`, `terugstuurVenster` op `app.js:1229-1238`); Uren-app (Intrekken op `urenapp/urenapp.js:573-577`, Terugsturen in Rapport op `urenapp/urenapp.js:1198-1199`).
 - **Routes, functie of taak:** `POST /api/terugsturen` (`uren.mjs:839-852`).

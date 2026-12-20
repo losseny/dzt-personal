@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een medewerker geeft het portaal toestemming om zijn eigen agenda te lezen en trekt die weer in. Dezelfde route regelt ook de toestemmingen `gmail`, `potlood` en `verstuur` van andere modules.
+- **Stand in v1:** aan; geen flag in de code van de routes (`uren.mjs:996-1053`). Voor `instellingen` heeft `portaalPlek` geen plek (`app.js:117-122`), dus Instellingen › Persoonlijk wordt niet doorgestuurd naar de Uren-app; het duwtje op `#uren` hoort bij een scherm dat is doorgestuurd (zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.eigen`; de drie andere soorten alleen met `offerte.schrijven` (`uren.mjs:1009-1011`).
 - **Schermen:** Command, Instellingen › Persoonlijk (`agendaSectie`, `app.js:1274-1294`, `app.js:3152`); een duwtje op `#uren` (`app.js:821-823`).
 - **Routes, functie of taak:** `GET /api/agendakoppeling` (`uren.mjs:996-1000`), `POST /api/agendakoppeling` met `actie` `start`, `auto` of `los` (`uren.mjs:1001-1036`), `GET /api/agendaterug` (`uren.mjs:1038-1053`).

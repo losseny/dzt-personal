@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de medewerker typt of spreekt één zin; een taalmodel zet die om in voorstellen (dag, waar, project, duur, wat, km). Er wordt niets geschreven tot hij per voorstel Ja tikt.
+- **Stand in v1:** aan; geen flag in de code van de route (`urenapp/routes.mjs:284-305`). Zonder model geeft de route 503 en het model ontbreekt als de omgevingsvariabele `UREN_PG` gezet is (`urenapp/routes.mjs:287`, `server.mjs:949`). `[gecontroleerd]`.
 - **Wie:** `uur.eigen`, niet het agent-account (`urenapp/routes.mjs:285`).
 - **Schermen:** Uren-app, knop Zeg het op de held-kaart (`zegVenster`, `urenapp/urenapp.js:1280-1307`; microfoon via de spraakherkenning van de browser, `urenapp/urenapp.js:1255-1270`).
 - **Routes, functie of taak:** `POST /api/urenzeg` (`urenapp/routes.mjs:284-305`).

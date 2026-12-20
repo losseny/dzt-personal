@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de zekere afspraken van een periode in één keer als uren schrijven; de rest blijft suggestie met de reden.
+- **Stand in v1:** aan voor de route; geen flag in de code van de route (`uren.mjs:947-952`) of van `neemAgendaOver` (`uren.mjs:527-555`). Het enige scherm, de knop Agenda overnemen, hoort bij Command `#uren`, dat is doorgestuurd (`app.js:121`, `app.js:389-390`, `app.js:129-143`; zie URN-45). `[gecontroleerd]`.
 - **Wie:** `uur.eigen`, alleen de eigen agenda.
 - **Schermen:** Command `#uren`, knop Agenda overnemen (`app.js:749-757`).
 - **Routes, functie of taak:** `POST /api/agenda` (`uren.mjs:947-952`); functie `neemAgendaOver` (`uren.mjs:527-555`).

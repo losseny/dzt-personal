@@ -1,0 +1,23 @@
+# Achtergrond en AI: verschillen tussen documentatie en code
+
+**Module:** [Achtergrond en AI](achtergrond-en-ai.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Wat de documentatie of het commentaar zegt | Wat de code doet |
+|---|---|
+| `migraties/011-facturen.sql:17`: de sleutel van `instelling` past op `^[a-z_]{1,40}$` (alleen kleine letters en het streepje laag) | `ai-route.mjs:115` en `ai-route.mjs:218` lezen en schrijven de sleutel `ai.route`, met een punt. Een migratie die dit patroon verruimt is niet gevonden (gezocht in `migraties/` op `ALTER TABLE instelling` en op de naam van de controle). Hoe de tabel er in productie uitziet is `[onbekend]` |
+| `push.mjs:2`: web push naar de eigen toestellen van de eigenaar | `pushRonde` stuurt naar elke gebruiker met de rol `editor` op de mailbox en een eigen toestel (`push.mjs:127`, `push.mjs:141`); de server roept de ronde aan met `zonderEigenaar: true`, zodat juist de eigenaar deze melding niet krijgt (`server.mjs:1907`). `push.mjs:113-115` beschrijft dat wel |
+| `push.mjs:7`: de schakelaar en de stille uren worden vlak voor elke verzending gelezen | `pushRonde` leest de vlag en de stille uren één keer aan het begin van de ronde, niet per bericht of per toestel (`push.mjs:118-119`, `push.mjs:147-160`) |
+| `achtergrond.mjs:85-86`: de platte uitvoer van `vraagClaudeCli` heeft geen tokens; `CLAUDE.md:1065` zegt hetzelfde | `mail/weging.mjs:92`: sinds 23 november 2026 met tokens, de uitvoer is één JSON-object met `result` en `usage` (uitvoerformaat `json`, `mail/weging.mjs:94`) |
+| `privacyfilter.mjs:13` en `CLAUDE.md:1091-1092`: `filterStap` haakt in bij `vraagClaudeCli`, `vraagClaudeStroom` en `vraagMetBeelden` | Er is een vierde plek: het lezen van een chatgesprek voor een koppeling (`chat/routes.mjs:252`; `CLAUDE.md:3694` noemt die wel). Daarnaast gebruiken `werk/troubleshoot.mjs:193` en `vraagdzt/vraag.mjs:140` het filter rechtstreeks |
+| `privacyfilter.mjs:16-17`: alleen het serverproces laadt de lijst, in de ronde `privacyfilter` | `werk/troubleshoot.mjs:193`, `werk/troubleshoot.mjs:273` en `vraagdzt/vraag.mjs:140` bouwen per aanroep een eigen filter met `bouwFilter`; het script `proef` doet dat ook (`privacyfilter.mjs:258`) |
+| `privacyfilter.mjs:18`: dit bestand importeert bewust niets | Bovenaan staat geen import; het blok voor de opdrachtregel importeert wel `db.mjs` en `node:fs` (`privacyfilter.mjs:253`, `privacyfilter.mjs:258`) en het toetsblok `node:assert` (`privacyfilter.mjs:274`) |
+| `CLAUDE.md:1070`: het privacyfilter staat in de schaduw | In de code is de stand zonder rij `uit` (`privacyfilter.mjs:187`, `privacyfilter.mjs:239`); geen migratie zet de rij. De stand in productie is `[onbekend]` |
+| `server.mjs:1748`: de AI-route is `max` of Bedrock in de EU | Er zijn vier standen: `max`, `api`, `bedrock`, `uit` (`ai-route.mjs:23`) |
+| `ai-route.mjs:112`: de server leest stand en sleutels bij de start en elke tien minuten | Klopt voor de stand; de sleutels alleen bij de standen `api` en `bedrock` (`ai-route.mjs:116`) |
+| `CLAUDE.md:1050-1051`: rood is de laatste ronde mislukt of hangt | Rood is ook `stil`: een actieve taak zonder ronde in het grootste van twee intervallen en 10 minuten (`achtergrond.mjs:123-124`) |
+| `CLAUDE.md:1055`: pauze is alleen de modelpauze van de weging | Ook `ai_uit` geeft de uitkomst `pauze` (`achtergrond.mjs:61`, `achtergrond.mjs:148`); `CLAUDE.md:3958-3959` beschrijft dat wel |
+| `achtergrond.mjs:5-6`: een ronde die nooit eindigt telt na het grootste van drie intervallen en een uur als mislukt en dan mag de volgende ronde weer | De taak komt vrij, maar de functie van de oude ronde wordt niet gestopt: `Promise.race` wacht alleen niet langer (`achtergrond.mjs:155-157`, `achtergrond.mjs:175`) |
+| `achtergrond.mjs:33-34`: de toets houdt bij dat elke taak in `server.mjs` en het Kantoor in `SOORT` staat | Klopt (`achtergrond.mjs:491-493`); taken die elders met `elke` worden aangemeld vallen buiten die toets. Of die er zijn is niet onderzocht `[onbekend]` |
+| `CLAUDE.md:1042-1043`: per taak laatste poging, laatste succes en laatste fout | De code houdt ook `bezig`, `stand`, `uitkomst`, `reeks`, `reeks_sinds`, `modelfout`, `soort`, `elk` en `model` bij (`achtergrond.mjs:149-186`); latere regels van dezelfde sectie noemen de meeste |
+
+Niet als verschil gevonden in de gelezen secties (`CLAUDE.md:1040-1068`, `CLAUDE.md:1070-1099`, `CLAUDE.md:3937-3970`): het wekken, de opslag van de stand, de standen en de terugval van de AI-route, de proef voor de stand `api`, de bronnen van het filter en de regel voor afgeleide namen.

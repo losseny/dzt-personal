@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** één scherm met de drie meldingen per toestel (URN-40) en het eigen vertrekadres.
+- **Stand in v1:** aan; geen flag voor het scherm (`urenapp/urenapp.js:651-662`). `[gecontroleerd]`.
 - **Wie:** `uur.eigen` (het scherm is anders verborgen, `urenapp/urenapp.js:1715`); het vertrekadres met `rit.eigen` (`urenapp/urenapp.js:652`).
 - **Schermen:** Uren-app, scherm Instellingen (`toonInstellingen`, `urenapp/urenapp.js:651-662`; `vertrekVenster`, `urenapp/urenapp.js:682-692`).
 - **Routes, functie of taak:** `GET /api/urenpush`; `GET` en `PUT /api/mijnvertrekadres` (module Ritten).

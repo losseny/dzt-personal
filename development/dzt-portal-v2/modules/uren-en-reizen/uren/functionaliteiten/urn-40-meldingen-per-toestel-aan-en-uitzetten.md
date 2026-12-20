@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** per toestel de herinnering van Uren, de seizoensmelding en de ticketmelding aan- of uitzetten.
+- **Stand in v1:** aan; geen flag in de code van de routes (`urenapp/routes.mjs:430-458`). De instelling per toestel is te zetten; of de herinnering van Uren daarna ook wordt verstuurd, hangt af van de flag `uren.herinnering`, beginwaarde false (`migraties/998-uren-herinnering.sql:21`; zie URN-39). De flags van de seizoensmelding en de ticketmelding horen bij andere modules en zijn hier niet onderzocht. `[gecontroleerd]`.
 - **Wie:** `uur.eigen`, niet het agent-account; de soort `werk` alleen met `werk.gebruiken` of `werk.eigen` (`urenapp/routes.mjs:431`, `urenapp/routes.mjs:437`, `urenapp/routes.mjs:441`).
 - **Schermen:** Uren-app, Instellingen (`herinnerKaart`, `urenapp/urenapp.js:1473-1510`).
 - **Routes, functie of taak:** `GET /api/urenpush` (`urenapp/routes.mjs:430-435`), `POST /api/urenpush` (`urenapp/routes.mjs:436-458`).

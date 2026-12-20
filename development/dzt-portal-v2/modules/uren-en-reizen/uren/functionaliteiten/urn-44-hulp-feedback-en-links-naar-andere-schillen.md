@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** een uitlegvenster (de vraagtekenknop), een knop Feedback geven en links Naar Command en Naar Learning.
+- **Stand in v1:** aan; geen flag in de gelezen regels (`urenapp/urenapp.js:676-679`, `urenapp/urenapp.js:1607-1617`). `[gecontroleerd]`.
 - **Wie:** iedere gebruiker van de Uren-app; Naar Command op een eigen host alleen als `ik.command` gezet is (`urenapp/urenapp.js:21-25`); Naar Learning alleen op de host `uren.` voor wie Learning heeft (`urenapp/urenapp.js:28-31`).
 - **Schermen:** Uren-app (`hulpVenster` op `urenapp/urenapp.js:676-679`, `feedbackKnop` op `urenapp/urenapp.js:1607-1617`).
 - **Routes, functie of taak:** `POST /api/feedback` (module Kantoor, `urenapp/urenapp.js:1613`).

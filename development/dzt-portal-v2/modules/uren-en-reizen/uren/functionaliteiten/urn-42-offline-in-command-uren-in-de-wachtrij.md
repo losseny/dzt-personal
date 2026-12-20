@@ -3,6 +3,7 @@
 **Module:** [Uren](../uren.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** het scherm Uren in Command werkt met een lokale kopie; een nieuw, gewijzigd of gewist uur wacht in een wachtrij en staat in de lijst als wachtend.
+- **Stand in v1:** aan op `app.dztechnologies.dev`: geen flag in de gelezen regels (`app.js:5096`). Op het portaal bewaart Command niets op het toestel (`app.js:5135`) en is het scherm `#uren` doorgestuurd naar `/urenapp` (`app.js:121`, `app.js:389-390`). `app.dztechnologies.dev` stuurt alleen door met verbinding en een lege wachtrij (`app.js:136-138`). `[gecontroleerd]` voor de gelezen regels.
 - **Wie:** de ingelogde gebruiker van Command.
 - **Schermen:** Command (`app.js:5096-5300`).
 - **Routes, functie of taak:** `POST /api/uren`, `PUT /api/uren/:id` en `DELETE /api/uren/:id` mogen wachten (`app.js:5096`); al het andere van Uren geeft zonder verbinding een melding (`app.js:5170`).
