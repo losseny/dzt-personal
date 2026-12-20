@@ -118,10 +118,17 @@ Daarna per tabel `count(*)` op de test en op prod, met dezelfde query (alle tabe
 - [x] Fase 4: meldingen gebouwd en getest. Nog: bevestigen dat de mails bij support@ binnenkomen.
 - [ ] Fase 5: Dennie melden (R2 aan op de kaart van het account; token alleen op prod; sleutel om te ontsleutelen alleen op de Mac).
 - [x] README van de back-up in neryx aangepast (commit `c264a95`). Nog: pushen naar GitHub en `prod`.
-- [ ] De sleutel om te ontsleutelen en de plek van het sudo-wachtwoord in de kluis, zodra die er is.
+- [ ] Token en herstelsleutel in de kluis: taak **PRO-1514** in het portaal (aangemaakt 20 december 2026 op verzoek van Losseny,
+      status wacht, op de keuze van de kluis). De plek van het sudo-wachtwoord: nog niet vastgelegd.
+- [x] Kennisbank (op verzoek van Losseny, 20 december 2026: *"al deze kennis gedetailleerd in de kennis bank"*), beide Ongetest:
+      [hoofdartikel](https://portal.dztechnologies.dev/kennis/83eb2d8d45ba52021c757794c0ab2f1a) (hoe het werkt, waar alles staat,
+      controleren, terugzetten, opnieuw inrichten, meldingen testen, valkuilen) en
+      [troubleshooting](https://portal.dztechnologies.dev/kennis/686dfae07f347d78dc241c969f15cae3) (wat te doen bij elke mail
+      "[Neryx back-up]").
 
 ## Logboek
 
 - **18 december 2026** (Losseny voerde uit, Claude schreef): fase 1 en 2.
 - **20 december 2026** (Losseny voerde uit, Claude vergeleek de tellingen en schreef): fase 3, terugzetten uit R2 geslaagd.
 - **20 december 2026** (besluit Losseny: optie A; Claude bouwde, Losseny installeerde en testte op prod): nachtruns nagekeken, fase 4.
+- **20 december 2026** (Losseny vroeg; Claude deed het): taak PRO-1514 (kluis) en twee kennisartikelen.
