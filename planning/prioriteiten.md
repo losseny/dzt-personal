@@ -25,7 +25,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 1 | **PRO-1405** Schijf van de database loopt vol: groei meten, ruimte maken, voorstel voor een vaste plek aan Dennie | urgent | Niets. Het terugzetten testen kan pas na nr 4 | ja |
 | 2 | **PRO-1302** VPN: is Amine nog beheerder? Losseny toevoegen, dan Amine eruit | 18 dec 2026 | Niets. Volgorde: eerst Losseny, dan Amine | ja |
 | 3 | ~~**Cloudflare** uitnodiging accepteren~~ **klaar** (gezegd door Losseny, 18 dec 2026) | 19 dec 2026, 15:26 | Niets | klaar |
-| 4 | **PRO-1456** Nachtelijke back-up opzetten, terugzetten testen, Dennie melden. **Bezig 18 dec 2026:** bucket, token en eerste back-up klaar ([stand](../development/neryx/taken.md)) | 18 dec 2026 (besluit Losseny: hoogste prio) | Voor de timer: het sudo-wachtwoord van prod | ja |
+| 4 | **PRO-1456** Nachtelijke back-up opzetten, terugzetten testen, Dennie melden. **Bijna klaar 20 dec 2026:** nachtruns, terugzetten uit R2 en meldingen klaar; Dennie nog melden ([verslag](../development/neryx/2026-12-18-back-up-naar-r2-inrichten.md)) | 18 dec 2026 (besluit Losseny: hoogste prio) | Bevestigen dat de testmails bij support@ binnenkwamen | ja |
 | 5 | **PRO-1457** Houdt een uitgeschakelde gebruiker toegang? Kan een klant een herstart klaarzetten? | | Testopstelling met een klantaccount | nakijken |
 | 6 | **DZT-30** Controle op toegang per klant en de database, 2 kritieke punten | | Eerst nakijken wat al is opgelost; de toegangscontrole is in de code intussen gebouwd | ja |
 
@@ -168,3 +168,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **18 december 2026** (Claude): nr 29 klaar; antwoord aan Dennie verstuurd om 09:28.
 - **18 december 2026** (Losseny vroeg: *"stuur hem nu een mail"*; Claude verstuurde om 13:27): Dennie gevraagd de provider te bellen voor de eSIM en een uitnodiging te sturen voor het TC1-examen; staat bij "Wacht op een ander".
 - **18 december 2026** (besluit Losseny: back-up van Neryx heeft vandaag de hoogste prio): nr 4 bezig; bucket, token en eerste back-up klaar.
+- **20 december 2026** (Claude): nr 4 bijna klaar; fase 1 tot en met 4 van de back-up gedaan, Dennie nog melden.

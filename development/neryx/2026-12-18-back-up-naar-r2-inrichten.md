@@ -10,10 +10,10 @@
 
 ## Stand
 
-- **Fase 1 tot en met 3 klaar** [gecontroleerd]: bucket en token in Cloudflare, de timer staat aan, de eerste back-up van
-  18 december 2026 staat in R2 en is met succes teruggezet.
-- **Open:** de nachtruns van 19 en 20 december 2026 nakijken; de melding naar support@ (fase 4); Dennie melden (fase 5);
-  de README van de back-up in neryx aanpassen (zie "Wat nog moet").
+- **Fase 1 tot en met 4 klaar** [gecontroleerd]: bucket en token in Cloudflare, de timer draait (nachtruns 19 en 20 december 2026
+  gelukt), terugzetten uit R2 geslaagd, en de meldingen naar support@ staan aan en zijn getest.
+- **Open:** bevestigen dat de drie testmails in de mailbox van support@ staan; Dennie melden (fase 5); de commit `c264a95` in neryx
+  naar GitHub en `prod` pushen.
 
 ## Fase 1: Cloudflare
 
@@ -77,18 +77,51 @@ Daarna per tabel `count(*)` op de test en op prod, met dezelfde query (alle tabe
 | raid_snapshots | 21.908 | 21.886 | -22 | Elk uur weg na 7 dagen (`server/tasks/background.py`, `ai_analysis_sweep`); op 9 december 2026 op prod nagekeken |
 | agent_events | 105.052 | 95.867 | -9.185 | `neryx_trim_events` in `server/tasks/background.py` haalt `agent_events` ouder dan 8 dagen weg (Gevonden, Claude, 20 december 2026, in de lokale code). Op prod niet nagekeken: *waarschijnlijk* |
 
+## Nachtruns (19 en 20 december 2026)
+
+[gecontroleerd, `journalctl -u db-backup` en `rclone lsl` op 20 december 2026]
+
+| Run | Start (UTC) | Grootte | Uitkomst |
+|---|---|---|---|
+| 18 december 2026, met de hand | 14:55:01 | 607.955.621 bytes | gelukt |
+| 19 december 2026, timer | 03:10:13 | 613.535.631 bytes | gelukt (klaar 03:13:54) |
+| 20 december 2026, timer | 03:10:12 | 622.919.405 bytes | gelukt (klaar 03:13:48) |
+
+## Fase 4: meldingen naar support@ (20 december 2026)
+
+- **Keuze** (besluit Losseny, 20 december 2026: *"ja doe optie A"*): op de server met systemd. Afgewezen voor nu: in Neryx zelf (meer werk,
+  zelfde gat) en een dienst van buiten (nieuwe externe dienst, akkoord Dennie nodig).
+- **Gebouwd** in neryx, commit `c264a95` (branch `backup-melding`, gemerged in de lokale `main`, nog niet gepusht), map `infra/backup/`:
+  - `db-backup.service` kreeg `OnFailure=db-backup-failed.service`; `db-backup-failed.sh` mailt de laatste 30 regels van het logboek.
+  - `db-backup-check.sh` met een timer om 07:00 UTC: mail als de nieuwste back-up in R2 26 uur of ouder is, als er geen is, of als R2
+    niet te lezen is.
+  - `backup-alert.sh` mailt met het account in de prod-`.env` (`SP_SMTP_*`, alle vijf gevuld, nagekeken op 20 december 2026); het
+    wachtwoord blijft in dat bestand.
+  - README van de back-up bijgewerkt (installeren, meldingen testen, terugzetten met TimescaleDB); in de hoofd-README de plek van de
+    sleutel (Mac van Losseny) en van het token.
+- **Getest op de Mac** (Debian-container, nep-`docker`): verse back-up geen mail; te oud, geen back-up en R2 onleesbaar elk een mail.
+- **Op prod gezet** met `scp` (niet met `git push prod main`: dat rolt de hele app uit). sha256 van de vijf bestanden gelijk aan de repo;
+  `db-backup-check.timer` aan, eerste run maandag 21 december 2026, 07:00 UTC.
+- **Getest op prod** [gecontroleerd, 20 december 2026]:
+  - Mailen: `backup-alert.sh "Test" ...` gaf `alert sent to support@dztechnologies.nl`.
+  - Gemiste run: `MAX_AGE_HOURS=0 db-backup-check.sh` gaf `alert sent ...`, `exit 1`.
+  - Mislukte run: met `R2_BUCKET=bestaat-niet` faalde `db-backup.service` om 11:43:32 UTC; `db-backup-failed.service` gaf om 11:43:36
+    `alert sent to support@dztechnologies.nl`. Daarna `R2_BUCKET` weg (nagekeken) en `reset-failed`.
+  - Of de drie mails in de mailbox van support@ staan: [onbekend]; in de mailbox van Losseny staan ze niet.
+- **Niet gedekt:** een server die helemaal uitvalt; dan draait de controle ook niet.
+
 ## Wat nog moet
 
-- [ ] De nachtruns van 19 en 20 december 2026 nakijken (journal en R2).
+- [x] De nachtruns van 19 en 20 december 2026 nakijken: beide gelukt.
 - [ ] Opruimen op de Mac: container `neryx-hersteltest`, image `timescale/timescaledb:2.25.2-pg16`, `~/hersteltest-fouten.txt`,
       `~/telling-hersteld.txt`, `~/telling-prod.txt`.
-- [ ] Fase 4: een melding naar support@ als de back-up mislukt of niet draait; testen met een mislukte en een gemiste run.
+- [x] Fase 4: meldingen gebouwd en getest. Nog: bevestigen dat de mails bij support@ binnenkomen.
 - [ ] Fase 5: Dennie melden (R2 aan op de kaart van het account; token alleen op prod; sleutel om te ontsleutelen alleen op de Mac).
-- [ ] README van de back-up in neryx aanpassen: terugzetten met `timescale/timescaledb:2.25.2-pg16` en pre/post-restore in plaats van
-      `postgres:16`; het adres met `.eu`; de sleutel staat op de Mac van Losseny, niet van Amine.
+- [x] README van de back-up in neryx aangepast (commit `c264a95`). Nog: pushen naar GitHub en `prod`.
 - [ ] De sleutel om te ontsleutelen en de plek van het sudo-wachtwoord in de kluis, zodra die er is.
 
 ## Logboek
 
 - **18 december 2026** (Losseny voerde uit, Claude schreef): fase 1 en 2.
 - **20 december 2026** (Losseny voerde uit, Claude vergeleek de tellingen en schreef): fase 3, terugzetten uit R2 geslaagd.
+- **20 december 2026** (besluit Losseny: optie A; Claude bouwde, Losseny installeerde en testte op prod): nachtruns nagekeken, fase 4.
