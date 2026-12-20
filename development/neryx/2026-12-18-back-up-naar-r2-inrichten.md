@@ -120,7 +120,7 @@ Daarna per tabel `count(*)` op de test en op prod, met dezelfde query (alle tabe
 - [x] README van de back-up in neryx aangepast (commit `c264a95`). Nog: pushen naar GitHub en `prod`.
 - [ ] Token en herstelsleutel in de kluis: taak **PRO-1514** in het portaal (aangemaakt 20 december 2026 op verzoek van Losseny,
       status wacht, op de keuze van de kluis). De plek van het sudo-wachtwoord: nog niet vastgelegd.
-- [x] Kennisbank (op verzoek van Losseny, 20 december 2026: *"al deze kennis gedetailleerd in de kennis bank"*), beide Ongetest:
+- [x] Kennisbank (op verzoek van Losseny, 20 december 2026: *"al deze kennis gedetailleerd in de kennis bank"*), beide op "Geverifieerd (DZT)" gezet (besluit Losseny, 20 december 2026: *"ja zet ze op getest"*):
       [hoofdartikel](https://portal.dztechnologies.dev/kennis/83eb2d8d45ba52021c757794c0ab2f1a) (hoe het werkt, waar alles staat,
       controleren, terugzetten, opnieuw inrichten, meldingen testen, valkuilen) en
       [troubleshooting](https://portal.dztechnologies.dev/kennis/686dfae07f347d78dc241c969f15cae3) (wat te doen bij elke mail
