@@ -132,3 +132,4 @@ Daarna per tabel `count(*)` op de test en op prod, met dezelfde query (alle tabe
 - **20 december 2026** (Losseny voerde uit, Claude vergeleek de tellingen en schreef): fase 3, terugzetten uit R2 geslaagd.
 - **20 december 2026** (besluit Losseny: optie A; Claude bouwde, Losseny installeerde en testte op prod): nachtruns nagekeken, fase 4.
 - **20 december 2026** (Losseny vroeg; Claude deed het): taak PRO-1514 (kluis) en twee kennisartikelen.
+- **20 december 2026** (besluit Losseny: *"ja zet hem op klaar"*; Claude deed het): PRO-1456 in het portaal op klaar, met de uitkomst in de omschrijving.
