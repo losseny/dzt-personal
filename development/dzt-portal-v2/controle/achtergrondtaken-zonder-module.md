@@ -2,96 +2,10 @@
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/controle.py`; overzicht in [controle.md](controle.md).
 
-Taken in de code: 93. Niet teruggevonden in een module: 89.
+Taken in de code: 93. Niet teruggevonden in een module: 3.
 
 | Taak | Gestart in |
 |---|---|
-| `ai-route` | `server.mjs:1749` |
-| `amex-fleur` | `server.mjs:2028` |
-| `amex-voorstel` | `server.mjs:2020` |
-| `backup` | `server.mjs:2400` |
-| `beveiliging` | `server.mjs:2194` |
-| `beveiliging-tekst` | `server.mjs:2199` |
-| `board-tips` | `server.mjs:2256` |
-| `bundel` | `achtergrond.mjs:397` |
-| `care-rapport` | `server.mjs:2186` |
-| `care-rapport-tekst` | `server.mjs:2200` |
-| `care-reis` | `server.mjs:2176` |
-| `conceptkopie-opruimen` | `server.mjs:2221` |
-| `content` | `server.mjs:2312` |
-| `declaratie-bundel` | `server.mjs:2010` |
-| `deel` | `server.mjs:2307` |
-| `docmap` | `server.mjs:1995` |
-| `document-kopie` | `server.mjs:1945` |
-| `dossier-notion` | `server.mjs:2346` |
-| `factuurmail` | `server.mjs:2358` |
-| `feedback-kijker` | `server.mjs:2227` |
-| `fit-agenda` | `server.mjs:2053` |
-| `fit-coach` | `server.mjs:2052` |
 | `gat` | `achtergrond.mjs:475` |
-| `gewekt` | `achtergrond.mjs:439` |
-| `github` | `server.mjs:2409` |
-| `groei-leren` | `server.mjs:2242` |
-| `groei-rapport` | `achtergrond.mjs:409` |
-| `handtekening` | `server.mjs:2271` |
-| `harvest-facturen` | `server.mjs:1986` |
-| `idee` | `server.mjs:2291` |
-| `inbox-fases` | `server.mjs:2219` |
-| `inkoop-exact` | `server.mjs:1972` |
-| `inkoop-label` | `server.mjs:1965` |
-| `kantoor-opener` | `server.mjs:1830` |
-| `keten-beantwoord` | `server.mjs:1820` |
-| `keten-vanzelf` | `server.mjs:1833` |
-| `klem` | `achtergrond.mjs:422` |
-| `kort` | `achtergrond.mjs:434` |
 | `lang` | `achtergrond.mjs:328` |
-| `learning-push` | `server.mjs:2107` |
-| `learning-week` | `server.mjs:2234` |
-| `licentie` | `server.mjs:2374` |
-| `locatie-opruimen` | `server.mjs:2223` |
-| `mail-concept-opdracht` | `server.mjs:1859` |
-| `mail-filter` | `server.mjs:1885` |
-| `mail-koppelregel` | `server.mjs:1873` |
-| `mail-planblok` | `server.mjs:1919` |
-| `mail-projectbijlage` | `server.mjs:1889` |
-| `mail-projectlog` | `server.mjs:1879` |
-| `mail-ronde` | `server.mjs:1867` |
-| `mail-samenvatting` | `server.mjs:1887` |
-| `mail-stil` | `server.mjs:2043` |
-| `mail-sync` | `server.mjs:1843` |
-| `mail-weging` | `achtergrond.mjs:348` |
-| `meeting-voorbereiding` | `server.mjs:2317` |
-| `notitie-dossier` | `server.mjs:2325` |
-| `offboarding` | `server.mjs:2273` |
-| `offerte-uit-mail` | `server.mjs:1949` |
-| `offertemail` | `server.mjs:2353` |
-| `ontvangst-push` | `server.mjs:2103` |
-| `opruimen` | `server.mjs:2208` |
 | `oude-dagen` | `achtergrond.mjs:471` |
-| `payroll` | `server.mjs:2033` |
-| `po` | `server.mjs:1956` |
-| `privacyfilter` | `server.mjs:1746` |
-| `project-auto` | `server.mjs:2365` |
-| `projectnotitie` | `server.mjs:2300` |
-| `projecttaken-notion` | `server.mjs:2075` |
-| `regels` | `server.mjs:2288` |
-| `reiskosten` | `server.mjs:1926` |
-| `seizoen-moeilijkheid` | `server.mjs:1940` |
-| `seizoen-push` | `server.mjs:2122` |
-| `stemnotitie` | `server.mjs:2314` |
-| `stemnotitie-opruimen` | `server.mjs:2315` |
-| `stil` | `achtergrond.mjs:318` |
-| `support-escalatie` | `server.mjs:2147` |
-| `teambord` | `server.mjs:2131` |
-| `triage` | `server.mjs:2084` |
-| `verslag` | `server.mjs:2337` |
-| `voortgang` | `server.mjs:2002` |
-| `webaanvraag` | `server.mjs:2213` |
-| `werk-intake` | `server.mjs:2203` |
-| `werk-overdracht` | `server.mjs:2155` |
-| `werk-push` | `server.mjs:2136` |
-| `werk-spiegel` | `server.mjs:2059` |
-| `werk-stagepool` | `server.mjs:2167` |
-| `werk-terugkerend` | `server.mjs:2160` |
-| `werknemers` | `server.mjs:2224` |
-| `wispr` | `server.mjs:2275` |

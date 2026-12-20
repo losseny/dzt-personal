@@ -6,21 +6,21 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 
 | Domein | Module | Code | Wat | Stand | Functionaliteiten |
 |---|---|---|---|---|---|
-| [Platform](platform/platform.md) | server | SRV | de server, de hosts, statische bestanden en de router | niet gestart |  |
-| [Platform](platform/platform.md) | identiteit | IDT | inloggen, rollen, rechten en het tweede slot van de eigenaar | niet gestart |  |
-| [Platform](platform/platform.md) | achtergrond-en-ai | ACH | het raamwerk voor achtergrondtaken, de AI-route, het privacyfilter en push | niet gestart |  |
-| [Platform](platform/platform.md) | geheimen-en-koppelingen | GEH | de geheimenstore, de sleutelscripts, de Notion-koppeling en Drive | niet gestart |  |
-| [Platform](platform/platform.md) | uitrol-en-bewaking | UIT | starten, uitrollen, terugrollen, back-up, de wachter en de voordeur | niet gestart |  |
-| [Platform](platform/platform.md) | toetsen-en-poorten | TPO | de toetsketen, de toetsdatabase, de bouwpoort en de SQL-poort | niet gestart |  |
-| [Platform](platform/platform.md) | datamodel | DAT | het mechanisme van de migraties en het datamodel als geheel, per groep tabellen | niet gestart |  |
-| [Platform](platform/platform.md) | beveiliging | BEV | de securitybot | niet gestart |  |
-| [Platform](platform/platform.md) | samenwerking | SAM | de werkregels voor Claude en Codex, releases en de bestaande documentatie van v1 | niet gestart |  |
-| [Schil en Home](schil-en-home/schil-en-home.md) | schil | SCH | de gedeelde schil: menu, thema, offline-hulp, de stijl en documenten in de huisstijl | niet gestart |  |
-| [Schil en Home](schil-en-home/schil-en-home.md) | home | HOM | Home in het portaal, het dashboard per sectie, Volgende en kies je dashboard | niet gestart |  |
-| [Schil en Home](schil-en-home/schil-en-home.md) | zoeken-en-inbox | ZOE | zoeken door alle modules, de inbox en de eigen todo's | niet gestart |  |
-| [Schil en Home](schil-en-home/schil-en-home.md) | profiel-en-team | PRF | profiel, Team, Je dag, Wie is waar, het kantoorscherm en punten en seizoen | niet gestart |  |
+| [Platform](platform/platform.md) | [server](platform/server/server.md) | SRV | de server, de hosts, statische bestanden en de router | geschreven | 47 |
+| [Platform](platform/platform.md) | [identiteit](platform/identiteit/identiteit.md) | IDT | inloggen, rollen, rechten en het tweede slot van de eigenaar | geschreven | 40 |
+| [Platform](platform/platform.md) | [achtergrond-en-ai](platform/achtergrond-en-ai/achtergrond-en-ai.md) | ACH | het raamwerk voor achtergrondtaken, de AI-route, het privacyfilter en push | geschreven | 33 |
+| [Platform](platform/platform.md) | [geheimen-en-koppelingen](platform/geheimen-en-koppelingen/geheimen-en-koppelingen.md) | GEH | de geheimenstore, de sleutelscripts, de Notion-koppeling en Drive | geschreven | 28 |
+| [Platform](platform/platform.md) | [uitrol-en-bewaking](platform/uitrol-en-bewaking/uitrol-en-bewaking.md) | UIT | starten, uitrollen, terugrollen, back-up, de wachter en de voordeur | geschreven | 38 |
+| [Platform](platform/platform.md) | [toetsen-en-poorten](platform/toetsen-en-poorten/toetsen-en-poorten.md) | TPO | de toetsketen, de toetsdatabase, de bouwpoort en de SQL-poort | geschreven | 23 |
+| [Platform](platform/platform.md) | [datamodel](platform/datamodel/datamodel.md) | DAT | het mechanisme van de migraties en het datamodel als geheel, per groep tabellen | geschreven | 45 |
+| [Platform](platform/platform.md) | [beveiliging](platform/beveiliging/beveiliging.md) | BEV | de securitybot | geschreven | 19 |
+| [Platform](platform/platform.md) | [samenwerking](platform/samenwerking/samenwerking.md) | SAM | de werkregels voor Claude en Codex, releases en de bestaande documentatie van v1 | geschreven | 21 |
+| [Schil en Home](schil-en-home/schil-en-home.md) | [schil](schil-en-home/schil/schil.md) | SCH | de gedeelde schil: menu, thema, offline-hulp, de stijl en documenten in de huisstijl | geschreven | 51 |
+| [Schil en Home](schil-en-home/schil-en-home.md) | [home](schil-en-home/home/home.md) | HOM | Home in het portaal, het dashboard per sectie, Volgende en kies je dashboard | geschreven | 71 |
+| [Schil en Home](schil-en-home/schil-en-home.md) | [zoeken-en-inbox](schil-en-home/zoeken-en-inbox/zoeken-en-inbox.md) | ZOE | zoeken door alle modules, de inbox en de eigen todo's | geschreven | 36 |
+| [Schil en Home](schil-en-home/schil-en-home.md) | [profiel-en-team](schil-en-home/profiel-en-team/profiel-en-team.md) | PRF | profiel, Team, Je dag, Wie is waar, het kantoorscherm en punten en seizoen | geschreven | 30 |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [uren](uren-en-reizen/uren/uren.md) | URN | uren schrijven, weken, indienen en goedkeuren, de Uren-app | geschreven | 46 |
-| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | uren-mcp | MCP | de team-MCP: de koppeling van Claude voor het team, met zijn groepen tools | niet gestart |  |
+| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [uren-mcp](uren-en-reizen/uren-mcp/uren-mcp.md) | MCP | de team-MCP: de koppeling van Claude voor het team, met zijn groepen tools | geschreven | 68 |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | ritten-en-reiskosten | RIT | ritten, het vertrekadres, de routeberekening en reiskosten | niet gestart |  |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | declaraties | DEC | declaraties en bonnen | niet gestart |  |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | verlof | VRL | verlof, vrije uren en overwerk | niet gestart |  |
@@ -62,4 +62,4 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Marketing](marketing/marketing.md) | marketing-en-content | MKT | de contentagenda en de Content Hub | niet gestart |  |
 | [Alleen de eigenaar (privé)](prive/prive.md) | prive | PRV | Groei, Fit, Verbouwing, Financiën en Strategie | niet gestart |  |
 
-Functionaliteiten in geschreven modules: 46.
+Functionaliteiten in geschreven modules: 596.

@@ -3,9 +3,10 @@
 > **Status:** bezig, fase 1 (in kaart brengen van v1)
 > **Bijgewerkt tot:** 20 december 2026
 
-**Stand:** de inventaris van v1, het sjabloon en de indeling in 55 modules (12 domeinen) staan er. De proefmodule Uren is
-goedgekeurd door Losseny en verdeeld over een map met een bestand per functionaliteit. De overige 54 modules worden parallel
-geschreven.
+**Stand:** 15 van de 55 modules zijn geschreven (heel Platform, heel Schil en Home, Uren en de team-MCP): 596 functionaliteiten in
+800 bestanden. De overige 40 modules zijn niet geschreven; twee rondes met agents zijn op 20 december 2026 afgebroken door de
+gebruikslimiet. Er loopt een proef om één module (`ritten-en-reiskosten`) met het model Opus te schrijven. De uitkomst van de
+mechanische controle staat in [controle/controle.md](controle/controle.md).
 
 **Waarom dit bestand bestaat:** Losseny wil van het DZT-portaal een v2 maken en daarvoor eerst de code van v1 helemaal ontleden
 (gezegd door Losseny, 20 december 2026: *"oke we gaan van dzt portaal een v2 maken. Ik wil de code helemaal ontleden en alle
@@ -39,9 +40,9 @@ functionaliteiten in kaart brengen in docs folder in dzt-portal-v2"*).
 | | 2 | De inventaris uit de code: [inventaris/inventaris.md](inventaris/inventaris.md) | klaar (20 december 2026) |
 | | 3 | Het sjabloon ([aanpak/sjabloon-module.md](aanpak/sjabloon-module.md)) en de indeling ([aanpak/indeling.md](aanpak/indeling.md)) | besloten (20 december 2026) |
 | | 4a | De proefmodule Uren: [modules/uren-en-reizen/uren/uren.md](modules/uren-en-reizen/uren/uren.md) | goedgekeurd door Losseny (20 december 2026) |
-| | 4b | De overige 54 modules: [modules/modules.md](modules/modules.md) | bezig |
+| | 4b | De overige 54 modules: [modules/modules.md](modules/modules.md) | 14 geschreven, 40 niet gestart (20 december 2026) |
 | | 5 | De doorsneden: inloggen en rechten, datamodel, koppelingen, achtergrondtaken, beveiliging, uitrol | niet gestart |
-| | 6 | De controle: elke route, tabel en taak komt in een module terug | niet gestart |
+| | 6 | De controle: elke route, tabel en taak komt in een module terug: [controle/controle.md](controle/controle.md) | script klaar; draait mee bij elke ronde |
 | | 7 | De index: één functionaliteitenlijst met verwijzingen | niet gestart |
 | 2. Verdiepen | | Onderzoek tot op functie en bestand, met de modules als ingang | niet gestart |
 
@@ -68,3 +69,4 @@ Geen open vragen op 20 december 2026.
 - **20 december 2026** (besluiten Losseny, Claude deed het): de map `docs` opgeheven, Uren verdeeld over een map met 46 bestanden voor
   de functionaliteiten en elf voor de onderwerpen, de inventaris verdeeld (routes per map), de indeling als script
   (`scripts/indeling.py`) met `mail/`, `kantoor/` en `werk/` over meer modules verdeeld.
+- **20 december 2026** (Losseny: *"ga verder met een zo'n module af te maken met opus, zodat we kunnen kijken of upus het ook aan kan en we daardoor wat token kunnen sparen. niet gelijk verder gaan naar een ander module"*; Claude deed het): twee rondes met agents, 14 modules erbij; `scripts/controle.py`; proef met Opus op `ritten-en-reiskosten`.
