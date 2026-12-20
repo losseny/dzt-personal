@@ -26,7 +26,7 @@ Niet onderzocht:
 - `klantportaal/login.mjs` en `klantportaal/webauthn.mjs`: de keuring van code-app, herstelcode en passkey waar het tweede slot op leunt.
 - `fit/routes.mjs`: `isFitEigenaar`.
 - `werk/projectdoc.mjs`: `maakKluis`.
-- Of elke regel in de lijsten per adres en per rol nog bij een bestaande route hoort, en of elke route van een schil in de juiste lijst staat.
+- Of elke regel in de lijsten per adres en per rol nog bij een bestaande route hoort en of elke route van een schil in de juiste lijst staat.
 - De toetsen regel voor regel (zie [toetsen](toetsen.md)).
 - De schermen van het portaal, de Uren-app en Werk op een knop Uitloggen of een verwijzing naar `/slot` buiten de zoekopdrachten die in de functionaliteiten staan.
 - `mcp-http.mjs` en hoe de koppeling op afstand de kop van het agent-account zet.

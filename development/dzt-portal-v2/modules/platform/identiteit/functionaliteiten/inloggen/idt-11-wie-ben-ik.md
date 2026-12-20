@@ -2,7 +2,7 @@
 
 **Module:** [Identiteit](../../identiteit.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-- **Wat:** het scherm vraagt aan de server wie er is aangemeld, met welke rol en welke rechten, en welke onderdelen voor dit account aan staan.
+- **Wat:** het scherm vraagt aan de server wie er is aangemeld, met welke rol, welke rechten en welke onderdelen voor dit account aan staan.
 - **Stand in v1:** aan (`server.mjs:654`).
 - **Wie:** iedereen met een account. De route staat in de lijsten van de adressen `uren.`, `service.`, `projecten.` en `sales.` (`server.mjs:239`, `server.mjs:250`, `server.mjs:256`) en van de rollen stagiair, partner, marketing en klant (`server.mjs:327`, `server.mjs:341`, `server.mjs:348`, `server.mjs:357`). Hij staat niet in `LEARNING_PAD` (`server.mjs:233`) en niet in `KANTOORSCHERM_ROUTES` (`server.mjs:364`).
 - **Schermen:** elke schil vraagt het bij de start; onder meer Command (`app.js:197`), de Uren-app (`urenapp/urenapp.js:64`) en Werk (`werk/scherm.js:102`).

@@ -11,7 +11,7 @@
   - Een `Fout` wordt zijn eigen code met `{ fout, ...extra }` (`server.mjs:1647`).
   - Fouten van PostgreSQL op code: `23505` wordt 409 `bestaat al` (met een eigen tekst voor de beperking `factuur_regel_uur_eenmaal`); `23503` wordt 400; `22003`, `22021`, `22P02` en `22P05` worden 400; `55P03` wordt 409; `23514` wordt 409 met `dit ligt vast en kan niet meer veranderen` als de melding op een vaste lijst woorden past en anders `ongeldige waarde` (`server.mjs:1648-1653`).
   - Al het andere wordt 500 `serverfout` (`server.mjs:1660`).
-  - De logregel bij een 500: tijd, methode, het pad zonder zoekdeel waarin een reeks van twintig of meer tekens met een cijfer wordt gemaskeerd, de code of soort van de fout, en de eerste eigen regel uit de stack. De melding gaat alleen mee bij PostgreSQL-klasse 42, een `TypeError` of een `ReferenceError`, tot 300 tekens (`server.mjs:1654-1659`).
+  - De logregel bij een 500: tijd, methode, het pad zonder zoekdeel waarin een reeks van twintig of meer tekens met een cijfer wordt gemaskeerd, de code of soort van de fout en de eerste eigen regel uit de stack. De melding gaat alleen mee bij PostgreSQL-klasse 42, een `TypeError` of een `ReferenceError`, tot 300 tekens (`server.mjs:1654-1659`).
   - Het log is `console.error` en `console.log`; `server.mjs` schrijft zelf geen logbestand.
 - **Gegevens:** geen.
 - **Toets:** verspreid in `toets.mjs` (bijvoorbeeld `toets.mjs:269-270` voor 400 bij een datum of id buiten het bereik).

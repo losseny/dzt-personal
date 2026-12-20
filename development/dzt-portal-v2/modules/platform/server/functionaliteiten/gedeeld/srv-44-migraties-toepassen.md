@@ -2,7 +2,7 @@
 
 **Module:** [server](../../server.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-- **Wat:** `migreer` past de genummerde SQL-bestanden uit `migraties/` één keer toe, elk in een eigen transactie, en houdt bij welke er zijn toegepast. Dit is het mechanisme; de inhoud van de migraties hoort bij module datamodel.
+- **Wat:** `migreer` past de genummerde SQL-bestanden uit `migraties/` één keer toe, elk in een eigen transactie. De functie houdt bij welke er zijn toegepast. Dit is het mechanisme; de inhoud van de migraties hoort bij module datamodel.
 - **Stand in v1:** aan; loopt bij elke start van de server (`server.mjs:1701-1703`).
 - **Wie:** het proces, met de rol `eigenaar`.
 - **Schermen:** geen scherm.

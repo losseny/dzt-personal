@@ -15,7 +15,7 @@
   - Na de upload: `drive.ruimOp`. Mislukt het opruimen, dan telt de kopie toch als gelukt met "opruimen mislukt" in de uitkomst (`backup.mjs:194-198`). Wat op Drive blijft, bepaalt `teWeg` in `drive.mjs:161` (module geheimen-en-koppelingen).
   - Een fout geeft `fout: ...` (hooguit 160 tekens) in `laatste.json`; de lokale back-up blijft geldig, maar de taak meldt `mislukt` en probeert het na een uur opnieuw (`backup.mjs:199-201`, `server.mjs:2405`, `backup.mjs:46`).
 - **Gegevens:** geen tabellen; een bestand op Google Drive.
-- **Toets:** `backup.mjs:344-367` (versleutelen en ontsleutelen, verkeerde zin, beschadigd bestand); `toets.mjs:1511` met een nep-Drive, en `toets.mjs:1560` (een Drive-fout).
+- **Toets:** `backup.mjs:344-367` (versleutelen en ontsleutelen, verkeerde zin, beschadigd bestand); `toets.mjs:1511` met een nep-Drive en `toets.mjs:1560` (een Drive-fout).
 - **Zekerheid:** `[gecontroleerd]`; `drive.mjs` is alleen op de namen van de functies bekeken.
 
 ## Ingangen voor het vervolgonderzoek

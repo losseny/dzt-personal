@@ -1,7 +1,7 @@
 # Module: Beveiliging
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
-**Stand van dit document:** concept.
+**Stand van dit document:** concept. Geschreven in twee gangen: de eerste is afgebroken, de tweede heeft de code opnieuw gelezen, vindplaatsen nagelopen en de bestanden over verschillen, knelpunten en open vragen toegevoegd.
 **Geschreven door:** Claude (subagent), 20 december 2026.
 
 Leeswijzer: een vindplaats is `bestand:regel` in de repo van het portaal op het meetpunt. Zonder map ervoor staat het bestand in
@@ -37,7 +37,7 @@ Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:213
 
 Gelezen, helemaal: `beveiliging/bot.mjs`, `beveiliging/bronnen.mjs`, `beveiliging/match.mjs`, `beveiliging/melding.mjs`, de vier migraties hierboven.
 
-Gelezen, deels: `beveiliging/toets.mjs` (regels 1-40 en de commentaarregels en toelichtingen van de blokken, niet elke bewering); `server.mjs` (213, 250, 316, 1060-1066, 1337-1339, 2186-2200); `werk/scherm.js` (795-803, 1395-1490, 3123, 4995-5006); `portaal/portaal.js` (96-110); `klantportaal/scherm.js` (45-71, 405-420, 752); `klantportaal/routes.mjs` (28, 378-385); `werk/escalatie.mjs` (12-20, 76-81, 101-108, 128-145); `werk/kern.mjs` (17-23); `werk/routes.mjs` (94-106); `klantportaal/smtp.mjs` (66-80, 108-121); `mail/stapel.mjs` (278-294); `klanten/routes.mjs` (392-402); `voortgang/routes.mjs` (57-58, 108); `licentie/licentie.mjs` (330-340); `migraties/1080-inbox.sql` (25-29); `inbox/inbox.js` (18, 60-66); `CLAUDE.md` (3698-3790); `docs/handboek/moduleoverzicht.md` (63).
+Gelezen, deels: `beveiliging/toets.mjs` (regels 1-40 en de commentaarregels en toelichtingen van de blokken, niet elke bewering); `server.mjs` (213, 250, 316, 1060-1066, 1337-1339, 2186-2200); `werk/scherm.js` (795-803, 1395-1490, 3123, 4995-5006); `portaal/portaal.js` (96-110); `klantportaal/scherm.js` (45-71, 405-420, 752); `klantportaal/routes.mjs` (28, 378-385); `werk/escalatie.mjs` (12-20, 76-81, 101-108, 128-145); `werk/kern.mjs` (17-23); `werk/routes.mjs` (94-106); `klantportaal/smtp.mjs` (60-125); `mail/stapel.mjs` (278-294); `klanten/routes.mjs` (392-402); `voortgang/routes.mjs` (57-58, 108); `licentie/licentie.mjs` (330-340); `migraties/1080-inbox.sql` (25-29); `inbox/inbox.js` (18, 60-66); `licentie/licentie.mjs` (322-330); `migraties/007-rechten-runtime-rol.sql` (11-14); `bouwpoort.mjs` (1-8); `werk/toets-escalatie.mjs` (178-183); `CLAUDE.md` (3698-3790); `docs/handboek/moduleoverzicht.md` (63).
 
 Niet gelezen: de inhoud van `beveiliging/fixtures/` (invoer voor de toets); `huisstijl/mail.mjs`, `mail/concepten.mjs`, `mail/gmail-dienst.mjs`, `mail/planblok.mjs`, de route `POST /api/offerteconcept` en `hulp.mjs` (van andere modules, alleen als koppeling genoemd); het plan `plannen/securitybot-14dec.md` (staat niet in de repo, zie `beveiliging/bronnen.mjs:2`).
 

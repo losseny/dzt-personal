@@ -13,7 +13,7 @@
   - Hooguit `TICKETS_MAX` (20) updates per ronde (`beveiliging/bot.mjs:171`).
   - Titel "Nieuwe update: <naam>", hooguit 300 tekens; prioriteit de laagste waarde van de treffers; deadline de vroegste uiterste datum; klant en project alleen ingevuld als de update één klant raakt; bron `beveiliging`; `bronRef` `beveiliging-update:<sleutel>` (`beveiliging/bot.mjs:174-181`).
   - Bestaat er al een ticket met die bron en `bronRef`, dan komt er geen tweede en worden de treffers aan het bestaande gehangen (`werk/routes.mjs:95-98`, `beveiliging/bot.mjs:183`).
-  - De omschrijving noemt wat er moet gebeuren, de meldingen (met "wordt actief misbruikt" waar dat geldt), per klant de apparaten, wie, de uiterste datum en de raming, en een link naar `#beveiliging` in Service (`beveiliging/bot.mjs:194-202`). De apparaten gaan zonder IP-adres naar de tekst (`beveiliging/bot.mjs:173`).
+  - De omschrijving noemt wat er moet gebeuren, de meldingen (met "wordt actief misbruikt" waar dat geldt), per klant de apparaten, wie, de uiterste datum en de raming. Onderaan staat een link naar `#beveiliging` in Service (`beveiliging/bot.mjs:194-202`). De apparaten gaan zonder IP-adres naar de tekst (`beveiliging/bot.mjs:173`).
   - Ticket maken, audit en het bijwerken van de treffers naar de stand `ticket` gaan in één transactie (`beveiliging/bot.mjs:176-186`).
   - Audit `werkitem.nieuw` alleen bij een nieuw ticket, met de sleutel, de bron en de id's van de treffers (`beveiliging/bot.mjs:182`).
   - De server logt alleen de id's van nieuwe tickets (`server.mjs:2196`).

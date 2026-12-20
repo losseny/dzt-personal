@@ -14,7 +14,7 @@
   - Gebruikt door: de upload van de webofferte (`server.mjs:1312`), de klantlogin (`server.mjs:1369`), de offertelink (`server.mjs:1385`), het opleverakkoord (`server.mjs:1395`), de Google-login (`server.mjs:1414`) en het slot van de eigenaar (`server.mjs:1524`).
   - De teller leeft in het proces en is weg na een herstart (`server.mjs:1260`, `server.mjs:1265`).
 - **Gegevens:** geen tabellen.
-- **Toets:** geen toets gevonden in de gelezen kopregels.
+- **Toets:** `toets.mjs:2884-2886` (na twintig pogingen op `/auth/google` vanaf één adres volgt `/?login=te-vaak`). Voor de andere ingangen die de teller gebruiken is in `toets.mjs` geen toets gevonden.
 - **Zekerheid:** `[gecontroleerd]`.
 
 ## Ingangen voor het vervolgonderzoek

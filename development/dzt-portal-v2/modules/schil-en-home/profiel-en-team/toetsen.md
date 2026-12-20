@@ -1,0 +1,17 @@
+# Profiel en team: toetsen
+
+**Module:** [Profiel en team](profiel-en-team.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Toetsbestand | In de keten | Wat het dekt |
+|---|---|---|
+| `profiel/toets.mjs` | ja (`package.json:18`); los met `npm run toets:profiel` (`package.json:95`) | Het eigen profiel (`:27`); lengtes en velden (`:37`); de foto op type en grootte (`:48`); de foto serveren alleen voor het team, met cache (`:65`); foto weghalen door jezelf, niet door een manager, wel door de eigenaar (`:73`); de lijst Team met alleen actieve accounts van het team (`:86`); het stempel in de ranglijst (`:102`) |
+| `seizoen/toets.mjs` | ja (`package.json:18`) | Tickets en de trigger op `klaar_op` (`:26`); zelf gemaakt en binnen een uur dicht (`:36`); een taak uit Linear tegenover zijn projecttaak (`:40`, `:45`); de projecttaak (`:52`); uren en de week op tijd (`:58`, `:63`); Learning (`:71`); de stand (`:77`); de beloning en de moeilijkheid (`:90`); de ronde met het model (`:104`); de wekelijkse melding (`:116`) |
+| `wieiswaar/toets.mjs` | ja (`package.json:18`); los met `npm run toets:wieiswaar` (`package.json:112`) | Puur: bij een klant (`:25`), later vandaag (`:31`), buitenland (`:35`), privé en Bezet (`:40`, `:50`), grijs (`:54`), vrij (`:58`), kantoor en de kantoorwifi (`:64`), VPN (`:70`), de volgorde (`:74`), buiten werktijd (`:77`), Vandaag (`:82`), het sein keuren (`:92`). Met de database: wie elkaar ziet (`:120`), de stagiair (`:129`), zelf op kantoor en uren (`:135`), de bron (`:139`) |
+| `kantoorscherm/toets.mjs` | ja (`package.json:18`); los met `npm run toets:kantoorscherm` (`package.json:55`) | De reistijd (`:10`); de stand uit de agenda: kantoor, vrij, werklocatie, weg, de ochtendafspraak, reisblok, wat niet telt, privé (`:31-76`); zonder agenda en zelf gezet (`:83`); de route met de kring (`:86`); het slot in de router en de route (`:121`); de eigen stand en het board (`:177`); het scherm komt nergens anders (`:204`); geen collega in chat en kring (`:215`) |
+| `learning/toets.mjs` | ja (`package.json:18`); los met `npm run toets:learning` (`package.json:92`) | Je dag per rol (`:1091`, `:1118-1130`); afvinken (`:1135-1137`); nieuws en gelezen (`:1145-1162`); het doel (`:1164-1174`); de watchtower via de echte server (`:1176-1195`) |
+| `portaal/toets.mjs` | ja (`package.json:18`) | Gebruikt `/api/seizoen` en `/api/jedag` in de toetsen van de paden en van de kopie op het toestel (`:5`, `:149-187`) |
+| `werk/toets-partner.mjs` | ja (`package.json:18`); los met `npm run toets:partner` (`package.json:186`) | `/api/seizoen` staat in de lijst van paden die een partner niet krijgt (`:183`) |
+
+Wat de toetsen niet dekken, voor zover te zien in de gelezen kopregels: de schermen zelf in een browser (`portaal/portaal.js`, `app.js`, `werk/scherm.js`, `kantoorscherm/scherm.js`, `kantoorscherm/board.js`), het doorsturen van `#jedag` en `#team` naar het portaal, het beheerscript `wieiswaar/beheer.mjs`, de grens van 600 seinen per uur (niet als kopregel gevonden), `window.dztAvatar`. Er is geen toets met een eigen bestand voor `team/jedag.mjs`; die staat in de toets van Learning.
+
+De toetsbestanden zijn niet regel voor regel gelezen; wat een blok precies beweert is `[onbekend]`. In de toetsen staan namen van medewerkers als vaste invoer (bijvoorbeeld `seizoen/toets.mjs:77`, `profiel/toets.mjs:27`); namen niet overgenomen.

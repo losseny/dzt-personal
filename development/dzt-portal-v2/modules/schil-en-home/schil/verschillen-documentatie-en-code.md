@@ -1,0 +1,24 @@
+# Schil: verschillen tussen documentatie en code
+
+**Module:** [Schil](schil.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Wat de documentatie of het commentaar zegt | Wat de code doet |
+|---|---|
+| Commentaar `dzt-schil.js:896-897`: een groep in het menu is open voor de pagina waar je bent, anders wat je zelf koos, "anders Werk en Sales" | Zonder eigen keuze begint elke groep dicht: `open: stand[groep] ?? false` (`dzt-schil.js:908`); alleen de groep van de huidige pagina, van het eigen menu of van de open sectie gaat open (`dzt-schil.js:915`) |
+| Commentaar `dzt-schil.js:1324` en `dzt-app.css:610-611`: het sectiemenu schuift bij scrollen even uit met de namen | Bij scrollen wordt alleen de huidige sectie gemarkeerd; de namen komen alleen bij aanwijzen of focus (`dzt-schil.js:1364-1368`, `dzt-app.css:626`) |
+| Commentaar `dzt-app.css:636`: `dzt-schil.js` zet `data-licht` bij ten hoogste 4 kernen, ten hoogste 4 GB of minder beweging | De lichte stand is de standaard op elke pagina zonder `data-klant`; alleen `dzt-licht` = `uit` zet hem uit (`dzt-schil.js:43-46`). Het commentaar in `dzt-schil.js:43-44` beschrijft dit wel |
+| Commentaar `dzt-schil.js:652-653`: op het portaal staan Home, Uren, Service, Projecten en Learning onder één menu | `MODULES` bevat ook Dev, Sales, Bedrijf, Marketing, Mail, Concepten, Notities, Ritten en bonnen, Team, Wie is waar, Chat, Werknemers en de onderdelen van de eigenaar (`dzt-schil.js:664-691`) |
+| `dzt-schil.js:684` bevat de regel voor `/kies` (Kies je dashboard) en `MENU_ICOON` heeft er een icoon voor (`dzt-schil.js:856`); `CLAUDE.md:3530-3533` noemt Kies je dashboard bij de tegels die `dztSecties` bepaalt | De regel staat achter `//` op dezelfde regel als de regel van Chat en is dus commentaar; `/kies` staat niet in het menu en niet in de uitkomst van `dztSecties` (`dzt-schil.js:684`, `dzt-schil.js:693-694`) |
+| `docs/ARCHITECTURE.md:53`: `dzt-schil.js` laadt op elke pagina voor de app | Drie pagina's met `dzt-app.css` laden het script niet: `kantoorscherm/scherm.html`, `oplevering/akkoord.html` en `webofferte/link.html` (zoeken op `dzt-schil.js` in de HTML-bestanden) |
+| `huisstijl/routes.mjs:12` en `CLAUDE.md:3501`: de kring is iedereen behalve agent, finance, partner of klant | `inKring` sluit ook de rollen marketing en kantoorscherm uit (`hulp.mjs:13-14`) |
+| `huisstijl/routes.mjs:2-3`: de routes "bestaan ook op portal.dztechnologies.dev" | In `PORTAAL_PAD` staat alleen `stijldocumenten`; `/api/huisstijl` en `/api/stijlmail` staan er niet in (`server.mjs:267`). Volgens het commentaar bij die lijst is wat er niet in staat op dat adres voor elke andere rol dan de eigenaar 404 (`server.mjs:262-265`) |
+| `migraties/1340-mcp-stijl.sql:24`: de kolom `via_claude` met de standaard `true` | De `INSERT` vult de kolom niet (`huisstijl/routes.mjs:134-137`), dus elke rij krijgt `true`, ook bij een verzoek zonder `via_claude`. De echte waarde staat alleen in de audit (`huisstijl/routes.mjs:138`) |
+| `CLAUDE.md:3517`: de audit `stijl.document` bevat versie, groen, soort en lezer | Ook `via_claude` (`huisstijl/routes.mjs:138`) |
+| `huisstijl/regels.md:6-7`: de opbouw heeft "vier cijfers" | De keuring staat 2 tot 4 cijfers toe of geen (`huisstijl/document.mjs:58-59`); het commentaar in `huisstijl/document.mjs:5` zegt "hooguit vier" |
+| `huisstijl/regels.md:16`: nooit "24/7-support" | De keuring weigert elke tekst met `24/7` of `24x7`, ook zonder het woord support (`huisstijl/document.mjs:147`) |
+| `huisstijl/regels.md:18`: altijd een PDF maken en die zelf nakijken met headless Chrome | De server kijkt de PDF na met `controle.py` (PyMuPDF) op drie punten (`huisstijl/routes.mjs:130`, `huisstijl/controle.py:10-12`); lukt dat niet, dan zegt het antwoord dat de PDF zelf nagekeken moet worden (`huisstijl/routes.mjs:60`) |
+| `huisstijl/bron.json:2` en `dzt-schil.js:24`: `dzt-app.css` is een vaste kopie van `dzt-style` | Het bestand bevat onderdelen die alleen het portaal heeft, zoals het portaalmenu, het zoekvenster en de check-in (`dzt-app.css:383`, `dzt-app.css:432`, `dzt-app.css:685`). Of die regels ook zo in `dzt-style` staan is hier niet te zien; de toets eist dat de sha256 gelijk is (`huisstijl/toets.mjs:22`) `[onbekend]` |
+| `dzt-app.css:3`: één bestand voor Command, Learning, Werk, Uren en Sales | Gekoppeld in 25 HTML-bestanden, ook het klantportaal, de inlogpagina, Marketing, het kantoorscherm en de webofferte (zoeken op `dzt-app.css`) |
+| De inventaris ([inventaris/vlaggen.md](../../../inventaris/vlaggen.md)) noemt `mcp.stijl` als "niet gevonden in code" | De sleutel staat in `urenmcp/mcp.mjs:70` en `huisstijl/stijl-cli.mjs:10` |
+
+Niet als verschil gevonden in de gelezen secties: `CLAUDE.md:2255-2400` (het portaal offline, fase 2) komt op de gelezen punten overeen met `dztOffline` en `schilwerker.js`; `CLAUDE.md:3490-3522` (de groep stijl) komt op de overige punten overeen met `huisstijl/`.

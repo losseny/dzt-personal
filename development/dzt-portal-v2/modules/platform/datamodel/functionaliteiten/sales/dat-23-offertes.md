@@ -19,7 +19,7 @@
   - De standaardwaarde van de kolom `onze_referentie` bevat een naam en een e-mailadres (`migraties/001-basis.sql:125-126`; namen niet overgenomen).
 - **Gegevens:** 6 tabellen; zie de tabel hieronder. Gebruikt volgens de inventaris door: (root), acquisitie, beveiliging, dag, financien, kantoor, ketens, klanten, klantportaal, licentie, mail, ontvangst, oplevering, opvolgen, orders, pakbon, po, regels, salesapp, salesdb, scherm, scripts, urenmcp, vraagdzt, webofferte, werk, zoek.
 - **Toets:** `toets.mjs:37-70` past alle migraties toe op een database uit de eerste fase. De regels van deze groep worden verder getoetst in de toetsen van de modules die de tabellen gebruiken; die zijn hier niet gelezen.
-- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/001-basis.sql` (helemaal); `migraties/005-offerteversies.sql` (helemaal); `migraties/604-offerte-import-verwijderen.sql:1-46`; `migraties/1012-offerte-import-terug.sql:1-22`; `migraties/1013-termijnen-en-verwijderen.sql:20-62`; `migraties/1280-offerte-kans-koppelen.sql:5-22`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
+- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/001-basis.sql` (helemaal); `migraties/005-offerteversies.sql` (helemaal); `migraties/604-offerte-import-verwijderen.sql:1-44`; `migraties/1012-offerte-import-terug.sql:1-22`; `migraties/1013-termijnen-en-verwijderen.sql:20-61`; `migraties/1280-offerte-kans-koppelen.sql:5-22`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
 
 ## Tabellen
 

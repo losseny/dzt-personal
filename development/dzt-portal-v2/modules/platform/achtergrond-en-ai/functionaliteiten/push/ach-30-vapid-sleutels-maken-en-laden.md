@@ -11,7 +11,7 @@
   - Het paar is een sleutel op de kromme `prime256v1`; de publieke sleutel als base64url van 65 bytes, de geheime sleutel als base64 (`push.mjs:31-33`).
   - De opdracht `push` maakt geen nieuw paar als er al een geheim `vapid` is (`scripts/mail.mjs:52-53`).
   - De server leest het geheim `vapid` als JSON; bij een fout of zonder geheim is de waarde leeg (`server.mjs:1728`).
-  - De server geeft de routes `push: { publiek, vapid, contact }` mee met het e-mailadres van de eigenaar als contact, en geeft `vapid` aan de rondes die pushen (`server.mjs:1767`, `server.mjs:1907`).
+  - De server geeft de routes `push: { publiek, vapid, contact }` mee met het e-mailadres van de eigenaar als contact en geeft `vapid` aan de rondes die pushen (`server.mjs:1767`, `server.mjs:1907`).
 - **Gegevens:** het geheim `vapid` in de geheimenstore; geen tabel.
 - **Toets:** de toetsen maken een eigen paar met `maakVapidSleutels` (`mail/toets.mjs:1034`, `locatie/toets.mjs:250`, `fit/toets.mjs:128`, `learning/toets.mjs:782`, `meldingen/toets.mjs:22`).
 - **Zekerheid:** `[gecontroleerd]`. `geheimen.mjs` is niet gelezen; of er in productie sleutels zijn is `[onbekend]`.

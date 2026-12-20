@@ -9,8 +9,8 @@
 - **Routes, functie of taak:** `POST /api/eigenaarslot/vergrendel` (`eigenaarslot/slot.mjs:213-218`). De route loopt via `route` (`eigenaarslot/slot.mjs:240-245`) en de doorgang in `server.mjs:1516-1529`.
 - **Regels:** Alleen de ontgrendeling van het cookie van deze aanvraag wordt verwijderd (`eigenaarslot/slot.mjs:214-215`); het cookie wordt gewist (`eigenaarslot/slot.mjs:217`). Ontgrendelingen op andere toestellen of adressen blijven staan. Audit `eigenaarslot.vergrendeld` (`eigenaarslot/slot.mjs:216`). De route vraagt geen ontgrendeling.
 - **Gegevens:** schrijft `eigenaar_ontgrendeling` (verwijderen), `audit_event`.
-- **Toets:** geen toets op deze route gevonden in de gelezen regels van `eigenaarslot/toets.mjs`.
-- **Zekerheid:** `[gecontroleerd]` voor de code; de dekking in de toets is `[onbekend]`.
+- **Toets:** `eigenaarslot/toets.mjs:140-141` (na vergrendelen geeft dezelfde aanvraag met hetzelfde cookie 401).
+- **Zekerheid:** `[gecontroleerd]`.
 
 ## Ingangen voor het vervolgonderzoek
 

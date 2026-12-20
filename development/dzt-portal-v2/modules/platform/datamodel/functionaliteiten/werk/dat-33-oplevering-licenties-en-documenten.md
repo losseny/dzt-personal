@@ -15,7 +15,7 @@
   - De vlag `oplevering.akkoord.mail` begint op uit (`migraties/1290-oplevering-akkoord.sql:64-66`).
 - **Gegevens:** 13 tabellen; zie de tabel hieronder. Gebruikt volgens de inventaris door: documenten, huisstijl, klanten, klantportaal, licentie, mail, oplevering, scripts, werk.
 - **Toets:** `toets.mjs:37-70` past alle migraties toe op een database uit de eerste fase. De regels van deze groep worden verder getoetst in de toetsen van de modules die de tabellen gebruiken; die zijn hier niet gelezen.
-- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/1290-oplevering-akkoord.sql:56-74`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
+- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/1290-oplevering-akkoord.sql:56-73`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
 
 ## Tabellen
 

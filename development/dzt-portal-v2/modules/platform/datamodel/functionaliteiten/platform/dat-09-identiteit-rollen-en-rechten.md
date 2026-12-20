@@ -20,7 +20,7 @@
   - De tabel `sessie` kreeg twee indexen op de verlooptijden (`migraties/1352-verbeterpunten-migraties-3.sql:6-7`).
 - **Gegevens:** 9 tabellen; zie de tabel hieronder. Gebruikt volgens de inventaris door: (root), beveiliging, eigenaarslot, klantportaal, scripts, urenmcp, verslag, werk.
 - **Toets:** `toets.mjs:37-70` past alle migraties toe op een database uit de eerste fase. De regels van deze groep worden verder getoetst in de toetsen van de modules die de tabellen gebruiken; die zijn hier niet gelezen.
-- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/003-identiteit-en-rechten.sql` (helemaal); `migraties/018-toegang-per-persoon.sql` (helemaal); `migraties/1530-eigenaar-slot.sql:1-50`; `migraties/1560-techlead-rechten.sql:1-31`; `migraties/1190-mcp-limieten.sql:1-23`; `migraties/1014-rollen-team.sql:1-8`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
+- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/003-identiteit-en-rechten.sql` (helemaal); `migraties/018-toegang-per-persoon.sql` (helemaal); `migraties/1530-eigenaar-slot.sql:1-49`; `migraties/1560-techlead-rechten.sql:1-31`; `migraties/1190-mcp-limieten.sql:1-23`; `migraties/1014-rollen-team.sql:1-8`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
 
 ## Tabellen
 

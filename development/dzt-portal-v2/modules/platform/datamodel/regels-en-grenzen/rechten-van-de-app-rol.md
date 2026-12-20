@@ -2,7 +2,7 @@
 
 **Module:** [Datamodel](../datamodel.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-**Hoe afgeleid:** een telling over alle migraties op volgorde van nummer. Een tabel in het schema `public` begint met lezen, toevoegen, wijzigen en wissen (de standaardrechten uit `migraties/007-rechten-runtime-rol.sql:8-12`); een tabel in een ander schema begint zonder rechten. Daarna zijn alle `GRANT … TO dzt_uren` en `REVOKE … FROM dzt_uren` op tabellen toegepast. Niet meegeteld: rechten op reeksen en functies, `TRUNCATE`, en een `GRANT` die met `EXECUTE format` wordt opgebouwd. De blokken met rechten draaien alleen als de rol `dzt_uren` bestaat. De stand in productie is `[onbekend]`: `migraties/1560-techlead-rechten.sql:2-4` beschrijft dat er in productie rechtstreeks is gewijzigd (daar ging het om rijen in `rol_permissie`).
+**Hoe afgeleid:** een telling over alle migraties op volgorde van nummer. Een tabel in het schema `public` begint met lezen, toevoegen, wijzigen en wissen (de standaardrechten uit `migraties/007-rechten-runtime-rol.sql:8-12`); een tabel in een ander schema begint zonder rechten. Daarna zijn alle `GRANT … TO dzt_uren` en `REVOKE … FROM dzt_uren` op tabellen toegepast. Niet meegeteld: rechten op reeksen en functies; `TRUNCATE`; een `GRANT` die met `EXECUTE format` wordt opgebouwd. De blokken met rechten draaien alleen als de rol `dzt_uren` bestaat. De stand in productie is `[onbekend]`: `migraties/1560-techlead-rechten.sql:2-4` beschrijft dat er in productie rechtstreeks is gewijzigd (daar ging het om rijen in `rol_permissie`).
 
 | Rechten van `dzt_uren` | Aantal tabellen |
 |---|---|

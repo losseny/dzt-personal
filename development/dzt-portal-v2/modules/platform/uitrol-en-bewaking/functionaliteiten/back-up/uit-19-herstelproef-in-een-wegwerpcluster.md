@@ -2,7 +2,7 @@
 
 **Module:** [Uitrol en bewaking](../../uitrol-en-bewaking.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-- **Wat:** `herstelproef.mjs` zet een back-up terug in een tijdelijk PostgreSQL-cluster, nooit over de echte database, en controleert of de inhoud bruikbaar is. De uitkomst is een lijst regels met `ok` of `FAIL` en de zin `HERSTEL BRUIKBAAR` of `HERSTEL NIET IN ORDE`.
+- **Wat:** `herstelproef.mjs` zet een back-up terug in een tijdelijk PostgreSQL-cluster (nooit over de echte database) en controleert of de inhoud bruikbaar is. De uitkomst is een lijst regels met `ok` of `FAIL` en de zin `HERSTEL BRUIKBAAR` of `HERSTEL NIET IN ORDE`.
 - **Stand in v1:** aan.
 - **Wie:** wie een terminal heeft; niet achter het slot op productie (geen `eisProductie` in `herstelproef.mjs`). `npm run herstelproef` begint met `backup.mjs --nu`, dat wel achter het slot staat.
 - **Schermen:** geen scherm; `npm run herstelproef`, `npm run herstelproef:drive`, `node herstelproef.mjs --bestand <dump of .enc>` (`package.json:41-42`, `herstelproef.mjs:9-11`).

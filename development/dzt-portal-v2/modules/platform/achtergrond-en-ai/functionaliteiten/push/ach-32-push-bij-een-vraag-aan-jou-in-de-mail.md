@@ -10,7 +10,7 @@
 - **Regels:**
   - Zonder VAPID-sleutels of met de vlag uit: `uit`. In de stille uren: `stil` (`push.mjs:118-119`).
   - Staan er vandaag (Nederlandse tijd) al 12 of meer rijen in `push_bericht`, dan `budget_op`. De telling is over alle personen en alle soorten samen (`push.mjs:16`, `push.mjs:121-123`).
-  - Per ronde hooguit 3 gesprekken, en niet meer dan wat er van de 12 over is (`push.mjs:16`, `push.mjs:145`).
+  - Per ronde hooguit 3 gesprekken en niet meer dan wat er van de 12 over is (`push.mjs:16`, `push.mjs:145`).
   - Een gesprek telt als: de weging een vraag heeft, niet als prive is gemarkeerd, niet vergeten is, hooguit 12 uur oud is en bij de huidige versie van het gesprek hoort (`push.mjs:126`, `push.mjs:132`).
   - Niet als het gesprek voor die persoon in de bak `spam` zit of klaar is, als het laatste binnengekomen bericht door hem gelezen is, als het in Gmail niet meer ongelezen is, als er daarna een uitgaand bericht is of als de mailbox alleen in Cc staat (`push.mjs:133-139`).
   - Niet als er voor die persoon, dat gesprek en die versie al een rij in `push_bericht` is (`push.mjs:140`).

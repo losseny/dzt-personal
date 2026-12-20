@@ -20,7 +20,7 @@
   - De view `seizoen_punt` is vijf keer gedefinieerd (`migraties/1086-seizoen.sql:29`, `migraties/1110-seizoen-learning.sql:4`, `migraties/1137-stagepool.sql:32`, `migraties/1151-projectstap-enige-taak.sql:34`, `migraties/1223-checkin.sql:20`). De app-rol mag hem lezen (`migraties/1086-seizoen.sql:63`).
 - **Gegevens:** 18 tabellen; zie de tabel hieronder. Gebruikt volgens de inventaris door: (root), hr, kantoor, learning, scripts, seizoen, team.
 - **Toets:** `toets.mjs:37-70` past alle migraties toe op een database uit de eerste fase. De regels van deze groep worden verder getoetst in de toetsen van de modules die de tabellen gebruiken; die zijn hier niet gelezen.
-- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/961-learning.sql:1-42` en `:138-185`; `migraties/995-dagplan.sql:36-40`; `migraties/1086-seizoen.sql:59-66`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
+- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/961-learning.sql:1-42` en `:138-185`; `migraties/995-dagplan.sql:36-40`; `migraties/1086-seizoen.sql:59-64`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
 
 ## Tabellen
 

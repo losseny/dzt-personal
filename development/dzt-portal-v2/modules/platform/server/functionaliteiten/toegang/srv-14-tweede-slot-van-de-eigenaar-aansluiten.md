@@ -2,7 +2,7 @@
 
 **Module:** [server](../../server.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-- **Wat:** de server sluit het tweede slot van de eigenaar aan op elk verzoek: de ontgrendelpagina met haar routes, en de poort die bepaalt of het account van de eigenaar als eigenaar of als gewone medewerker verdergaat. Het slot zelf staat in `eigenaarslot/slot.mjs` (module identiteit).
+- **Wat:** de server sluit het tweede slot van de eigenaar aan op elk verzoek: de ontgrendelpagina met haar routes en de poort die bepaalt of het account van de eigenaar als eigenaar of als gewone medewerker verdergaat. Het slot zelf staat in `eigenaarslot/slot.mjs` (module identiteit).
 - **Stand in v1:** `[onbekend]` in welke stand het slot staat (uit, schaduw of aan); `server.mjs` handelt `slot.dicht` en `slot.schaduw` af zoals `eigenaarSlot.poort` ze teruggeeft (`server.mjs:1530-1540`).
 - **Wie:** alleen het account van de eigenaar, niet lokaal, niet de koppeling en niet op `KLANT` (`server.mjs:1517`).
 - **Schermen:** `/slot` (`eigenaarslot/slot.html`) en `/eigenaarslot.js` (`server.mjs:1518-1519`).

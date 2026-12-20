@@ -2,7 +2,7 @@
 
 **Module:** [Uitrol en bewaking](../../uitrol-en-bewaking.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-- **Wat:** `node backup.mjs --nu` maakt meteen een back-up, met dezelfde stappen als de taak (UIT-12, UIT-14, UIT-15, UIT-16), en toont de uitkomst.
+- **Wat:** `node backup.mjs --nu` maakt meteen een back-up, met dezelfde stappen als de taak (UIT-12, UIT-14, UIT-15, UIT-16). Daarna toont het de uitkomst.
 - **Stand in v1:** aan.
 - **Wie:** wie een terminal heeft in de productiemap, of elders met `UREN_PG`; achter het slot in de gewone vorm (`backup.mjs:285`).
 - **Schermen:** geen scherm; `npm run backup` (`package.json:26`); ook een stap in `uitrollen`, `bijwerken` en `herstelproef` (`package.json:8`, `package.json:13`, `package.json:41`).

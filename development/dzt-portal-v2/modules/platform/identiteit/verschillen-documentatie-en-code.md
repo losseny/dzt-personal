@@ -18,7 +18,7 @@
 | Kop van `server.mjs:2-3`: van buiten alleen via de tunnel op `uren.` met Access | De server kent negen publieke hostnamen (`server.mjs:226-273`, `server.mjs:356`) en een tweede luisteraar voor de eigen voordeur van `mijn.` (`server.mjs:1793-1800`) |
 | Kop van `server.mjs:5`: identiteit is Access of lokaal | Ook de eigen sessie en het agent-account (`server.mjs:422`, `server.mjs:1486`) |
 | `migraties/1196-kantoorscherm.sql:3`: de router laat de rol kantoorscherm alleen `GET /api/kantoorscherm` door | `KANTOORSCHERM_ROUTES` bevat alleen `GET /api/dashboard` (`server.mjs:364`) |
-| `eigenaarslot/slot.mjs:10`: zonder ontgrendeling vallen geld, Sales, HR, mail, beheer en `cc.eigenaar` weg | `SLOT_RECHT` haalt elk recht weg dat begint met `cc.`, en ook `amex.`, `product.`, `koppeling.` en `audit.` (`eigenaarslot/slot.mjs:32`); het commentaar op `eigenaarslot/slot.mjs:30-31` noemt de audit wel |
+| `eigenaarslot/slot.mjs:10`: zonder ontgrendeling vallen geld, Sales, HR, mail, beheer en `cc.eigenaar` weg | `SLOT_RECHT` haalt elk recht weg dat begint met `cc.` en ook `amex.`, `product.`, `koppeling.` en `audit.` (`eigenaarslot/slot.mjs:32`); het commentaar op `eigenaarslot/slot.mjs:30-31` noemt de audit wel |
 | `google-login.mjs:6`: eerste keer koppelen op e-mail, daarna wint de `sub` | Komt overeen (`google-login.mjs:76-78`). Geen verschil |
 | `migraties/951-scherm.sql:16-17` en `server.mjs:370`: Beheer, Actief is de schakelaar van het agent-account | Het scherm heet in de code Accounts onder Instellingen (`app.js:574`, `app.js:3127`); het vinkje Actief staat in het venster van een account (`app.js:2934`) |
 

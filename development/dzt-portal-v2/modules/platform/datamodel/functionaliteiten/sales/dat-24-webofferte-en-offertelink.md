@@ -15,7 +15,7 @@
   - Een opmerking en een besluit hebben een gebruiker of een link als afzender (`migraties/1320-offerte-link.sql:44-46`).
 - **Gegevens:** 12 tabellen; zie de tabel hieronder. Gebruikt volgens de inventaris door: klantportaal, webofferte.
 - **Toets:** `toets.mjs:37-70` past alle migraties toe op een database uit de eerste fase. De regels van deze groep worden verder getoetst in de toetsen van de modules die de tabellen gebruiken; die zijn hier niet gelezen.
-- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/1232-webofferte.sql:72-104`; `migraties/1320-offerte-link.sql:44-62`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
+- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/1232-webofferte.sql:72-103`; `migraties/1320-offerte-link.sql:44-61`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
 
 ## Tabellen
 

@@ -7,7 +7,7 @@
 - **Wie:** de rol stagiair.
 - **Schermen:** geen eigen scherm.
 - **Routes, functie of taak:** geen route; `stagiairMag` (`server.mjs:337`) met `STAGIAIR_ROUTES` (`server.mjs:327-336`), toegepast in `server.mjs:1589`.
-- **Regels:** Het slot geldt niet op `learning.`, `uren.`, `service.`, `projecten.` en `portal.`; daar geldt de lijst van het adres (`server.mjs:1589`). Toegestaan zijn de paden van Learning (`LEARNING_PAD`, en met `GET` `LEARNING_SCHIL`) en de regels in `STAGIAIR_ROUTES` (`server.mjs:337`). Een `GET` op een bestand uit `STATISCH` blijft mogelijk (`server.mjs:1589`). De routes zelf kijken daarnaast naar de rechten van de rol (`server.mjs:326`). Wat er in de lijst staat, hoort bij de modules van die routes.
+- **Regels:** Het slot geldt niet op `learning.`, `uren.`, `service.`, `projecten.` en `portal.`; daar geldt de lijst van het adres (`server.mjs:1589`). Toegestaan zijn de paden van Learning (`LEARNING_PAD` en met `GET` `LEARNING_SCHIL`) en de regels in `STAGIAIR_ROUTES` (`server.mjs:337`). Een `GET` op een bestand uit `STATISCH` blijft mogelijk (`server.mjs:1589`). De routes zelf kijken daarnaast naar de rechten van de rol (`server.mjs:326`). Wat er in de lijst staat, hoort bij de modules van die routes.
 - **Gegevens:** geen.
 - **Toets:** `learning/toets.mjs` gebruikt de rol (niet regel voor regel gelezen); een toets op `stagiairMag` zelf is niet opgezocht.
 - **Zekerheid:** `[gecontroleerd]` voor het slot; de dekking in de toetsen is `[onbekend]`.

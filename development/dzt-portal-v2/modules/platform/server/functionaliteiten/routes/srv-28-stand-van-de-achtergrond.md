@@ -13,7 +13,7 @@
   - `gmail`: per mailbox het adres, de status, het laatste succes, de foutcode en het aantal mislukkingen (`server.mjs:692-693`).
   - `hartslag`: alleen met de vlag `cc.triage` aan (`server.mjs:694`).
 - **Gegevens:** leest `mailboxes`, `gmail_connections`, `gmail_sync_state`, `feature_flag`.
-- **Toets:** geen toets van deze route gevonden in de gelezen kopregels; het register zelf heeft `achtergrond.mjs --toets`.
+- **Toets:** `toets.mjs:331-334` (een ander dan de eigenaar krijgt 403; het antwoord heeft `taken`, `gmail`, `backup` en `hartslag`). Het register zelf heeft `achtergrond.mjs --toets`.
 - **Zekerheid:** `[gecontroleerd]`. De inhoud van `achtergrond.lijst()`, `laatsteBackup()` en `hartslag()` hoort bij andere modules.
 
 ## Ingangen voor het vervolgonderzoek

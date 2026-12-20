@@ -20,7 +20,7 @@
   - `exact_bestemming` en `exact_verzending` hebben in de inventaris geen gebruik in de code; `CLAUDE.md:1135-1136` zegt dat niemand ze nog leest of schrijft.
 - **Gegevens:** 9 tabellen; zie de tabel hieronder. Gebruikt volgens de inventaris door: (root), financien, inkoop, klanten, klantportaal, orders, po, scripts, urenmcp, werk, zoek.
 - **Toets:** `toets.mjs:37-70` past alle migraties toe op een database uit de eerste fase. De regels van deze groep worden verder getoetst in de toetsen van de modules die de tabellen gebruiken; die zijn hier niet gelezen.
-- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/011-facturen.sql:1-22` en `:70-112`; `migraties/015-factuur-mail-betaling.sql:8-30`; `migraties/1375-harvest-betaald-portaal.sql:1-45`; `migraties/801-exact.sql` (helemaal); `migraties/1013-termijnen-en-verwijderen.sql:20-62`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
+- **Zekerheid:** `[gecontroleerd]`. Gelezen: `migraties/011-facturen.sql:1-22` en `:70-112`; `migraties/015-factuur-mail-betaling.sql:8-30`; `migraties/1375-harvest-betaald-portaal.sql:1-40`; `migraties/801-exact.sql` (helemaal); `migraties/1013-termijnen-en-verwijderen.sql:20-61`. De overige migraties van deze groep zijn alleen op de genoemde regels gelezen; tabellen, kolommen, rechten, triggers en unieke indexen komen uit een telling over alle migraties.
 
 ## Tabellen
 
