@@ -1,0 +1,121 @@
+# MCP-tools (de koppeling met Claude)
+
+**Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (2026-12-20 10:19).
+
+**Hoe gemaakt:** `scripts/inventaris.py`, alleen tellen en zoeken. Patroon: `registerTool('naam'` in een `.mjs`-bestand dat geen toets is.
+
+**Zekerheid:** wat hier staat, staat zo in de code `[gecontroleerd]`. Of de lijst volledig is, hangt af van het patroon: wat anders is geschreven, ontbreekt `[onbekend]`.
+
+Aantal tools: **109**.
+
+| Tool | Waar |
+|---|---|
+| `scherm_toon` | `mcp-tools.mjs:78` |
+| `dag_lezen` | `mcp-tools.mjs:90` |
+| `open_lezen` | `mcp-tools.mjs:101` |
+| `dashboard_lezen` | `mcp-tools.mjs:112` |
+| `concepten_lezen` | `mcp-tools.mjs:122` |
+| `concept_maken` | `mcp-tools.mjs:137` |
+| `concept_aanpassen` | `mcp-tools.mjs:172` |
+| `todo_maken` | `mcp-tools.mjs:192` |
+| `todo_lezen` | `mcp-tools.mjs:212` |
+| `klant_lezen` | `mcp-tools.mjs:220` |
+| `klant_feiten` | `mcp-tools.mjs:237` |
+| `klant_bijwerken` | `mcp-tools.mjs:257` |
+| `contact_opslaan` | `mcp-tools.mjs:268` |
+| `ketenstappen_lezen` | `mcp-tools.mjs:276` |
+| `mail_zoeken` | `mcp-tools.mjs:283` |
+| `gesprek_lezen` | `mcp-tools.mjs:292` |
+| `gesprek_koppelen` | `mcp-tools.mjs:298` |
+| `todo_ongedaan` | `mcp-tools.mjs:304` |
+| `todo_status` | `mcp-tools.mjs:309` |
+| `project_status` | `mcp-tools.mjs:325` |
+| `orders_lezen` | `mcp-tools.mjs:340` |
+| `order_po_koppelen` | `mcp-tools.mjs:358` |
+| `offerte_akkoord` | `mcp-tools.mjs:372` |
+| `offerte_webversie` | `mcp-tools.mjs:394` |
+| `board_tips` | `mcp-tools.mjs:406` |
+| `learning_status` | `mcp-tools.mjs:416` |
+| `leg_vast` | `mcp-tools.mjs:425` |
+| `groei_lezen` | `mcp-tools.mjs:474` |
+| `groei_vinken` | `mcp-tools.mjs:486` |
+| `groei_stap_klaar` | `mcp-tools.mjs:497` |
+| `groei_punt_toevoegen` | `mcp-tools.mjs:506` |
+| `leren_stuk_lezen` | `mcp-tools.mjs:517` |
+| `financien_lezen` | `mcp-tools.mjs:543` |
+| `begroting_zet` | `mcp-tools.mjs:556` |
+| `strategie_lezen` | `mcp-tools.mjs:572` |
+| `strategie_vastleggen` | `mcp-tools.mjs:587` |
+| `chat_groepen` | `mcp-tools.mjs:618` |
+| `chat_lezen` | `mcp-tools.mjs:627` |
+| `hr_lezen` | `mcp-tools.mjs:653` |
+| `hr_schrijven` | `mcp-tools.mjs:670` |
+| `uren_projecten` | `mcp.mjs:53` |
+| `uren_lezen` | `mcp.mjs:69` |
+| `uren_overzicht` | `mcp.mjs:77` |
+| `uren_schrijven` | `mcp.mjs:82` |
+| `offerte_opstellen` | `mcp.mjs:99` |
+| `offerte_producten` | `mcp.mjs:144` |
+| `offerte_importeren` | `mcp.mjs:171` |
+| `rapport_opslaan` | `mcp.mjs:216` |
+| `notities_zoeken` | `mcp.mjs:247` |
+| `notitie_schrijven` | `mcp.mjs:258` |
+| `mijn_projecten` | `urenmcp/mcp.mjs:1069` |
+| `mijn_week_lezen` | `urenmcp/mcp.mjs:1072` |
+| `uren_schrijven` | `urenmcp/mcp.mjs:1076` |
+| `uur_wijzigen` | `urenmcp/mcp.mjs:1087` |
+| `reis_schrijven` | `urenmcp/mcp.mjs:1092` |
+| `mijn_werk` | `urenmcp/mcp.mjs:1117` |
+| `dashboard_lezen` | `urenmcp/mcp.mjs:1121` |
+| `takenlijst_lezen` | `urenmcp/mcp.mjs:1126` |
+| `takenlijst_afvinken` | `urenmcp/mcp.mjs:1131` |
+| `werk_zoeken` | `urenmcp/mcp.mjs:1136` |
+| `werk_lezen` | `urenmcp/mcp.mjs:1141` |
+| `werk_bijwerken` | `urenmcp/mcp.mjs:1146` |
+| `werk_opmerking` | `urenmcp/mcp.mjs:1162` |
+| `ticket_mail_voorbereiden` | `urenmcp/mcp.mjs:1168` |
+| `ticket_maken` | `urenmcp/mcp.mjs:1173` |
+| `project_taken` | `urenmcp/mcp.mjs:1179` |
+| `taak_aanmaken` | `urenmcp/mcp.mjs:1186` |
+| `taak_bijwerken` | `urenmcp/mcp.mjs:1199` |
+| `ticket_naar_sales` | `urenmcp/mcp.mjs:1210` |
+| `po_maken` | `urenmcp/mcp.mjs:1216` |
+| `po_lezen` | `urenmcp/mcp.mjs:1226` |
+| `project_lezen` | `urenmcp/mcp.mjs:1235` |
+| `project_bijwerken` | `urenmcp/mcp.mjs:1240` |
+| `documentatie_lezen` | `urenmcp/mcp.mjs:1255` |
+| `documentatie_bijwerken` | `urenmcp/mcp.mjs:1260` |
+| `project_notitie` | `urenmcp/mcp.mjs:1266` |
+| `document_koppelen` | `urenmcp/mcp.mjs:1277` |
+| `project_documenten` | `urenmcp/mcp.mjs:1285` |
+| `document_bijwerken` | `urenmcp/mcp.mjs:1289` |
+| `kennis_zoeken` | `urenmcp/mcp.mjs:1295` |
+| `kennis_onderhoud` | `urenmcp/mcp.mjs:1302` |
+| `kennis_aanpassen` | `urenmcp/mcp.mjs:1308` |
+| `kennis_schrijven` | `urenmcp/mcp.mjs:1314` |
+| `kennis_bijlagen` | `urenmcp/mcp.mjs:1327` |
+| `kennis_bijlage_lezen` | `urenmcp/mcp.mjs:1331` |
+| `kennis_bijlage_toevoegen` | `urenmcp/mcp.mjs:1336` |
+| `offerte_producten` | `urenmcp/mcp.mjs:1346` |
+| `offerte_opstellen` | `urenmcp/mcp.mjs:1353` |
+| `offerte_lezen` | `urenmcp/mcp.mjs:1377` |
+| `offerte_webversie_voorbereiden` | `urenmcp/mcp.mjs:1383` |
+| `offerte_webversie_publiceren` | `urenmcp/mcp.mjs:1389` |
+| `klanten_lijst` | `urenmcp/mcp.mjs:1396` |
+| `klant_feiten` | `urenmcp/mcp.mjs:1400` |
+| `klant_kaart` | `urenmcp/mcp.mjs:1406` |
+| `klant_aanmaken` | `urenmcp/mcp.mjs:1412` |
+| `dzt_zoeken` | `urenmcp/mcp.mjs:1421` |
+| `notities_zoeken` | `urenmcp/mcp.mjs:1428` |
+| `notitie_lezen` | `urenmcp/mcp.mjs:1432` |
+| `notitie_schrijven` | `urenmcp/mcp.mjs:1436` |
+| `notitie_aanvullen` | `urenmcp/mcp.mjs:1441` |
+| `feedback_geven` | `urenmcp/mcp.mjs:1447` |
+| `wat_is_nieuw` | `urenmcp/mcp.mjs:1455` |
+| `mijn_meldingen` | `urenmcp/mcp.mjs:1458` |
+| `factuur_concept_maken` | `urenmcp/mcp.mjs:1464` |
+| `factuur_proforma` | `urenmcp/mcp.mjs:1471` |
+| `facturen_lezen` | `urenmcp/mcp.mjs:1475` |
+| `huisstijl_lezen` | `urenmcp/mcp.mjs:1481` |
+| `document_maken` | `urenmcp/mcp.mjs:1486` |
+| `mail_opmaken` | `urenmcp/mcp.mjs:1512` |

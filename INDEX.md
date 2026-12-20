@@ -49,7 +49,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 
 Wat we over de eigen projecten bespreken. Overzicht: [development/development.md](development/development.md).
 
-[Neryx](development/neryx/taken.md) · [DZT-portaal](development/dzt-portal/dzt-portal.md) · [Huisstijl](development/dzt-style/dzt-style.md) · [DZT-docs](development/dzt-docs/dzt-docs.md) · [Milestone Toolkit](development/milestone-toolkit/milestone-toolkit.md) · [Coding conventions](development/coding-conventions/coding-conventions.md) · [Roadmap](development/roadmap/roadmap.md)
+[Neryx](development/neryx/taken.md) · [DZT-portaal](development/dzt-portal/dzt-portal.md) · [DZT-portaal v2](development/dzt-portal-v2/dzt-portal-v2.md) · [Huisstijl](development/dzt-style/dzt-style.md) · [DZT-docs](development/dzt-docs/dzt-docs.md) · [Milestone Toolkit](development/milestone-toolkit/milestone-toolkit.md) · [Coding conventions](development/coding-conventions/coding-conventions.md) · [Roadmap](development/roadmap/roadmap.md)
 
 ## WBSO
 
