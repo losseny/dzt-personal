@@ -46,6 +46,17 @@ altijd een **Status**: voorstel, besloten, deels uitgevoerd, uitgevoerd, of verv
 **Eén onderwerp per bestand.** Gaat een bestand over meer dan één onderwerp, of staat er een plan in dat een ouder plan
 vervangt, splits het dan (skill `dossier-opruimen`). Splitsen is verplaatsen: de tekst en de §-nummers blijven gelijk.
 
+**Geen megabestanden** (besluit Losseny, 20 december 2026: *"mega bestanden zijn niet de bedoeling alles zo veel mogelijk verdeeld,
+zodat het makkelijk te zien welke bestand welk onderwerp bespreekt en alles moet goed georganiseerd zijn in folders en die folders
+moeten goed georganiseerd worden. Dit moet sowieso een standaard regel zijn in dzt personal"*):
+
+- Verdeel zo veel mogelijk: liever een map met een bestand per onderwerp dan één lang bestand. De naam van een bestand zegt waar het
+  over gaat.
+- Organiseer de bestanden in mappen en de mappen zelf ook: bij veel bestanden van dezelfde soort een submap per soort of groep.
+- Elke map heeft één hoofdbestand met de naam van de map, met de stand en een lijst van wat er in de map staat.
+- Dit geldt ook voor wat een script of een agent schrijft. Voorbeeld: `development/dzt-portal-v2/modules/` (een map per domein,
+  daarin een map per module, daarin een bestand per functionaliteit).
+
 Een nieuwe klant krijgt een map met een korte naam in kleine letters (`my-sherpa`, `tata-steel`). Is het onduidelijk waar
 iets hoort: vraag het, en zet het niet in de hoofdmap.
 
@@ -183,3 +194,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **16 december 2026** (Losseny: *"alles wat we bespreken dat over die projecten gaan dan in development map"*; Claude schreef): `neryx/` naar `development/neryx/`, een map per project in `development/`; ook `stage/` naar `intern/stage/` (*"stage mag ook naar intern"*).
 - **17 december 2026** (besluit Losseny: *"jij logt"*; Claude schreef): urenlog per dag in `planning/JJJJ/<maand>/uren/`, skill `uren-van-de-dag` uitgebreid.
 - **17 december 2026** (Losseny: *"laten we dit in prios opzetten en dan een skill voor maken"*; Claude schreef): `planning/prioriteiten.md` en de skill `prioriteiten`.
+- **20 december 2026** (besluit Losseny: *"Dit moet sowieso een standaard regel zijn in dzt personal"*; Claude schreef): de regel "Geen megabestanden" in §2; `development/dzt-portal-v2/` voor het ontleden van v1 van het portaal.

@@ -1,0 +1,353 @@
+# Tabellen: gebruik per tabel, met bestanden
+
+**Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (2026-12-20 10:19).
+
+**Hoe gemaakt:** `scripts/inventaris.py`, alleen tellen en zoeken. Zelfde patroon als [tabellen.md](tabellen.md).
+
+**Zekerheid:** wat hier staat, staat zo in de code `[gecontroleerd]`. Of de lijst volledig is, hangt af van het patroon: wat anders is geschreven, ontbreekt `[onbekend]`.
+
+- `aanwezig_zelf`: `kantoorscherm/routes.mjs`
+- `acquisitie_bewijs`: `acquisitie/routes.mjs`, `scripts/proef.mjs`
+- `acquisitie_feit`: `acquisitie/routes.mjs`, `scripts/proef.mjs`
+- `acquisitie_lead`: `acquisitie/routes.mjs`, `scripts/proef.mjs`
+- `advisory`: `beveiliging/bot.mjs`, `beveiliging/melding.mjs`
+- `advisory_treffer`: `beveiliging/bot.mjs`, `beveiliging/melding.mjs`, `mail/stapel.mjs`
+- `agenda_auto_run`: `uren.mjs`
+- `ai_gebeurtenis`: `werknemers/routes.mjs`
+- `ai_sessie`: `scripts/werknemers.mjs`, `werknemers/routes.mjs`
+- `amex_fleur_mail`: `amex/fleurmail.mjs`
+- `amex_import`: `amex/amex.mjs`, `ritten.mjs`, `scripts/proef.mjs`
+- `amex_transactie`: `amex/amex.mjs`, `amex/fleurmail.mjs`, `bank.mjs`, `financien/routes.mjs`, `reiskosten.mjs`, `ritten.mjs`, `scripts/proef.mjs`
+- `amex_vergoeding`: `amex/amex.mjs`
+- `app_users`: `care/ronde.mjs`, `dag/routes.mjs`, `dag/voorbereiding.mjs`, `gmail.mjs`, `groei/rapport.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `kantoor/bronnen.mjs`, `kantoor/dossier.mjs`, `klanten/routes.mjs`, `learning/push.mjs`, `learning/routes.mjs`, `locatie/herinnering.mjs`, `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs`, `mail/notion-todo.mjs`, `mail/offertewijziging.mjs`, `mail/planblok.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/routes.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/werklijst.mjs`, `notitie-dossier.mjs`, `ontvangst/ontvangst.mjs`, `payroll/payroll.mjs`, `po/po.mjs`, `push.mjs`, `regels/routes.mjs`, `reiskosten.mjs`, `salesapp/routes.mjs`, `scripts/proef.mjs`, `seizoen/push.mjs`, `teambord/routes.mjs`, `uren.mjs`, `urenapp/herinnering.mjs`, `urenapp/routes.mjs`, `vandaag/open.mjs`, `verslag/verslag.mjs`, `voortgang/routes.mjs`, `werk/escalatie.mjs`, `werk/projecten.mjs`, `werk/push.mjs`, `werk/routes.mjs`, `zoek/zoek.mjs`
+- `apparaat`: `care/rapport.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `scripts/proef.mjs`, `scripts/werk.mjs`, `vraagdzt/vraag.mjs`, `werk/projectdoc.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`, `werk/storing.mjs`
+- `apparaat_melding`: `care/rapport.mjs`, `klantportaal/routes.mjs`, `scripts/proef.mjs`, `scripts/werk.mjs`, `vraagdzt/vraag.mjs`, `werk/projectdoc.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`, `werk/storing.mjs`
+- `audit_event`: `groei/rapport.mjs`, `harvest.mjs`, `hulp.mjs`, `inkoop/inkoop.mjs`, `ketens/mailsync.mjs`, `klantportaal/routes.mjs`, `learning/kennis-aanpassen.mjs`, `learning/kennis.mjs`, `oplevering/akkoord.mjs`, `orders/inkooptaken.mjs`, `orders/orders.mjs`, `sales.mjs`, `salesapp/routes.mjs`, `scripts/ketens.mjs`, `server.mjs`, `urenmcp/mcp.mjs`, `vandaag/open.mjs`, `vandaag/overzicht.mjs`, `webofferte/webofferte.mjs`, `werk/projecten.mjs`, `werk/projecttaken.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`
+- `audit_events`: `gmail.mjs`, `mail/concepten.mjs`, `mail/domain.mjs`, `mail/gmail/index.mjs`, `mail/routes.mjs`
+- `bank_afschrift`: `bank.mjs`, `financien/routes.mjs`
+- `bank_import`: `bank.mjs`, `financien/routes.mjs`, `scripts/proef.mjs`
+- `bank_transactie`: `bank.mjs`, `facturen.mjs`, `financien/routes.mjs`, `scripts/proef.mjs`
+- `bedrijf_gegeven`: `bedrijf/bedrijf.mjs`
+- `beveiliging_cursor`: `beveiliging/bot.mjs`
+- `beveiliging_dagmail`: `beveiliging/melding.mjs`
+- `beveiliging_teammail`: `beveiliging/bot.mjs`, `beveiliging/melding.mjs`
+- `board_tip`: `groei/rapport.mjs`, `kantoor/tips.mjs`, `scripts/proef.mjs`
+- `care_contract`: `beveiliging/bot.mjs`, `care.mjs`, `care/rapport.mjs`, `care/ronde.mjs`, `facturen.mjs`, `kantoor/tips.mjs`, `klanten/reis.mjs`, `klanten/routes.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `orders/orders.mjs`, `overstap.mjs`, `regels/routes.mjs`, `sales.mjs`, `scripts/proef.mjs`, `server.mjs`, `werk/escalatie.mjs`, `werk/kern.mjs`, `werk/routes.mjs`, `werk/terugkerend.mjs`
+- `care_mail`: `care/rapport.mjs`
+- `care_moment`: `care.mjs`, `care/rapport.mjs`, `care/ronde.mjs`, `regels/routes.mjs`
+- `care_rapport`: `care/rapport.mjs`, `regels/routes.mjs`
+- `chat_bericht`: `chat/routes.mjs`, `scripts/proef.mjs`, `teambord/routes.mjs`
+- `chat_gesprek`: `chat/routes.mjs`, `scripts/proef.mjs`, `teambord/routes.mjs`
+- `chat_lid`: `chat/routes.mjs`, `scripts/proef.mjs`, `teambord/routes.mjs`
+- `chat_reactie`: `chat/routes.mjs`
+- `codex_publicatie`: `codex/publicatie.mjs`, `scripts/codex.mjs`
+- `command_receipt`: `achtergrond.mjs`, `server.mjs`, `urenmcp/mcp.mjs`
+- `content_item`: `content/routes.mjs`
+- `crm_pagina`: `ketens/ketens-db.mjs`, `klanten/crm-db.mjs`, `klanten/crm-schrijf.mjs`
+- `dashboard_keuze`: `kantoor/dashboardkeuze.mjs`
+- `deal`: `dag/voorbereiding.mjs`, `klanten/reis.mjs`, `koppeling.mjs`, `sales.mjs`, `salesdb/import.mjs`, `salesdb/kansen.mjs`, `strategie/routes.mjs`
+- `deal_actie`: `opvolgen/routes.mjs`, `salesdb/import.mjs`, `salesdb/kansen.mjs`
+- `deal_contact`: `salesdb/kansen.mjs`
+- `deal_historie`: `salesdb/import.mjs`, `salesdb/kansen.mjs`
+- `deal_notitie`: `salesdb/kansen.mjs`
+- `deal_opvolging`: `opvolgen/routes.mjs`, `salesdb/import.mjs`, `scripts/opvolgen.mjs`
+- `declaratie`: `amex/amex.mjs`, `bank.mjs`, `declaraties.mjs`, `declaraties/bundel.mjs`, `payroll/payroll.mjs`, `reiskosten.mjs`, `ritten.mjs`
+- `declaratie_bundel`: `declaraties/bundel.mjs`
+- `deel_toestel`: `deel/routes.mjs`, `scripts/deel.mjs`
+- `deelbericht`: `deel/routes.mjs`, `scripts/deel.mjs`
+- `denktank`: `dag/denktank-cli.mjs`, `dag/denktank.mjs`, `scripts/proef.mjs`
+- `document_kopie`: `documenten/routes.mjs`
+- `documenten`: `documenten/routes.mjs`, `mail/projectbijlage.mjs`, `werk/projecten.mjs`, `werk/projectlog.mjs`
+- `dossier_item`: `kantoor/vraag.mjs`, `klanten/reis.mjs`, `notion-notities.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `team/jedag.mjs`, `verslag/verslag.mjs`, `werk/projecten.mjs`, `zoek/zoek.mjs`
+- `dossier_notion`: `notitie-dossier.mjs`
+- `eigen_todo`: `eigentodo/routes.mjs`
+- `eigenaar_herstelcode`: `eigenaarslot/slot.mjs`, `scripts/eigenaar-slot.mjs`
+- `eigenaar_ontgrendeling`: `eigenaarslot/slot.mjs`, `scripts/eigenaar-slot.mjs`
+- `eigenaar_passkey`: `eigenaarslot/slot.mjs`, `scripts/eigenaar-slot.mjs`
+- `eigenaar_slot`: `eigenaarslot/slot.mjs`, `scripts/eigenaar-slot.mjs`
+- `externe_bron`: `dag/voorbereiding.mjs`, `kantoor/vraag.mjs`, `koppeling.mjs`
+- `externe_ref`: `klanten/crm-db.mjs`, `klanten/crm-schrijf.mjs`, `klanten/routes.mjs`, `koppeling.mjs`, `mail/koppelregel.mjs`, `mail/werk.mjs`, `notion-notities.mjs`, `rinkel/routes.mjs`, `salesdb/import.mjs`, `salesdb/kansen.mjs`, `scripts/proef.mjs`, `werk/dubbel.mjs`, `werk/projecten.mjs`, `werk/projecttaken.mjs`, `werk/spiegel.mjs`
+- `factuur`: `bank.mjs`, `care.mjs`, `facturen.mjs`, `financien/routes.mjs`, `harvest.mjs`, `inkoop/exact.mjs`, `klanten/reis.mjs`, `klanten/routes.mjs`, `klantportaal/routes.mjs`, `orders/orders.mjs`, `po/po.mjs`, `sales.mjs`, `scripts/proef.mjs`, `termijnen.mjs`, `urenmcp/mcp.mjs`, `werk/dubbel.mjs`, `werk/projecten.mjs`, `zoek/zoek.mjs`
+- `factuur_exact`: `facturen.mjs`, `inkoop/exact.mjs`
+- `factuur_mail`: `facturen.mjs`, `inkoop/exact.mjs`, `orders/orders.mjs`
+- `factuur_regel`: `care.mjs`, `declaraties.mjs`, `facturen.mjs`, `hulp.mjs`, `orders/orders.mjs`, `reiskosten.mjs`, `ritten.mjs`, `scripts/proef.mjs`, `termijnen.mjs`, `uren.mjs`, `urenmcp/mcp.mjs`
+- `factuur_teller`: `facturen.mjs`, `overstap.mjs`
+- `feature_flag`: `beveiliging/bot.mjs`, `dag/denktank-cli.mjs`, `huisstijl/stijl-cli.mjs`, `hulp.mjs`, `ketens/ketens-db.mjs`, `klanten/crm-db.mjs`, `klanten/nieuw-schakelaar.mjs`, `klantportaal/proef.mjs`, `mail/mailronde.mjs`, `mail/regeltabel.mjs`, `mail/todo-db.mjs`, `payroll/payroll.mjs`, `scripts/codex.mjs`, `scripts/fit.mjs`, `scripts/groei.mjs`, `scripts/kantoor.mjs`, `scripts/ketens.mjs`, `scripts/klantmail.mjs`, `scripts/learning.mjs`, `scripts/mail.mjs`, `scripts/meldingen.mjs`, `scripts/neryx-box.mjs`, `scripts/opvolgen.mjs`, `scripts/proef.mjs`, `scripts/salesapp.mjs`, `scripts/triage.mjs`, `scripts/uren.mjs`, `scripts/verbouwing.mjs`, `scripts/werk.mjs`, `scripts/werknemers.mjs`, `server.mjs`, `teambord/routes.mjs`, `teambord/schakelaar.mjs`, `urenmcp/mcp.mjs`, `verlof/beheer.mjs`, `webofferte/proef-upload.mjs`, `werk/escalatie-schakelaar.mjs`, `werk/spiegel.mjs`, `werknemers/routes.mjs`, `wieiswaar/beheer.mjs`, `wieiswaar/routes.mjs`
+- `feedback`: `hr/cijfers.mjs`, `kantoor/feedback-claude.mjs`, `kantoor/feedback.mjs`, `releases/releases.mjs`, `urenapp/routes.mjs`
+- `finance`: `financien/routes.mjs`, `salesapp/routes.mjs`, `scripts/proef.mjs`
+- `gebruiker`: `amex/amex.mjs`, `beveiliging/bot.mjs`, `beveiliging/melding.mjs`, `care/rapport.mjs`, `care/ronde.mjs`, `chat/routes.mjs`, `dag/routes.mjs`, `declaraties.mjs`, `declaraties/bundel.mjs`, `facturen.mjs`, `gmail.mjs`, `google-login.mjs`, `groei/rapport.mjs`, `harvest.mjs`, `hr/routes.mjs`, `huisstijl/routes.mjs`, `inkoop/inkoop.mjs`, `inkooporder/inkooporder.mjs`, `kantoor/bronnen.mjs`, `kantoor/dashboardkeuze.mjs`, `kantoor/feedback-claude.mjs`, `kantoor/feedback.mjs`, `kantoor/linear.mjs`, `kantoor/motor.mjs`, `kantoor/vraag.mjs`, `kantoorscherm/routes.mjs`, `ketens/plan.mjs`, `klanten/crm-db.mjs`, `klanten/nieuw.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/klantmail.mjs`, `klantportaal/login-cli.mjs`, `klantportaal/login.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `klus/templates.mjs`, `learning/dagplan.mjs`, `learning/kennis.mjs`, `learning/push.mjs`, `learning/routes.mjs`, `licentie/licentie.mjs`, `locatie/herinnering.mjs`, `mail/acties.mjs`, `mail/concepten-ai.mjs`, `mail/mailronde.mjs`, `mail/notion-todo.mjs`, `mail/planblok.mjs`, `mail/routes.mjs`, `mail/stil.mjs`, `mail/werk.mjs`, `mail/werklijst.mjs`, `marketing/import.mjs`, `marketing/routes.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `ontvangst/ontvangst.mjs`, `oplevering/oplevering.mjs`, `opvolgen/routes.mjs`, `orders/orders.mjs`, `overstap.mjs`, `payroll/payroll.mjs`, `privacyfilter.mjs`, `producten.mjs`, `profiel/routes.mjs`, `push.mjs`, `regels/routes.mjs`, `reiskosten.mjs`, `rinkel/routes.mjs`, `ritten.mjs`, `sales.mjs`, `salesapp/routes.mjs`, `salesdb/import.mjs`, `salesdb/kansen.mjs`, `scope/scope.mjs`, `scripts/harvest-betaald.mjs`, `scripts/learning.mjs`, `scripts/mail.mjs`, `scripts/marketing.mjs`, `scripts/offerte-versie-samenvoegen.mjs`, `scripts/proef.mjs`, `scripts/stemnotitie.mjs`, `scripts/uren.mjs`, `scripts/webaanvraag.mjs`, `scripts/werk.mjs`, `seizoen/push.mjs`, `seizoen/routes.mjs`, `server.mjs`, `team/jedag.mjs`, `teambord/routes.mjs`, `teambord/schakelaar.mjs`, `uren.mjs`, `urenapp/herinnering.mjs`, `urenapp/routes.mjs`, `urenimport.mjs`, `urenmcp/limieten.mjs`, `vandaag/doorzet.mjs`, `vandaag/wie.mjs`, `verlof/routes.mjs`, `verslag/verslag.mjs`, `voortgang/routes.mjs`, `vraagdzt/vraag.mjs`, `webofferte/proef-upload.mjs`, `webofferte/webofferte.mjs`, `werk/escalatie.mjs`, `werk/kern.mjs`, `werk/lezers.mjs`, `werk/overleg.mjs`, `werk/partner.mjs`, `werk/projectauto.mjs`, `werk/projectdoc.mjs`, `werk/projecten.mjs`, `werk/projectlog.mjs`, `werk/projectnotitie.mjs`, `werk/projecttaken.mjs`, `werk/routes.mjs`, `werk/signalen.mjs`, `werk/spiegel.mjs`, `werk/stagepool.mjs`, `werk/storing.mjs`, `werk/troubleshoot.mjs`, `werknemers/routes.mjs`, `wieiswaar/beheer.mjs`, `wieiswaar/routes.mjs`, `zoek/zoek.mjs`
+- `gebruiker_uit`: `server.mjs`, `uren.mjs`
+- `gebruiker_vertrekadres`: `mail/planblok.mjs`, `scripts/proef.mjs`, `vertrekadres.mjs`
+- `geld_categorie`: `amex/amex.mjs`, `bank.mjs`, `financien/routes.mjs`, `scripts/proef.mjs`
+- `geld_regel`: `amex/amex.mjs`, `bank.mjs`
+- `gespreknotitie`: `scherm/routes.mjs`
+- `gmail_connections`: `herstelproef.mjs`, `mail/concepten-ai.mjs`, `mail/gmail-dienst.mjs`, `mail/gmail/index.mjs`, `mail/projectbijlage.mjs`, `mail/routes.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `scripts/mail-tekstherstel.mjs`, `scripts/mail.mjs`, `server.mjs`
+- `gmail_oauth_states`: `mail/gmail/index.mjs`
+- `gmail_quarantine`: `mail/gmail/index.mjs`
+- `gmail_sync_state`: `kantoor/bronnen.mjs`, `mail/gmail-dienst.mjs`, `mail/gmail/index.mjs`, `mail/routes.mjs`, `mail/stil.mjs`, `mail/verzonden.mjs`, `mail/werklijst.mjs`, `scripts/mail.mjs`, `server.mjs`
+- `harvest_exact`: `inkoop/exact.mjs`
+- `harvest_factuur`: `facturen.mjs`, `harvest.mjs`, `inkoop/exact.mjs`, `overstap.mjs`, `po/po.mjs`, `scripts/proef.mjs`
+- `hr_item`: `hr/cijfers.mjs`, `hr/routes.mjs`
+- `hr_medewerker`: `hr/routes.mjs`, `scripts/proef.mjs`, `verlof/beheer.mjs`, `verlof/routes.mjs`
+- `idee_opname`: `idee/routes.mjs`, `scripts/idee.mjs`
+- `idee_toestel`: `idee/routes.mjs`, `scripts/idee.mjs`
+- `inbox`: `chat/routes.mjs`, `inbox/routes.mjs`, `licentie/licentie.mjs`, `scripts/rinkel.mjs`, `verlof/routes.mjs`, `webaanvraag/aanvraag.mjs`, `werk/escalatie.mjs`, `werk/push.mjs`, `werknemers/routes.mjs`
+- `inkoop_exact`: `inkoop/exact.mjs`, `inkoop/inkoop.mjs`
+- `inkoop_leverancier`: `inkoop/inkoop.mjs`, `scripts/proef.mjs`
+- `inkoopfactuur`: `financien/routes.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `klanten/nieuw.mjs`, `mail/koppelregel.mjs`, `regels/routes.mjs`, `scripts/inkoop.mjs`, `scripts/proef.mjs`
+- `inkooporder`: `inkooporder/inkooporder.mjs`
+- `inlog_fout`: `achtergrond.mjs`, `klantportaal/inlogfout.mjs`
+- `instelling`: `achtergrond.mjs`, `acquisitie/routes.mjs`, `ai-route.mjs`, `amex/amex.mjs`, `amex/fleurmail.mjs`, `bedrijf/bedrijf.mjs`, `dag/routes.mjs`, `declaraties.mjs`, `declaraties/bundel.mjs`, `docmap/docmap.mjs`, `facturen.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `inkooporder/inkooporder.mjs`, `kantoor/feedback-claude.mjs`, `kantoor/leads.mjs`, `kantoor/motor.mjs`, `kantoor/tips.mjs`, `kantoor/vraag.mjs`, `learning/stof.mjs`, `mail/concepten-ai.mjs`, `notion-notities.mjs`, `notitie-ai.mjs`, `offboarding/routes.mjs`, `overstap.mjs`, `privacyfilter.mjs`, `reiskosten.mjs`, `scripts/kantoor.mjs`, `scripts/proef.mjs`, `scripts/vraag.mjs`, `server.mjs`, `vertrekadres.mjs`, `vraagdzt/vraag.mjs`, `werk/projectauto.mjs`, `werk/troubleshoot.mjs`
+- `kantoor_afgewezen`: `kantoor/bronnen.mjs`, `kantoor/routes.mjs`
+- `kantoor_bericht`: `kantoor/motor.mjs`, `kantoor/routes.mjs`, `scripts/kantoor-bericht.mjs`, `scripts/kantoor-leads.mjs`, `scripts/proef.mjs`, `vandaag/wie.mjs`
+- `kantoor_gemeld`: `kantoor/bronnen.mjs`, `kantoor/motor.mjs`, `kantoor/routes.mjs`
+- `kantoor_lead`: `acquisitie/routes.mjs`, `financien/routes.mjs`, `kantoor/bronnen.mjs`, `kantoor/leads.mjs`, `scripts/kantoor-leads.mjs`, `scripts/proef.mjs`
+- `kantoor_les`: `kantoor/motor.mjs`, `kantoor/routes.mjs`
+- `kantoor_open`: `kantoor/dossier.mjs`, `kantoor/motor.mjs`, `kantoor/routes.mjs`
+- `kantoor_recht`: `kantoor/motor.mjs`, `kantoor/routes.mjs`
+- `kantoor_schrijft`: `kantoor/motor.mjs`, `kantoor/routes.mjs`
+- `kantoor_teller`: `kantoor/motor.mjs`, `kantoor/routes.mjs`, `scripts/kantoor.mjs`
+- `kennis_beeld`: `learning/kennis-aanpassen.mjs`, `learning/kennis.mjs`, `scripts/proef.mjs`
+- `kennis_bijlage`: `learning/kennis.mjs`, `scripts/proef.mjs`
+- `kennis_item`: `kantoor/vraag.mjs`, `klus/templates.mjs`, `learning/kennis-aanpassen.mjs`, `learning/kennis.mjs`, `scripts/proef.mjs`, `vraagdzt/vraag.mjs`, `werk/projecten.mjs`, `werk/support.mjs`, `werk/troubleshoot.mjs`, `zoek/zoek.mjs`
+- `kennis_versie`: `learning/kennis.mjs`
+- `kennis_vraag`: `learning/kennis.mjs`, `vraagdzt/vraag.mjs`
+- `keten_mail`: `kantoor/bronnen.mjs`, `ketens/routes.mjs`, `mail/acties.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`
+- `klant`: `acquisitie/routes.mjs`, `amex/amex.mjs`, `bank.mjs`, `beveiliging/bot.mjs`, `beveiliging/melding.mjs`, `care.mjs`, `care/rapport.mjs`, `care/ronde.mjs`, `dag/denktank.mjs`, `dag/routes.mjs`, `declaraties.mjs`, `deel/routes.mjs`, `docmap/docmap.mjs`, `facturen.mjs`, `financien/routes.mjs`, `groei/leren.mjs`, `groei/rapport.mjs`, `harvest.mjs`, `huisstijl/routes.mjs`, `hulp.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `inkooporder/inkooporder.mjs`, `kantoor/dossier.mjs`, `kantoor/leads.mjs`, `kantoor/motor.mjs`, `kantoor/offerte-binnen.mjs`, `kantoor/tips.mjs`, `kantoor/vraag.mjs`, `kantoorscherm/routes.mjs`, `klanten/crm-db.mjs`, `klanten/crm-schrijf.mjs`, `klanten/documenten.mjs`, `klanten/nieuw.mjs`, `klanten/routes.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/login.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `klus/templates.mjs`, `koppeling.mjs`, `learning/routes.mjs`, `learning/stof.mjs`, `licentie/licentie.mjs`, `mail/concepten-ai.mjs`, `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `mail/naar-gmail.mjs`, `mail/projectvoorstel.mjs`, `mail/routes.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/werk.mjs`, `notitie-ai.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `ontvangst/ontvangst.mjs`, `oplevering/akkoord.mjs`, `oplevering/oplevering.mjs`, `opvolgen/routes.mjs`, `orders/orders.mjs`, `overstap.mjs`, `pakbon/pakbon.mjs`, `po/po.mjs`, `privacyfilter.mjs`, `regels/routes.mjs`, `reiskosten.mjs`, `rinkel/routes.mjs`, `ritnalopen.mjs`, `ritten.mjs`, `sales.mjs`, `salesdb/import.mjs`, `salesdb/kansen.mjs`, `scherm/routes.mjs`, `scope/scope.mjs`, `scripts/intake-droogloop.mjs`, `scripts/learning.mjs`, `scripts/oplevering.mjs`, `scripts/proef.mjs`, `scripts/werk.mjs`, `server.mjs`, `stemnotitie/routes.mjs`, `strategie/routes.mjs`, `team/jedag.mjs`, `teambord/routes.mjs`, `termijnen.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `urenimport.mjs`, `urenmcp/mcp.mjs`, `vandaag/wie.mjs`, `verslag/verslag.mjs`, `verslag/webversie.mjs`, `voortgang/routes.mjs`, `vraagdzt/vraag.mjs`, `webofferte/proef-upload.mjs`, `webofferte/webofferte.mjs`, `werk/dubbel.mjs`, `werk/escalatie.mjs`, `werk/kern.mjs`, `werk/overleg.mjs`, `werk/projectauto.mjs`, `werk/projectdoc.mjs`, `werk/projecten.mjs`, `werk/projectnotitie.mjs`, `werk/projecttaken.mjs`, `werk/routes.mjs`, `werk/signalen.mjs`, `werk/spiegel.mjs`, `werk/storing.mjs`, `werk/terugkerend.mjs`, `werk/troubleshoot.mjs`, `wieiswaar/routes.mjs`, `zoek/zoek.mjs`
+- `klant_contact`: `facturen.mjs`, `klanten/crm-db.mjs`, `klanten/crm-schrijf.mjs`, `mail/adrescheck.mjs`, `mail/stil.mjs`, `privacyfilter.mjs`, `producten.mjs`, `urenmcp/mcp.mjs`, `voortgang/routes.mjs`
+- `klant_document`: `care/rapport.mjs`, `klanten/documenten.mjs`, `klanten/reis.mjs`, `klanten/routes.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `mail/naar-gmail.mjs`, `mail/routes.mjs`, `oplevering/akkoord.mjs`, `oplevering/oplevering.mjs`, `pakbon/pakbon.mjs`, `verslag/verslag.mjs`, `verslag/webversie.mjs`, `voorbereiding.mjs`, `voortgang/routes.mjs`, `werk/projecten.mjs`, `zoek/zoek.mjs`
+- `klant_document_versie`: `klanten/team.mjs`
+- `klant_herstelcode`: `klantportaal/login.mjs`
+- `klant_login`: `klantportaal/login-cli.mjs`, `klantportaal/login.mjs`, `klantportaal/routes.mjs`
+- `klant_mail`: `klantportaal/klantmail.mjs`, `klantportaal/login.mjs`, `scripts/klantmail.mjs`
+- `klant_mailcode`: `klantportaal/login.mjs`
+- `klant_passkey`: `klantportaal/login.mjs`
+- `klant_signaal`: `klanten/nieuw.mjs`
+- `klant_toegang`: `care/rapport.mjs`, `klantportaal/klantmail.mjs`, `klantportaal/login.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `webofferte/webofferte.mjs`, `werk/dubbel.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`
+- `klant_toestel`: `klantportaal/login.mjs`, `klantportaal/routes.mjs`
+- `learning`: `hr/cijfers.mjs`, `kantoor/vraag.mjs`, `learning/dagplan.mjs`, `learning/kennis-aanpassen.mjs`, `learning/kennis.mjs`, `learning/push.mjs`, `learning/routes.mjs`, `learning/stof.mjs`, `scripts/learning.mjs`, `scripts/proef.mjs`, `server.mjs`, `team/jedag.mjs`, `uren.mjs`
+- `leverancier`: `kantoor/leveranciers.mjs`, `producten.mjs`
+- `leverancier_contact`: `kantoor/leveranciers.mjs`, `producten.mjs`
+- `licentie`: `klanten/team.mjs`, `licentie/licentie.mjs`, `scripts/licentie-import.mjs`, `werk/projectauto.mjs`
+- `licentie_bericht`: `licentie/licentie.mjs`
+- `licentie_herinnering`: `licentie/licentie.mjs`
+- `licentie_mail`: `licentie/licentie.mjs`
+- `linear_stil`: `kantoor/bronnen.mjs`, `vandaag/open.mjs`
+- `locatie_aanwezig`: `kantoorscherm/routes.mjs`, `locatie/herinnering.mjs`, `locatie/routes.mjs`, `scripts/locatie.mjs`
+- `locatie_beleid`: `kantoorscherm/routes.mjs`, `locatie/herinnering.mjs`, `locatie/routes.mjs`, `scripts/locatie.mjs`
+- `locatie_toestel`: `locatie/routes.mjs`, `scripts/locatie.mjs`
+- `login_app`: `klantportaal/login-cli.mjs`, `klantportaal/login.mjs`
+- `login_app_toegang`: `klantportaal/login-cli.mjs`, `klantportaal/login.mjs`
+- `login_sleutel`: `klantportaal/login.mjs`
+- `mail_actie`: `kantoor/motor.mjs`, `kantoor/prijsaanvraag.mjs`, `ketens/mailsync.mjs`, `mail/acties.mjs`, `mail/concepten-ai.mjs`, `mail/notion-todo.mjs`, `mail/planblok.mjs`, `mail/routes.mjs`, `mail/werklijst.mjs`, `offerte-uit-mail.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/mail.mjs`, `scripts/proef.mjs`, `vandaag/open.mjs`
+- `mail_actie_beleid`: `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `kantoor/dossier.mjs`, `kantoor/prijsaanvraag.mjs`, `ketens/mailsync.mjs`, `licentie/licentie.mjs`, `mail/acties.mjs`, `mail/koppelregel.mjs`, `mail/notion-todo.mjs`, `mail/planblok.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/werklijst.mjs`, `meldingen/bundel.mjs`, `offerte-uit-mail.mjs`, `orders/inkoopstatus.mjs`, `po/po.mjs`, `reiskosten.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/mail.mjs`
+- `mail_afzender_regels`: `mail/acties.mjs`, `mail/bakken.mjs`, `mail/planblok.mjs`, `mail/regels.mjs`, `mail/routes.mjs`, `mail/stil.mjs`, `mail/werklijst.mjs`, `opvolgen/routes.mjs`, `salesapp/routes.mjs`
+- `mail_afzender_schaduw`: `mail/regeltabel.mjs`, `mail/weging.mjs`
+- `mail_archief_ops`: `mail/routes.mjs`
+- `mail_bak`: `kantoor/bronnen.mjs`, `mail/acties.mjs`, `mail/bakken.mjs`, `mail/concepten-ai.mjs`, `mail/notion-todo.mjs`, `mail/planblok.mjs`, `mail/regels.mjs`, `mail/regeltabel.mjs`, `mail/routes.mjs`, `mail/samenvatting.mjs`, `mail/stil.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `push.mjs`, `scripts/proef.mjs`, `vandaag/open.mjs`, `vandaag/overzicht.mjs`
+- `mail_bak_correcties`: `mail/bakken.mjs`, `mail/planblok.mjs`, `mail/werklijst.mjs`, `scripts/mail.mjs`
+- `mail_board_routes`: `mail/mail-board.mjs`, `mail/routes.mjs`
+- `mail_concept_opdracht`: `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs`, `mail/routes.mjs`, `mail/werklijst.mjs`, `scripts/concept-meting.mjs`, `scripts/proef.mjs`
+- `mail_concept_poging`: `mail/concepten-ai.mjs`, `scripts/concept-meting.mjs`
+- `mail_concept_schaduw`: `mail/concepten-ai.mjs`
+- `mail_concept_verborgen`: `mail/stapel.mjs`
+- `mail_concept_verwijderd`: `mail/verwijder.mjs`
+- `mail_draft_revisions`: `herstelproef.mjs`, `mail/concepten.mjs`
+- `mail_drafts`: `beveiliging/melding.mjs`, `care/ronde.mjs`, `dag/routes.mjs`, `herstelproef.mjs`, `kantoor/bronnen.mjs`, `kantoor/dossier.mjs`, `kantoor/prijsaanvraag.mjs`, `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs`, `mail/concepten.mjs`, `mail/naar-gmail.mjs`, `mail/notion-todo.mjs`, `mail/offertewijziging.mjs`, `mail/routes.mjs`, `mail/stapel.mjs`, `mail/werklijst.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `oplevering/oplevering.mjs`, `orders/inkoopstatus.mjs`, `payroll/payroll.mjs`, `po/po.mjs`, `salesapp/routes.mjs`, `scripts/concept-meting.mjs`, `scripts/proef.mjs`, `vandaag/open.mjs`, `verslag/verslag.mjs`, `voortgang/routes.mjs`, `zoek/zoek.mjs`
+- `mail_filter`: `mail/filter.mjs`, `mail/routes.mjs`, `mail/samenvatting.mjs`
+- `mail_koppelregel`: `klanten/nieuw.mjs`, `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `scripts/mail.mjs`, `werk/projecten.mjs`
+- `mail_messages`: `amex/amex.mjs`, `dag/agendapunt.mjs`, `dag/routes.mjs`, `dag/voorbereiding.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `kantoor/bronnen.mjs`, `kantoor/dossier.mjs`, `kantoor/offerte-binnen.mjs`, `kantoor/prijsaanvraag.mjs`, `ketens/mailsync.mjs`, `ketens/plan.mjs`, `klanten/nieuw.mjs`, `klanten/routes.mjs`, `mail/acties.mjs`, `mail/adrescheck.mjs`, `mail/bakken.mjs`, `mail/concepten-ai.mjs`, `mail/concepten.mjs`, `mail/domain.mjs`, `mail/filter.mjs`, `mail/gmail/index.mjs`, `mail/koppelregel.mjs`, `mail/mail-board.mjs`, `mail/mailronde.mjs`, `mail/notion-todo.mjs`, `mail/offertewijziging.mjs`, `mail/planblok.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/projectvoorstel.mjs`, `mail/regels.mjs`, `mail/routes.mjs`, `mail/samenvatting.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `notitie-dossier.mjs`, `offerte-uit-mail.mjs`, `orders/inkoopstatus.mjs`, `orders/orders.mjs`, `po/po.mjs`, `producten.mjs`, `push.mjs`, `reiskosten.mjs`, `scherm/routes.mjs`, `scripts/concept-meting.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/mail-tekstherstel.mjs`, `scripts/proef.mjs`, `uren.mjs`, `vandaag/context.mjs`, `vandaag/doorzet.mjs`, `vandaag/overzicht.mjs`, `vandaag/wie.mjs`, `voorbereiding.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`, `zoek/zoek.mjs`
+- `mail_planblok_dag`: `mail/planblok.mjs`, `meldingen/bundel.mjs`
+- `mail_projectbijlage`: `mail/projectbijlage.mjs`
+- `mail_projectlog`: `mail/projectlog-regel.mjs`
+- `mail_projectvoorstel`: `mail/projectvoorstel.mjs`
+- `mail_read_receipts`: `mail/gmail/index.mjs`, `mail/routes.mjs`, `push.mjs`
+- `mail_read_tokens`: `mail/routes.mjs`
+- `mail_regel`: `mail/acties.mjs`, `mail/regeltabel.mjs`
+- `mail_regel_stand`: `mail/concepten-ai.mjs`, `mail/gmail/index.mjs`, `mail/regels.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `scripts/proef.mjs`
+- `mail_regel_treffer`: `mail/regeltabel.mjs`, `mail/weging.mjs`
+- `mail_ronde_log`: `mail/mailronde.mjs`
+- `mail_samenvatting`: `mail/routes.mjs`, `mail/samenvatting.mjs`
+- `mail_signatures`: `gmail.mjs`, `mail/concepten.mjs`
+- `mail_sync_labels`: `mail/gmail/index.mjs`, `mail/routes.mjs`, `mail/verzonden.mjs`
+- `mail_thread_linear`: `mail/acties.mjs`, `mail/koppelregel.mjs`, `mail/werk.mjs`, `vandaag/overzicht.mjs`, `werk/routes.mjs`
+- `mail_thread_projects`: `klanten/nieuw.mjs`, `mail/concepten-ai.mjs`, `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/projectvoorstel.mjs`, `mail/routes.mjs`, `mail/werk.mjs`, `werk/projecten.mjs`
+- `mail_threads`: `dag/routes.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `kantoor/bronnen.mjs`, `kantoor/dossier.mjs`, `kantoor/motor.mjs`, `kantoor/offerte-binnen.mjs`, `kantoor/prijsaanvraag.mjs`, `ketens/mailsync.mjs`, `ketens/plan.mjs`, `ketens/routes.mjs`, `klanten/nieuw.mjs`, `klanten/routes.mjs`, `mail/acties.mjs`, `mail/bakken.mjs`, `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs`, `mail/concepten.mjs`, `mail/domain.mjs`, `mail/filter.mjs`, `mail/gmail/index.mjs`, `mail/koppelregel.mjs`, `mail/mail-board.mjs`, `mail/mailronde.mjs`, `mail/naar-gmail.mjs`, `mail/notion-todo.mjs`, `mail/offertewijziging.mjs`, `mail/planblok.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/projectvoorstel.mjs`, `mail/regels.mjs`, `mail/routes.mjs`, `mail/samenvatting.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werk.mjs`, `mail/werklijst.mjs`, `offerte-uit-mail.mjs`, `orders/orders.mjs`, `po/po.mjs`, `push.mjs`, `reiskosten.mjs`, `scherm/routes.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/mail.mjs`, `scripts/proef.mjs`, `vandaag/context.mjs`, `vandaag/doorzet.mjs`, `vandaag/overzicht.mjs`, `vandaag/takenlijst.mjs`, `vandaag/wie.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`, `zoek/zoek.mjs`
+- `mail_time_entries`: `mail/werk.mjs`
+- `mail_verstuurd`: `dag/routes.mjs`, `mail/verstuur.mjs`
+- `mail_wacht`: `mail/wachten.mjs`
+- `mail_weging`: `dag/agendapunt.mjs`, `dag/routes.mjs`, `dag/voorbereiding.mjs`, `inkoop/inkoop.mjs`, `kantoor/bronnen.mjs`, `kantoor/offerte-binnen.mjs`, `kantoor/prijsaanvraag.mjs`, `ketens/mailsync.mjs`, `ketens/routes.mjs`, `klanten/nieuw.mjs`, `klanten/routes.mjs`, `mail/acties.mjs`, `mail/concepten-ai.mjs`, `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `mail/notion-todo.mjs`, `mail/planblok.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/projectvoorstel.mjs`, `mail/regeltabel.mjs`, `mail/routes.mjs`, `mail/samenvatting.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `offerte-uit-mail.mjs`, `push.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/mail.mjs`, `scripts/proef.mjs`, `uren.mjs`, `vandaag/context.mjs`, `vandaag/doorzet.mjs`, `vandaag/overzicht.mjs`, `vandaag/wie.mjs`, `voorbereiding.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`, `zoek/zoek.mjs`
+- `mail_weging_dag`: `mail/concepten-ai.mjs`, `mail/offertewijziging.mjs`, `mail/regeltabel.mjs`, `mail/stapel.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `scripts/mail.mjs`
+- `mail_werkitem`: `mail/concepten-ai.mjs`, `mail/planblok.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `scripts/proef.mjs`
+- `mailbox_grants`: `care/ronde.mjs`, `dag/routes.mjs`, `dag/voorbereiding.mjs`, `gmail.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `kantoor/dossier.mjs`, `klanten/routes.mjs`, `mail/acties.mjs`, `mail/bakken.mjs`, `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs`, `mail/concepten.mjs`, `mail/domain.mjs`, `mail/gmail/index.mjs`, `mail/koppelregel.mjs`, `mail/mail-board.mjs`, `mail/naar-gmail.mjs`, `mail/notion-todo.mjs`, `mail/offertewijziging.mjs`, `mail/planblok.mjs`, `mail/projectlog-regel.mjs`, `mail/projectvoorstel.mjs`, `mail/regels.mjs`, `mail/routes.mjs`, `mail/stapel.mjs`, `mail/stil.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werk.mjs`, `mail/werklijst.mjs`, `notitie-dossier.mjs`, `payroll/payroll.mjs`, `po/po.mjs`, `push.mjs`, `reiskosten.mjs`, `salesapp/routes.mjs`, `scherm/routes.mjs`, `scripts/proef.mjs`, `uren.mjs`, `vandaag/overzicht.mjs`, `verslag/verslag.mjs`, `voortgang/routes.mjs`, `werk/routes.mjs`, `zoek/zoek.mjs`
+- `mailboxes`: `care/ronde.mjs`, `dag/agendapunt.mjs`, `dag/routes.mjs`, `dag/voorbereiding.mjs`, `gmail.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `kantoor/bronnen.mjs`, `kantoor/dossier.mjs`, `kantoor/motor.mjs`, `kantoor/prijsaanvraag.mjs`, `klanten/nieuw.mjs`, `mail/acties.mjs`, `mail/bakken.mjs`, `mail/concepten-ai.mjs`, `mail/concepten.mjs`, `mail/domain.mjs`, `mail/filter.mjs`, `mail/gmail/index.mjs`, `mail/koppelregel.mjs`, `mail/mail-board.mjs`, `mail/mailronde.mjs`, `mail/notion-todo.mjs`, `mail/offertewijziging.mjs`, `mail/planblok.mjs`, `mail/projectbijlage.mjs`, `mail/projectlog-regel.mjs`, `mail/regels.mjs`, `mail/routes.mjs`, `mail/samenvatting.mjs`, `mail/stil.mjs`, `mail/wachten.mjs`, `mail/weging.mjs`, `mail/werklijst.mjs`, `notitie-dossier.mjs`, `offerte-uit-mail.mjs`, `payroll/payroll.mjs`, `po/po.mjs`, `push.mjs`, `salesapp/routes.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/mail.mjs`, `scripts/proef.mjs`, `server.mjs`, `uren.mjs`, `vandaag/overzicht.mjs`, `vandaag/wie.mjs`, `verslag/verslag.mjs`, `voorbereiding.mjs`, `voortgang/routes.mjs`, `werk/support.mjs`
+- `marketing_beeld`: `marketing/import.mjs`, `marketing/routes.mjs`
+- `marketing_lid`: `marketing/routes.mjs`, `scripts/proef.mjs`
+- `marketing_pilaar`: `marketing/import.mjs`, `marketing/routes.mjs`, `scripts/proef.mjs`
+- `marketing_post`: `marketing/import.mjs`, `marketing/routes.mjs`, `scripts/proef.mjs`
+- `mcp_limiet`: `urenmcp/limieten.mjs`
+- `meeting_klaar`: `dag/routes.mjs`
+- `neryx_box`: `neryx/doc.mjs`, `scripts/neryx-box.mjs`, `werk/projectdoc.mjs`
+- `neryx_waarneming`: `neryx/doc.mjs`, `scripts/neryx-box.mjs`, `werk/projectdoc.mjs`
+- `notion_archief`: `bedrijf/bedrijf.mjs`, `ketens/ketens-db.mjs`, `klanten/crm-db.mjs`, `notion-archief/archiveer.mjs`, `scripts/strategie.mjs`
+- `notion_archief_bestand`: `notion-archief/archiveer.mjs`
+- `notitie`: `dag/routes.mjs`, `kantoor/routes.mjs`, `klanten/reis.mjs`, `klanten/team.mjs`, `mail/werklijst.mjs`, `notion-notities.mjs`, `notitie-ai.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `stemnotitie/routes.mjs`, `uren.mjs`, `vandaag/doorzet.mjs`, `verslag/verslag.mjs`, `verslag/webversie.mjs`, `voorbereiding.mjs`, `werk/projecten.mjs`, `werk/projectnotitie.mjs`, `wispr/lezer.mjs`, `zoek/zoek.mjs`
+- `notitie_mail`: `notitie-dossier.mjs`, `notities.mjs`, `verslag/verslag.mjs`
+- `notitie_todo`: `notitie-ai.mjs`, `notities.mjs`
+- `notitie_versie`: `notities.mjs`, `werk/projectnotitie.mjs`
+- `notitie_vraag`: `dag/routes.mjs`, `notion-notities.mjs`, `notitie-ai.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `voorbereiding.mjs`
+- `offerte`: `beveiliging/bot.mjs`, `care.mjs`, `dag/routes.mjs`, `facturen.mjs`, `financien/routes.mjs`, `kantoor/dossier.mjs`, `kantoor/motor.mjs`, `kantoor/prijsaanvraag.mjs`, `kantoor/routes.mjs`, `kantoor/tips.mjs`, `ketens/mailsync.mjs`, `klanten/reis.mjs`, `klanten/routes.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `licentie/licentie.mjs`, `mail/acties.mjs`, `mail/concepten-ai.mjs`, `mail/koppelregel.mjs`, `mail/offertewijziging.mjs`, `mail/wachten.mjs`, `offerte-uit-mail.mjs`, `ontvangst/ontvangst.mjs`, `oplevering/oplevering.mjs`, `opvolgen/routes.mjs`, `orders/inkoopstatus.mjs`, `orders/inkooptaken.mjs`, `orders/orders.mjs`, `pakbon/pakbon.mjs`, `po/po.mjs`, `regels/routes.mjs`, `sales.mjs`, `salesdb/import.mjs`, `salesdb/kansen.mjs`, `scherm/routes.mjs`, `scripts/droogloop-offertewijziging.mjs`, `scripts/offerte-versie-samenvoegen.mjs`, `termijnen.mjs`, `urenmcp/mcp.mjs`, `voorbereiding.mjs`, `vraagdzt/vraag.mjs`, `webofferte/demo.mjs`, `webofferte/link.mjs`, `webofferte/linkcode.mjs`, `webofferte/proef-upload.mjs`, `webofferte/webofferte.mjs`, `werk/dubbel.mjs`, `werk/projecten.mjs`, `zoek/zoek.mjs`
+- `offerte_inkoop`: `kantoor/dossier.mjs`, `kantoor/prijsaanvraag.mjs`, `kantoor/routes.mjs`, `mail/offertewijziging.mjs`, `mail/wachten.mjs`, `orders/inkoopstatus.mjs`, `sales.mjs`
+- `offerte_les`: `offerte-uit-mail.mjs`, `sales.mjs`
+- `offerte_link`: `webofferte/link.mjs`, `webofferte/linkcode.mjs`
+- `offerte_link_bezoek`: `webofferte/link.mjs`
+- `offerte_link_code`: `webofferte/linkcode.mjs`
+- `offerte_link_mail`: `webofferte/linkcode.mjs`
+- `offerte_link_poging`: `webofferte/link.mjs`
+- `offerte_link_toestel`: `webofferte/link.mjs`
+- `offerte_mail`: `facturen.mjs`, `mail/acties.mjs`, `sales.mjs`
+- `offerte_meekijker`: `webofferte/webofferte.mjs`
+- `offerte_tekening`: `sales.mjs`
+- `offerte_versie`: `acquisitie/routes.mjs`, `financien/routes.mjs`, `herstelproef.mjs`, `kantoor/bronnen.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `orders/orders.mjs`, `sales.mjs`, `salesapp/routes.mjs`, `scripts/offerte-versie-samenvoegen.mjs`, `webofferte/demo.mjs`, `webofferte/link.mjs`, `webofferte/webofferte.mjs`
+- `offerte_web`: `klantportaal/routes.mjs`, `webofferte/demo.mjs`, `webofferte/link.mjs`, `webofferte/webofferte.mjs`
+- `offerte_web_besluit`: `webofferte/webofferte.mjs`
+- `offerte_web_bestand`: `webofferte/demo.mjs`, `webofferte/webofferte.mjs`
+- `offerte_web_opmerking`: `webofferte/webofferte.mjs`
+- `offerte_web_upload`: `webofferte/webofferte.mjs`
+- `ontvangst`: `ontvangst/ontvangst.mjs`
+- `open_kern`: `server.mjs`
+- `open_rust`: `kantoor/bronnen.mjs`, `kantoor/routes.mjs`, `vandaag/open.mjs`
+- `operations`: `mail/domain.mjs`
+- `oplevering`: `klanten/reis.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `oplevering/akkoord.mjs`, `oplevering/oplevering.mjs`, `scripts/oplevering.mjs`, `werk/projecten.mjs`
+- `oplevering_akkoord`: `oplevering/akkoord.mjs`, `oplevering/oplevering.mjs`
+- `oplevering_akkoordcode`: `oplevering/akkoord.mjs`
+- `oplevering_mail`: `oplevering/akkoord.mjs`
+- `oplevering_punt`: `klanten/reis.mjs`, `klantportaal/proef.mjs`, `oplevering/oplevering.mjs`
+- `oplevering_uitnodiging`: `oplevering/akkoord.mjs`, `oplevering/oplevering.mjs`
+- `opmerking_foto`: `werk/foto.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`
+- `order_inkoop_actie`: `licentie/licentie.mjs`, `orders/inkoopstatus.mjs`, `orders/orders.mjs`
+- `outbox`: `mail/domain.mjs`
+- `pakbon`: `pakbon/pakbon.mjs`, `regels/routes.mjs`
+- `payroll_maand`: `payroll/payroll.mjs`
+- `payroll_overzicht`: `payroll/payroll.mjs`
+- `personal_fit`: `fit/opslag.mjs`, `scripts/fit.mjs`
+- `personal_groei`: `groei/leren.mjs`, `groei/rapport.mjs`, `groei/routes.mjs`, `kantoor/tips.mjs`, `scripts/groei.mjs`, `scripts/proef.mjs`
+- `personal_verbouwing`: `verbouwing/routes.mjs`
+- `plek`: `urenapp/routes.mjs`, `vertrekadres.mjs`
+- `po_order`: `facturen.mjs`, `mail/koppelregel.mjs`, `orders/inkoopstatus.mjs`, `orders/orders.mjs`, `po/po.mjs`
+- `prijsregel`: `producten.mjs`
+- `prijsregel_historie`: `producten.mjs`
+- `product`: `offerte-uit-mail.mjs`, `orders/inkooptaken.mjs`, `privacyfilter.mjs`, `producten-notion.mjs`, `producten.mjs`, `sales.mjs`, `vraagdzt/vraag.mjs`, `werk/projectdoc.mjs`
+- `product_media`: `producten-notion.mjs`, `producten.mjs`, `werk/projectdoc.mjs`
+- `product_prijs`: `huisstijl/routes.mjs`, `offerte-uit-mail.mjs`, `orders/inkooptaken.mjs`, `producten-notion.mjs`, `producten.mjs`
+- `product_rol`: `producten.mjs`
+- `profiel`: `profiel/routes.mjs`, `seizoen/routes.mjs`
+- `project`: `amex/amex.mjs`, `beveiliging/bot.mjs`, `care.mjs`, `dag/routes.mjs`, `declaraties.mjs`, `docmap/docmap.mjs`, `documenten/routes.mjs`, `eigentodo/routes.mjs`, `facturen.mjs`, `harvest.mjs`, `huisstijl/routes.mjs`, `inkoop/exact.mjs`, `inkoop/inkoop.mjs`, `inkooporder/inkooporder.mjs`, `kantoor/feedback.mjs`, `kantoor/vraag.mjs`, `kantoorscherm/routes.mjs`, `klanten/documenten.mjs`, `klanten/nieuw.mjs`, `klanten/reis.mjs`, `klanten/routes.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/login.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `licentie/licentie.mjs`, `mail/acties.mjs`, `mail/concepten-ai.mjs`, `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `mail/projectbijlage.mjs`, `mail/projectvoorstel.mjs`, `mail/routes.mjs`, `mail/werk.mjs`, `neryx/doc.mjs`, `notion-notities.mjs`, `notitie-ai.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `ontvangst/ontvangst.mjs`, `oplevering/akkoord.mjs`, `oplevering/oplevering.mjs`, `orders/inkoopstatus.mjs`, `orders/inkooptaken.mjs`, `orders/orders.mjs`, `overstap.mjs`, `pakbon/pakbon.mjs`, `payroll/payroll.mjs`, `regels/routes.mjs`, `reiskosten.mjs`, `ritnalopen.mjs`, `ritten.mjs`, `sales.mjs`, `salesdb/kansen.mjs`, `scope/scope.mjs`, `scripts/neryx-box.mjs`, `scripts/oplevering.mjs`, `scripts/proef.mjs`, `scripts/werk.mjs`, `server.mjs`, `stemnotitie/routes.mjs`, `strategie/routes.mjs`, `teambord/routes.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `urenimport.mjs`, `urenmcp/mcp.mjs`, `vandaag/wie.mjs`, `verslag/verslag.mjs`, `verslag/webversie.mjs`, `voorbereiding.mjs`, `voortgang/routes.mjs`, `vraagdzt/vraag.mjs`, `webofferte/webofferte.mjs`, `werk/dubbel.mjs`, `werk/lezers.mjs`, `werk/overleg.mjs`, `werk/projectauto.mjs`, `werk/projectdoc-import.mjs`, `werk/projectdoc.mjs`, `werk/projecten.mjs`, `werk/projectlog.mjs`, `werk/projectnotitie.mjs`, `werk/projecttaken.mjs`, `werk/routes.mjs`, `werk/signalen.mjs`, `werk/spiegel.mjs`, `werk/storing.mjs`, `zoek/zoek.mjs`
+- `project_auto`: `werk/projectauto.mjs`
+- `project_docmap`: `docmap/docmap.mjs`
+- `project_log`: `mail/koppelregel.mjs`, `mail/projectlog-regel.mjs`, `mail/projectvoorstel.mjs`, `oplevering/oplevering.mjs`, `werk/projecten.mjs`, `werk/projectlog.mjs`
+- `project_partner`: `orders/inkooptaken.mjs`, `werk/partner.mjs`, `werk/projecten.mjs`
+- `project_taak`: `harvest.mjs`, `klanten/nieuw.mjs`, `sales.mjs`, `scripts/proef.mjs`, `server.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `urenimport.mjs`, `werk/dubbel.mjs`, `werk/projecten.mjs`
+- `projectdoc`: `beveiliging/bot.mjs`, `beveiliging/melding.mjs`, `herstelproef.mjs`, `kantoorscherm/routes.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `licentie/licentie.mjs`, `neryx/doc.mjs`, `scripts/proef.mjs`, `urenmcp/mcp.mjs`, `werk/engineering.mjs`, `werk/projectdoc-import.mjs`, `werk/projectdoc.mjs`, `werk/projecten.mjs`, `werk/projectnotitie.mjs`, `werk/routes.mjs`, `werk/storing.mjs`, `werk/troubleshoot.mjs`
+- `projectdoc_engineering`: `werk/projectdoc.mjs`
+- `projectdoc_foto`: `werk/projectdoc.mjs`
+- `projectdoc_kabel`: `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `vraagdzt/vraag.mjs`, `werk/engineering.mjs`, `werk/projectdoc.mjs`
+- `projectdoc_modelfoto`: `werk/projectdoc.mjs`
+- `projectdoc_pin`: `klantportaal/demo.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `werk/projectdoc.mjs`
+- `projectdoc_punt`: `neryx/doc.mjs`, `scripts/proef.mjs`, `urenmcp/mcp.mjs`, `voortgang/routes.mjs`, `werk/projectdoc.mjs`
+- `projectdoc_software`: `beveiliging/bot.mjs`, `licentie/licentie.mjs`
+- `projectdoc_tekening`: `klantportaal/demo.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `werk/projectdoc.mjs`
+- `projectdoc_versie`: `neryx/doc.mjs`, `werk/projectdoc.mjs`
+- `projectdoc_vervanging`: `klantportaal/routes.mjs`, `werk/projectdoc.mjs`
+- `projectfase`: `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `oplevering/oplevering.mjs`, `orders/inkooptaken.mjs`, `orders/orders.mjs`, `sales.mjs`, `scripts/proef.mjs`, `urenmcp/mcp.mjs`, `werk/dubbel.mjs`, `werk/projectauto.mjs`, `werk/projecten.mjs`, `werk/projectnotitie.mjs`, `werk/projecttaken.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`
+- `projectnotitie`: `notitie-ai.mjs`, `notitie-dossier.mjs`, `server.mjs`, `werk/projectnotitie.mjs`
+- `projectstap`: `documenten/routes.mjs`, `eigentodo/routes.mjs`, `hr/cijfers.mjs`, `inbox/routes.mjs`, `inkooporder/inkooporder.mjs`, `klanten/inkoop.mjs`, `klanten/reis.mjs`, `klanten/team.mjs`, `klantportaal/proef.mjs`, `klantportaal/routes.mjs`, `licentie/licentie.mjs`, `mail/mailronde.mjs`, `notitie-dossier.mjs`, `notities.mjs`, `ontvangst/ontvangst.mjs`, `oplevering/oplevering.mjs`, `orders/inkoopstatus.mjs`, `orders/inkooptaken.mjs`, `orders/orders.mjs`, `scripts/proef.mjs`, `scripts/werk.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `urenmcp/mcp.mjs`, `vandaag/takenlijst.mjs`, `verslag/verslag.mjs`, `werk/dubbel.mjs`, `werk/lezers.mjs`, `werk/overleg.mjs`, `werk/projectauto.mjs`, `werk/projecten.mjs`, `werk/projectlog.mjs`, `werk/projectnotitie.mjs`, `werk/projecttaken.mjs`, `werk/routes.mjs`, `werk/signalen.mjs`, `zoek/zoek.mjs`
+- `projectstap_opmerking`: `inbox/routes.mjs`, `klanten/inkoop.mjs`, `klantportaal/routes.mjs`, `werk/overleg.mjs`, `werk/projecten.mjs`, `werk/signalen.mjs`
+- `projectstap_relatie`: `orders/orders.mjs`, `werk/projecten.mjs`
+- `projectstap_uur`: `server.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `werk/projecten.mjs`
+- `projectstap_weg`: `scripts/werk.mjs`, `werk/projecttaken.mjs`
+- `projecttaak_notion`: `scripts/werk.mjs`, `server.mjs`, `werk/projecttaken.mjs`
+- `projectvoorstel`: `werk/projecten.mjs`
+- `push_bericht`: `mail/stil.mjs`, `push.mjs`, `scripts/mail.mjs`
+- `push_dag`: `fit/coach.mjs`, `meldingen/bundel.mjs`, `scripts/meldingen.mjs`
+- `push_toestel`: `fit/coach.mjs`, `groei/rapport.mjs`, `kantoor/motor.mjs`, `learning/push.mjs`, `learning/routes.mjs`, `locatie/herinnering.mjs`, `mail/routes.mjs`, `mail/stil.mjs`, `meldingen/bundel.mjs`, `notitie-dossier.mjs`, `ontvangst/ontvangst.mjs`, `push.mjs`, `regels/routes.mjs`, `scripts/learning.mjs`, `scripts/mail.mjs`, `scripts/meldingen.mjs`, `scripts/proef.mjs`, `scripts/uren.mjs`, `seizoen/push.mjs`, `teambord/routes.mjs`, `urenapp/herinnering.mjs`, `urenapp/routes.mjs`, `werk/escalatie.mjs`, `werk/projecten.mjs`, `werk/push.mjs`
+- `push_urgent`: `meldingen/bundel.mjs`, `scripts/meldingen.mjs`
+- `push_vertrek`: `meldingen/bundel.mjs`, `scripts/meldingen.mjs`
+- `regel_treffer`: `regels/routes.mjs`
+- `reis`: `amex/amex.mjs`, `declaraties.mjs`, `reiskosten.mjs`
+- `reis_boeking`: `amex/amex.mjs`, `reiskosten.mjs`
+- `reis_gepland`: `reiskosten.mjs`
+- `reis_plek`: `declaraties.mjs`, `reiskosten.mjs`
+- `release`: `kantoor/feedback.mjs`, `releases/release.mjs`, `releases/releases.mjs`
+- `release_gezien`: `releases/releases.mjs`
+- `rinkel_gesprek`: `rinkel/routes.mjs`, `scripts/rinkel.mjs`
+- `rinkel_sleutel`: `rinkel/routes.mjs`, `scripts/rinkel.mjs`
+- `rit`: `amex/amex.mjs`, `dag/voorbereiding.mjs`, `declaraties.mjs`, `facturen.mjs`, `payroll/payroll.mjs`, `reiskosten.mjs`, `ritnalopen.mjs`, `ritten.mjs`, `server.mjs`, `urenapp/routes.mjs`, `urenmcp/mcp.mjs`
+- `rit_doorbelasting`: `overstap.mjs`, `ritten.mjs`
+- `rit_export`: `ritten.mjs`
+- `rit_tarief`: `ritten.mjs`, `scripts/proef.mjs`
+- `rol_permissie`: `beveiliging/melding.mjs`, `klantportaal/routes.mjs`, `sales.mjs`, `scripts/harvest-betaald.mjs`, `scripts/salesapp.mjs`, `server.mjs`, `uren.mjs`, `verslag/verslag.mjs`, `werk/escalatie.mjs`, `werk/kern.mjs`, `werk/routes.mjs`
+- `scherm_sessie`: `chat/routes.mjs`
+- `scope_import`: `scope/scope.mjs`
+- `scope_levering`: `scope/scope.mjs`
+- `scope_product`: `scope/scope.mjs`
+- `scope_wijziging`: `scope/scope.mjs`
+- `seizoen`: `seizoen/routes.mjs`
+- `seizoen_push`: `seizoen/push.mjs`
+- `sessie`: `achtergrond.mjs`, `google-login.mjs`, `klantportaal/login.mjs`, `klantportaal/routes.mjs`, `server.mjs`
+- `stem_notitie`: `notities.mjs`, `scripts/stemnotitie.mjs`, `stemnotitie/routes.mjs`
+- `stem_toestel`: `scripts/proef.mjs`, `scripts/stemnotitie.mjs`, `stemnotitie/routes.mjs`
+- `stijl_document`: `huisstijl/routes.mjs`, `huisstijl/stijl-cli.mjs`
+- `strategie_adviseur`: `scripts/strategie.mjs`, `strategie/routes.mjs`
+- `strategie_document`: `scripts/strategie.mjs`, `strategie/routes.mjs`
+- `strategie_vraag`: `scripts/strategie.mjs`, `strategie/routes.mjs`
+- `support_bericht`: `mail/gmail/index.mjs`, `werk/support.mjs`
+- `support_dienst`: `werk/escalatie.mjs`
+- `support_escalatie`: `werk/escalatie-schakelaar.mjs`, `werk/escalatie.mjs`
+- `taak`: `care.mjs`, `care/rapport.mjs`, `facturen.mjs`, `harvest.mjs`, `klanten/nieuw.mjs`, `mail/werk.mjs`, `payroll/payroll.mjs`, `reiskosten.mjs`, `ritnalopen.mjs`, `sales.mjs`, `scripts/proef.mjs`, `server.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `urenimport.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`
+- `tarief`: `harvest.mjs`, `overstap.mjs`, `scripts/proef.mjs`, `uren.mjs`
+- `teambord_modus`: `scripts/proef.mjs`, `teambord/routes.mjs`, `werk/escalatie.mjs`
+- `thread_work_links`: `mail/acties.mjs`, `mail/domain.mjs`, `mail/mail-board.mjs`, `mail/routes.mjs`
+- `timer`: `scripts/proef.mjs`, `teambord/routes.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `werk/routes.mjs`
+- `todo`: `locatie/herinnering.mjs`, `mail/mailronde.mjs`, `mail/todo-db.mjs`, `teambord/routes.mjs`
+- `toegang_verbinding`: `werk/projectdoc.mjs`
+- `triage_actie`: `scripts/triage.mjs`, `triage/ronde.mjs`, `triage/routes.mjs`
+- `uren_herinnering_dag`: `scripts/uren.mjs`, `urenapp/herinnering.mjs`
+- `uur`: `amex/amex.mjs`, `care.mjs`, `care/rapport.mjs`, `facturen.mjs`, `harvest.mjs`, `hr/cijfers.mjs`, `kantoor/bronnen.mjs`, `klanten/routes.mjs`, `mail/werk.mjs`, `overstap.mjs`, `payroll/payroll.mjs`, `reiskosten.mjs`, `ritnalopen.mjs`, `ritten.mjs`, `scripts/proef.mjs`, `scripts/uren.mjs`, `server.mjs`, `team/jedag.mjs`, `uren.mjs`, `urenapp/herinnering.mjs`, `urenapp/routes.mjs`, `urenimport.mjs`, `urenmcp/mcp.mjs`, `vandaag/wie.mjs`, `verlof/routes.mjs`, `werk/projecten.mjs`, `werk/routes.mjs`, `wieiswaar/routes.mjs`
+- `uur_assistent`: `uren.mjs`, `urenapp/routes.mjs`
+- `uur_week`: `bank.mjs`, `declaraties.mjs`, `declaraties/bundel.mjs`, `harvest.mjs`, `hr/cijfers.mjs`, `hulp.mjs`, `payroll/payroll.mjs`, `reiskosten.mjs`, `ritten.mjs`, `scripts/proef.mjs`, `server.mjs`, `team/jedag.mjs`, `uren.mjs`
+- `verlof`: `scripts/proef.mjs`, `urenapp/herinnering.mjs`, `verlof/routes.mjs`
+- `voortgang_bron`: `voortgang/routes.mjs`
+- `voortgang_rij`: `voortgang/routes.mjs`
+- `vraag`: `kantoor/vraag.mjs`, `scripts/vraag.mjs`
+- `vraagdzt_vraag`: `vraagdzt/vraag.mjs`
+- `web_aanvraag`: `scripts/webaanvraag.mjs`, `webaanvraag/aanvraag.mjs`
+- `web_aanvraag_afgekeurd`: `achtergrond.mjs`, `webaanvraag/aanvraag.mjs`
+- `werk_alias`: `kantoor/linear.mjs`, `uren.mjs`, `vraagdzt/vraag.mjs`, `werk/lezers.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`
+- `werk_antwoord`: `werk/support.mjs`
+- `werk_linear_project`: `klanten/inkoop.mjs`, `scripts/werk.mjs`, `werk/lezers.mjs`, `werk/spiegel.mjs`
+- `werk_mail`: `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `werk/support.mjs`
+- `werk_mail_in`: `werk/support.mjs`
+- `werk_overdracht`: `scripts/proef.mjs`, `werk/overleg.mjs`, `werk/routes.mjs`
+- `werk_overdracht_keuze`: `werk/overleg.mjs`
+- `werk_overdracht_regel`: `werk/overleg.mjs`
+- `werk_push`: `werk/push.mjs`
+- `werk_ruis`: `werk/spiegel.mjs`, `werk/support.mjs`
+- `werk_spiegel`: `scripts/werk.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`
+- `werk_terugkerend`: `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `werk/overleg.mjs`, `werk/routes.mjs`, `werk/terugkerend.mjs`
+- `werk_troubleshoot`: `vraagdzt/vraag.mjs`, `werk/troubleshoot.mjs`
+- `werk_uitleg`: `werk/routes.mjs`
+- `werk_updatevraag`: `werk/overleg.mjs`, `werk/routes.mjs`
+- `werk_uur`: `klanten/nieuw.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `werk/routes.mjs`
+- `werkbericht`: `inbox/routes.mjs`, `klanten/inkoop.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `scripts/werk.mjs`, `webofferte/webofferte.mjs`, `werk/kern.mjs`, `werk/lezers.mjs`, `werk/overleg.mjs`, `werk/routes.mjs`, `werk/signalen.mjs`, `werk/spiegel.mjs`, `werk/stagepool.mjs`, `werk/storing.mjs`, `werk/support.mjs`
+- `werkbijlage`: `scripts/werk.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`
+- `werkbijlage_item`: `scripts/werk.mjs`, `werk/routes.mjs`, `werk/spiegel.mjs`
+- `werkitem`: `beveiliging/bot.mjs`, `beveiliging/melding.mjs`, `care/rapport.mjs`, `deel/routes.mjs`, `documenten/routes.mjs`, `hr/cijfers.mjs`, `inbox/routes.mjs`, `kantoor/feedback.mjs`, `kantoor/linear.mjs`, `kantoorscherm/routes.mjs`, `klanten/inkoop.mjs`, `klanten/nieuw.mjs`, `klanten/reis.mjs`, `klanten/team.mjs`, `klantportaal/demo.mjs`, `klantportaal/routes.mjs`, `mail/koppelregel.mjs`, `mail/mailronde.mjs`, `mail/werk.mjs`, `orders/inkoopstatus.mjs`, `orders/inkooptaken.mjs`, `orders/orders.mjs`, `scripts/proef.mjs`, `scripts/werk.mjs`, `sectie/sectie.mjs`, `seizoen/routes.mjs`, `uren.mjs`, `urenapp/routes.mjs`, `urenmcp/mcp.mjs`, `vandaag/takenlijst.mjs`, `vraagdzt/vraag.mjs`, `werk/escalatie.mjs`, `werk/lezers.mjs`, `werk/overleg.mjs`, `werk/projectdoc.mjs`, `werk/projecten.mjs`, `werk/projectlog.mjs`, `werk/projecttaken.mjs`, `werk/push.mjs`, `werk/routes.mjs`, `werk/signalen.mjs`, `werk/spiegel.mjs`, `werk/stagepool.mjs`, `werk/storing.mjs`, `werk/support.mjs`, `werk/terugkerend.mjs`, `zoek/zoek.mjs`
+- `werklabel`: `werk/routes.mjs`
+- `werknemer_werkplek`: `scripts/werknemers.mjs`, `werknemers/routes.mjs`
+- `werkrelatie`: `werk/routes.mjs`, `werk/spiegel.mjs`
+- `wieiswaar_bron`: `wieiswaar/beheer.mjs`, `wieiswaar/routes.mjs`
+- `wieiswaar_stand`: `wieiswaar/beheer.mjs`, `wieiswaar/routes.mjs`
+- `wispr_meeting`: `verslag/verslag.mjs`, `verslag/webversie.mjs`, `werk/projectnotitie.mjs`, `wispr/lezer.mjs`
+- `work_items`: `mail/domain.mjs`, `mail/mail-board.mjs`, `mail/routes.mjs`
+- `zending`: `klantportaal/demo.mjs`, `klantportaal/routes.mjs`

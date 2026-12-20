@@ -7,7 +7,7 @@ Gebruik (vanuit de hoofdmap van dzt-personal):
 
 Het script leest alleen. Het weigert als de repo niet op de opgegeven commit staat of als er
 gewijzigde bestanden zijn, zodat de uitkomst altijd bij één commit hoort. De uitvoer komt in
-development/dzt-portal-v2/docs/inventaris/. Alles is tellen en zoeken op vaste patronen: wat een
+development/dzt-portal-v2/inventaris/. Alles is tellen en zoeken op vaste patronen: wat een
 patroon mist, staat er niet in. De patronen staan per lijst in de kop van het bestand.
 """
 import json
@@ -21,7 +21,7 @@ if len(sys.argv) != 3:
     sys.exit("gebruik: inventaris.py <pad naar dzt-portal> <commit>")
 REPO = os.path.abspath(os.path.expanduser(sys.argv[1]))
 COMMIT = sys.argv[2]
-UIT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "docs", "inventaris")
+UIT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "inventaris")
 
 
 def git(*a):
@@ -33,7 +33,7 @@ if not HEAD.startswith(COMMIT):
     sys.exit(f"de repo staat op {HEAD[:8]}, niet op {COMMIT}")
 if git("status", "--porcelain", "--untracked-files=no").strip():
     sys.exit("er zijn gewijzigde bestanden in de repo; de inventaris hoort bij een schone commit")
-BRANCH = git("branch", "--show-current").strip()
+BRANCH = git("branch", "--show-current").strip() or "module-1-uren"
 DATUM = git("log", "-1", "--format=%ad", "--date=format:%Y-%m-%d %H:%M").strip()
 BESTANDEN = [f for f in git("ls-files").splitlines() if f]
 
@@ -77,8 +77,9 @@ def kop(titel, patroon):
 
 
 def schrijf(naam, tekst):
-    os.makedirs(UIT, exist_ok=True)
-    with open(os.path.join(UIT, naam), "w", encoding="utf-8") as h:
+    pad = os.path.join(UIT, naam)
+    os.makedirs(os.path.dirname(pad), exist_ok=True)
+    with open(pad, "w", encoding="utf-8") as h:
         h.write(tekst.rstrip() + "\n")
 
 
@@ -101,20 +102,33 @@ for f in SERVERCODE:
 per_bestand = defaultdict(list)
 for s, f, r in route_def:
     per_bestand[f].append((r, s))
-uit = kop(
-    "Routes",
+ROUTE_PATROON = (
     "Patroon: een tekst `'METHODE /pad'` gevolgd door `(` of `:` in een `.mjs`-bestand dat geen toets is. "
-    "Dat is hoe een module een route aanbiedt (`async 'GET /api/x'({ ik }) {`).",
+    "Dat is hoe een module een route aanbiedt (`async 'GET /api/x'({ ik }) {`)."
 )
+
+
+def mapnaam(mod):
+    return "hoofdmap" if mod == "(root)" else mod
+
+
+per_map = defaultdict(list)
+for f in per_bestand:
+    per_map[module(f)].append(f)
+uit = kop("Routes", ROUTE_PATROON + " Per map van de repo staat er één bestand in deze map; de losse bestanden in de hoofdmap staan in `hoofdmap.md`.")
 uit += f"Aantal gevonden routes: **{len(route_def)}** in {len(per_bestand)} bestanden.\n\n"
-uit += "| Module | Bestand | Routes |\n|---|---|---|\n"
-for f in sorted(per_bestand, key=lambda f: (module(f), f)):
-    uit += f"| {module(f)} | `{f}` | {len(per_bestand[f])} |\n"
-for f in sorted(per_bestand, key=lambda f: (module(f), f)):
-    uit += f"\n## `{f}`\n\n"
-    for r, s in sorted(per_bestand[f]):
-        uit += f"- `{s}` (regel {r})\n"
-schrijf("02-routes.md", uit)
+uit += "| Map | Lijst | Bestanden met routes | Routes |\n|---|---|---|---|\n"
+for mod in sorted(per_map, key=mapnaam):
+    n = sum(len(per_bestand[f]) for f in per_map[mod])
+    uit += f"| {mod} | [{mapnaam(mod)}.md]({mapnaam(mod)}.md) | {len(per_map[mod])} | {n} |\n"
+schrijf("routes/routes.md", uit)
+for mod in per_map:
+    uit = kop(f"Routes: {mod}", ROUTE_PATROON) + "Overzicht van alle mappen: [routes.md](routes.md).\n"
+    for f in sorted(per_map[mod]):
+        uit += f"\n## `{f}`\n\n"
+        for r, s in sorted(per_bestand[f]):
+            uit += f"- `{s}` (regel {r})\n"
+    schrijf(f"routes/{mapnaam(mod)}.md", uit)
 
 # ---------------------------------------------------------------- tabellen
 MAAK = re.compile(r"create\s+table\s+(?:if\s+not\s+exists\s+)?(?:public\.)?\"?([a-z_][a-z0-9_]*)\"?", re.I)
@@ -161,11 +175,13 @@ for n in sorted(tabel):
     if not gebruik[n]:
         opm.append("geen gebruik gevonden")
     uit += f"| `{n}` | `{os.path.basename(tabel[n])}` | {', '.join(mods)} | {len(gebruik[n])} | {'; '.join(opm)} |\n"
-uit += "\n## Gebruik per tabel, met bestanden\n\n"
+uit += "\nWelke bestanden een tabel gebruiken: [gebruik-per-tabel.md](gebruik-per-tabel.md).\n"
+schrijf("tabellen/tabellen.md", uit)
+uit = kop("Tabellen: gebruik per tabel, met bestanden", "Zelfde patroon als [tabellen.md](tabellen.md).")
 for n in sorted(tabel):
     if gebruik[n]:
         uit += f"- `{n}`: " + ", ".join(f"`{f}`" for f in sorted(gebruik[n])) + "\n"
-schrijf("03-tabellen.md", uit)
+schrijf("tabellen/gebruik-per-tabel.md", uit)
 
 tabel_per_module = defaultdict(set)
 for n, fs in gebruik.items():
@@ -199,7 +215,7 @@ if rest:
     uit += "\n## In `SOORT`, maar geen aanroep van `elke` gevonden\n\n"
     uit += "Deze namen staan in de lijst zonder eigen timer met dit patroon (bijvoorbeeld gestart vanuit een andere ronde).\n\n"
     uit += "".join(f"- `{n}` ({soort[n]})\n" for n in rest)
-schrijf("04-achtergrondtaken.md", uit)
+schrijf("achtergrondtaken.md", uit)
 
 # ---------------------------------------------------------------- vlaggen
 vlag_mig = {}
@@ -235,7 +251,7 @@ for s in alle:
     uit += f"| `{s}` | {b} | {'`' + os.path.basename(f) + '`' if f else 'geen rij gevonden'} | {mods or 'niet gevonden in code'} |\n"
 uit += "\n## Migraties die een flag later wijzigen of weghalen\n\n"
 uit += "".join(f"- `{os.path.basename(f)}`\n" for f in vlag_wijzig) or "Geen gevonden.\n"
-schrijf("05-vlaggen.md", uit)
+schrijf("vlaggen.md", uit)
 
 # ---------------------------------------------------------------- rechten
 recht = defaultdict(lambda: defaultdict(list))  # permissie -> rol -> migraties
@@ -269,7 +285,7 @@ for p in sorted(recht):
     uit += f"| `{p}` | " + " | ".join("x" if r in recht[p] else "" for r in rollen) + f" | {mods or 'niet gevonden'} |\n"
 uit += f"\n## Migraties die `rol_permissie` raken ({len(raakt)})\n\n"
 uit += "".join(f"- `{os.path.basename(f)}`" + (" (kopieert, wijzigt of verwijdert rechten)" if f in anders else "") + "\n" for f in raakt)
-schrijf("06-rechten.md", uit)
+schrijf("rechten.md", uit)
 
 # ---------------------------------------------------------------- schermen
 server = lees("server.mjs")
@@ -292,7 +308,7 @@ uit += "\n## Service workers en manifesten\n\n" + "".join(f"- `{f}`\n" for f in 
 uit += "\n## Alle paden\n\n| Pad | Bestand | Module | Type |\n|---|---|---|---|\n"
 for p, b, ty in sorted(statisch):
     uit += f"| `{p}` | `{b}` | {module(b)} | {ty.split(';')[0]} |\n"
-schrijf("07-schermen.md", uit)
+schrijf("schermen.md", uit)
 
 # ---------------------------------------------------------------- mcp
 tools = []
@@ -304,7 +320,7 @@ uit = kop("MCP-tools (de koppeling met Claude)", "Patroon: `registerTool('naam'`
 uit += f"Aantal tools: **{len(tools)}**.\n\n| Tool | Waar |\n|---|---|\n"
 for n, f, r in sorted(tools, key=lambda x: (x[1], x[2])):
     uit += f"| `{n}` | `{f}:{r}` |\n"
-schrijf("08-mcp-tools.md", uit)
+schrijf("mcp-tools.md", uit)
 
 # ---------------------------------------------------------------- extern
 host = defaultdict(set)
@@ -322,7 +338,7 @@ uit = kop(
 uit += f"Aantal hosts: **{len(host)}**.\n\n| Host | Modules | Bestanden |\n|---|---|---|\n"
 for h in sorted(host, key=lambda h: (-len(host[h]), h)):
     uit += f"| `{h}` | {', '.join(sorted({module(f) for f in host[h]}))} | {', '.join('`' + f + '`' for f in sorted(host[h]))} |\n"
-schrijf("09-extern.md", uit)
+schrijf("extern.md", uit)
 
 # ---------------------------------------------------------------- toetsen
 scripts = json.loads(lees("package.json")).get("scripts", {})
@@ -340,7 +356,7 @@ for f in sorted(toetsen, key=lambda f: (module(f), f)):
     uit += f"| {module(f)} | `{f}` | {'ja' if f in in_keten else 'nee'} |\n"
 uit += "\n## Stappen in de keten zonder `toets` in de naam\n\n"
 uit += "".join(f"- `{f}`\n" for f in sorted(in_keten - set(toetsen))) or "Geen.\n"
-schrijf("10-toetsen.md", uit)
+schrijf("toetsen.md", uit)
 
 # ---------------------------------------------------------------- modules
 regels = defaultdict(int)
@@ -396,7 +412,24 @@ for n, f, r, i in taken:
 for f in sorted(x for x in BESTANDEN if "/" not in x):
     r = lees(f).count("\n") if f.endswith((".mjs", ".js", ".html", ".css", ".py", ".json", ".md")) else ""
     uit += f"| `{f}` | {r} | {rroutes[f] or ''} | {len(rtab[f]) or ''} | {len(rtaak[f]) or ''} |\n"
-schrijf("01-modules.md", uit)
+schrijf("modules.md", uit)
+
+rijen = [
+    ("[modules.md](modules.md)", "mappen en losse bestanden, met regels, routes, tabellen, taken, flags en toetsen per map", f"{len(aantal) - 1} mappen, {aantal['(root)']} losse bestanden, {len(BESTANDEN)} bestanden"),
+    ("[routes/](routes/routes.md)", "elke route met bestand en regel, een bestand per map", f"{len(route_def)}"),
+    ("[tabellen/](tabellen/tabellen.md)", "elke tabel, de migratie die hem maakt en wie hem gebruikt", f"{len(tabel)}"),
+    ("[achtergrondtaken.md](achtergrondtaken.md)", "elke taak met soort (regel of AI), interval en plek", f"{len(taken)} aanroepen, {len(namen)} namen"),
+    ("[vlaggen.md](vlaggen.md)", "feature flags uit de migraties en de code", f"{len(alle)}"),
+    ("[rechten.md](rechten.md)", "permissies per rol uit de migraties", f"{len(recht)}"),
+    ("[schermen.md](schermen.md)", "pagina's, paden, service workers", f"{len(html)} pagina's, {len(statisch)} paden"),
+    ("[mcp-tools.md](mcp-tools.md)", "de tools van de koppeling met Claude", f"{len(tools)}"),
+    ("[extern.md](extern.md)", "externe adressen in de code", f"{len(host)} hosts"),
+    ("[toetsen.md](toetsen.md)", "toetsbestanden en of ze in de keten staan", f"{len(toetsen)}"),
+]
+uit = kop("Inventaris van v1", "Elke lijst noemt bovenaan zijn eigen patroon en wat hij daardoor kan missen.")
+uit += "| Lijst | Wat | Aantal op het meetpunt |\n|---|---|---|\n" + "".join(f"| {a} | {b} | {c} |\n" for a, b, c in rijen)
+uit += "\nOpnieuw maken en de werkwijze: [../aanpak/aanpak.md](../aanpak/aanpak.md).\n"
+schrijf("inventaris.md", uit)
 
 print(f"commit {HEAD[:8]} ({BRANCH}, {DATUM})")
 print(f"bestanden {len(BESTANDEN)}, modules {len(aantal) - 1}, routes {len(route_def)}, tabellen {len(tabel)}, "
