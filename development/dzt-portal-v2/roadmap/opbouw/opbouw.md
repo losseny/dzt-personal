@@ -1,6 +1,6 @@
 # Roadmap: techniek en opbouw
 
-> **Status:** de techniek is besloten (NestJS, Angular, PostgreSQL); de opbouw is een voorstel en de achterkant wordt omgewerkt naar NestJS zodra de template van Losseny er is
+> **Status:** de techniek is besloten (NestJS, Angular, PostgreSQL); de voorkant, de database, de regels voor de template en de koppeling zijn besloten; de achterkant wordt omgewerkt naar NestJS zodra de template van Losseny er is
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [../roadmap.md](../roadmap.md). Dit is stap 5 van het plan van aanpak.
@@ -43,13 +43,16 @@ nagezocht. Het Angular-voorbeeld van Losseny gebruikt Angular 18.
 
 ## De vragen aan Losseny
 
+Op 21 december 2026 zei Losseny *"akkoord"* op de vragen 5 tot en met 12: daar geldt wat Claude zou doen. De vragen 1, 2 en 4 waren al
+besloten of vervallen; vraag 3 wordt opnieuw gesteld voor NestJS.
+
 | # | Vraag | Wat Claude zou doen | Bestand |
 |---|---|---|---|
 | 1 | Wordt het C# met Angular en PostgreSQL? | Besloten: NestJS met Angular en PostgreSQL | [../techniekkeuze.md](../techniekkeuze.md) |
 | 2 | ~~Services met repositories of commands met MediatR?~~ | Vervallen: een vraag over C# | [achterkant.md](achterkant.md) |
 | 3 | De richting van de lagen: kent de laag met de regels de database niet? | Opnieuw te stellen voor NestJS | [achterkant.md](achterkant.md) |
 | 4 | ~~AutoMapper houden?~~ | Vervallen: een vraag over C# | [achterkant.md](achterkant.md) |
-| 5 | Vier projecten met een map per module, of grote domeinen als eigen project? | Beginnen met vier | [achterkant.md](achterkant.md) |
+| 5 | Eén toepassing met een deel per module, of grote domeinen apart? | Besloten: beginnen met één | [achterkant.md](achterkant.md) |
 | 6 | Angular Material met Tailwind, of de huisstijl van DZT als basis? | De huisstijl als basis, Material voor de werking | [voorkant.md](voorkant.md) |
 | 7 | Offline in de template? | Nee, later per module | [voorkant.md](voorkant.md) |
 | 8 | De losse schermen bij welke toepassing? | Kantoorscherm bij algemeen; pagina's zonder inlog bij Mijn DZT | [voorkant.md](voorkant.md) |
@@ -70,3 +73,4 @@ nagezocht. Het Angular-voorbeeld van Losseny gebruikt Angular 18.
 - **21 december 2026** (Losseny: *"merge maar en dan gaan we verder"*; Claude schreef): eerste versie, na het lezen van de code in
   `~/Projects/inspirations`.
 - **21 december 2026** (besluit Losseny; Claude schreef): de techniek besloten; de vragen 2 en 4 vervallen en de achterkant wordt omgewerkt naar NestJS.
+- **21 december 2026** (besluit Losseny: *"akkoord"*; Claude schreef): de vragen 5 tot en met 12 besloten.

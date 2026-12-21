@@ -1,6 +1,6 @@
 # Opbouw: de voorkant
 
-> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny
+> **Status:** besloten (Losseny, 21 december 2026: *"akkoord"* op het voorstel van Claude)
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md), stap 5 van het plan van aanpak.
@@ -33,7 +33,9 @@ projects/
 
 ## Twijfelgevallen
 
-| # | Vraag | Wat Claude zou doen |
+Besloten op 21 december 2026 (*"akkoord"*): bij elke vraag geldt wat Claude zou doen.
+
+| # | Vraag | Besloten |
 |---|---|---|
 | 1 | De stijl: Angular Material met Tailwind zoals in het voorbeeld, of de huisstijl van DZT (`dzt-style`) als basis? | De huisstijl als basis voor kleuren, letters en maten; Angular Material voor de werking van onderdelen (tabellen, vensters, formulieren). Niet nagezocht hoe `dzt-style` nu is opgebouwd |
 | 2 | Offline: v1 heeft het voor de Uren-app, Werk, Home en Learning. Zit het in de template? | Niet in de template; als eigen feature bij de module die het nodig heeft |

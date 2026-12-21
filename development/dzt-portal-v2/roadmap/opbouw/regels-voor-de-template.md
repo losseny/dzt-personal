@@ -1,6 +1,6 @@
 # Opbouw: de regels die in de code template moeten
 
-> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny
+> **Status:** besloten (Losseny, 21 december 2026: *"akkoord"* op het voorstel van Claude)
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md), stap 5 van het plan van aanpak.

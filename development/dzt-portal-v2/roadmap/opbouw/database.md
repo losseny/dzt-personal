@@ -1,6 +1,6 @@
 # Opbouw: de database
 
-> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny
+> **Status:** besloten (Losseny, 21 december 2026: *"akkoord"* op het voorstel van Claude)
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md), stap 5 van het plan van aanpak.
@@ -22,7 +22,9 @@ vast hoe tabellen en migraties worden gemaakt.
 
 ## Twijfelgevallen
 
-| # | Vraag | Wat Claude zou doen |
+Besloten op 21 december 2026 (*"akkoord"*): bij elke vraag geldt wat Claude zou doen.
+
+| # | Vraag | Besloten |
 |---|---|---|
 | 1 | Dezelfde PostgreSQL-server als v1, of een eigen? | Een eigen database op dezelfde server zolang het on-prem is; later te scheiden |
 | 2 | Wat v2 tijdelijk uit v1 moet lezen (bijvoorbeeld klanten voor Uren): rechtstreeks uit de tabellen van v1, of via een kopie? | Alleen lezen via een eigen laag, zodat het later zonder v1 kan. Uit te werken bij de eerste module die het nodig heeft |

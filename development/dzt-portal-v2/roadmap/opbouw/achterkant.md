@@ -47,4 +47,4 @@ tests/
 | 1 | Services met repositories (`dotnet-extreme`) of commands met MediatR (`PitaQueen-Backend-V3`)? | Services met repositories |
 | 2 | In `dotnet-extreme` kent Application de laag DataInfrastructure (de interface van een repository staat bij de database). Zo houden, of omkeren zodat Application alleen het domein kent en de database de interface invult? | Omkeren: de regels zijn dan te toetsen zonder database. Het is wel anders dan je gewend bent |
 | 3 | AutoMapper houden voor het omzetten naar een DTO? | Niet in de template: met de hand omzetten is meer typwerk maar je ziet wat er gebeurt. Geen sterke voorkeur |
-| 4 | Vier projecten met een map per module, of grote domeinen (bijvoorbeeld Mail) als eigen project? | Beginnen met vier; splitsen als een domein te groot wordt |
+| 4 | Eén toepassing met een deel per module, of grote domeinen (bijvoorbeeld Mail) apart? | Besloten op 21 december 2026 (*"akkoord"*): beginnen met één toepassing; splitsen als een domein te groot wordt |

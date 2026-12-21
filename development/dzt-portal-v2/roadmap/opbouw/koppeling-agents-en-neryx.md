@@ -1,6 +1,6 @@
 # Opbouw: de koppeling voor agents en Neryx
 
-> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny
+> **Status:** besloten (Losseny, 21 december 2026: *"akkoord"* op het voorstel van Claude)
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md), stap 5 van het plan van aanpak.
@@ -20,7 +20,9 @@ Neryx ([../eisen.md](../eisen.md)). De template moet er een plek voor hebben.
 
 ## Twijfelgevallen
 
-| # | Vraag | Wat Claude zou doen |
+Besloten op 21 december 2026 (*"akkoord"*): bij elke vraag geldt wat Claude zou doen.
+
+| # | Vraag | Besloten |
 |---|---|---|
 | 1 | Zit de laag met tools voor een agent al in de template, of komt hij bij de eerste feature die hem nodig heeft? | De plek in de template, de inhoud later |
 | 2 | Hoe meldingen van Neryx binnenkomen hangt af van de ontleding van Neryx. Wachten we daarop? | Ja; de plek in de API reserveren, de vorm bepalen na het ontleden van Neryx |
