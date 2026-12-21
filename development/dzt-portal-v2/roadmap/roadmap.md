@@ -24,7 +24,7 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 |---|---|---|
 | Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
 | De knelpunten van v1: 997 uit de ontleding, met een indeling in thema's | overzicht, geen oplossingen | [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md) |
-| Een assistent in het portaal (mail, tickets, meelezen, alles beantwoorden) | wens van Losseny, niet besproken | [assistent.md](assistent.md) |
+| Een assistent in het portaal (mail, tickets, meelezen, alles beantwoorden) | opzet met drie agents; twee besluiten (21 december 2026) | [assistent.md](assistent.md) |
 | De chat op het niveau van Discord | wens van Losseny, niet besproken | [chat.md](chat.md) |
 | De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
 
