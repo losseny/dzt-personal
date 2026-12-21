@@ -8,7 +8,7 @@
 - **Schermen:** de stappen op de klantkaart met wie en soort (`app.js:2364-2377`).
 - **Routes, functie of taak:** binnen `verwerkInDossier` (`notitie-dossier.mjs:163-180`); daarna `dossierNaarNotion` vanuit de taak (`server.mjs:2331-2332`).
 - **Regels:** hooguit `MAX_AUTOTODO` (10) per dag, geteld als stappen met bron `ai`, een oppakker, geen `besloten_op` en vandaag gemaakt in `Europe/Amsterdam`; daarboven weer een voorstel (`notitie-dossier.mjs:38`, `notitie-dossier.mjs:164-165`, `notitie-dossier.mjs:176-179`). Alleen een nieuwe regel telt (`notitie-dossier.mjs:179`). In de kaart kan een vanzelf-todo met bron `ai` nog Nee krijgen (`app.js:2381`).
-- **Gegevens:** `dossier_item` (`oppakker`, `werksoort`, migratie `1053-dossier-oppakker.sql:4-5`).
+- **Gegevens:** `dossier_item` (`oppakker`, `werksoort`, migratie `migraties/1053-dossier-oppakker.sql:4-5`).
 - **Toets:** `toets.mjs:2465-2510` (blok met `team` en latere rondes).
 - **Zekerheid:** `[gecontroleerd]`.
 

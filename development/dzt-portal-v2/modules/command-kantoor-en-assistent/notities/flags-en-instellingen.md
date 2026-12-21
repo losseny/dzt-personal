@@ -9,7 +9,7 @@
 | `notitie.autotodo` | Een stap met een oppakker meteen op Ja | `true` | `migraties/1053-dossier-oppakker.sql:8`; `notitie-dossier.mjs:164` |
 | `notitie.mailvoorstel` | Mails uit een notitie als voorstel in Concepten | `false` | `migraties/1051-notitie-mailvoorstel.sql:4`; `notitie-dossier.mjs:192` |
 | `todo.postgres` (module Mail naar werk) | Kleine to-do's in PostgreSQL of in Notion | niet nagezocht | `mail/todo-db.mjs:20`; `server.mjs:1720-1721` |
-| `mcp.notities` (module Uren-MCP) | De notitietools in de team-MCP | `false` volgens `inventaris/vlaggen.md:89` | `urenmcp/mcp.mjs:70` |
+| `mcp.notities` (module Uren-MCP) | De notitietools in de team-MCP | `false` volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 89 | `urenmcp/mcp.mjs:70` |
 | instelling `notitietodo` | Beleid van de AI-check voor todo's met deadline: `uit`, `schaduw`, `aan`; ontbreekt hij, dan `schaduw` | `{"stand": "schaduw"}` | `migraties/1004-notitie-dynamisch.sql:48`; `notitie-ai.mjs:68` |
 | instelling `notion_notities` | De Notion-pagina voor algemene notities | geen rij | `notion-notities.mjs:61`, `notion-notities.mjs:131` |
 | geheim `notion-schrijven`, anders `notion-cc` | Sleutel voor de Notion-kopie (waarde niet overgenomen) | — | `notion-notities.mjs:18-21` |

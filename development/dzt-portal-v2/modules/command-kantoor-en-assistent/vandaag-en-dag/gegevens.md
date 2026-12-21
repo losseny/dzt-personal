@@ -6,7 +6,7 @@
 
 | Tabel | Wat erin staat | Gemaakt in | Gelezen of geschreven door |
 |---|---|---|---|
-| `open_rust` | Rust tot een dag per zaak-id (`vraag:`, `keten:`, `todo:`), met de versie van het gesprek | `migraties/208-open-rust.sql:5-9` | `vandaag/open.mjs:499` (lezen), `vandaag/open.mjs:718`, `vandaag/open.mjs:732-734` (schrijven, wissen); ook kantoor (`inventaris/tabellen/tabellen.md:227`) |
+| `open_rust` | Rust tot een dag per zaak-id (`vraag:`, `keten:`, `todo:`), met de versie van het gesprek | `migraties/208-open-rust.sql:5-9` | `vandaag/open.mjs:499` (lezen), `vandaag/open.mjs:718`, `vandaag/open.mjs:732-734` (schrijven, wissen); ook kantoor ([inventaris/tabellen/tabellen.md](../../../inventaris/tabellen/tabellen.md), regel 227) |
 | `linear_stil` | Rust per ticket: soort `laat`, `herinnerd` of `toegewezen` en het tijdstip | `migraties/207-open.sql:4-7` | `vandaag/open.mjs:495-497`; ook kantoor |
 | `open_kern` | De kern van een mail per gesprek en versie; tekst leeg = afgekeurd | `migraties/1230-open-kern.sql:4-10` | `server.mjs:621-623` |
 | `denktank` | Voorgestelde denkvragen: soort, stand, code, aanleiding, inhoud, antwoord | `migraties/901-denktank.sql:4-13` | `dag/denktank.mjs:155`, `dag/denktank.mjs:186-187`, `dag/denktank.mjs:208`, `dag/denktank-cli.mjs:15` |

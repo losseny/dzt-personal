@@ -4,7 +4,8 @@
 > **Bijgewerkt tot:** 21 december 2026
 
 **Stand:** alle 55 modules van v1 zijn geschreven: 1967 functionaliteiten in 2623 bestanden, verdeeld over 12 domeinen. De
-mechanische controle vindt alle 749 routes, alle 349 tabellen en alle 86 achtergrondtaken in een module terug
+mechanische controle vindt alle 749 routes, alle 349 tabellen en alle 86 achtergrondtaken in een module terug en alle 67.390
+vindplaatsen wijzen naar een bestaande regel
 ([controle/controle.md](controle/controle.md)). Niet gedaan: een tweede lezer die de beweringen zelf naloopt (alleen steekproeven bij
 Uren en bij ritten en reiskosten), en een besluit over de 157 meldingen van schrijvers over de indeling.
 
@@ -63,7 +64,7 @@ Gevonden door Claude op 20 december 2026, in [modules/uren-en-reizen/uren/](modu
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
 | 1 | De schrijvers meldden 157 keer dat een bestand volgens hen bij een andere module hoort ([controle/verkeerd-ingedeeld.md](controle/verkeerd-ingedeeld.md)). Welke nemen we over in de indeling? | Losseny | |
-| 2 | 110 vindplaatsen wijzen niet naar een bestaande regel ([controle/vindplaatsen.md](controle/vindplaatsen.md)). Herstellen per module? | Losseny | |
+| 2 | ~~110 vindplaatsen wijzen niet naar een bestaande regel. Herstellen per module?~~ | Losseny | Hersteld op 21 december 2026 (Losseny: *"herstel de 110 vindplaatsen die niet kloppen"*); zie het logboek |
 | 3 | Moet een tweede lezer de beweringen per module nalopen voordat fase 2 begint, en zo ja bij welke modules eerst? | Losseny | |
 | 4 | De lijsten in `index/` per domein zijn 150 tot 400 regels. Verder verdelen per module? | Losseny | |
 | 5 | Pushen naar GitHub is door de automatische modus geblokkeerd (20 december 2026); het werk staat alleen lokaal op de branch `worktree-dzt-portal-v2-docs`. Pushen en samenvoegen in `main`? | Losseny | |
@@ -80,3 +81,4 @@ Gevonden door Claude op 20 december 2026, in [modules/uren-en-reizen/uren/](modu
 - **20 december 2026** (proef op verzoek van Losseny): `ritten-en-reiskosten` geschreven met het model Opus: 31 functionaliteiten in 43 bestanden, 421.563 tokens. Claude liep 13 vindplaatsen na in de code; ze klopten alle 13.
 - **20 en 21 december 2026** (Losseny: *"ja ga verder met opus doe steeds 2 tegelijk"* en *"blijf door gaan steeds 2 tegelijk tot je bij de laatste module bent"*; Claude deed het): de overige 39 modules geschreven met Opus, twee tegelijk. Eén ronde van 13 agents schreef niets omdat de agents een statusvraag van Losseny als hun opdracht lazen; daarna opnieuw gestart.
 - **21 december 2026** (Claude): `scripts/index.py` en [index/](index/index.md); de controle over alle 55 modules; de meldingen van de schrijvers over de indeling verzameld in `controle/verkeerd-ingedeeld.md`.
+- **21 december 2026** (Losseny: *"herstel de 110 vindplaatsen die niet kloppen"*; Claude deed het): geen van de 110 was een verkeerde verwijzing naar code. 96 waren een migratie zonder map ervoor, waarvan de naam niet uniek is omdat `migraties/terug/` een bestand met dezelfde naam heeft; 14 verwezen naar een bestand van deze documentatie (`inventaris/`, `aanpak/`). Hersteld met een script: alle 785 vindplaatsen van een migratie zonder map hebben nu `migraties/` ervoor (ook de 689 die de controle al wel kon herleiden) en 19 verwijzingen naar de eigen documentatie zijn een link met de regel erachter. Bij elk is eerst gecontroleerd dat het bestand en de regel bestaan. De controle geeft nu 67.390 goed en 0 niet gevonden. Of de bewering bij een vindplaats klopt, is hiermee niet nagelopen.

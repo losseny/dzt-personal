@@ -14,7 +14,7 @@
 | `dag/toets-denktank.mjs` | nee | `metRaming`, `officieel`, de vaste vragen, `kiesSoort`, `uitkomst`, opslag en `GET /api/denktank` |
 | `dag/toets-agendapunt.mjs` | ja | De pure delen van de achtergrond bij een agendapunt |
 | `meldingen/toets.mjs` | ja | Bundels, weekbericht, urgent, geen inhaalgolf, pauze, stille uren, budget, stuurfouten, facturen in de ochtend (`meldingen/toets.mjs:1-411`) |
-| `vandaag/takenlijst.mjs` (eigen blok) | `[onbekend]`; de inventaris noemt het bestand apart (`inventaris/toetsen.md:174`) | Volgorde, prio en links van `takenlijst` (`vandaag/takenlijst.mjs:90-116`) |
+| `vandaag/takenlijst.mjs` (eigen blok) | `[onbekend]`; de inventaris noemt het bestand apart ([inventaris/toetsen.md](../../../inventaris/toetsen.md), regel 174) | Volgorde, prio en links van `takenlijst` (`vandaag/takenlijst.mjs:90-116`) |
 
 ## Niet gedekt, voor zover te zien
 

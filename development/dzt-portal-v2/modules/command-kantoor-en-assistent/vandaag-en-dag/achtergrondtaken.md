@@ -7,7 +7,7 @@
 | `bundel` | regel | `5 * 60e3` | Eerst de vertrekmelding, dan de bundel van dit moment (op maandag het weekbericht), anders hooguit één urgente melding | `server.mjs:2093-2099`, `meldingen/bundel.mjs:174` |
 | `meeting-voorbereiding` | ai | `15 * 60e3` | Tussen 06:00 en 17:00 de voorbereidingsnotities van de meetings van vandaag, met model en onderzoek | `server.mjs:2316-2322`, `server.mjs:1686-1690` |
 
-De soort volgt de inventaris (`inventaris/achtergrondtaken.md:21-22`, `inventaris/achtergrondtaken.md:72`). De inventaris noemt `bundel` ook in `achtergrond.mjs:397`; dat is een toets in dat bestand (`achtergrond.mjs:397`), geen tweede taak.
+De soort volgt de inventaris ([inventaris/achtergrondtaken.md](../../../inventaris/achtergrondtaken.md), regels 21-22, [inventaris/achtergrondtaken.md](../../../inventaris/achtergrondtaken.md), regel 72). De inventaris noemt `bundel` ook in `achtergrond.mjs:397`; dat is een toets in dat bestand (`achtergrond.mjs:397`), geen tweede taak.
 
 Op de achtergrond zonder `elke(...)`:
 

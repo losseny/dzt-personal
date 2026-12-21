@@ -14,9 +14,9 @@
 | `cc.push.urgent` | Urgent tussendoor | idem | `migraties/511-bundels.sql:26` |
 | `cc.push.vertrek` | De vertrekmelding sturen | `false` | `migraties/513-push-vertrek.sql:24` |
 | `cc.push.vertrek-meten` | De vertrekmelding meten zonder te sturen (schaduw) | `true` | `migraties/513-push-vertrek.sql:25` |
-| `mail.weging` | De kern per mail op Open (module mail) | `false` volgens `inventaris/vlaggen.md:82` | `server.mjs:619` |
-| `werk.schrijver` | Doorzetten maakt een ticket in DZT Service in plaats van Linear (module werk) | `false` volgens `inventaris/vlaggen.md:141` | `werk/spiegel.mjs:22`, `vandaag/doorzet.mjs:99` |
-| `cc.opvolgen` | Deals op Open (module kansen) | `false` volgens `inventaris/vlaggen.md:27` | `opvolgen/routes.mjs:17`, `server.mjs:625` |
+| `mail.weging` | De kern per mail op Open (module mail) | `false` volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 82 | `server.mjs:619` |
+| `werk.schrijver` | Doorzetten maakt een ticket in DZT Service in plaats van Linear (module werk) | `false` volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 141 | `werk/spiegel.mjs:22`, `vandaag/doorzet.mjs:99` |
+| `cc.opvolgen` | Deals op Open (module kansen) | `false` volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 27 | `opvolgen/routes.mjs:17`, `server.mjs:625` |
 
 De migratie 511 zet bij de oude losse pushflags (`cc.push.dagbriefing`, `cc.push.vraag`, `cc.push.stil`, `cc.push.opvolging`, `kantoor.push.offerte`) een toelichting dat de server ze niet meer stuurt (`migraties/511-bundels.sql:28-29`).
 

@@ -14,4 +14,4 @@
 
 Niet als verschil gevonden in de gelezen secties: de oplevering (punten, stand, tekenen, afronden, heropenen, mailvoorstel, Mijn DZT), de pakbonnen, de scope en de licenties van 15 december 2026 komen op de gelezen punten overeen met de code.
 
-Buiten `CLAUDE.md` en `docs/`: `inventaris/vlaggen.md:67` noemt `licentie.mail` "niet gevonden in code"; de code gebruikt hem via de constante `MAIL` (`licentie/licentie.mjs:302`, `licentie/licentie.mjs:320`).
+Buiten `CLAUDE.md` en `docs/`: [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 67 noemt `licentie.mail` "niet gevonden in code"; de code gebruikt hem via de constante `MAIL` (`licentie/licentie.mjs:302`, `licentie/licentie.mjs:320`).

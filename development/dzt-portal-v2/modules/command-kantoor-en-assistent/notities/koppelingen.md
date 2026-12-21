@@ -19,7 +19,7 @@
 - Home (`portaal/portaal.js`): de schermen Notities, Notitie en Voorbereiden in het portaal (`portaal/portaal.js:2211-2422`); Home linkt naar een voorbereidingsnotitie (`portaal/portaal.js:344`, `portaal/portaal.js:709-710`).
 - Schil (`dzt-schil.js`): het menu-item Notities alleen voor de eigenaar (`dzt-schil.js:681-682`).
 - Zoeken (`zoek/zoek.mjs`): zoekt in notities met dezelfde regel voor privé (`zoek/zoek.mjs:13`); indexen `zoek_notitie` en `zoek_dossier_item` (`migraties/1060-zoeken-accenten.sql:16-19`).
-- Andere lezers van `dossier_item`: kantoor, klanten, team, verslag, werk, zoek (`inventaris/tabellen/tabellen.md:66`); niet gelezen.
+- Andere lezers van `dossier_item`: kantoor, klanten, team, verslag, werk, zoek ([inventaris/tabellen/tabellen.md](../../../inventaris/tabellen/tabellen.md), regel 66); niet gelezen.
 
 **Extern**
 

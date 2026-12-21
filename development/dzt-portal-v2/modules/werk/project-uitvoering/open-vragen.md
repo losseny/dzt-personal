@@ -22,5 +22,5 @@
 - `werk/projectdoc-rapport.mjs`, `werk/projectdoc.mjs` (`installatieVan`), `werk/engineering.mjs` (`leesXlsx`), `orders/inkooptaken.mjs` (`inkoopArtikelen`), `orders/inkoopstatus.mjs` buiten `isDigitaal`, `po/po.mjs`, `mail/concepten.mjs`, `mail/naar-gmail.mjs`, `klantportaal/klantmail.mjs`, `klantportaal/scherm.js` (wat Mijn DZT van Voortgang en oplevering toont), `push.mjs`, `drive.mjs`, `gmail.mjs`, `factuur_pdf.mjs`.
 - De migraties `1331-project-auto.sql` buiten de licentiedelen en `1470-licenties-overzicht.sql` na regel 36.
 - De toetsbestanden regel voor regel.
-- `klanten/team.mjs` en `werk/projectauto.mjs`, die volgens de inventaris ook `licentie` lezen (`inventaris/tabellen/gebruik-per-tabel.md:131`).
+- `klanten/team.mjs` en `werk/projectauto.mjs`, die volgens de inventaris ook `licentie` lezen ([inventaris/tabellen/gebruik-per-tabel.md](../../../inventaris/tabellen/gebruik-per-tabel.md), regel 131).
 - `regels/routes.mjs` (`leesPakbonnen`) en de rest van `regels/kern.mjs`.

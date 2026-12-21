@@ -14,7 +14,7 @@
   - Link: ticket en dev-item naar Werk, projecttaak naar het project (zonder `werk.gebruiken` naar Mijn werk), to-do naar het gesprek in Command of de to-do-lijst (`vandaag/takenlijst.mjs:16-20`).
   - De volgende afspraak uit `GET /api/open?stil`, niet als hij privé is (`vandaag/takenlijst.mjs:59-61`).
 - **Gegevens:** leest `mail_threads` (`vandaag/takenlijst.mjs:50`).
-- **Toets:** `vandaag/takenlijst.mjs:90-116` (`node vandaag/takenlijst.mjs toets`); in de keten `[onbekend]` (`inventaris/toetsen.md:174`).
+- **Toets:** `vandaag/takenlijst.mjs:90-116` (`node vandaag/takenlijst.mjs toets`); in de keten `[onbekend]` ([inventaris/toetsen.md](../../../../../inventaris/toetsen.md), regel 174).
 - **Zekerheid:** `[gecontroleerd]`.
 
 ## Ingangen voor het vervolgonderzoek

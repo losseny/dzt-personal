@@ -16,6 +16,6 @@
 | Commentaar `facturen.mjs:275`: "De gecachete lezer van de server (10 min)"; `CLAUDE.md:674`: Harvest-facturen live met 10 min geheugen | De lezer `harvest` leest het archief `harvest_factuur` in de database (`server.mjs:1753-1757`) |
 | Commentaar `sales/schermen.js:2071-2072`: dezelfde route als Factuurgegevens bij de klant (`PUT /api/klanten/:id`) | Het venster roept `PUT /api/facturen/:id/klant` aan (`sales/schermen.js:2084`); die route schrijft dezelfde velden met het geldrecht (`facturen.mjs:379-397`) |
 | `CLAUDE.md:290-291`: Verkoop als werklijst met Te verzenden, Archief en Geannuleerd | Het scherm heeft de tabs Open, Alle facturen en Te factureren (`sales/schermen.js:1534-1535`); `CLAUDE.md:293` zegt zelf dat het overzicht de werklijst vervangt |
-| `inventaris/vlaggen.md:86`: `mcp.factuur` "niet gevonden in code" | De vlag wordt gebruikt in `urenmcp/mcp.mjs:71` (groep `factuur`) |
+| [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 86: `mcp.factuur` "niet gevonden in code" | De vlag wordt gebruikt in `urenmcp/mcp.mjs:71` (groep `factuur`) |
 
 Niet als verschil gevonden in de gelezen secties: de reservering, de onveranderlijkheid, de creditnota met herfactureren, annuleren met een reden, het factuurvoorstel uit een PO, lijkt dubbel en de waarschuwingen komen op de gelezen punten overeen met de code.

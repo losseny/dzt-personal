@@ -6,12 +6,12 @@
 
 | Tabel | Wat erin staat | Gemaakt in (migratie) | Gelezen of geschreven door |
 |---|---|---|---|
-| `werknemer_werkplek` | Per werkplek een label (1 tot 40 tekens), de SHA-256 van de sleutel (32 bytes, uniek) en `actief` | `1293-werknemers.sql:6-10` | geschreven door `scripts/werknemers.mjs`; gelezen door `werknemers/routes.mjs` |
-| `ai_sessie` | De huidige stand per Claude-sessie: `sessie_id`, `werkplek_id`, `titel`, `computer`, `map`, `branch`, `stand` (`bezig`, `wacht`, `klaar`, `gestopt`), `taken` (jsonb), `afsluiting` (jsonb), `compacties`, `begonnen`, `laatst`, `wacht_sinds`, `gemeld`, `link` | `1293-werknemers.sql:13-28`; kolom `link` in `1295-werknemers-link.sql:3` | `werknemers/routes.mjs`; gelezen door `scripts/werknemers.mjs` |
-| `ai_gebeurtenis` | Per sein de soort en de tijd, voor de proef of `update_plan` binnenkomt | `1293-werknemers.sql:31-36` | `werknemers/routes.mjs` |
-| `locatie_beleid` | Schakelaars met de stand `uit`, `schaduw` of `aan`: `aanwezig` (begint `uit`) en `kantoor.herinnering` (begint `aan`) | `701-locatie-aanwezig.sql:2-5`; rij `kantoor.herinnering` in `1475-kantoor-herinnering.sql:5` | geschreven door `scripts/locatie.mjs`; gelezen door `locatie/routes.mjs`, `locatie/herinnering.mjs`, `kantoorscherm/routes.mjs` |
-| `locatie_toestel` | Per toestel een label (1 tot 40 tekens), de SHA-256 van de sleutel en `actief`; bewust zonder tijdstempels | `701-locatie-aanwezig.sql:7-12` | geschreven door `scripts/locatie.mjs`; gelezen door `locatie/routes.mjs` |
-| `locatie_aanwezig` | Precies één rij: `stand` (`thuis` of `kantoor`), `sinds`, `uit_op`, `gezien_op` en `herinnerd` (de dag van de laatste herinnering) | `701-locatie-aanwezig.sql:14-21`; kolom `herinnerd` in `1475-kantoor-herinnering.sql:7` | `locatie/routes.mjs`, `locatie/herinnering.mjs`, `scripts/locatie.mjs`; gelezen door `kantoorscherm/routes.mjs` |
+| `werknemer_werkplek` | Per werkplek een label (1 tot 40 tekens), de SHA-256 van de sleutel (32 bytes, uniek) en `actief` | `migraties/1293-werknemers.sql:6-10` | geschreven door `scripts/werknemers.mjs`; gelezen door `werknemers/routes.mjs` |
+| `ai_sessie` | De huidige stand per Claude-sessie: `sessie_id`, `werkplek_id`, `titel`, `computer`, `map`, `branch`, `stand` (`bezig`, `wacht`, `klaar`, `gestopt`), `taken` (jsonb), `afsluiting` (jsonb), `compacties`, `begonnen`, `laatst`, `wacht_sinds`, `gemeld`, `link` | `migraties/1293-werknemers.sql:13-28`; kolom `link` in `migraties/1295-werknemers-link.sql:3` | `werknemers/routes.mjs`; gelezen door `scripts/werknemers.mjs` |
+| `ai_gebeurtenis` | Per sein de soort en de tijd, voor de proef of `update_plan` binnenkomt | `migraties/1293-werknemers.sql:31-36` | `werknemers/routes.mjs` |
+| `locatie_beleid` | Schakelaars met de stand `uit`, `schaduw` of `aan`: `aanwezig` (begint `uit`) en `kantoor.herinnering` (begint `aan`) | `migraties/701-locatie-aanwezig.sql:2-5`; rij `kantoor.herinnering` in `migraties/1475-kantoor-herinnering.sql:5` | geschreven door `scripts/locatie.mjs`; gelezen door `locatie/routes.mjs`, `locatie/herinnering.mjs`, `kantoorscherm/routes.mjs` |
+| `locatie_toestel` | Per toestel een label (1 tot 40 tekens), de SHA-256 van de sleutel en `actief`; bewust zonder tijdstempels | `migraties/701-locatie-aanwezig.sql:7-12` | geschreven door `scripts/locatie.mjs`; gelezen door `locatie/routes.mjs` |
+| `locatie_aanwezig` | Precies één rij: `stand` (`thuis` of `kantoor`), `sinds`, `uit_op`, `gezien_op` en `herinnerd` (de dag van de laatste herinnering) | `migraties/701-locatie-aanwezig.sql:14-21`; kolom `herinnerd` in `migraties/1475-kantoor-herinnering.sql:7` | `locatie/routes.mjs`, `locatie/herinnering.mjs`, `scripts/locatie.mjs`; gelezen door `kantoorscherm/routes.mjs` |
 
 ## Tabellen van andere modules
 

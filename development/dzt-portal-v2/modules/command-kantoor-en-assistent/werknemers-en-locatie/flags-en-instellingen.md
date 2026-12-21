@@ -6,7 +6,7 @@
 
 | Sleutel | Wat hij aan of uit zet | Beginwaarde | Vindplaats |
 |---|---|---|---|
-| `werknemers` (`feature_flag`) | Het ontvangen van seinen van de hook; uit = het sein valt door als een route die niet bestaat. De code leest hem in SQL (`sleutel = 'werknemers'`), niet via `vlag()`; de inventaris (`inventaris/vlaggen.md:148`) noemt hem daarom "niet gevonden in code" | true | `migraties/1293-werknemers.sql:39`, `werknemers/routes.mjs:24` |
+| `werknemers` (`feature_flag`) | Het ontvangen van seinen van de hook; uit = het sein valt door als een route die niet bestaat. De code leest hem in SQL (`sleutel = 'werknemers'`), niet via `vlag()`; de inventaris ([inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 148) noemt hem daarom "niet gevonden in code" | true | `migraties/1293-werknemers.sql:39`, `werknemers/routes.mjs:24` |
 | `werknemers.belletje` (`feature_flag`) | Het belletje bij 10 minuten Wacht op jou | false | `migraties/1293-werknemers.sql:40`, `werknemers/routes.mjs:112` |
 | `aanwezig` (`locatie_beleid`) | `uit`: geen seintje, geen chip, geen stand; `schaduw`: stand en chip met "(proef)", geen rust; `aan`: ook rust en de avondstand | `uit` | `migraties/701-locatie-aanwezig.sql:5`, `locatie/routes.mjs:21-24`, `locatie/routes.mjs:39`, `locatie/routes.mjs:68` |
 | `kantoor.herinnering` (`locatie_beleid`) | De push bij aankomst op kantoor (alleen `aan` of `uit` via het script) | `aan` | `migraties/1475-kantoor-herinnering.sql:5`, `locatie/herinnering.mjs:36`, `scripts/locatie.mjs:20` |

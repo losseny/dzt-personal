@@ -6,30 +6,30 @@
 
 | Tabel | Wat erin staat | Gemaakt in (migratie) | Gelezen of geschreven door |
 |---|---|---|---|
-| `mail_weging` | Per gesprek het laatste gekeurde oordeel: versie, bak, urgent, reden, keuring, vraag, soort, bewijs, taak, dag, privé, afspraak, vergeten, voor hem, regel, afzender, wanneer de acties bepaald zijn | `113-mail-weging.sql:3`; kolommen in `116:3`, `118:3-11`, `122:22`, `125:4-6`, `127:3`, `128:5`, `131:4`, `1041:32-36`, `1577:16-21` | geschreven door `mail/weging.mjs:475`, `mail/acties.mjs:280`, `mail/acties.mjs:351`; gelezen door alle bronbestanden behalve `mail/verstuur.mjs`, `mail/verwijder.mjs`, `mail/naar-gmail.mjs`, `mail/adrescheck.mjs` |
-| `mail_weging_dag` | Per Amsterdamse dag: aanroepen, gewogen gesprekken, fouten, concepten, wachten, vergeten | `113-mail-weging.sql:13`; `114:14`, `116:10`, `128:6` | `mail/weging.mjs`, `mail/concepten-ai.mjs`, `mail/stapel.mjs`, `mail/wachten.mjs` |
-| `mail_actie_beleid` | Per sleutel de stand uit, schaduw of aan | `118-mail-acties.sql:12`; sleutels in `123:4-7`, `599:5-9`, `600:3-7`, `606:11`, `1041:40-44` en later | gelezen door `mail/acties.mjs:206`; geschreven door `scripts/mail.mjs:127` |
-| `mail_actie` | Eén rij per sleutel per gesprek (id `mailactie:<sleutel>:<gesprek>`): doen, reden, stand, domein, deadline, datum, titel, code, prioriteit | `118-mail-acties.sql:19`; `119:3-12`, `123:8-11`, `125:7-8`, `129:3-4`, `606`, `983` | geschreven door `mail/acties.mjs:315`, `mail/acties.mjs:327`; gelezen door `mail/acties.mjs:218`, `mail/concepten-ai.mjs:301` |
-| `mail_drafts` | Een concept: eigenaar, mailbox, modus, gesprek, bron, ontvangers, onderwerp, tekst, citaat, koppen, handtekening als momentopname, stand, Gmail-spiegel, revisie, bron `mens` of `ai`, voorstel, bijlage | `106-mail-concepten.sql:22`; `114:3-5`, `120:4-9`, `1044:7`, `1391:4`, `1445:33-38` | `mail/concepten.mjs`, `mail/concepten-ai.mjs`, `mail/concept-opdracht.mjs`, `mail/naar-gmail.mjs`, `mail/stapel.mjs` |
-| `mail_draft_revisions` | Elke revisie van een concept als momentopname; alleen toevoegen | `106-mail-concepten.sql:54` | `mail/concepten.mjs:154-158` |
-| `mail_signatures` | Handtekening per eigenaar en mailbox: velden, platte tekst, HTML, standaard, revisie | `106-mail-concepten.sql:6` | `mail/concepten.mjs` |
-| `mail_concept_poging` | Eén poging per gesprek en versie met uitkomst en reden | `114-mail-ai-concepten.sql:7`; `124:8-10`, `135:12` | `mail/concepten-ai.mjs:215`, `mail/concepten-ai.mjs:244`, `mail/concepten-ai.mjs:327` |
-| `mail_concept_opdracht` | AI-concept als opdracht: gesprek, actor, versie, soort, stand, concept, code, Gmail | `121-mail-concept-opdracht.sql:4`; `124:11-14` | `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs:216` |
-| `mail_concept_schaduw` | De schaduwmeting met Haiku per gesprek, versie en model | `135-mail-concepten-stapel.sql:15` | `mail/concepten-ai.mjs:341` |
-| `mail_concept_verborgen` | Welke Gmail-concepten de gebruiker uit de stapel haalde | `135-mail-concepten-stapel.sql:4` | `mail/stapel.mjs:128-132`, `mail/stapel.mjs:176`, `mail/stapel.mjs:181` |
-| `mail_verstuurd` | Eén rij per klik op Verstuur: sleutel, concept, stand, code, Gmail-bericht, dag | `136-mail-verstuur.sql:5` | `mail/verstuur.mjs` |
-| `mail_concept_verwijderd` | Eén rij per klik op Verwijder: versleutelde kopie en kop, `wis_na`, herstel | `137-mail-concept-verwijderd.sql:6` | `mail/verwijder.mjs` |
-| `mail_wacht` | Het wachtoordeel per gesprek | `116-mail-gevraagd-wachten.sql:4` | `mail/wachten.mjs:39`, `mail/wachten.mjs:118` |
-| `mail_samenvatting` | Eén samenvatting per bericht: stand, tekst, bron | `1361-mail-samenvatting.sql:5`; `1577:7` | `mail/samenvatting.mjs:82`, `mail/samenvatting.mjs:97`; gelezen door `mail/routes.mjs:183`, `mail/routes.mjs:346` |
-| `mail_afzender_schaduw` | Per gesprek en versie de bak van het afzendergeheugen naast die van het model | `1577-mail-zuinig.sql:22` | `mail/weging.mjs:464` |
+| `mail_weging` | Per gesprek het laatste gekeurde oordeel: versie, bak, urgent, reden, keuring, vraag, soort, bewijs, taak, dag, privé, afspraak, vergeten, voor hem, regel, afzender, wanneer de acties bepaald zijn | `migraties/113-mail-weging.sql:3`; kolommen in `116:3`, `118:3-11`, `122:22`, `125:4-6`, `127:3`, `128:5`, `131:4`, `1041:32-36`, `1577:16-21` | geschreven door `mail/weging.mjs:475`, `mail/acties.mjs:280`, `mail/acties.mjs:351`; gelezen door alle bronbestanden behalve `mail/verstuur.mjs`, `mail/verwijder.mjs`, `mail/naar-gmail.mjs`, `mail/adrescheck.mjs` |
+| `mail_weging_dag` | Per Amsterdamse dag: aanroepen, gewogen gesprekken, fouten, concepten, wachten, vergeten | `migraties/113-mail-weging.sql:13`; `114:14`, `116:10`, `128:6` | `mail/weging.mjs`, `mail/concepten-ai.mjs`, `mail/stapel.mjs`, `mail/wachten.mjs` |
+| `mail_actie_beleid` | Per sleutel de stand uit, schaduw of aan | `migraties/118-mail-acties.sql:12`; sleutels in `123:4-7`, `599:5-9`, `600:3-7`, `606:11`, `1041:40-44` en later | gelezen door `mail/acties.mjs:206`; geschreven door `scripts/mail.mjs:127` |
+| `mail_actie` | Eén rij per sleutel per gesprek (id `mailactie:<sleutel>:<gesprek>`): doen, reden, stand, domein, deadline, datum, titel, code, prioriteit | `migraties/118-mail-acties.sql:19`; `119:3-12`, `123:8-11`, `125:7-8`, `129:3-4`, `606`, `983` | geschreven door `mail/acties.mjs:315`, `mail/acties.mjs:327`; gelezen door `mail/acties.mjs:218`, `mail/concepten-ai.mjs:301` |
+| `mail_drafts` | Een concept: eigenaar, mailbox, modus, gesprek, bron, ontvangers, onderwerp, tekst, citaat, koppen, handtekening als momentopname, stand, Gmail-spiegel, revisie, bron `mens` of `ai`, voorstel, bijlage | `migraties/106-mail-concepten.sql:22`; `114:3-5`, `120:4-9`, `1044:7`, `1391:4`, `1445:33-38` | `mail/concepten.mjs`, `mail/concepten-ai.mjs`, `mail/concept-opdracht.mjs`, `mail/naar-gmail.mjs`, `mail/stapel.mjs` |
+| `mail_draft_revisions` | Elke revisie van een concept als momentopname; alleen toevoegen | `migraties/106-mail-concepten.sql:54` | `mail/concepten.mjs:154-158` |
+| `mail_signatures` | Handtekening per eigenaar en mailbox: velden, platte tekst, HTML, standaard, revisie | `migraties/106-mail-concepten.sql:6` | `mail/concepten.mjs` |
+| `mail_concept_poging` | Eén poging per gesprek en versie met uitkomst en reden | `migraties/114-mail-ai-concepten.sql:7`; `124:8-10`, `135:12` | `mail/concepten-ai.mjs:215`, `mail/concepten-ai.mjs:244`, `mail/concepten-ai.mjs:327` |
+| `mail_concept_opdracht` | AI-concept als opdracht: gesprek, actor, versie, soort, stand, concept, code, Gmail | `migraties/121-mail-concept-opdracht.sql:4`; `124:11-14` | `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs:216` |
+| `mail_concept_schaduw` | De schaduwmeting met Haiku per gesprek, versie en model | `migraties/135-mail-concepten-stapel.sql:15` | `mail/concepten-ai.mjs:341` |
+| `mail_concept_verborgen` | Welke Gmail-concepten de gebruiker uit de stapel haalde | `migraties/135-mail-concepten-stapel.sql:4` | `mail/stapel.mjs:128-132`, `mail/stapel.mjs:176`, `mail/stapel.mjs:181` |
+| `mail_verstuurd` | Eén rij per klik op Verstuur: sleutel, concept, stand, code, Gmail-bericht, dag | `migraties/136-mail-verstuur.sql:5` | `mail/verstuur.mjs` |
+| `mail_concept_verwijderd` | Eén rij per klik op Verwijder: versleutelde kopie en kop, `wis_na`, herstel | `migraties/137-mail-concept-verwijderd.sql:6` | `mail/verwijder.mjs` |
+| `mail_wacht` | Het wachtoordeel per gesprek | `migraties/116-mail-gevraagd-wachten.sql:4` | `mail/wachten.mjs:39`, `mail/wachten.mjs:118` |
+| `mail_samenvatting` | Eén samenvatting per bericht: stand, tekst, bron | `migraties/1361-mail-samenvatting.sql:5`; `1577:7` | `mail/samenvatting.mjs:82`, `mail/samenvatting.mjs:97`; gelezen door `mail/routes.mjs:183`, `mail/routes.mjs:346` |
+| `mail_afzender_schaduw` | Per gesprek en versie de bak van het afzendergeheugen naast die van het model | `migraties/1577-mail-zuinig.sql:22` | `mail/weging.mjs:464` |
 
 ## Tabellen van andere modules die deze module gebruikt
 
 | Tabel | Gemaakt in (migratie) | Gebruik |
 |---|---|---|
-| `mail_werkitem` | `122-mail-werkitem.sql:5` | geschreven door `mail/weging.mjs:490-509`, `mail/stil.mjs:163`, `mail/concepten-ai.mjs:53`; gelezen door `mail/weging.mjs`, `mail/concepten-ai.mjs`, `mail/stapel.mjs`, `mail/stil.mjs` (eigenaar: mail-kern) |
+| `mail_werkitem` | `migraties/122-mail-werkitem.sql:5` | geschreven door `mail/weging.mjs:490-509`, `mail/stil.mjs:163`, `mail/concepten-ai.mjs:53`; gelezen door `mail/weging.mjs`, `mail/concepten-ai.mjs`, `mail/stapel.mjs`, `mail/stil.mjs` (eigenaar: mail-kern) |
 | `mail_bak` | `110-mail-bakken.sql` | geschreven door `mail/weging.mjs:516` (live), `mail/acties.mjs:321` (urgent); gelezen in de weging, concepten, samenvatting en stil |
-| `mail_regel_treffer`, `mail_regel` | `1041-mail-regeltabel.sql:5`, `:23` | geschreven door `mail/weging.mjs:424`; gelezen door `mail/acties.mjs:222` |
+| `mail_regel_treffer`, `mail_regel` | `migraties/1041-mail-regeltabel.sql:5`, `:23` | geschreven door `mail/weging.mjs:424`; gelezen door `mail/acties.mjs:222` |
 | `mail_regel_stand` | `111-mail-regels.sql` | gelezen door `mail/weging.mjs:355`, `mail/concepten-ai.mjs:206` |
 | `mail_afzender_regels` | `110-mail-bakken.sql` | gelezen door `mail/acties.mjs:323`, `mail/stil.mjs:89` |
 | `mail_filter` | `1360-mail-filter.sql` | gelezen door `mail/samenvatting.mjs:89` |

@@ -6,29 +6,29 @@
 
 | Tabel | Wat erin staat | Gemaakt in (migratie) | Gelezen of geschreven door |
 |---|---|---|---|
-| `werkitem` | Eén ticket, taak uit Linear of dev-item: sleutel, soort, titel, omschrijving, status, `wacht_op`, prioriteit, deadline, eigenaar, maker, klant, project, fase, ouder, labels, bron en `bron_ref`, Linear-velden, `row_version`; later `klaar_op`, moeilijkheid, `orderstatus`, `pool_*`, `volgende_stap`, `opvolg_op`, `oplossing`, `klant_titel`, `klant_ziet`, `product`, `repo`, `link`, `opgepakt_op` | `1020-werk.sql:32`; kolommen in `1086-seizoen.sql:7`, `1099-werk-brug-inkoop.sql:13`, `1137-stagepool.sql:6`, `1168-service-los.sql:6`, `1169-ticket-in-het-kort.sql:3`, `1319-mijndzt-klopt.sql:6-7`, `1370-dev-bord.sql:5`, `1390-support-escalatie.sql:26`; de CHECK op `bron` laatst in `1435-securitybot.sql:66-67` | geschreven door `werk/routes.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/stagepool.mjs`, `werk/terugkerend.mjs`, `klus/templates.mjs` en via `maakTicket` door andere modules; gelezen door bijna elk bestand van Service en door veel andere modules (zie [inventaris/tabellen](../../../inventaris/tabellen/tabellen.md)) |
-| `werkbericht` | Het werklog: soort `mail_in`, `mail_uit`, `notitie`, `gebeurtenis`, `contact`, `portaal`; intern of niet, auteur, tekst, `wijziging` (jsonb), `linear_id` | `1020-werk.sql:69`; soorten in `1168-service-los.sql:8-10` en `1222-mijn-gesprek.sql:15-17` | `werk/routes.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/stagepool.mjs`, `werk/lezers.mjs`, `werk/signalen.mjs` |
-| `werk_alias` | Oude sleutels van een item | `1020-werk.sql:85` | `werk/spiegel.mjs`, `werk/routes.mjs`, `werk/support.mjs`, `werk/lezers.mjs` |
-| `werk_uur` | Koppeling uur aan item | `1020-werk.sql:91` | `werk/routes.mjs`; ook Uren |
-| `werkrelatie` | Relaties blokkeert, gerelateerd, dubbel van | `1020-werk.sql:99` | `werk/spiegel.mjs`, `werk/routes.mjs` |
-| `werk_linear_project` | Welk Linear-project bij welk DZT-project hoort | `1020-werk.sql:109` | `werk/spiegel.mjs`, `werk/lezers.mjs` |
-| `werk_spiegel` | De stand van de spiegel (één rij): cursor, laatste volle ronde, `overstap_op` | `1020-werk.sql:121`; `overstap_op` in `1099-werk-brug-inkoop.sql:8` | `werk/spiegel.mjs`, `werk/routes.mjs` |
-| `werkbijlage`, `werkbijlage_item` | Bestanden uit Linear als bytea; welk item welk bestand noemt | `1045-werk-bijlagen.sql:7`, `1045-werk-bijlagen.sql:24` | `werk/spiegel.mjs`, `werk/routes.mjs` |
-| `werklabel` | De lijst van labels | `1120-werk-labels.sql:7` | `werk/routes.mjs` |
-| `werk_push` | Eén push per inboxregel met de stand | `1121-werk-push.sql:9` | `werk/push.mjs` |
-| `werk_terugkerend` | Sjablonen van terugkerende tickets | `1122-werk-terugkerend.sql:9` | `werk/routes.mjs`, `werk/terugkerend.mjs` |
-| `support_bericht` | De supportmail, alleen voor Service | `1126-support-alleen-inname.sql:10` | gevuld door de Gmail-sync (module mail-kern); gelezen door `werk/support.mjs` |
-| `werk_mail` | Welk gesprek in de supportmailbox bij welk ticket hoort | `1127-werk-intake.sql:8` | `werk/support.mjs` |
-| `werk_mail_in` | Elk bericht één keer bekeken, met stand en uitkomst | `1127-werk-intake.sql:19` | `werk/support.mjs` |
-| `werk_ruis` | Overig op support, ook uit de brug | `1127-werk-intake.sql:29`; `linear_id` en `tekst` in `1357-support-overig.sql:4-7` | `werk/support.mjs`, `werk/spiegel.mjs` |
-| `werk_antwoord` | Antwoordconcepten in Gmail, hooguit één open per ticket | `1128-werk-antwoord.sql:5` | `werk/support.mjs` |
-| `apparaat`, `apparaat_melding` | Apparaten uit de monitoring en hun meldingen | `1135-storingen.sql:8`, `1135-storingen.sql:23`; `project_id`, `projectdoc_id`, soort `monitoring` en `tekst` in `1140-triage-hardware.sql:7-13` | `werk/storing.mjs`, `werk/routes.mjs`; ook Care, Mijn DZT, Vraag DZT |
-| `werk_uitleg` | Eén uitleg met AI per ticket | `1170-ticket-uitleg.sql:4` | `werk/routes.mjs` |
-| `opmerking_foto` | Foto's bij een werkbericht of een opmerking op een projecttaak | `1298-opmerking-foto.sql:6` | `werk/foto.mjs`, `werk/routes.mjs` |
-| `werk_troubleshoot` | Vragen en antwoorden van Troubleshoot; `duim` voor Vraag DZT | `1336-troubleshoot.sql:6`; `duim` in `1344-vraagdzt.sql:31` | `werk/troubleshoot.mjs`; `vraagdzt/vraag.mjs` |
-| `support_dienst` | Het rooster per week | `1390-support-escalatie.sql:7` | `werk/escalatie.mjs`; ook `beveiliging/bot.mjs` via `dienstNu` |
-| `support_escalatie` | Elke trap per ticket, ook in de schaduw | `1390-support-escalatie.sql:15` | `werk/escalatie.mjs` |
-| `triage_actie` | Wat de triagezeef besloot en deed | `505-triage.sql:4` | `triage/ronde.mjs`, `triage/routes.mjs` |
+| `werkitem` | Eén ticket, taak uit Linear of dev-item: sleutel, soort, titel, omschrijving, status, `wacht_op`, prioriteit, deadline, eigenaar, maker, klant, project, fase, ouder, labels, bron en `bron_ref`, Linear-velden, `row_version`; later `klaar_op`, moeilijkheid, `orderstatus`, `pool_*`, `volgende_stap`, `opvolg_op`, `oplossing`, `klant_titel`, `klant_ziet`, `product`, `repo`, `link`, `opgepakt_op` | `migraties/1020-werk.sql:32`; kolommen in `migraties/1086-seizoen.sql:7`, `migraties/1099-werk-brug-inkoop.sql:13`, `migraties/1137-stagepool.sql:6`, `migraties/1168-service-los.sql:6`, `migraties/1169-ticket-in-het-kort.sql:3`, `migraties/1319-mijndzt-klopt.sql:6-7`, `migraties/1370-dev-bord.sql:5`, `migraties/1390-support-escalatie.sql:26`; de CHECK op `bron` laatst in `migraties/1435-securitybot.sql:66-67` | geschreven door `werk/routes.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/stagepool.mjs`, `werk/terugkerend.mjs`, `klus/templates.mjs` en via `maakTicket` door andere modules; gelezen door bijna elk bestand van Service en door veel andere modules (zie [inventaris/tabellen](../../../inventaris/tabellen/tabellen.md)) |
+| `werkbericht` | Het werklog: soort `mail_in`, `mail_uit`, `notitie`, `gebeurtenis`, `contact`, `portaal`; intern of niet, auteur, tekst, `wijziging` (jsonb), `linear_id` | `migraties/1020-werk.sql:69`; soorten in `migraties/1168-service-los.sql:8-10` en `migraties/1222-mijn-gesprek.sql:15-17` | `werk/routes.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/stagepool.mjs`, `werk/lezers.mjs`, `werk/signalen.mjs` |
+| `werk_alias` | Oude sleutels van een item | `migraties/1020-werk.sql:85` | `werk/spiegel.mjs`, `werk/routes.mjs`, `werk/support.mjs`, `werk/lezers.mjs` |
+| `werk_uur` | Koppeling uur aan item | `migraties/1020-werk.sql:91` | `werk/routes.mjs`; ook Uren |
+| `werkrelatie` | Relaties blokkeert, gerelateerd, dubbel van | `migraties/1020-werk.sql:99` | `werk/spiegel.mjs`, `werk/routes.mjs` |
+| `werk_linear_project` | Welk Linear-project bij welk DZT-project hoort | `migraties/1020-werk.sql:109` | `werk/spiegel.mjs`, `werk/lezers.mjs` |
+| `werk_spiegel` | De stand van de spiegel (één rij): cursor, laatste volle ronde, `overstap_op` | `migraties/1020-werk.sql:121`; `overstap_op` in `migraties/1099-werk-brug-inkoop.sql:8` | `werk/spiegel.mjs`, `werk/routes.mjs` |
+| `werkbijlage`, `werkbijlage_item` | Bestanden uit Linear als bytea; welk item welk bestand noemt | `migraties/1045-werk-bijlagen.sql:7`, `migraties/1045-werk-bijlagen.sql:24` | `werk/spiegel.mjs`, `werk/routes.mjs` |
+| `werklabel` | De lijst van labels | `migraties/1120-werk-labels.sql:7` | `werk/routes.mjs` |
+| `werk_push` | Eén push per inboxregel met de stand | `migraties/1121-werk-push.sql:9` | `werk/push.mjs` |
+| `werk_terugkerend` | Sjablonen van terugkerende tickets | `migraties/1122-werk-terugkerend.sql:9` | `werk/routes.mjs`, `werk/terugkerend.mjs` |
+| `support_bericht` | De supportmail, alleen voor Service | `migraties/1126-support-alleen-inname.sql:10` | gevuld door de Gmail-sync (module mail-kern); gelezen door `werk/support.mjs` |
+| `werk_mail` | Welk gesprek in de supportmailbox bij welk ticket hoort | `migraties/1127-werk-intake.sql:8` | `werk/support.mjs` |
+| `werk_mail_in` | Elk bericht één keer bekeken, met stand en uitkomst | `migraties/1127-werk-intake.sql:19` | `werk/support.mjs` |
+| `werk_ruis` | Overig op support, ook uit de brug | `migraties/1127-werk-intake.sql:29`; `linear_id` en `tekst` in `migraties/1357-support-overig.sql:4-7` | `werk/support.mjs`, `werk/spiegel.mjs` |
+| `werk_antwoord` | Antwoordconcepten in Gmail, hooguit één open per ticket | `migraties/1128-werk-antwoord.sql:5` | `werk/support.mjs` |
+| `apparaat`, `apparaat_melding` | Apparaten uit de monitoring en hun meldingen | `migraties/1135-storingen.sql:8`, `migraties/1135-storingen.sql:23`; `project_id`, `projectdoc_id`, soort `monitoring` en `tekst` in `migraties/1140-triage-hardware.sql:7-13` | `werk/storing.mjs`, `werk/routes.mjs`; ook Care, Mijn DZT, Vraag DZT |
+| `werk_uitleg` | Eén uitleg met AI per ticket | `migraties/1170-ticket-uitleg.sql:4` | `werk/routes.mjs` |
+| `opmerking_foto` | Foto's bij een werkbericht of een opmerking op een projecttaak | `migraties/1298-opmerking-foto.sql:6` | `werk/foto.mjs`, `werk/routes.mjs` |
+| `werk_troubleshoot` | Vragen en antwoorden van Troubleshoot; `duim` voor Vraag DZT | `migraties/1336-troubleshoot.sql:6`; `duim` in `migraties/1344-vraagdzt.sql:31` | `werk/troubleshoot.mjs`; `vraagdzt/vraag.mjs` |
+| `support_dienst` | Het rooster per week | `migraties/1390-support-escalatie.sql:7` | `werk/escalatie.mjs`; ook `beveiliging/bot.mjs` via `dienstNu` |
+| `support_escalatie` | Elke trap per ticket, ook in de schaduw | `migraties/1390-support-escalatie.sql:15` | `werk/escalatie.mjs` |
+| `triage_actie` | Wat de triagezeef besloot en deed | `migraties/505-triage.sql:4` | `triage/ronde.mjs`, `triage/routes.mjs` |
 
 De regelnummers van `CREATE TABLE` en `ADD COLUMN` zijn nageteld in de migraties `[gecontroleerd]`; die voor 1086, 1168, 1169, 1222, 1319, 1344 en 1435 komen uit `grep` op die bestanden.
 

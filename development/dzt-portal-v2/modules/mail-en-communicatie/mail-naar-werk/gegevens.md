@@ -6,30 +6,30 @@ Eigen tabellen van deze module:
 
 | Tabel | Wat erin staat | Gemaakt in (migratie) | Gelezen of geschreven door |
 |---|---|---|---|
-| `mail_ronde_log` | Eén rij per tijdvak van de mailronde: stand, begin, einde, status, tellingen en de gekozen taken (alleen ids en codes) | `1405-mail-ronde.sql:5` | `mail/mailronde.mjs` |
-| `mail_koppelregel` | Per gesprek wat de koppelregel vond: versie, uitkomst, reden, project, kandidaten, stand (`schaduw`, `gekoppeld`, `ongedaan`, `beantwoord`) | `1345-mail-koppelregel.sql:8` | `mail/koppelregel.mjs`, `mail/mailronde.mjs` (lezen); ook `klanten/nieuw.mjs`, `werk/projecten.mjs`, `scripts/mail.mjs` |
-| `mail_projectlog` | Per bericht de stand van de mailregel (`schaduw`, `geschreven`, `ongedaan`) en het log-id | `1358-mail-projectlog.sql:9` | `mail/projectlog-regel.mjs` |
-| `mail_projectvoorstel` | Voorstellen van Werk project bij: soort, tekst, stand (`open`, `ja`, `nee`), log-id, door | `1358-mail-projectlog.sql:19` | `mail/projectvoorstel.mjs` |
-| `mail_projectbijlage` | Per bericht en bijlagedeel de stand (`schaduw`, `geschreven`, `overgeslagen`, `fout`) en het document | `1359-project-alias-doc-geinstalleerd.sql:18` | `mail/projectbijlage.mjs` |
-| `mail_planblok_dag` | Per gebruiker en dag waarom die dag niet gepland werd | `129-mail-planblok.sql:16` | `mail/planblok.mjs`; ook `meldingen/bundel.mjs` |
-| `todo` | Kleine to-do's in de vorm van Notion (`props`), met inhoud, gemaakt, bewerkt, `weg`, `uit_notion` | `1210-todo.sql:8` | `mail/todo-db.mjs`, `mail/mailronde.mjs` (lezen); ook `locatie/herinnering.mjs`, `teambord/routes.mjs` |
+| `mail_ronde_log` | Eén rij per tijdvak van de mailronde: stand, begin, einde, status, tellingen en de gekozen taken (alleen ids en codes) | `migraties/1405-mail-ronde.sql:5` | `mail/mailronde.mjs` |
+| `mail_koppelregel` | Per gesprek wat de koppelregel vond: versie, uitkomst, reden, project, kandidaten, stand (`schaduw`, `gekoppeld`, `ongedaan`, `beantwoord`) | `migraties/1345-mail-koppelregel.sql:8` | `mail/koppelregel.mjs`, `mail/mailronde.mjs` (lezen); ook `klanten/nieuw.mjs`, `werk/projecten.mjs`, `scripts/mail.mjs` |
+| `mail_projectlog` | Per bericht de stand van de mailregel (`schaduw`, `geschreven`, `ongedaan`) en het log-id | `migraties/1358-mail-projectlog.sql:9` | `mail/projectlog-regel.mjs` |
+| `mail_projectvoorstel` | Voorstellen van Werk project bij: soort, tekst, stand (`open`, `ja`, `nee`), log-id, door | `migraties/1358-mail-projectlog.sql:19` | `mail/projectvoorstel.mjs` |
+| `mail_projectbijlage` | Per bericht en bijlagedeel de stand (`schaduw`, `geschreven`, `overgeslagen`, `fout`) en het document | `migraties/1359-project-alias-doc-geinstalleerd.sql:18` | `mail/projectbijlage.mjs` |
+| `mail_planblok_dag` | Per gebruiker en dag waarom die dag niet gepland werd | `migraties/129-mail-planblok.sql:16` | `mail/planblok.mjs`; ook `meldingen/bundel.mjs` |
+| `todo` | Kleine to-do's in de vorm van Notion (`props`), met inhoud, gemaakt, bewerkt, `weg`, `uit_notion` | `migraties/1210-todo.sql:8` | `mail/todo-db.mjs`, `mail/mailronde.mjs` (lezen); ook `locatie/herinnering.mjs`, `teambord/routes.mjs` |
 
 Kolommen die deze module aan andere tabellen toevoegde:
 
 | Tabel en kolom | Wat | Migratie |
 |---|---|---|
-| `mail_thread_projects.bron` | Wie koppelde: `mens` of `regel` | `1345-mail-koppelregel.sql:5` |
-| `project_log.alleen_eigenaar`, `project_log.weg` | Alleen voor de eigenaar zichtbaar; verborgen na Ongedaan | `1358-mail-projectlog.sql:6-7` |
-| `project.alias` | Vaste aliassen van een project voor de koppelregel, hooguit tien | `1359-project-alias-doc-geinstalleerd.sql:5-6` |
-| `documenten.herkomst` | "uit de mail van …, datum" bij een bijlage | `1359-project-alias-doc-geinstalleerd.sql:17` |
-| `mail_actie.van`, `tot`, `minuten`, `gezien_min`, `markering` | Het slot van een werkblok, de duur en de geleerde duur | `129-mail-planblok.sql:6-12` |
-| `mail_werkitem.minuten` | De geschatte duur van een Doen-item (15, 30, 60, 120 of 240) | `129-mail-planblok.sql:14` |
+| `mail_thread_projects.bron` | Wie koppelde: `mens` of `regel` | `migraties/1345-mail-koppelregel.sql:5` |
+| `project_log.alleen_eigenaar`, `project_log.weg` | Alleen voor de eigenaar zichtbaar; verborgen na Ongedaan | `migraties/1358-mail-projectlog.sql:6-7` |
+| `project.alias` | Vaste aliassen van een project voor de koppelregel, hooguit tien | `migraties/1359-project-alias-doc-geinstalleerd.sql:5-6` |
+| `documenten.herkomst` | "uit de mail van …, datum" bij een bijlage | `migraties/1359-project-alias-doc-geinstalleerd.sql:17` |
+| `mail_actie.van`, `tot`, `minuten`, `gezien_min`, `markering` | Het slot van een werkblok, de duur en de geleerde duur | `migraties/129-mail-planblok.sql:6-12` |
+| `mail_werkitem.minuten` | De geschatte duur van een Doen-item (15, 30, 60, 120 of 240) | `migraties/129-mail-planblok.sql:14` |
 
 Tabellen van andere modules die deze module leest of schrijft:
 
 | Tabel | Gemaakt in | Wat deze module ermee doet |
 |---|---|---|
-| `projectstap` | `1046-projectsoort.sql`; unieke index op `extern_bron, extern_id` in `1175-projecttaak-extern.sql:12` | schrijven (mailronde), verplaatsen, lezen |
+| `projectstap` | `1046-projectsoort.sql`; unieke index op `extern_bron, extern_id` in `migraties/1175-projecttaak-extern.sql:12` | schrijven (mailronde), verplaatsen, lezen |
 | `project` | `001-basis.sql` | lezen; `row_version` ophogen |
 | `project_log` | `1192-projectlog.sql`; unieke index op `bron, extern_id` op regel 25 | schrijven (mailregel, mailvoorstel), `weg` zetten |
 | `documenten` | `1191-documenten.sql` | schrijven (bijlage) |
