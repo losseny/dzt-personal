@@ -15,6 +15,8 @@ functionaliteit sluit daarom af met de ingangen voor dat vervolgonderzoek.
 |---|---|
 | Het plan, de besluiten en waar we staan | [../dzt-portal-v2.md](../dzt-portal-v2.md) |
 | De modules, per domein | [../modules/modules.md](../modules/modules.md) |
+| Alle functionaliteiten op een rij | [../index/index.md](../index/index.md) |
+| De uitkomst van de controles | [../controle/controle.md](../controle/controle.md) |
 | De kale lijsten uit de code | [../inventaris/inventaris.md](../inventaris/inventaris.md) |
 | Hoe een module is opgebouwd en welke regels gelden | [sjabloon-module.md](sjabloon-module.md) |
 | Welke map en welk bestand van de repo bij welke module hoort | [indeling.md](indeling.md) |
@@ -47,9 +49,11 @@ Daarna, vanuit de hoofdmap van dzt-personal:
 ```bash
 python3 -I development/dzt-portal-v2/scripts/inventaris.py /tmp/dzt-portal-32aa05d1 32aa05d1
 python3 -I development/dzt-portal-v2/scripts/indeling.py /tmp/dzt-portal-32aa05d1
+python3 -I development/dzt-portal-v2/scripts/controle.py /tmp/dzt-portal-32aa05d1
+python3 -I development/dzt-portal-v2/scripts/index.py
 ```
 
-Beide scripts lezen alleen in de repo van het portaal. Het eerste weigert op een andere commit of met gewijzigde bestanden. Het
+De scripts lezen alleen in de repo van het portaal. Het derde controleert de modules en het vierde maakt de index. Het eerste weigert op een andere commit of met gewijzigde bestanden. Het
 tweede meldt elk bestand dat niet of dubbel is toegewezen en werkt de lijst van modules bij.
 
 ## Bekende verschillen en grenzen

@@ -48,18 +48,18 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-naar-werk](mail-en-communicatie/mail-naar-werk/mail-naar-werk.md) | MLN | van mail naar werk: de mailronde, koppelregels, projectlog en bijlagen, het planblok en todo's | geschreven | 36 |
 | [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [chat-en-teambord](mail-en-communicatie/chat-en-teambord/chat-en-teambord.md) | CHT | de chat voor het team en het teambord | geschreven | 27 |
 | [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [gedeeld-uit-whatsapp](mail-en-communicatie/gedeeld-uit-whatsapp/gedeeld-uit-whatsapp.md) | DEL | gedeeld uit WhatsApp | geschreven | 11 |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | command | CMD | het Command-scherm van de eigenaar als geheel | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | kantoor-motor | KTM | het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | kantoor-hulp | KTH | het dossier, feedback, kies je dashboard, offerte binnen en de prijsaanvraag | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | vandaag-en-dag | VND | Open, Vandaag, de dag, bundels en meldingen en de agenda | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | assistent-en-gesprek | ASS | de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | notities | NOT | notities, de notitie met AI, het dossier uit notities en notities uit Notion | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | regels-en-ketens | RGL | DZT Regels en ketens en stappen | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | werknemers-en-locatie | WNL | het bord van de AI-werknemers en aanwezigheid | niet gestart |  |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | notion-archief | NAR | het Notion-archief in de database | niet gestart |  |
-| [Team en leren](team-en-leren/team-en-leren.md) | learning | LRN | DZT Learning, de kennisbank en de gedeelde leermotor | niet gestart |  |
-| [Team en leren](team-en-leren/team-en-leren.md) | hr-en-offboarding | HRO | HR en offboarding | niet gestart |  |
-| [Marketing](marketing/marketing.md) | marketing-en-content | MKT | de contentagenda en de Content Hub | niet gestart |  |
-| [Alleen de eigenaar (privé)](prive/prive.md) | prive | PRV | Groei, Fit, Verbouwing, Financiën en Strategie | niet gestart |  |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [command](command-kantoor-en-assistent/command/command.md) | CMD | het Command-scherm van de eigenaar als geheel | geschreven | 45 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [kantoor-motor](command-kantoor-en-assistent/kantoor-motor/kantoor-motor.md) | KTM | het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor | geschreven | 48 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [kantoor-hulp](command-kantoor-en-assistent/kantoor-hulp/kantoor-hulp.md) | KTH | het dossier, feedback, kies je dashboard, offerte binnen en de prijsaanvraag | geschreven | 36 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [vandaag-en-dag](command-kantoor-en-assistent/vandaag-en-dag/vandaag-en-dag.md) | VND | Open, Vandaag, de dag, bundels en meldingen en de agenda | geschreven | 58 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [assistent-en-gesprek](command-kantoor-en-assistent/assistent-en-gesprek/assistent-en-gesprek.md) | ASS | de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT | geschreven | 48 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [notities](command-kantoor-en-assistent/notities/notities.md) | NOT | notities, de notitie met AI, het dossier uit notities en notities uit Notion | geschreven | 30 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [regels-en-ketens](command-kantoor-en-assistent/regels-en-ketens/regels-en-ketens.md) | RGL | DZT Regels en ketens en stappen | geschreven | 34 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [werknemers-en-locatie](command-kantoor-en-assistent/werknemers-en-locatie/werknemers-en-locatie.md) | WNL | het bord van de AI-werknemers en aanwezigheid | geschreven | 21 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [notion-archief](command-kantoor-en-assistent/notion-archief/notion-archief.md) | NAR | het Notion-archief in de database | geschreven | 11 |
+| [Team en leren](team-en-leren/team-en-leren.md) | [learning](team-en-leren/learning/learning.md) | LRN | DZT Learning, de kennisbank en de gedeelde leermotor | geschreven | 52 |
+| [Team en leren](team-en-leren/team-en-leren.md) | [hr-en-offboarding](team-en-leren/hr-en-offboarding/hr-en-offboarding.md) | HRO | HR en offboarding | geschreven | 21 |
+| [Marketing](marketing/marketing.md) | [marketing-en-content](marketing/marketing-en-content/marketing-en-content.md) | MKT | de contentagenda en de Content Hub | geschreven | 33 |
+| [Alleen de eigenaar (privé)](prive/prive.md) | [prive](prive/prive/prive.md) | PRV | Groei, Fit, Verbouwing, Financiën en Strategie | geschreven | 43 |
 
-Functionaliteiten in geschreven modules: 1487.
+Functionaliteiten in geschreven modules: 1967.

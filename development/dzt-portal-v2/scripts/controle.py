@@ -166,7 +166,7 @@ som.append(("[tabellen-zonder-module.md](tabellen-zonder-module.md)", "elke tabe
 # 5 taken
 taken = {}
 for f in bestanden:
-    if code(f):
+    if code(f) and f != "achtergrond.mjs":  # daarin staan alleen de taken van de eigen zelftoets
         t = lees(f)
         for m in re.finditer(r"\belke\(\s*'([a-z0-9-]+)'", t):
             taken.setdefault(m.group(1), f"{f}:{t.count(chr(10), 0, m.start()) + 1}")
@@ -194,6 +194,8 @@ schrijf("taal.md", uit)
 som.append(("[taal.md](taal.md)", "komma voor \"en\", emoji's, e-mailadressen", f"{len(taal)} bevindingen"))
 
 uit = "# Controle van de modules\n\n**Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/controle.py`.\n\n"
+if os.path.exists(os.path.join(BASIS, "controle", "verkeerd-ingedeeld.md")):
+    som.append(("[verkeerd-ingedeeld.md](verkeerd-ingedeeld.md)", "wat de schrijvers als verkeerd ingedeeld meldden", "meldingen, geen besluiten"))
 uit += "Dit is een mechanische controle: tellen en zoeken. Hij zegt of iets genoemd wordt en of een vindplaats bestaat, niet of de beschrijving klopt.\n\n"
 uit += f"Bestanden in `modules/`: {len(docs)}. Modules met bestanden: {len(per_module)}.\n\n| Controle | Wat | Uitkomst |\n|---|---|---|\n" + "".join(f"| {a} | {b} | {c} |\n" for a, b, c in som)
 schrijf("controle.md", uit)

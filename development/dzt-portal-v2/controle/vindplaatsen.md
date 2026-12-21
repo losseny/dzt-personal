@@ -2,9 +2,41 @@
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/controle.py`; overzicht in [controle.md](controle.md).
 
-Vindplaatsen die naar een bestaand bestand en een bestaande regel wijzen: 51616. Niet gevonden: 87.
+Vindplaatsen die naar een bestaand bestand en een bestaande regel wijzen: 67299. Niet gevonden: 110.
 
 Of de bewering bij de vindplaats klopt, controleert dit script niet.
+
+## command-kantoor-en-assistent/notities
+
+- `koppelingen.md`: `inventaris/tabellen/tabellen.md:66` (bestand bestaat niet)
+- `gegevens.md`: `1280-offerte-kans-koppelen.sql:25` (bestand bestaat niet)
+- `gegevens.md`: `inventaris/tabellen/tabellen.md:66` (bestand bestaat niet)
+- `gegevens.md`: `1210-todo.sql:8` (bestand bestaat niet)
+- `flags-en-instellingen.md`: `inventaris/vlaggen.md:89` (bestand bestaat niet)
+
+## command-kantoor-en-assistent/regels-en-ketens
+
+- `gegevens.md`: `1640-regel-link-https.sql:5` (bestand bestaat niet)
+- `gegevens.md`: `inventaris/tabellen/tabellen.md:123` (bestand bestaat niet)
+- `gegevens.md`: `1216-crm.sql:8` (bestand bestaat niet)
+- `gegevens.md`: `1211-notion-archief.sql:6` (bestand bestaat niet)
+- `gegevens.md`: `inventaris/tabellen/tabellen.md:115` (bestand bestaat niet)
+
+## command-kantoor-en-assistent/vandaag-en-dag
+
+- `gegevens.md`: `inventaris/tabellen/tabellen.md:227` (bestand bestaat niet)
+- `flags-en-instellingen.md`: `inventaris/vlaggen.md:82` (bestand bestaat niet)
+- `flags-en-instellingen.md`: `inventaris/vlaggen.md:141` (bestand bestaat niet)
+- `flags-en-instellingen.md`: `inventaris/vlaggen.md:27` (bestand bestaat niet)
+- `achtergrondtaken.md`: `inventaris/achtergrondtaken.md:21` (bestand bestaat niet)
+- `achtergrondtaken.md`: `inventaris/achtergrondtaken.md:72` (bestand bestaat niet)
+- `toetsen.md`: `inventaris/toetsen.md:174` (bestand bestaat niet)
+- `vnd-46-de-ochtendronde-van-meetingvoorbereidingen.md`: `inventaris/achtergrondtaken.md:72` (bestand bestaat niet)
+- `vnd-19-de-takenlijst-lezen.md`: `inventaris/toetsen.md:174` (bestand bestaat niet)
+
+## command-kantoor-en-assistent/werknemers-en-locatie
+
+- `flags-en-instellingen.md`: `inventaris/vlaggen.md:148` (bestand bestaat niet)
 
 ## geld/facturen
 
@@ -74,6 +106,12 @@ Of de bewering bij de vindplaats klopt, controleert dit script niet.
 ## schil-en-home/home
 
 - `gegevens.md`: `1194-portaal-offline.sql:5` (bestand bestaat niet)
+
+## team-en-leren/learning
+
+- `gegevens.md`: `1209-kennis-in-postgres.sql:7` (bestand bestaat niet)
+- `gegevens.md`: `1209-kennis-in-postgres.sql:10` (bestand bestaat niet)
+- `gegevens.md`: `1415-kennis-bijlagen.sql:6` (bestand bestaat niet)
 
 ## uren-en-reizen/declaraties
 

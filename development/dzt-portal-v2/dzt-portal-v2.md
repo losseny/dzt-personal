@@ -1,12 +1,12 @@
 # DZT-portaal v2
 
-> **Status:** bezig, fase 1 (in kaart brengen van v1)
-> **Bijgewerkt tot:** 20 december 2026
+> **Status:** fase 1 (in kaart brengen van v1) geschreven; wacht op de beoordeling van Losseny
+> **Bijgewerkt tot:** 21 december 2026
 
-**Stand:** 16 van de 55 modules zijn geschreven (heel Platform, heel Schil en Home, Uren, de team-MCP en ritten en reiskosten): 627
-functionaliteiten in 843 bestanden. De overige 39 modules zijn niet geschreven; twee rondes met agents zijn op 20 december 2026 afgebroken door de
-gebruikslimiet. De module `ritten-en-reiskosten` is als proef met het model Opus geschreven (de zestiende module). De uitkomst van de
-mechanische controle staat in [controle/controle.md](controle/controle.md).
+**Stand:** alle 55 modules van v1 zijn geschreven: 1967 functionaliteiten in 2623 bestanden, verdeeld over 12 domeinen. De
+mechanische controle vindt alle 749 routes, alle 349 tabellen en alle 86 achtergrondtaken in een module terug
+([controle/controle.md](controle/controle.md)). Niet gedaan: een tweede lezer die de beweringen zelf naloopt (alleen steekproeven bij
+Uren en bij ritten en reiskosten), en een besluit over de 157 meldingen van schrijvers over de indeling.
 
 **Waarom dit bestand bestaat:** Losseny wil van het DZT-portaal een v2 maken en daarvoor eerst de code van v1 helemaal ontleden
 (gezegd door Losseny, 20 december 2026: *"oke we gaan van dzt portaal een v2 maken. Ik wil de code helemaal ontleden en alle
@@ -14,7 +14,7 @@ functionaliteiten in kaart brengen in docs folder in dzt-portal-v2"*).
 
 **Repo van v1:** `~/Projects/dzt-portal` (alleen lezen). Het dossier over v1 staat in [../dzt-portal/dzt-portal.md](../dzt-portal/dzt-portal.md).
 
-**Begin bij:** [aanpak/aanpak.md](aanpak/aanpak.md). De modules: [modules/modules.md](modules/modules.md). De lijsten uit de code: [inventaris/inventaris.md](inventaris/inventaris.md).
+**Begin bij:** [aanpak/aanpak.md](aanpak/aanpak.md). De modules: [modules/modules.md](modules/modules.md). Alle functionaliteiten op een rij: [index/index.md](index/index.md). De lijsten uit de code: [inventaris/inventaris.md](inventaris/inventaris.md).
 
 ## Besluiten
 
@@ -40,10 +40,10 @@ functionaliteiten in kaart brengen in docs folder in dzt-portal-v2"*).
 | | 2 | De inventaris uit de code: [inventaris/inventaris.md](inventaris/inventaris.md) | klaar (20 december 2026) |
 | | 3 | Het sjabloon ([aanpak/sjabloon-module.md](aanpak/sjabloon-module.md)) en de indeling ([aanpak/indeling.md](aanpak/indeling.md)) | besloten (20 december 2026) |
 | | 4a | De proefmodule Uren: [modules/uren-en-reizen/uren/uren.md](modules/uren-en-reizen/uren/uren.md) | goedgekeurd door Losseny (20 december 2026) |
-| | 4b | De overige 54 modules: [modules/modules.md](modules/modules.md) | 14 geschreven, 40 niet gestart (20 december 2026) |
-| | 5 | De doorsneden: inloggen en rechten, datamodel, koppelingen, achtergrondtaken, beveiliging, uitrol | niet gestart |
-| | 6 | De controle: elke route, tabel en taak komt in een module terug: [controle/controle.md](controle/controle.md) | script klaar; draait mee bij elke ronde |
-| | 7 | De index: één functionaliteitenlijst met verwijzingen | niet gestart |
+| | 4b | De overige 54 modules: [modules/modules.md](modules/modules.md) | geschreven (21 december 2026): 15 met het model Fable, 39 met Opus |
+| | 5 | De doorsneden: inloggen en rechten, datamodel, koppelingen, achtergrondtaken, beveiliging, uitrol | ondergebracht als modules in [modules/platform/](modules/platform/platform.md); geen aparte documenten |
+| | 6 | De controle: elke route, tabel en taak komt in een module terug: [controle/controle.md](controle/controle.md) | gedraaid (21 december 2026) |
+| | 7 | De index: één functionaliteitenlijst met verwijzingen: [index/index.md](index/index.md) | klaar (21 december 2026) |
 | 2. Verdiepen | | Onderzoek tot op functie en bestand, met de modules als ingang | niet gestart |
 
 ## Wat de proef opleverde
@@ -60,7 +60,13 @@ Gevonden door Claude op 20 december 2026, in [modules/uren-en-reizen/uren/](modu
 
 ## Open
 
-Geen open vragen op 20 december 2026.
+| # | Vraag | Aan wie | Antwoord |
+|---|---|---|---|
+| 1 | De schrijvers meldden 157 keer dat een bestand volgens hen bij een andere module hoort ([controle/verkeerd-ingedeeld.md](controle/verkeerd-ingedeeld.md)). Welke nemen we over in de indeling? | Losseny | |
+| 2 | 110 vindplaatsen wijzen niet naar een bestaande regel ([controle/vindplaatsen.md](controle/vindplaatsen.md)). Herstellen per module? | Losseny | |
+| 3 | Moet een tweede lezer de beweringen per module nalopen voordat fase 2 begint, en zo ja bij welke modules eerst? | Losseny | |
+| 4 | De lijsten in `index/` per domein zijn 150 tot 400 regels. Verder verdelen per module? | Losseny | |
+| 5 | Pushen naar GitHub is door de automatische modus geblokkeerd (20 december 2026); het werk staat alleen lokaal op de branch `worktree-dzt-portal-v2-docs`. Pushen en samenvoegen in `main`? | Losseny | |
 
 ## Logboek
 
@@ -72,3 +78,5 @@ Geen open vragen op 20 december 2026.
 - **20 december 2026** (Losseny: *"ga verder met een zo'n module af te maken met opus, zodat we kunnen kijken of upus het ook aan kan en we daardoor wat token kunnen sparen. niet gelijk verder gaan naar een ander module"*; Claude deed het): twee rondes met agents, 14 modules erbij; `scripts/controle.py`; proef met Opus op `ritten-en-reiskosten`.
 - **20 december 2026** (gevonden door Claude): `adresteller.mjs` telt verzoeken per host voor de server (`adresteller.mjs:1-4`, `server.mjs:1769-1773`) en hoort niet bij ritten; in `scripts/indeling.py` verplaatst naar `platform/server`. De module `server` noemt het bestand alleen als verkeerd ingedeeld en beschrijft het nog niet als functionaliteit.
 - **20 december 2026** (proef op verzoek van Losseny): `ritten-en-reiskosten` geschreven met het model Opus: 31 functionaliteiten in 43 bestanden, 421.563 tokens. Claude liep 13 vindplaatsen na in de code; ze klopten alle 13.
+- **20 en 21 december 2026** (Losseny: *"ja ga verder met opus doe steeds 2 tegelijk"* en *"blijf door gaan steeds 2 tegelijk tot je bij de laatste module bent"*; Claude deed het): de overige 39 modules geschreven met Opus, twee tegelijk. Eén ronde van 13 agents schreef niets omdat de agents een statusvraag van Losseny als hun opdracht lazen; daarna opnieuw gestart.
+- **21 december 2026** (Claude): `scripts/index.py` en [index/](index/index.md); de controle over alle 55 modules; de meldingen van de schrijvers over de indeling verzameld in `controle/verkeerd-ingedeeld.md`.

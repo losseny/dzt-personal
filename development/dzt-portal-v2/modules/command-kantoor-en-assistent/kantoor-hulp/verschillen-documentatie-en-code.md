@@ -1,0 +1,19 @@
+# Kantoor-hulp: verschillen tussen documentatie en code
+
+**Module:** [Kantoor-hulp](kantoor-hulp.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Wat de documentatie zegt | Wat de code doet |
+|---|---|
+| `CLAUDE.md:2610`: melden via Je dag › Feedback › Meld iets; `CLAUDE.md:2616`: de eigenaar ziet alles in Team › Feedback van het team | Command toont alleen een verwijzing naar het portaal (`app.js:1433-1434`, `app.js:1519-1523`); melden gaat via de schil van het portaal (`dzt-schil.js:730-745`), het overzicht staat op `/portaal#feedback` (`portaal/portaal.js:2789`) |
+| `CLAUDE.md:2610`: eventueel een screenshot, in de browser verkleind | In de gelezen code stuurt geen scherm een screenshot mee (`dzt-schil.js:740`); alleen de toets doet dat (`kantoor/toets-feedback.mjs:41`). De route kan het wel ontvangen (`kantoor/feedback.mjs:241-246`) |
+| `CLAUDE.md:2614`: check-in van donderdag tot en met zondag met cijfer, goed, minder en gesprek | Open tot maandag 12:00 (`kantoor/feedback.mjs:41`), met de velden werk, reden, Learning, tools en een verbeterpunt erbij (`kantoor/feedback.mjs:202-208`, `migraties/1223-checkin.sql:8-13`); de route zelf controleert niet of de check-in openstaat (`kantoor/feedback.mjs:208`) |
+| `CLAUDE.md:2621`: niet gebouwd: een push of signaal bij "ik wil een gesprek" | Er komt een regel in de inbox van de eigenaar (`kantoor/feedback.mjs:219`, `migraties/1161-feedback-inbox.sql:3`) |
+| `CLAUDE.md:777-778` en `kantoor/dossier.mjs:80`: het opvolgconcept gaat op `aan` vanzelf | Sinds 30 oktober 2026 wordt het een voorstel in DZT Mail dat niet in Gmail staat (`kantoor/dossier.mjs:90-91`, `kantoor/dossier.mjs:168-169`) |
+| `CLAUDE.md:856`, `CLAUDE.md:862`, `kantoor/offerte-binnen.mjs:9` en `kantoor/dossier.mjs:10-13`: een push bij offerte binnen en bij opvolgen, bellen en de streefdatum | De server start de motor met `push: null` (`server.mjs:1814-1816`); de motor stuurt alleen met `push?.vapid` (`kantoor/motor.mjs:1128`, `kantoor/motor.mjs:1153`). Migratie 511 noemt beide flags vervangen door de bundels (`migraties/511-bundels.sql:28-29`) |
+| `kantoor/feedback-claude.mjs:7`: de grens is drie per dag | `vandaag` telt alleen; de code dwingt geen grens af (`kantoor/feedback-claude.mjs:107-110`, `kantoor/feedback-claude.mjs:73-85`) |
+| `CLAUDE.md:85-88`: herstarten alleen op twee momenten per dag; de feedbackronde houdt zich daaraan | `feedback-werk.mjs uitrol` herstart de dienst zonder te kijken naar het tijdstip (`kantoor/feedback-werk.mjs:35-55`) |
+| `kantoor/toets-dossier.mjs:177`: finance ziet het dossier wel | De server laat rechten die met `tarief.` beginnen alleen bij het account van de eigenaar (`server.mjs:322`, `server.mjs:524`); de route vraagt `tarief.lezen` (`kantoor/dossier.mjs:217`) |
+| `kantoor/motor.mjs:447-448`: het opvolgvoorstel uit het dossier staat met het beleid `opvolgconcept` op `aan` als voorstel in het Kantoor | De dossierronde maakt geen voorstel in het Kantoor maar een concept met `voorstel = 'opvolg'` in DZT Mail (`kantoor/dossier.mjs:91`, `kantoor/dossier.mjs:168`); een maker van een Kantoor-voorstel van de soort `opvolgconcept` is in de gelezen code niet gevonden |
+| `kantoor/dossier.mjs:216`: leveranciers en adressen alleen met `tarief.lezen` | Opvolgen geeft met alleen `offerte.lezen` de volgende stap door; die noemt de naam van de leverancier (`opvolgen/routes.mjs:62`, `kantoor/dossier.mjs:197-200`) |
+
+Niet als verschil gevonden in de gelezen secties: de herkenning van een leveranciersofferte (`CLAUDE.md:852-861`), de keuring van de calculator, de prijsaanvraag (`CLAUDE.md:431`), wie wat ziet bij feedback (`CLAUDE.md:2616-2618`), de feedbackronde zichtbaar (`CLAUDE.md:3967-3970`) en alleen een oordeel (`CLAUDE.md:3995-3997`) komen op de gelezen punten overeen met de code.
