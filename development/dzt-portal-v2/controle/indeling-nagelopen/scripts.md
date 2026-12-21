@@ -4,7 +4,7 @@
 
 **Soort A, 44 meldingen.** De map `scripts/` staat in de indeling als geheel bij `uitrol-en-bewaking`. De schrijvers meldden dat de meeste scripts de beheeropdracht van één module zijn. Dezelfde scripts zijn vaak twee keer gemeld: door de module zelf en door `uitrol-en-bewaking`.
 
-**Voorstel (Claude, 21 december 2026), nog niet besloten:** `scripts/` per bestand verdelen in `scripts/indeling.py`, zoals al gebeurt bij `werk/`, `mail/` en `kantoor/`. De tabel hieronder is de voorgestelde toewijzing. Wat niet in de tabel staat, blijft bij `uitrol-en-bewaking`.
+**Besloten en doorgevoerd** (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*; zie [doorgevoerd.md](doorgevoerd.md)). Het voorstel van Claude van 21 december 2026 was: `scripts/` per bestand verdelen in `scripts/indeling.py`, zoals al gebeurt bij `werk/`, `mail/` en `kantoor/`. De tabel hieronder is de voorgestelde toewijzing. Wat niet in de tabel staat, blijft bij `uitrol-en-bewaking`.
 
 **Hoe nagelopen:** de naam van het script, wat de schrijver van de module erover meldde (die las het script) en de kolom "Gebruikt zelf": de modules waarvan het script bestanden importeert, bepaald met `scripts/gebruik.py`. Die kolom is een aanwijzing en geen bewijs: veel scripts importeren alleen `db.mjs` en een gedeelde hulp. De scripts zelf zijn door Claude niet gelezen.
 

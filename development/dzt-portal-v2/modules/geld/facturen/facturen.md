@@ -112,3 +112,13 @@ Alle 25 routes uit `facturen.mjs` staan bij een functionaliteit: `GET /api/factu
 | Open vragen en niet onderzocht | [open-vragen.md](open-vragen.md) |
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `scripts/harvest-betaald.mjs` | `uitrol-en-bewaking` | 1 | 1 |

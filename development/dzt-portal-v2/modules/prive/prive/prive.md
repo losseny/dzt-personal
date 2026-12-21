@@ -177,3 +177,16 @@ Geen bestand `offline-en-toestellen.md`: de onderdelen hebben geen offline-kopie
 gegevens juist buiten de lokale kopie (`financien/scherm.js:5`, `app.js:9664`); dat staat in [regels-en-grenzen](regels-en-grenzen.md).
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `scripts/fit.mjs` | `uitrol-en-bewaking` | 2 | 1 |
+| `scripts/groei.mjs` | `uitrol-en-bewaking` | 4 | 1 |
+| `scripts/strategie.mjs` | `uitrol-en-bewaking` | 1 | 1 |
+| `scripts/verbouwing.mjs` | `uitrol-en-bewaking` | 1 | 1 |

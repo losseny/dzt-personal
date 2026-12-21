@@ -6,7 +6,7 @@
 
 **Hoe nagelopen:** per bestand is met `scripts/gebruik.py` bepaald welke bestanden het gebruiken en wat het zelf gebruikt, per module van de indeling. De uitkomst per bestand staat in [gebruik-per-bestand.md](gebruik-per-bestand.md). De bestanden zelf zijn door Claude niet gelezen; het oordeel leunt op het gebruik en op wat de schrijver meldde.
 
-**Voorstellen (Claude, 21 december 2026), nog niet besloten:** overnemen: 11; besluit nodig: 7; niet overnemen: 4.
+**Stand:** de verplaatsingen onder "Overnemen" zijn besloten en doorgevoerd (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*; zie [doorgevoerd.md](doorgevoerd.md)); de rest is nog niet besloten. De voorstellen van Claude van 21 december 2026: overnemen: 11; besluit nodig: 7; niet overnemen: 4.
 
 ## Overnemen
 
@@ -47,7 +47,7 @@
 
 ## Gevolg van overnemen
 
-Een verplaatsing in `scripts/indeling.py` verandert alleen de toewijzing. De modules beschrijven het bestand nu waar het stond: bij overnemen moet de beschrijving mee verhuizen of in de ontvangende module opnieuw worden geschreven. Dat is niet gedaan.
+Een verplaatsing in `scripts/indeling.py` verandert alleen de toewijzing. De modules beschrijven het bestand nu waar het stond: bij overnemen moet de beschrijving mee verhuizen of in de ontvangende module opnieuw worden geschreven. Dat is ook na het doorvoeren op 21 december 2026 niet gedaan; welke bestanden in hun nieuwe module nog niet beschreven zijn, staat in [doorgevoerd.md](doorgevoerd.md).
 
 ## De meldingen, letterlijk
 

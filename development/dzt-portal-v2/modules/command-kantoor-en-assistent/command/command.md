@@ -182,3 +182,19 @@ Geen `achtergrondtaken.md`: de module start geen taak op de server; wat op een k
 [flags-en-instellingen.md](flags-en-instellingen.md).
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `manifest.json` | `schil` | 0 | 1 |
+
+**Weggegaan:**
+
+| Bestand | Ging naar | Genoemd in deze module | Genoemd in de nieuwe module |
+|---|---|---|---|
+| `werklijst-toets.mjs` | `mail-kern` | 0 | 1 |

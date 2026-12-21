@@ -148,3 +148,55 @@ De stand in productie van alles wat van een geplande taak, een bestand op de ser
 | Verschillen tussen documentatie en code | [verschillen-documentatie-en-code.md](verschillen-documentatie-en-code.md) |
 | Knelpunten | [knelpunten.md](knelpunten.md) |
 | Open vragen en niet onderzocht | [open-vragen.md](open-vragen.md) |
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Weggegaan:**
+
+| Bestand | Ging naar | Genoemd in deze module | Genoemd in de nieuwe module |
+|---|---|---|---|
+| `scripts/codex.mjs` | `samenwerking` | 1 | 5 |
+| `scripts/concept-meting.mjs` | `mail-weging-en-concepten` | 1 | 0 |
+| `scripts/deel.mjs` | `gedeeld-uit-whatsapp` | 1 | 1 |
+| `scripts/droogloop-offertewijziging.mjs` | `mail-naar-werk` | 1 | 2 |
+| `scripts/eigenaar-slot.mjs` | `identiteit` | 1 | 1 |
+| `scripts/fit.mjs` | `prive` | 1 | 2 |
+| `scripts/groei.mjs` | `prive` | 1 | 4 |
+| `scripts/harvest-afkoppelen.mjs` | `harvest-en-overstap` | 1 | 2 |
+| `scripts/harvest-betaald.mjs` | `facturen` | 1 | 1 |
+| `scripts/hr-plusmin.mjs` | `hr-en-offboarding` | 1 | 1 |
+| `scripts/hr-vul.mjs` | `hr-en-offboarding` | 1 | 1 |
+| `scripts/idee.mjs` | `verslag-en-opnames` | 1 | 1 |
+| `scripts/inkoop.mjs` | `inkoop` | 1 | 1 |
+| `scripts/intake-droogloop.mjs` | `service` | 1 | 0 |
+| `scripts/kantoor-bericht.mjs` | `kantoor-motor` | 1 | 0 |
+| `scripts/kantoor-leads.mjs` | `kantoor-motor` | 1 | 2 |
+| `scripts/kantoor.mjs` | `kantoor-motor` | 1 | 1 |
+| `scripts/ketens.mjs` | `regels-en-ketens` | 1 | 2 |
+| `scripts/klantmail.mjs` | `klantportaal` | 1 | 1 |
+| `scripts/learning.mjs` | `learning` | 1 | 5 |
+| `scripts/licentie-import.mjs` | `project-uitvoering` | 1 | 1 |
+| `scripts/locatie.mjs` | `werknemers-en-locatie` | 1 | 1 |
+| `scripts/mail-tekstherstel.mjs` | `mail-kern` | 1 | 0 |
+| `scripts/mail.mjs` | `mail-kern` | 1 | 2 |
+| `scripts/marketing.mjs` | `marketing-en-content` | 1 | 1 |
+| `scripts/meldingen.mjs` | `vandaag-en-dag` | 1 | 0 |
+| `scripts/neryx-box.mjs` | `project-documenten` | 1 | 1 |
+| `scripts/offerte-versie-samenvoegen.mjs` | `offertes` | 1 | 0 |
+| `scripts/oplevering.mjs` | `project-uitvoering` | 1 | 1 |
+| `scripts/opvolgen.mjs` | `kansen` | 1 | 1 |
+| `scripts/rinkel.mjs` | `rinkel` | 1 | 3 |
+| `scripts/sales-import.mjs` | `kansen` | 1 | 1 |
+| `scripts/salesapp.mjs` | `kansen` | 1 | 1 |
+| `scripts/sleutel-mcp.mjs` | `geheimen-en-koppelingen` | 1 | 0 |
+| `scripts/stemnotitie.mjs` | `verslag-en-opnames` | 1 | 1 |
+| `scripts/strategie.mjs` | `prive` | 1 | 1 |
+| `scripts/triage.mjs` | `service` | 1 | 0 |
+| `scripts/uren.mjs` | `uren` | 1 | 1 |
+| `scripts/verbouwing.mjs` | `prive` | 1 | 1 |
+| `scripts/vraag.mjs` | `assistent-en-gesprek` | 1 | 0 |
+| `scripts/webaanvraag.mjs` | `kansen` | 1 | 1 |
+| `scripts/werk.mjs` | `service` | 1 | 2 |
+| `scripts/werknemers.mjs` | `werknemers-en-locatie` | 1 | 1 |

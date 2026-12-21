@@ -115,3 +115,13 @@ De vier routes uit de bestanden van de module: `GET /api/codexpublicatie` (SAM-0
 Geen bestand voor achtergrondtaken: de module heeft er geen. Geen bestand voor offline en toestellen: de module bewaart niets op het toestel en heeft geen wachtrij (`inbox/inbox.js:365`).
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `scripts/codex.mjs` | `uitrol-en-bewaking` | 5 | 1 |

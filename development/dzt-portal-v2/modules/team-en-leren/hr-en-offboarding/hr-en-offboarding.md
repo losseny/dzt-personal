@@ -134,3 +134,14 @@ Routes gedekt: 9 van 9 (`hr/routes.mjs`: 7, `offboarding/routes.mjs`: 2).
 Geen bestand `offline-en-toestellen.md`: niets van deze module staat op het toestel. HR staat niet in de paden die het portaal mag
 bewaren (`portaal/portaal.js:12`) en Offboarding staat in `NIET_LOKAAL` (`offboarding/scherm.js:5`); zie
 [flags-en-instellingen.md](flags-en-instellingen.md).
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `scripts/hr-plusmin.mjs` | `uitrol-en-bewaking` | 1 | 1 |
+| `scripts/hr-vul.mjs` | `uitrol-en-bewaking` | 1 | 1 |

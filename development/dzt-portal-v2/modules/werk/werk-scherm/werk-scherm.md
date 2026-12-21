@@ -154,3 +154,13 @@ beschreven).
 
 Geen bestand `achtergrondtaken.md`: de module heeft geen taak op de server. Wat op het toestel herhaald wordt (versturen elke 30 s, de klok
 van de timerkaart) staat in [flags en instellingen](flags-en-instellingen.md).
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `werk/werk.webmanifest` | `service` | 2 | 0 |

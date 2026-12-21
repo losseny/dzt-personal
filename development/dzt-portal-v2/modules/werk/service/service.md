@@ -163,3 +163,26 @@ De beginwaarden van de flags komen uit de migraties; de stand in productie is `[
 Geen bestand `offline-en-toestellen.md`: offline en de servicewerker van de Werk-schil horen bij de module werk-scherm; de pushtoestellen bij Uren; Service gebruikt alleen `push_toestel.werk` (zie SVC-47).
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `scripts/intake-droogloop.mjs` | `uitrol-en-bewaking` | 0 | 1 |
+| `scripts/triage.mjs` | `uitrol-en-bewaking` | 0 | 1 |
+| `scripts/werk.mjs` | `uitrol-en-bewaking` | 2 | 1 |
+| `werk/overleg.mjs` | `projecten` | 0 | 4 |
+
+**Weggegaan:**
+
+| Bestand | Ging naar | Genoemd in deze module | Genoemd in de nieuwe module |
+|---|---|---|---|
+| `werk/dubbel.mjs` | `projecten` | 0 | 2 |
+| `werk/partner.mjs` | `projecten` | 0 | 1 |
+| `werk/toets-klantoverzicht.mjs` | `projecten` | 0 | 1 |
+| `werk/toets-partner.mjs` | `projecten` | 0 | 11 |
+| `werk/werk.webmanifest` | `werk-scherm` | 0 | 2 |

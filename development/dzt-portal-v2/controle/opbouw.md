@@ -13,5 +13,7 @@ Niets.
 | Regels | Bestand |
 |---|---|
 | 272 | `modules/platform/datamodel/regels-en-grenzen/rechten-van-de-app-rol.md` |
+| 229 | `modules/team-en-leren/learning/learning.md` |
 | 228 | `modules/uren-en-reizen/uren-mcp/uren-mcp.md` |
-| 219 | `modules/team-en-leren/learning/learning.md` |
+| 212 | `modules/werk/projecten/projecten.md` |
+| 202 | `modules/platform/uitrol-en-bewaking/uitrol-en-bewaking.md` |

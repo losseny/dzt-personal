@@ -1,10 +1,10 @@
 # Indeling nagelopen: de 157 meldingen van de schrijvers
 
-> **Status:** voorstel (Claude, 21 december 2026), nog niet besloten door Losseny.
+> **Status:** deels uitgevoerd. Vraag 1 en 2 zijn besloten en doorgevoerd op 21 december 2026 ([doorgevoerd.md](doorgevoerd.md)); vraag 3 tot en met 6 zijn nog niet besloten.
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-**Stand:** alle 157 meldingen uit [../verkeerd-ingedeeld.md](../verkeerd-ingedeeld.md) zijn ingedeeld in vijf soorten en per soort nagelopen. Er is niets aan de indeling of aan de modules veranderd: een voorstel van Claude is geen besluit.
+**Stand:** alle 157 meldingen uit [../verkeerd-ingedeeld.md](../verkeerd-ingedeeld.md) zijn ingedeeld in vijf soorten en per soort nagelopen. Op het besluit van Losseny van 21 december 2026 zijn `scripts/` per bestand verdeeld en de 11 verplaatsingen doorgevoerd in de indeling; de beschrijvingen in de modules zijn niet herschreven.
 
 **Waarom dit bestand bestaat:** gevraagd door Losseny op 21 december 2026 (*"loop de 157 meldingen over de indeling na"*).
 
@@ -29,8 +29,8 @@ Het bewijs uit de code: [gebruik-per-bestand.md](gebruik-per-bestand.md) en [geb
 
 | # | Vraag | Antwoord |
 |---|---|---|
-| 1 | `scripts/` per bestand verdelen volgens [scripts.md](scripts.md)? | |
-| 2 | De 11 verplaatsingen onder "Overnemen" in [hele-bestanden.md](hele-bestanden.md) doorvoeren? | |
+| 1 | `scripts/` per bestand verdelen volgens [scripts.md](scripts.md)? | Ja (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). Doorgevoerd: [doorgevoerd.md](doorgevoerd.md) |
+| 2 | De 11 verplaatsingen onder "Overnemen" in [hele-bestanden.md](hele-bestanden.md) doorvoeren? | Ja (zelfde besluit). Doorgevoerd; `werk/dubbel.mjs` staat bij `projecten` en `mail/cc-datum.js` is bij `mail-kern` gebleven |
 | 3 | De 7 gevallen onder "Besluit nodig": per geval de module. | |
 | 4 | Een eigen module voor gedeelde hulp onder `platform/`, of laten staan ([gedeelde-hulp.md](gedeelde-hulp.md))? | |
 | 5 | In `aanpak/indeling.md` per gedeeld bestand de regels per module opnemen ([delen-van-gedeelde-bestanden.md](delen-van-gedeelde-bestanden.md))? | |
@@ -39,3 +39,4 @@ Het bewijs uit de code: [gebruik-per-bestand.md](gebruik-per-bestand.md) en [geb
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg, Claude schreef): eerste versie.
+- **21 december 2026** (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*; Claude deed het): 55 bestanden verplaatst in `scripts/indeling.py` (43 scripts en 12 andere bestanden), met een sectie in het hoofdbestand van elke betrokken module en het overzicht [doorgevoerd.md](doorgevoerd.md).

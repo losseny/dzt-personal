@@ -165,3 +165,14 @@ Offline en toestellen: geen bestand. De Sales-schil bewaart bewust niets op het 
 | Open vragen, niet onderzocht en verkeerd ingedeeld | [open-vragen.md](open-vragen.md) |
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `foto_verklein.py` | `notities` | 2 | 0 |
+| `scripts/offerte-versie-samenvoegen.mjs` | `uitrol-en-bewaking` | 0 | 1 |

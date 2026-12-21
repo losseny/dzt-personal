@@ -110,3 +110,13 @@ De functionaliteiten staan in één map; de groepen zijn: de store (GEH-01 tot e
 | Verschillen tussen documentatie en code | [verschillen-documentatie-en-code.md](verschillen-documentatie-en-code.md) |
 | Knelpunten | [knelpunten.md](knelpunten.md) |
 | Open vragen en niet onderzocht | [open-vragen.md](open-vragen.md) |
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+
+**Erbij gekomen:**
+
+| Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
+|---|---|---|---|
+| `scripts/sleutel-mcp.mjs` | `uitrol-en-bewaking` | 0 | 1 |
