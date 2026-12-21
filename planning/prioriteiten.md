@@ -1,6 +1,6 @@
 # Prioriteiten van Losseny
 
-**Stand:** 17 december 2026, avond. **Voorstel van Claude**, op basis van de keuzes van Losseny hieronder; de volgorde en het starten zijn nog niet per taak bevestigd.
+**Stand:** 21 december 2026 (mail tot 10:07 verwerkt). **Voorstel van Claude**, op basis van de keuzes van Losseny hieronder; de volgorde en het starten zijn nog niet per taak bevestigd.
 
 **Waarom dit bestand bestaat:** één lijst van alles wat Losseny moet doen, met wat er eerst nodig is. Losseny, 17 december 2026: *"laten we dit in prios opzetten en dan
 een skill voor maken"*. Bijhouden met de skill `prioriteiten`. De dagplanning staat in de weekplanning, niet hier.
@@ -14,7 +14,7 @@ een skill voor maken"*. Bijhouden met de skill `prioriteiten`. De dagplanning st
 - **Eerst nodig** = wat klaar moet zijn voordat de taak kan beginnen (Losseny: *"een kolom dependencies"*). "nr" verwijst naar deze lijst.
 - **Start:** ja · nee · nakijken (niet bekend).
 
-Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx, de planning van week 51 en de mail tot 17 december 2026, 21:13.
+Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx, de planning van week 51 en de mail tot 21 december 2026, 10:07 ([overzicht mail 21 dec](mail-overzicht/mail-overzicht-2026-12-21.md)).
 
 ## PRIO 1: Neryx
 
@@ -29,12 +29,13 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 4b | **PRO-1514** R2-token en herstelsleutel van de Neryx-back-up in de kluis | | De keuze van de kluis (Dennie) | nee |
 | 5 | **PRO-1457** Houdt een uitgeschakelde gebruiker toegang? Kan een klant een herstart klaarzetten? | | Testopstelling met een klantaccount | nakijken |
 | 6 | **DZT-30** Controle op toegang per klant en de database, 2 kritieke punten | | Eerst nakijken wat al is opgelost; de toegangscontrole is in de code intussen gebouwd | ja |
+| 61 | **Toegang van Amine in Neryx**: met zijn account nagaan waar hij nog bij kon; de verlopen API-key van de agent (stand-up 18 dec, overdracht) | week 52 en 53 | Hangt samen met nr 2; Jona maakt het ticket met subtickets | ja |
 
 ### Klanten
 
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
-| 7 | **SER-864** Henz: opnames die steeds starten en stoppen | was 8 dec 2026 | Toegang tot Henz. Alleen kijken, niets wijzigen | ja |
+| 7 | ~~**SER-864** Henz: opnames die steeds starten en stoppen~~ **naar Mahir**: Dennie zette het ticket op 18 dec 2026 op naam van Mahir; in de overdracht is "Henz: alle tickets" van Mahir | was 8 dec 2026 | | weg |
 | 8 | **PRO-1296** Harlem: Neryx-data herstellen; geen data sinds 8 november | was 27 nov 2026 | nr 2. Geen contract: afstemmen met Dennie | nee |
 | 9 | **SER-920** KNHS: Neryx installeren, met Jona en Mahir | | Documentatie lezen, toegang tot het systeem, datum met Jona en Mahir | ja |
 | 10 | **PRO-1511** Sea Huntress: Neryx op de nieuwe Smart Client | | Toegang op afstand en een moment met de boot | nakijken |
@@ -42,6 +43,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 12 | **PRO-1304** `bd-cctv-client` naar onze eigen VPN | | nr 2 | nee |
 | 13 | **PRO-1305** Henz: cameratelling klopt niet (117 gemeld, 111 echt) | | De oplossing staat al op branch `fix-archived-camera-count` (26 november): nakijken en samenvoegen. Daar staat 103 actief | ja |
 | 14 | **PRO-1262** HVC: Guardian installeren | 7 jan 2027 | Tender winnen (6 januari) en akkoord van HVC-IT | nee |
+| 62 | **Fleet**: draait Neryx bij IJzer & Schroot Putten, KNHS Ermelo en de Sea Huntress? (overdracht, punt 5) | vóór de kerst | Toegang tot Fleet | ja |
 
 ### Ontwikkeling
 
@@ -73,26 +75,36 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
 | 28 | ~~**GitHub-tokens "dzt portaal" en "dzt port"**: zelf gemaakt? Anders verwijderen~~ **klaar**: door Losseny zelf gemaakt (gezegd door Losseny, 18 dec 2026) | 18 dec 2026 | Niets | klaar |
+| 63 | **Supportmailbox** `support-inbox@` maken in Google Workspace (2FA, lid van support@) en koppelen aan het portaal; hoort bij PRO-1506 ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | "zo snel mogelijk" | Een plek voor de inloggegevens: Dennie noemt 1Password, de keuze voor de kluis is nog open | ja |
+| 64 | **TeamViewer 15.84.7** op de eigen DZT-apparaten (dia Losseny in de overdracht) | week 52 | Weten welke apparaten van DZT TeamViewer hebben | ja |
+| 65 | **Alles on-prem**: voorstel met kosten op vijf vragen, met Jona ([mail](../intern/beveiliging/mail/2026-12-19-alles-on-prem-via-vpn-met-2fa-dennie.md)) | bespreken 5 jan 2027 | Hangt samen met nr 49 en 50 | ja |
 
 ### Klanten
 
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
 | 29 | ~~**Dennie antwoorden**: Mahir als update master~~ **klaar**, verstuurd 18 dec 2026. De vraag over de Sea Huntress niet gesteld (besluit Losseny) | 18 dec 2026 | Niets | klaar |
-| 30 | **Louis Vuitton en Chanel**: een dag in januari, doorgeven aan Jona | voor januari 2027 | Agenda van Jona en Mahir; niet op 8 januari | ja |
+| 30 | **Louis Vuitton en Chanel**: een dag in januari, doorgeven aan Jona. Dennie, 19 dec 2026, aan iedereen: Barry een voorstel met datum en tijd sturen, samen met Chanel PC Hooftstraat ([mail](../klanten/circet/mail/2026-12-19-onderhoud-lv-datum-voor-barry-dennie.md)) | voor januari 2027 | Agenda van Jona en Mahir; niet op 8 januari | ja |
 | 31 | **PRO-1275** HVC: kwaliteitshandboek en de stukken 10 tot en met 12 van Edwin | 6 jan 2027 | De concepten in Drive | ja |
 | 32 | **PRO-1276** HVC: informatiebeveiligingsbeleid | 6 jan 2027 | Het concept in Drive | ja |
+| 66 | **Chanel**: licentie terug naar DZT en Care Plus bestellen, met Jona ([mail](../klanten/circet/mail/2026-12-18-chanel-licentie-en-care-plus-dennie.md)) | **vóór 31 dec 2026** | Bevestiging van Chanel aan Sam (Milestone); navragen bij Barry en Sam als het stil blijft | nakijken |
+| 67 | **Boka Spearfish**: afspreken wie op 4 januari aan boord gaat; navragen bij Wouter op 22 december als er niets is ([mail](../klanten/boskalis/mail/2026-12-19-boka-spearfish-offerte-of-202633-dennie.md)) | 22 dec 2026 en 4 jan 2027 | Afspraak met Edwin en Jona | ja |
+| 68 | **NHG**: serverkeuze en nagaan of de opslag genoeg marge geeft bij de echte bitrate ([mail](../klanten/nhg/mail/2026-12-19-archiver-nhg-dennie.md)) | Cindy deze week een bericht; besluit in januari | Offertes van de leveranciers (Edwin vraagt ze op); merk, type en bitrate van de camera's (via Jona en Cindy) | nakijken |
+| 69 | **RH Marine**: drie opties voor redundantie zonder dubbele opslag en een korte scope voor de GigE Vision-encoder, met Mahir; nog niet naar de klant | vóór 5 jan 2027 | Afspraak met Mahir | ja |
+| 70 | **MY Treehouse**: nakijken en uitzoeken welke IT-partij hun IT kan oppakken; "Losseny of Mahir" | vóór 5 jan 2027 | Afspreken met Mahir wie het doet; toegang vragen | nakijken |
+| 71 | **Booking.com**: foto van de managementserver naar Dennie; "wie er het eerst is" | vóór 5 jan 2027 | Op kantoor zijn | ja |
 
 ### Organisatie
 
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
-| 33 | **WBSO**: is de aanvraag ingediend? Anders Thomas bellen | 18 dec 2026 | Bericht van Thomas | ja |
+| 33 | ~~**WBSO**: is de aanvraag ingediend?~~ **klaar**: ingediend, bevestigd door Thomas op 18 dec 2026, 10:15 ([mail](../wbso/mail/2026-12-18-aanvraag-ingediend-thomas.md)). Een adviseur van RVO belt waarschijnlijk voor een intake | 18 dec 2026 | | klaar |
 | 34 | **PRO-1368** Bezoek van school voor de stage van Jakub plannen | 18 dec 2026 | Datum van Rick Mussche (Nova College) | ja |
 | 35 | **Uitnodiging** voor 8 januari accepteren | 18 dec 2026 | Niets | ja |
-| 36 | **WBSO-urenadministratie** klaar | voor 1 jan 2027 | Kiezen waar de uren en het bewijs komen | ja |
-| 37 | **Strategiesessie** voorbereiden, met Claude | 8 jan 2027 | Agenda van Dennie volgt; de top 3 kan al | ja |
-| 38 | **Supportweek** | week van 28 dec 2026 | Wil je ruilen, dan eerst met Mahir of Jona afspreken | nee |
+| 36 | **WBSO-urenadministratie** klaar | voor 1 jan 2027 | Kiezen waar de uren en het bewijs komen. Thomas, 18 dec 2026: uren per medewerker per dag, en een projectadministratie (verslagen, notities, testresultaten, code) | ja |
+| 37 | **Strategiesessie** voorbereiden, met Claude | punten naar Dennie vóór 6 jan 2027; sessie 8 jan 2027 | Agenda van Dennie volgt; de top 3 kan al | ja |
+| 38 | **Supportdienst week 53** (28 dec 2026 tot en met 3 jan 2027), vervanger Edwin (rooster in de overdracht van Dennie, 18 dec 2026) | week van 28 dec 2026 | Niets; ruilen alleen na afspraak | ja |
+| 72 | **Notion**: Dennie antwoorden, en in de code van DZT Uren nakijken of er nog iets aan een Notion-sleutel vastzit ([mail](../intern/tools/mail/2026-12-19-notion-en-abonnementen-opzeggen-dennie.md)) | vóór 5 jan 2027 | Niets | ja |
 
 ## PRIO 3: overig
 
@@ -102,6 +114,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 |---|---|---|---|---|
 | 39 | **SER-907** RustDesk: werkwijze maken en testen | | Een testsysteem | ja |
 | 40 | **UniFi**: uitnodiging DZT Router accepteren | | Niets | ja |
+| 73 | **RustDesk**: client installeren, kennisartikel met adres en publieke sleutel, onderling testen en daarna bij één klant, met Jona; hoort bij nr 39 ([mail](../intern/teamviewer/mail/2026-12-19-rustdesk-uitproberen-dennie.md)) | TeamViewer verlengt in april | Niets: adres en publieke sleutel heeft Losseny | ja |
 
 ### Klanten
 
@@ -123,12 +136,14 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 49 | **PRO-1503** Portaal: verhuisplan en inventaris, met Jona | | Niets gevonden | ja |
 | 50 | **PRO-1504** Portaal: advies over de host, met Jona | | Beter na nr 49 (voorstel Claude). De keuze is van Dennie | ja |
 | 51 | **PRO-1506** Mail aan support@ in het portaal, met Jona | | Eerst een week meedraaien zonder dat het iets doet; aanzetten na akkoord van Dennie | ja |
+| 74 | **Portaal in C#**: structuur en template opzetten, Jona stap voor stap meenemen; alleen naar develop na review (stand-up 18 dec, overdracht) | | De coding conventions (klaar op 17 dec 2026) | ja |
 
 ### Onderzoek
 
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
 | 52 | **Keeper**: prijs van Secrets Manager opvragen | | Antwoord van Dennie op de mail van 17 december | nee |
+| 75 | **Mobile Client bij klanten**: technische keuze VPN of proxy met MFA, ook of het met Neryx kan; met Mahir Roy Elfering (Previder) bellen over Henz; nog niet met Hans ([mail](../intern/beveiliging/mail/2026-12-19-mobile-client-via-vpn-of-proxy-dennie.md)) | | Afspraak met Mahir; het overzicht per klant maken Mahir en Jona | ja |
 
 ### Organisatie
 
@@ -139,6 +154,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 55 | **Coach**: ja of nee, en hoe | | Niets | ja |
 | 56 | **PRO-1486** Oude klantdocumentatie naar de nieuwe Drive-mappen | | Niets gevonden | ja |
 | 57 | **PRO-1277** HVC: security-training | 31 mrt 2027 | Tender winnen | nee |
+| 76 | **Eigen opzet delen**: Markdown, Obsidian en de skills voor mail en uren (stand-up 18 dec) | | Niets | ja |
 
 ## Wacht op een ander
 
@@ -146,6 +162,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 |---|---|---|---|
 | 58 | **PRO-1510** BACnet-patch bij Tata Steel | Tata, via Edwin | Upgrade van Milestone bij Tata |
 | | Kluis, 4G-router bij Evos, GitHub Team | Dennie | Antwoord op de mails van 17 december 2026 |
+| | **RVO**: intake-gesprek over de WBSO | RVO | Thomas, 18 dec 2026: een adviseur belt waarschijnlijk; inhoudelijke vragen naar SubVice |
 | | **eSIM** via de provider regelen; **uitnodiging voor het TC1-examen** | Dennie | Mail van 18 december 2026, 13:27 ([mail](../intern/mail/2026-12-18-esim-en-tc1-examen-dennie.md)) |
 
 ## Waarschijnlijk klaar, te bevestigen
@@ -172,3 +189,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **20 december 2026** (Claude): nr 4 bijna klaar; fase 1 tot en met 4 van de back-up gedaan, Dennie nog melden.
 - **20 december 2026** (Losseny vroeg om een taak): nr 4b PRO-1514 toegevoegd (kluis voor token en herstelsleutel).
 - **20 december 2026** (besluit Losseny): PRO-1456 op klaar in het portaal.
+- **21 december 2026** (Losseny: *"haal mijn mails op"*; Claude schreef, voorstel): nr 61 tot en met 76 uit de overdracht van Dennie en zijn mails van 18 en 19 december; nr 7 naar Mahir; nr 33 klaar; nr 30, 36, 37 en 38 bijgewerkt.

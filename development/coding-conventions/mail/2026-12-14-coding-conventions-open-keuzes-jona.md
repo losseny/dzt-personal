@@ -79,3 +79,62 @@ afdwingt (regelgroep D)? Dan wordt een publieke functie zonder docstring
 rood in de CI.
 
 [Handtekening en geciteerde eerste mail weggelaten.]
+
+## Vervolg: Dennie, 17 december 2026, 21:46 (20:46 UTC) (aan Losseny en Jona; bericht `1a285c19cb2af676`)
+
+- **Gmail:** onderwerp "Re: Coding conventions: open keuzes voor jou", thread-id `1a274d86a0eb65a0`
+- **Vastgelegd door:** Claude, 21 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal mijn mails op"*)
+- **Weggelaten:** de handtekening van Dennie, en in het citaat de twee mails van Jona van 14 december 2026 (staan hierboven) met de handtekeningen. De link naar het besluitdocument stond alleen in die mails van Jona. Het citaat van het antwoord van Losseny (17 december 2026, 21:13) staat hieronder, omdat het nog niet in deze map lag
+
+Geen mening haha
+Whatever works for you guys
+
+Geciteerd in deze mail, Losseny, 17 december 2026, 21:13 (letterlijk):
+
+Hoi Jona,
+
+Dit is een goed begin en met de tijd gaan we het steeds beter maken.
+Hieronder staan mijn keuzes. De nummers in je mail en in het
+besluitdocument zijn vanaf 7 anders, daarom zet ik het onderwerp erbij.
+Waar het nog niet vaststaat, zeg ik dat.
+
+- Mappenstructuur: hier kom ik op terug. Ik heb al een structuur in
+gedachten, met een template voor TypeScript en een half werkende voor C#.
+Het hangt ook af van de taal die we gaan gebruiken en die keuze moet ik nog
+maken. TypeScript staat bij jou op later, dus gebruik mijn template dan als
+begin.
+- Type checker: akkoord met pyright.
+- Regellengte Python: voorlopig 88, dat kan later nog veranderen.
+- C#-solutionbestand: akkoord met .slnx voor nieuwe projecten.
+- Bestaande repos: we gebruiken de regels meteen bij Neryx 2.0 en bij
+nieuwe producten. De huidige Neryx laten we zoals die is.
+- Pull requests: akkoord, alles via een pull request en niet mergen bij
+rode CI. Een hotfix mag wel direct. Belangrijke features review ik zelf.
+Hoe we het bij kleine taken doen, moet ik nog bekijken.
+- Branches: we werken met main, develop, hotfixes en feat/XXXXX. Een feat
+gaat naar develop en develop gaat pas naar main als ik akkoord geef. Een
+hotfix gaat naar main en daarna ook naar develop, zodat hij bij de volgende
+versie niet verdwijnt. Een branch verwijderen we niet, ook niet na het
+mergen.
+- Commits: Conventional Commits, ja, maar we hoeven dat nog niet streng te
+controleren. Ik kies voor een merge commit in plaats van squash, omdat we
+voor de WBSO moeten kunnen laten zien wat er per dag is gedaan.
+- Tests: geen coverage-doel en TDD is niet verplicht. In het voorstel
+staat dat elke wijziging tests bevat, dat wil ik aanpassen. We schrijven
+geen tests om maar tests te hebben. Voor belangrijke en kritieke onderdelen
+wil ik ze wel, zoals automatisch herstel.
+- C#-tests: voorlopig xUnit met NSubstitute.
+- Logs: 90 dagen voor technische logs, tenzij er met een klant iets anders
+is afgesproken. Op opnames van onze sessies bij klanten kunnen
+camerabeelden staan, dus die termijn moeten we apart uitzoeken.
+- Woordenlijst: akkoord met recording_server, customer en site.
+- Docstrings: de reviewer blijft ze controleren, dus ruff hoeft dat nog
+niet af te dwingen.
+
+Dennie, ik wil met branch protection gaan werken, zodat niemand per
+ongeluk direct naar main of develop pusht. Bij private repos hebben we daar
+GitHub Team voor nodig. Wat mij betreft is dat een goede reden om het te
+nemen. Hoe kijk jij daarnaar?
+
+Groet,
+Losseny

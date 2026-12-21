@@ -28,7 +28,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Evos | [evos.md](klanten/evos/evos.md) | camera CAM14, Milestone-licentie |
 | Harlem | [harlem.md](klanten/harlem/harlem.md) | fouten in Milestone, fobs |
 | Putten | [putten.md](klanten/putten/putten.md) | SQL-update, certificaat cameraserver |
-| Zonder dossier, alleen mail of een ticket | `klanten/aswf/`, `klanten/hvc/`, `klanten/my-sea-huntress/`, `klanten/port-of-rotterdam/`, `klanten/tata-steel/` | |
+| Zonder dossier, alleen mail of een ticket | `klanten/aswf/`, `klanten/boskalis/`, `klanten/hvc/`, `klanten/my-sea-huntress/`, `klanten/nhg/`, `klanten/port-of-rotterdam/`, `klanten/tata-steel/` | |
 
 ## Intern
 
