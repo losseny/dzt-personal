@@ -20,8 +20,8 @@ Alles wat daarna verandert, moet terug te vinden zijn.
 Wie een wijziging samenvoegt in `module-1-uren`, schrijft in dezelfde commit één bestand:
 `docs/wijzigingen-voor-v2/JJJJ-MM-DD-<onderwerp>.md`, met:
 
-- **Wat verandert er voor de gebruiker**, in twee of drie zinnen, en voor wie (rol of recht).
-- **Waarom**, en wie het vroeg of besloot, met de datum.
+- **Wat verandert er voor de gebruiker**, in twee of drie zinnen, met voor wie (rol of recht).
+- **Waarom** en wie het vroeg of besloot, met de datum.
 - **Soort:** nieuw, gewijzigd, hersteld (een fout) of verwijderd.
 - **Routes** die erbij kwamen, veranderden of weggingen (`METHODE /pad`).
 - **Tabellen en kolommen** die erbij kwamen of veranderden, met het nummer van de migratie.
@@ -35,7 +35,7 @@ Geen klantnamen, geen geheimen en niets uit Strategie of privé.
 
 ## Waarom deze vorm
 
-- **Eén bestand per wijziging** in een eigen map: geen lang bestand dat steeds groeit, en te lezen zonder de rest.
+- **Eén bestand per wijziging** in een eigen map: geen lang bestand dat steeds groeit; elke notitie is te lezen zonder de rest.
 - **In dezelfde commit:** dan is aan de commit te zien of de notitie er is.
 - **De velden volgen de lijsten van de ontleding** (routes, tabellen, taken, flags, rechten), zodat een notitie direct bij een module
   en een functionaliteit is onder te brengen.
