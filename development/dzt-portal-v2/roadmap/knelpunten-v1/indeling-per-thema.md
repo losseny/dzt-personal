@@ -1,0 +1,1074 @@
+# Knelpunten van v1: indeling per thema
+
+**Hoort bij:** [themas.md](themas.md). **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+**Wat dit is:** per thema de knelpunten die erbij horen, zodat de aantallen in [themas.md](themas.md) na te lopen zijn. De indeling is gemaakt door een AI-agent (model Opus) op 21 december 2026 en is een keuze van die agent, geen besluit. Elk knelpunt staat bij één hoofdthema.
+
+## Dezelfde regel, lijst of telling op meer plekken (80)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 1. Tools op afstand die altijd 404 krijgen
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 5. De bloklijst staat op vijf plekken
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 12. Dezelfde instructie en grenzen op twee plekken
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 5. Drie lijsten van schermen
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 6. Twee termijnen voor dezelfde kopie
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 12. De check-in kent zijn venster alleen op het scherm
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 3. Lijsten van collega's verschillen per plek
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 4. Dezelfde database-id op twee plekken
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 14. Twee poorten met een andere foutcode
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 11. Twee foutcodes voor hetzelfde slot
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 9. Het bord en de chip kijken anders naar een lokale identiteit
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 18. Twee AMEX-totalen per maand
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 2. Twee namen voor de klant op de PDF
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 11. De lijst met redenen staat twee keer
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 2. De bijlage alleen voor rijen uit de weging
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 12. De IBAN-controle staat twee keer
+- [care](../../v1/modules/klanten/care/knelpunten.md) 4. Drie keuringen voor een techneut
+- [care](../../v1/modules/klanten/care/knelpunten.md) 11. Rekenregels voor periodes staan op meer plekken
+- [care](../../v1/modules/klanten/care/knelpunten.md) 13. Twee routes zonder uitsluiting van een democlant
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 2. Eindklanten verschillend geteld
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 13. Een regel twee keer
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 9. Dringend kent de volgorde niet op de server
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 13. Dezelfde set op twee plekken
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 6. Ongelezen op vier plekken, niet gelijk
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 7. Dezelfde regel op meer plekken
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 12. De uitsluiting van de supportmailbox op twee niveaus
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 1. De knop Weghalen en de server zijn het niet eens
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 8. Dezelfde regels op twee plekken
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 5. De soort per taak is een lijst met de hand
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 40. Het bijwerken van `verlopen` en `laatst_ok` doet elke aanroeper van `stuurPush` zelf
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 8. De uiterste datum heeft per plek een ander beginpunt
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 15. Dezelfde functie in zeven scripts
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 16. De wachtwoordzin wordt anders gekeurd dan bewaard
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 8. De rollenlijst staat op meer plekken
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 12. Het scherm volgt het slot nog niet
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 20. Elke nieuwe opslagplek op het toestel moet ook in `opslot.js`
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 16. De werkregels staan op meer plekken
+- [server](../../v1/modules/platform/server/knelpunten.md) 5. Een nieuwe route moet in meerdere lijsten
+- [server](../../v1/modules/platform/server/knelpunten.md) 6. De paden zonder bon zijn een losse lijst
+- [server](../../v1/modules/platform/server/knelpunten.md) 8. Elk statisch bestand vraagt een regel
+- [server](../../v1/modules/platform/server/knelpunten.md) 20. Twee keuringen voor een e-mailadres
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 2. Twee regels voor dezelfde vervolgactie
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 3. Dezelfde drempels op meer plekken
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 13. Twee tellingen van "laatste contact"
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 4. Dezelfde regel op meer plekken
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 6. Dezelfde regel op meer plekken
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 12. Een tweede lijst met namen van onderdelen
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 20. Keuring in de browser is per scherm anders geschreven
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 5. Wie bij het team hoort is op meer plekken anders vastgelegd
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 11. De uitleg op het scherm staat los van de telling
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 20. Dezelfde hulpfuncties op meer plekken
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 21. Wie een stagiair is, wordt op twee manieren bepaald
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 3. Wie wat ziet staat op twee plekken
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 5. Stijl op twee plekken
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 6. Het aantal bij Klanten verschilt tussen Alles en een filter
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 10. De expressies van `DOC` en de indexen moeten letterlijk gelijk blijven
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 16. De lijst van soorten en apps staat op vier plekken
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 8. De keuring op BSN en IBAN zit alleen in de MCP-tool
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 3. De opdrachtregel weigert route `basis`
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 10. Vervallen controleert anders op de eigenaar
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 13. De lijst van soorten staat op drie plekken
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 12. De lijsten van soorten staan op vijf plekken
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 12. Twee manieren om het hoogste nummer te bepalen
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 6. "Zonder tarief" wordt op twee manieren geteld
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 7. Te vergoeden in het overzicht is niet wat de export betaalt
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 14. Dezelfde lijsten op drie plekken
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 12. Dezelfde regel op meerdere plekken
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 14. Twee totalen voor een week
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 3. Twee daglimieten die elkaar niet zien
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 14. Vaste daggrenzen naast de tabel
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 15. Grens van het verlofrecht verschilt tussen scherm en server
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 21. Dezelfde rekenregel in de server en in het scherm
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 8. Afwijkende telling in het scherm van Voortgang
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 13. Twee plekken met dezelfde bedragfilter
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 5. Verschillende tekstgrenzen voor hetzelfde veld
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 6. Dezelfde regel op meer plekken
+- [service](../../v1/modules/werk/service/knelpunten.md) 15. Hetzelfde op meer plekken
+- [service](../../v1/modules/werk/service/knelpunten.md) 23. De droogloop van de intake rekent anders dan de intake
+- [service](../../v1/modules/werk/service/knelpunten.md) 25. Verschillende tekstgrenzen voor een antwoord
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 10. Dezelfde lijst twee keer
+
+## Rechten, toegang en privacy (73)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 13. Een bekende beperking in de padkeuring
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 14. De agenda in de briefing volgt een andere privégrens dan Chief
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 8. Leveranciersnamen buiten het recht op tarieven
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 9. Het dossier van één offerte ongeacht de status
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 8. Kopie op het toestel
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 15. Een bericht in het gesprek buiten de route om
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 7. Alles of niets bij de rechten
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 8. Iedereen met het recht kan een gedeelde notitie weghalen of terugzetten
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 10. Besluit op een dossierregel los van de bron
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 15. De signalen zijn alleen voor de eigenaar en de lezer controleert dat zelf niet
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 12. Ongefilterd bij een leesfout
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 8. Ingetrokken werkplek, sessies blijven
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 6. Onthouden categorieën gelden ook voor privé
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 19. `toonAnalyse` controleert het recht niet zelf
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 7. Ingangen naar een pagina met een slot
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 6. Bedrijfsgegevens buiten het geldslot
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 14. Het slot per host verschilt
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 10. De HTML van een rapport wordt gekeurd met een verbodslijst
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 12. Rechten met een andere naam
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 1. Toegang opnieuw geven zet een account op slot niet weer aan
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 2. Wachtwoord tonen werkt ook bij alleen offertes
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 5. De kabelimport staat bij het portaal, met andere rechten dan het scherm
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 11. Script op de webpagina met het cookie van de lezer
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 16. De wachtwoordrem treft ook de klant zelf
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 8. Gelezen keurt het bericht-id niet
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 16. De stagiair ziet een aantal
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 19. Elk lid kan een ander overrulen
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 6. Scherm en route hebben een andere toegang
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 10. Bak en Klaar zonder rol `editor`
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 11. De rol `reader` wordt nergens gegeven
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 18. Een lezer zonder actor en zonder grant
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 7. Uit mail op het scherm en de route verschillen in wie mag
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 11. Een bijlage wordt eerst opgehaald, dan gekeurd op soort
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 6. De lijstroute geeft het IP-adres van apparaten mee
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 7. Software per apparaat is alleen op het recht afgeschermd
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 10. De rechten van de app-rol hangen af van een voorwaarde
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 3. Ontsleutelde waarden in het geheugen van het proces
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 13. Het Client-secret staat in elk Google-geheim
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 4. De volgorde van de sloten bepaalt de uitkomst
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 5. Rollen zonder rechten
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 6. Rechten in productie kunnen afwijken van de migraties
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 10. De status en de lijst passkeys zijn zonder ontgrendeling te lezen
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 11. De teller van foute pogingen loopt niet terug
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 1. Het goedkeurscherm staat in een bestand dat Codex zelf mag publiceren
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 2. Codex draait onder hetzelfde Windows-account als productie
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 10. Gezien controleert niet wat de gebruiker mag zien
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 25. De scripts in `scripts/` hebben geen slot
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 9. Verschillende sloten per onderdeel
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 5. De interne kostprijs in een statisch script
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 15. De HTML van een import komt van de gebruiker
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 16. Het samenvoegscript werkt buiten de route en de rechten om
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 22. Kies je dashboard en de stagiair
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 18. Het menu en de toegang lopen niet gelijk
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 12. Gedeelde opslag
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 15. `h` met `html` vertrouwt op een afspraak
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 19. Twee velden van de mail vallen buiten de keuring
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 20. Korte namen vallen buiten de inhoudskeuring
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 1. De tekst van een privétodo komt in `command_receipt`
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 3. Een todo naar een project controleert alleen het recht `werk.gebruiken`
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 10. Wie de bonnen van een ander leest, ziet ook de bestanden
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 7. Rechten en scherm lopen uiteen
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 5. De waarschuwing kan mee naar de ontvanger
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 18. Tarieven alleen voor de eigenaar, lezen voor meer mensen
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 19. De stagiair en de routeberekening
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 10. De rol stagiair op `app.dztechnologies.dev`
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 2. `dashboard_lezen` slaat de keuring van de groep over
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 7. Het installatierapport toont de notitie van een plek
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 18. De partner kan wachtwoorden tonen en regels wijzigen
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 2. Verschillende sloten per onderdeel
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 3. De stagiair en Onderweg
+- [service](../../v1/modules/werk/service/knelpunten.md) 10. De foutmelding van een stagiair
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 12. Geheimen in platte tekst in de database
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 3. De partner kan de engineering niet openen
+
+## Opbouw: grote bestanden en verweven modules (72)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 6. De privé-toets is samengesteld uit drie andere modules
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 11. Bedrijfsregels in een toolbeschrijving
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 1. Eén bestand voor bijna alle schermen
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 13. Het startscherm hangt aan veel bronnen van andere modules
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 14. `werklijst-toets.mjs` staat in de hoofdmap bij Command, maar toetst `mailweergave.js`
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 1. Eén module met veel rollen
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 14. De lijst van leveranciers staat in `kantoor/`
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 14. Een bestand op de verkeerde plek
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 16. Todo's en ketens in één bestand
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 5. Een kring tussen Open, het Kantoor en de dag
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 15. `agenda.mjs` doet meer dan agenda
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 1. Twee ongelijke onderdelen in één module
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 15. Het scherm Werknemers staat in een bestand van een andere module
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 16. De rust is een regel van werktijd uit een ander domein
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 1. De module ligt verdeeld over modules van de indeling
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 12. Rekenregels in het scherm
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 13. De schermen staan in een bestand van een andere module
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 14. Verkoop staat in Inkoop
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 15. Het scherm staat in een bestand van een andere module
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 15. Wie een melding krijgt, staat deels in een trigger
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 5. Herkenning hangt aan een andere module
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 11. Het script staat in een andere map
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 18. De leesregel voor Claude staat in een omschrijving
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 13. Gekopieerde code van buiten de repo
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 17. Eén bestand met veel taken
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 18. Kringen tussen bestanden
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 1. Geen eigen routes; de module zit verspreid over de facade
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 2. De centrale AI-aanroep staat in het bestand van de weging
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 25. Een kring tussen `acties.mjs` en `offertewijziging.mjs`
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 19. De Content Hub leunt op de servicewerker van Command
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 3. De hele stand is één rij met één JSON-object
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 11. `ruimOp` staat in het bestand van het register maar wist tabellen van andere modules
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 39. De module heeft geen eigen route om een toestel aan te melden
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 44. Vier onderdelen in één module die elkaar weinig gebruiken
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 1. De verzender geeft een andere uitkomst dan de module verwacht
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 11. De huidige regel van een functie staat verspreid
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 14. Zes schema's met drie manieren van toegang
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 3. De sloten zijn lange lijsten van paden in één bestand
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 13. Het slot hangt aan de code van een andere module
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 15. De tabel `sessie` wordt gedeeld
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 21. Het eigenaarschap van bestanden wordt nergens afgedwongen
+- [server](../../v1/modules/platform/server/knelpunten.md) 1. Eén bestand draagt alles
+- [server](../../v1/modules/platform/server/knelpunten.md) 2. Routes van andere modules staan in `server.mjs`
+- [server](../../v1/modules/platform/server/knelpunten.md) 9. De router kent één vorm van pad
+- [server](../../v1/modules/platform/server/knelpunten.md) 10. Eén uitzondering staat in de router zelf
+- [server](../../v1/modules/platform/server/knelpunten.md) 17. De achtergrondtaken staan niet bij hun module
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 26. De map `scripts/` is geen onderwerp
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 10. Eén onderdeel over twee modules
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 12. Gekopieerde code uit een ander project
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 3. Verwijderen kan vastlopen op andere modules
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 1. Eén bestand voor Home en ruim twintig schermen van andere modules
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 16. De werker van Home neemt pushmeldingen van andere modules over
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 18. De persoonlijke Home leunt op de opbouw van de schil
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 19. Eén route met vijf handelingen
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 1. Eén bestand met veel onderwerpen
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 2. Het portaalblok is één functie van 641 regels (telling)
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 6. De vaste kopie bevat portaalonderdelen
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 25. Eén manifest, veel schillen
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 22. Het belletje doet meer dan melden
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 24. Drie modules schrijven rechtstreeks in `inbox`
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 4. De poort van HR en Offboarding leent een functie uit Fit
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 12. De HR-schermen staan in het bestand van Home
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 11. `inLearning` woont in `learning/stof.mjs`
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 12. Learning leest uit Privé
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 5. Eén bestand voor tien domeinen
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 18. Beschrijvingen zijn de enige plek voor sommige regels
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 12. Het scherm staat in het bestand van een andere module
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 11. De projectpagina toont veel modules
+- [service](../../v1/modules/werk/service/knelpunten.md) 26. Per type werk een eigen pad
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 1. Eén script voor de schermen van veel modules
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 2. De router is één lange keten van voorwaarden
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 13. Het manifest staat bij een andere module dan de schil
+
+## Vaste namen, adressen en waarden in de code (70)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 7. Namen en adressen hard in de code
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 4. Namen in de code
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 10. Namen en adressen in de code
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 4. Namen, adressen en domeinen hard in de code
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 5. Namen en adressen hard in de code
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 2. Namen, adressen en domeinen in de code
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 21. Namen hard in `jedag.js`
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 10. Namen en vaste waarden in de code
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 4. Vaste bronnen en namen in de code
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 9. Namen en waarden in de code
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 11. Namen en waarden in de code
+- [care](../../v1/modules/klanten/care/knelpunten.md) 6. Namen en gegevens hard in de code
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 7. Namen en gegevens in de code
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 14. Namen en adressen hard in de code
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 1. De afzenderadressen staan vast in de code
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 6. Nederland als aanname
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 9. Vaste host in het script
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 17. Namen en adressen in de code
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 7. Namen in de code
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 4. Namen en adressen in de code
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 2. Namen en vaste waarden in de code
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 4. Namen, adressen en domeinen hard in de code
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 13. Een aanname in de agendamomenten
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 22. Een voornaam hard in de lezing
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 23. Een vaste voornaam in de prompt van de offertewijziging
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 2. Namen in statussen en teksten
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 3. Vaste waarden in de code
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 17. De id's van de modellen staan vast in de code
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 30. Namen en woorden hard in de code
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 37. De stille uren staan vast in de code
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 41. Het adres van Command staat hard in de code
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 11. Namen en vaste gegevens in de code
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 13. Namen en adressen staan hard in migraties
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 6. Id's van de bronnen staan hard in de code
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 14. Namen en adressen in de code
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 7. Namen in de code en in migraties
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 18. `CLAUDE.md` en `docs/` bevatten namen en persoonsgegevens
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 19. Namen en adressen in toetsgegevens en in een nulmeting
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 7. Vaste waarden van één machine in de code
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 5. Vaste paden en namen in de code
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 5. Namen en vaste waarden in de code
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 2. Namen en gegevens in de code
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 13. Hard in de code
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 19. Namen en adressen hard in de code
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 6. Namen en vaste gegevens in de code
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 23. De werktijden zijn vast
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 7. Hosts en namen hard in het script
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 23. De mail verwijst naar een vast adres voor het logo
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 20. Een e-mailadres staat hard in een triggerfunctie
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 21. De hosts van de modules staan hard in het script van het belletje
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 3. Namen in de code
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 1. Wie meedoet staat in de code
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 2. Namen van collega's in teksten en regels
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 8. Vaste datums en vaste paden in de code
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 9. Een e-mailadres hard in de code
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 1. Wie meetelt staat hard in de code
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 13. Namen en gegevens in de code
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 6. Namen en gegevens in de code
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 12. Hosts, adressen en namen staan hard in het bestand
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 13. Namen en adressen in de code
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 6. De sjabloonmap staat vast in de code
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 14. Namen en vaste gegevens in de code
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 11. Namen en adressen hard in de code
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 3. Leiders staan hard in de code
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 4. Namen en gegevens in de code
+- [service](../../v1/modules/werk/service/knelpunten.md) 1. Namen en adressen hard in de code
+- [service](../../v1/modules/werk/service/knelpunten.md) 17. Wacht op jou begint op een vaste datum
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 18. Vaste lijst van verzinsels
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 20. Namen en gegevens in toetsen en commentaar
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 9. Adressen en namen hard in het script
+
+## Rekenregels, tellingen en ontbrekende controles (61)
+
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 6. Werkdagen zonder feestdagen
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 7. De calculator kent geen stille uren
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 13. Een gepauzeerde keten kan worden afgerond
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 8. Herhaalmail: Klaar sluit alleen de nieuwste
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 9. Wat Chief vandaag deed telt `mail_actie` zonder eigenaar
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 16. Het meldingenscript meldt een wijziging zonder die na te kijken
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 18. `stand` toont alle pushrijen van vandaag
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 4. Het bord rekent met twee dagen
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 2. Tekens omgekeerd tussen bank en AMEX
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 3. Een niet-sluitend bankafschrift wordt ingelezen
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 4. Koppelen alleen bij het hele bedrag
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 16. De begindag schuift niet zolang er één vergoeding is
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 8. De dubbelcontrole telt ook betaalde rijen
+- [care](../../v1/modules/klanten/care/knelpunten.md) 8. Het Health Check-moment past niet bij een rapport per maand
+- [care](../../v1/modules/klanten/care/knelpunten.md) 12. Een kortere laatste periode krijgt het volle bedrag
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 3. Zendingen zonder controle op order of volgorde
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 11. Eigen modus wint van de agenda, ook als die niet focus is
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 17. De teller in het menu telt één mailbox
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 4. Een tijdvak telt als gedaan zodra hij begint
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 16. Meer werkblokken voor dezelfde todo of stap
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 19. De wachttijd in de conceptmeting telt meer dan de automatische ronde
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 3. De KEV-lijst is leeg in de meeste rondes van MSRC en CVE
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 9. Werkdagen tellen zonder feestdagen, het mailvenster met
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 10. De raming is een keuze en geen meting; hij bepaalt de offerte
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 9. Met de hand koppelen keurt het interne object niet
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 10. Automatisch koppelen kijkt niet naar `actief`
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 21. Bestaan is alleen een bestand
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 11. Gezien is het hoogste getoonde id
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 4. Koppelen op exact bedrag
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 13. Afgerond per week telt op de laatste wijziging
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 14. Tijd deels in Amsterdam, deels in de tijd van het toestel
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 8. De punten hangen aan het moment van kijken
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 10. Een feestdag telt als werkdag voor de weekpunten
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 15. Een sein blijft de hele dag gelden
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 2. De ronde loopt door na de laatste werkdag
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 15. Een sessie die vrijdag afvalt, komt pas de vrijdag erna terug
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 17. Werkdagen zonder feestdagen
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 1. De server houdt een datum in de toekomst niet tegen
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 7. Een concept zonder actie houdt de bundel van de maand tegen
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 8. Afgewezen staat in de database als stand, niet als einde
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 6. De ingangsdatum van een tarief is de aanmaakdatum van het project
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 4. Uren tellen mee zonder goedkeuring
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 9. Km met en zonder vergoeding door elkaar
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 5. Terug is heen bij hetzelfde eindpunt
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 8. Reiskosten tellen ritten uit open weken
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 9. Kosten van een huurauto naast de km tellen niet in de reiskosten
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 15. Een regel zonder tarief bij goedkeuren
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 1. Een dag is een vijfde van de werkweek
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 2. Vrije uren van het saldo tellen als verlof in de overwerkweek
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 3. Geen grens aan vakantie tegen het recht
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 4. Geen controle op overlap
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 6. De geschreven uren zijn een ruwe som
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 7. Overwerk in een lopende week
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 10. Overwerk ouder dan acht weken
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 14. Halve dag op een vaste tijd
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 16. De duur van een verbinding is wat iemand aanklikt
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 7. Een leeg tekenvlak gaat soms door
+- [service](../../v1/modules/werk/service/knelpunten.md) 9. De sluitregel keurt één regel
+- [service](../../v1/modules/werk/service/knelpunten.md) 11. Het team van trap 2 volgt het rooster
+- [service](../../v1/modules/werk/service/knelpunten.md) 22. De link van een update over een dev-item gaat naar Projecten
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 8. Dezelfde PDF geeft geen tweede document, maar ook geen id
+
+## Twee of meer wegen, schermen of systemen voor hetzelfde (60)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 10. Twee versies van Vraag DZT
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 7. Offline alleen op app., terwijl app. naar het portaal doorstuurt
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 5. Linear-namen voor Service-tickets
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 2. Twee rondes met dezelfde kolommen
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 11. Drie schermen voor dezelfde notitie met verschillende mogelijkheden
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 3. Twee standen voor Exact
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 4. Twee vormen van dezelfde Harvest-lijst
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 1. Twee bronnen voor dezelfde factuur
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 3. Twee Gmail-koppelingen
+- [care](../../v1/modules/klanten/care/knelpunten.md) 1. Twee welkomstmails voor hetzelfde contract
+- [care](../../v1/modules/klanten/care/knelpunten.md) 14. De Care-reis bestaat niet op het portaal
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 1. Twee klantkaarten met verschillende inhoud en rechten
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 3. Drie plekken voor hetzelfde profiel
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 9. Twee wegen om het zicht te zetten
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 6. Meekijken staat op drie plekken met verschillende eisen
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 10. Twee wegen voor een akkoord van de klant
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 1. Twee kringen voor hetzelfde team
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 5. Twee ingangen met verschillende regels
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 12. Bereikbaarheid per host
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 1. Twee Gmail-koppelingen naast elkaar
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 2. Twee audittabellen
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 14. Twee wegen voor een ticket
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 13. Twee plekken voor Kleine to-do's
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 5. Twee handtekeningen voor dezelfde persoon
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 18. De lezing van de dag is een kopie die hier niet gewijzigd mag worden
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 26. Twee regimes naast elkaar
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 15. Twee audittabellen
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 2. Vier wegen naar een identiteit, per adres verschillend
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 18. Het scherm Accounts staat alleen in Command
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 17. Vier manieren om één tegelijk af te dwingen
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 2. Drie wegen om de server te herstarten, elk met eigen logica
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 1. Drie poorten voor dezelfde kans
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 6. Vandaag in Sales leest drie routes die op het Sales-adres niet bestaan
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 14. De Command-kopie van Opvolgen bestaat naast Sales
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 1. Twee soorten "PO" naast elkaar
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 10. Agent in twee lagen
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 2. Drie vormen van Home naast elkaar, plus de rustige variant
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 1. Het dagplan van Je dag heeft op het portaal geen scherm
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 2. De watchtower heeft op het portaal geen scherm
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 3. Twee schermen met dezelfde naam en hetzelfde adres
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 4. Aanwezigheid staat op vier schermen met drie soorten uitkomst
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 13. Vier manieren van offline op één adres
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 22. Routes op het portaal ongelijk
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 11. Drie schermen voor dezelfde route, elk met eigen code
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 12. Wat een gebruiker in Command vindt en op het portaal niet
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 2. Drie schermen leveren een bon in met verschillende mogelijkheden
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 3. Kosten toevoegen werkt niet op de hosts van Werk
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 1. Een rit kan op drie manieren ontstaan, met verschillende regels
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 1. Twee schermen met verschillende mogelijkheden voor hetzelfde uur
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 7. Twee automaten voor hetzelfde doel
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 13. Twee offline-mechanismen met verschillende regels
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 17. Twee schermen voor de documentatie
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 19. Documentatie en documenten zijn twee aparte dingen
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 2. Twee wegen om een taak af te vinken
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 8. Twee tabellen voor taken
+- [service](../../v1/modules/werk/service/knelpunten.md) 5. Twee wegen voor supportmail
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 1. Twee schrijvers van projecttaken uit dezelfde dossierstappen, met verschillende regels
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 10. Twee toestelsoorten, twee antwoorden bij intrekken
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 21. Twee versies van het verslag naast elkaar
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 5. Drie offline-mechanismen naast elkaar
+
+## Herkennen op tekst, naam of plek in plaats van een vaste sleutel (59)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 2. Weghalen zonder de woorden waar de guard op let
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 4. De koppeling hangt aan tekst
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 5. Prijs of antwoord op één patroon
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 9. De zaak in `kantoor_bericht.over` staat onder een vaste lijst voorvoegsels
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 10. Woordenlijsten als slot
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 6. Ontdubbelen op tekst
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 7. De controle op een mail aan een derde is woordgebaseerd
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 6. De soort stap wordt herkend aan woorden in de naam
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 11. Te bevestigen hangt aan mailgedrag
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 3. Herkenning met woordenlijsten
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 7. Klaargezet nummert op plek
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 10. Het dashboard leest de stand als tekst
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 5. De achtergrondcollega's hangen aan de tekst van het log
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 6. Wacht hangt aan de tekst van Claude Code
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 8. Dubbelherkenning bij een PDF op acht tekens
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 9. Vaste kolommen in de PDF-lezer
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 11. Herkennen op tekst
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 6. Het uitlezen hangt aan de vorm van de tekst
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 1. De creditnota koppelt via `volgorde`
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 9. De leverancier hangt aan naam en domein
+- [care](../../v1/modules/klanten/care/knelpunten.md) 5. Herkenning aan tekst
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 6. Herkennen op naam en tekst
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 7. Eén naam bij meer contactpersonen
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 8. Het team aan het e-maildomein
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 12. @naam op voornaam
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 6. Een collega herkend aan zijn voornaam
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 7. Privé is een woordenlijst plus het oordeel van het model
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 14. Al beantwoord wordt afgeleid uit de tijd van het laatste eigen bericht
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 20. Het agenda-item krijgt in v1 nooit een zeker anker
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 21. Een lezing op woordenlijsten
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 18. De import koppelt de auteur op voornaam
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 18. De terugval hangt af van het einde van een foutcode
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 12. Een update wordt herkend aan de ruwe naam van de fabrikant
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 14. Het mailvoorstel volgt het contract van de eerste treffer
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 12. De klantcontrole hangt af van de stamdata
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 7. De import hangt aan de opmaak van de kit
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 11. Akkoord leunt op het e-mailadres
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 13. De klantkeuze in de import is de eerste regel
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 3. De PO-regel werkt voor één afzender in één vorm
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 6. Leveranciers herkennen op tekst
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 7. Woordenlijsten als regel
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 3. Betekenis wordt afgeleid uit tekst
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 7. Herkennen aan tekst
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 11. Het filter op gevoelige velden werkt op de naam van het veld
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 17. De sleutel is vrije tekst met een afspraak
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 19. @voornaam werkt op het eerste woord van de naam
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 23. De knop Akkoord herkent zijn melding aan de tekst van de titel
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 2. Training en school herkend op naam en tekst
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 10. Herkenning op vaste tekst in mail
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 12. De boeking hoort bij de eerste redacteur van de mailbox
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 3. Al geboekt wordt herkend aan tekst
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 4. De tijd van een uur staat in de notitie
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 5. De rit hangt met een tekstsleutel aan het uur
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 3. Een link zonder Drive-id wordt bij elke koppeling een nieuw record
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 5. Twee projecten met dezelfde naam bij dezelfde klant delen een map
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 12. Herkennen op MAC ook als deel van een serienummer
+- [service](../../v1/modules/werk/service/knelpunten.md) 2. Het Care-niveau uit tekst
+- [service](../../v1/modules/werk/service/knelpunten.md) 4. Klant en apparaat op woorden
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 6. De klant van een Wispr-meeting komt alleen uit de titel
+
+## Draaiomgeving: Windows, één machine, migraties, uitrol en back-up (55)
+
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 16. De uitrol uit feedback raakt productie direct
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 4. Bestanden staan als bytes in de database
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 8. De PDF hangt aan Chrome op een vast Windows-pad
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 10. Sleutelbeheer alleen op de server
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 14. Scherm delen werkt alleen op hetzelfde netwerk
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 3. Verbinden alleen op de server zelf
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 13. De sleutel van de instelling past niet op de controle uit de migratie
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 19. De configuratiemap van de API-route staat in de tijdelijke map van het systeem
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 43. Nieuwe VAPID-sleutels maken alle aangemelde toestellen onbruikbaar
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 1. De meeste migraties vanaf 1190 hebben geen terugscript
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 2. Alleen de laatste migratie kan terug
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 4. Code en database lopen los van elkaar terug
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 5. Een fout in een migratie houdt de start van de server tegen
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 6. Elke migratie draait in één transactie, zonder grens op de duur
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 7. Een bestand met een andere naam wordt stil overgeslagen
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 8. De volgorde van toepassen is niet de volgorde van schrijven
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 9. De stand van productie kan afwijken van de migraties
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 12. Een `CHECK` met een vaste lijst wordt telkens vervangen
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 1. De store werkt alleen op Windows
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 20. Een nieuw geheim voor de MCP op afstand werkt pas na herstarten
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 6. Terugdraaien zonder controle achteraf
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 7. Migratie 1506 heeft geen terugmigratie
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 8. `release.feedback` verwijst niet naar `feedback`
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 9. De versie die draait is de laatste release note, niet de commit
+- [server](../../v1/modules/platform/server/knelpunten.md) 14. De nette afsluiting loopt volgens het commentaar niet in productie
+- [server](../../v1/modules/platform/server/knelpunten.md) 15. Migreren hoort bij elke start
+- [server](../../v1/modules/platform/server/knelpunten.md) 26. Windows en één machine
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 1. De uitrolmomenten staan alleen in de documentatie
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 3. Een herstart breekt af wat loopt
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 4. "Goed" is één keer een antwoord op health
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 5. De uitrol-controle ziet geen fouten bij het uitvoeren
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 6. Code en database gaan los van elkaar terug
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 9. Alles hangt aan Windows
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 11. De wachter meet het klantportaal, niet het portaal
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 12. Opruimen in de wachter hangt aan de mailteller
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 13. De mail van de wachter heeft dezelfde afhankelijkheden als wat hij bewaakt
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 14. De wachter sluit programma's geforceerd
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 15. Een droge ronde schrijft toch een meting
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 16. De back-up staat op de schijf van de database
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 17. De herstelproef dekt één bestand
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 18. De herstelproef vergelijkt met de database van nu
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 19. "Niet ingericht" telt als goed
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 20. Een fout van het codepakket is voor de taak onzichtbaar
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 21. `laatste.json` kent alleen de laatste poging
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 24. `setup.mjs` geeft de rollen bij elke run een nieuw wachtwoord
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 28. Twee taken buiten de repo
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 29. De controle na het registreren van de taak gebruikt een andere route
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 30. Het terugzetcommando in het commentaar gebruikt de runtime-rol
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 10. Eén PDF tegelijk op één machine
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 17. De foto staat in de database
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 5. `eigen_todo.gebruiker_id` verwijst naar `gebruiker` zonder regel voor verwijderen
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 9. Bestanden staan in de database
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 15. Het bonbestand staat in de rij zelf
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 10. De ronde hangt aan de sleutel bij de start
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 19. Vaste paden en Windows
+
+## Fouten: één poging, stil wegvallen, blijven hangen (49)
+
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 15. De indeling probeert één keer
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 13. Een tip wordt per dag één keer geprobeerd
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 1. Een onvolledige pagina blijft onvolledig
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 3. Een bestand dat steeds mislukt, laat de pagina elke ronde opnieuw lezen
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 8. Eén ongeldige trigger kon de hele ronde stoppen
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 10. Een gemist seintje laat een verkeerde stand staan
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 11. De herinnering probeert het één keer
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 15. De mail kan op `onbekend` blijven staan
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 1. De opdrachtregel van de import herkent zichzelf misschien niet
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 2. Een gedeeltelijke import vervangt een volledige
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 3. De unieke sleutel kan de import laten mislukken
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 13. Onbekend blijft onbekend
+- [care](../../v1/modules/klanten/care/knelpunten.md) 7. Een mail kan op `bezig` blijven staan
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 10. De samenvatting na focus kan wegvallen
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 1. Opnieuw wekt de ronde niet
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 10. Een samenvatting die mislukt komt nooit terug
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 11. Een AI-concept dat de keuring niet haalt, wordt niet opnieuw geprobeerd
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 15. Een gedeelde video kan verloren gaan
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 4. Modelfout is een oordeel per ronde
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 34. Een bericht dat tussen vastleggen en versturen strandt, komt niet meer
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 35. Een onzekere afloop wordt nooit opnieuw geprobeerd
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 4. Een lege cursor kan niet worden weggeschreven
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 17. Een fout in één stap stopt de rest van de ronde
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 2. Niet te onderscheiden waarom een geheim ontbreekt
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 12. Een `POST` naar Drive wordt niet herhaald
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 18. Eén script vangt een netwerkfout niet af
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 13. Een geweigerde note bij opgeloste feedback valt stil
+- [server](../../v1/modules/platform/server/knelpunten.md) 11. Een verzoek dat geen route vindt, weet niet waarom
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 4. Een mislukt rapport blijft mislukt
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 14. Akkoord en inkooptaken
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 16. Een inkooptaak die is weggehaald, komt niet terug
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 13. De seizoensmelding probeert het één keer
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 25. Op gelezen zetten faalt stil
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 7. Een bron van de cijfers die faalt, valt stil weg
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 5. Een bundelrij die op `bezig` of `onbekend` blijft staan, gaat nooit vanzelf verder
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 6. Een mislukte dagmail komt pas de volgende dag terug
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 1. Eén fout breekt de hele import
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 11. Het archief leeg is een fout
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 6. Eén poging, geen melding
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 20. Een reis kan blijven hangen
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 11. Zeg het laat stukken stil vallen
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 16. De herinnering probeert het één keer
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 1. `dashboard_lezen` verwijst naar een naam buiten zijn bereik
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 2. Een kopie in de stand `fout` of `te_groot` blijft staan
+- [service](../../v1/modules/werk/service/knelpunten.md) 12. Een antwoord van Troubleshoot dat blijft hangen
+- [service](../../v1/modules/werk/service/knelpunten.md) 16. Een fout in de koppeling geeft tickets zonder klant
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 13. Wachten zonder eind
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 14. Een stille terugval naar de ruwe tekst
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 16. Een opname op de laptop gaat verloren zonder verbinding met Whisper
+
+## Code, routes en velden zonder gebruik of zonder scherm (44)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 4. De assistent-API antwoordt alleen met demo-fixtures
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 9. Een route zonder scherm
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 8. Code die niet meer in beeld komt
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 1. Pushes die worden aangeboden maar nooit gaan
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 2. Een stand die gelezen wordt maar nergens geschreven
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 3. Een afhandeling zonder bekende bron
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 13. Screenshot zonder scherm
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 6. Code die niet draait
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 1. Code en scherm voor onderdelen die niet meer draaien
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 4. Kolommen en standen zonder gebruik
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 15. Ongebruikte imports in de server
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 12. Het scherm Ketens bestaat nog maar wordt doorgestuurd
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 6. Schermen die weg zijn of worden, staan nog in de code
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 20. Code van `jedag.js` die niet in beeld komt
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 12. Een recht zonder gebruik
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 13. Een route zonder scherm
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 10. Entiteit zonder werking in de batch
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 14. Een route zonder scherm
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 12. Een route en kolom zonder scherm
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 8. Een route zonder scherm en routes uit het pakket zonder gebruiker
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 9. Onbereikbare regel
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 20. Een eenmalig script dat in de repo blijft
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 9. De stille klantzaak rekent maar meldt niet
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 17. Een melding die niemand ziet
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 19. De bron `neryx` voor softwareversies wordt nergens geschreven
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 16. Tabellen zonder gevonden gebruik
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 18. De optie `tot` heeft geen gebruiker
+- [server](../../v1/modules/platform/server/knelpunten.md) 21. Oude adressen blijven open
+- [server](../../v1/modules/platform/server/knelpunten.md) 22. `GET /api/audit` heeft geen scherm
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 11. Velden zonder plek in het scherm
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 12. Kolommen zonder gebruik in de gelezen code
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 1. Vier kaarten staan achter een `//`
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 9. Code zonder aanroep
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 11. De groep Privé heeft een sectielink zonder route
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 4. Een menuregel is ongemerkt commentaar geworden
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 16. Route Dev heeft lege weken
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 11. `standTekst` wordt nergens gebruikt
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 16. Code die alleen via doorgestuurde schermen bereikbaar is
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 17. Amex-rechten in de migratie worden niet gebruikt
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 17. Een tabel zonder gebruik in de gelezen code
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 15. Keuringen op rollen die de kring al uitsluit
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 10. De DKIM-controle staat klaar maar weigert niets
+- [service](../../v1/modules/werk/service/knelpunten.md) 3. Weer online bestaat niet
+- [service](../../v1/modules/werk/service/knelpunten.md) 13. De triagezeef staat nog in de server
+
+## Gebruik: schermen, ingangen en handwerk (39)
+
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 15. Het manifest start op `/`, ook voor Command op het portaal
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 6. Geen vaste ronde
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 3. Lege mailregel zonder vervolg
+- [care](../../v1/modules/klanten/care/knelpunten.md) 3. De factuurklant kan na het maken niet meer wijzigen
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 15. Klantgegevens zonder invulscherm
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 20. Het scherm Team laadt opnieuw
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 13. Het formulier gaat verloren bij herladen
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 4. Gepubliceerd en de cijfers zijn handwerk
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 12. Het scherm leest alleen
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 16. De stand kan alleen vanaf de opdrachtregel op de server worden gezet
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 38. Een melding gaat naar alle toestellen van een persoon
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 5. Het scherm geeft bij elke fout dezelfde uitleg
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 15. Weggezet is niet terug te zetten, twee vlaggen hebben geen opdracht
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 7. Het scherm toont een tekst zonder getal
+- [server](../../v1/modules/platform/server/knelpunten.md) 23. Een taak kan alleen worden aangemaakt
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 1. Geen ingang om een Fit-plan in te lezen
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 2. Het menu-item Verbouwing staat er altijd
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 11. Strategie is alleen via Claude te vullen
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 9. De kanban kent geen Lost
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 12. Het keuzemenu in de lijst mist vervallen
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 9. Kies je dashboard heeft geen ingang
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 16. Het dashboard heeft geen ingang meer in de schil
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 22. Het formulier voor nieuws stuurt geen rollen
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 16. Geen scherm voor de documenten in huisstijl
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 10. Een map kan niet weg
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 6. De herinnering aanzetten kan alleen op het eigen adres
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 16. De instructie noemt tools die de gebruiker niet heeft
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 20. Uren-tools staan altijd in de lijst
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 5. Een beslissing is definitief
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 10. Twijfel van Neryx is nergens te zien
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 20. De sortering op stand mist `geinstalleerd`
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 16. De scope heeft geen bewerking in het portaal
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 1. Een label dat niet bij de knop past
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 12. Een tik op de standaardknop zonder bevestiging
+- [service](../../v1/modules/werk/service/knelpunten.md) 19. Een overdracht maken kan alleen via de API
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 3. De stand van het verslag is nergens te zien
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 4. Niet gekoppeld ziet eruit als uit
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 4. Een ticket dat niet bestaat via `#id/<n>` kan "staat (nog) niet aan" zeggen
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 7. Een 409 van de server voor een ander account lijkt op een botsing
+
+## Stand in het geheugen van het proces (39)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 3. Veel staat alleen in het geheugen van het proces
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 11. Staat in het geheugen
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 2. Staat in het geheugen van het proces
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 3. Staat in het geheugen van het proces
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 4. Veel staat in het geheugen van het proces
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 3. De remmen staan in het geheugen
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 14. Staat in het geheugen van het proces
+- [care](../../v1/modules/klanten/care/knelpunten.md) 15. De PDF-cache is per proces
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 5. Staat in het geheugen van het proces
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 7. Tellingen in het geheugen
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 4. Toestand in het geheugen van één proces
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 4. De rem staat in het geheugen
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 5. Staat in het geheugen van het proces
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 10. Staat in het geheugen van het proces
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 3. Staat in het geheugen van het proces
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 9. Staat in het geheugen van het proces
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 2. De stand staat in het geheugen en gaat hooguit eens per minuut naar de database
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 7. `wek`, `wekNa` en `legVast` wijzen naar één register per proces
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 20. De melding van een terugval gebruikt één geheugenplek voor alle aanroepers
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 14. Staat in het geheugen van het proces
+- [server](../../v1/modules/platform/server/knelpunten.md) 13. Stand in het geheugen van één proces
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 22. De grendel van de back-up geldt per proces
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 23. Dingen in het geheugen van het proces
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 6. Staat in het geheugen van het proces
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 18. De inkoop uit Linear staat in het geheugen van het proces
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 15. De weg-rij staat alleen in het geheugen
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 14. Staat in het geheugen van het proces
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 14. Onthouden in het geheugen van de werker
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 8. De rem zit in het geheugen van één proces
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 5. Eén lezing tegelijk alleen in het geheugen
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 4. De AI-controle leeft in het geheugen van het proces
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 3. Cache en daglimiet van de routeberekening staan in het geheugen
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 9. Staat in het geheugen van het proces
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 6. De telling van verzoeken staat in het geheugen van één proces
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 11. De rem van Neryx staat in het geheugen
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 9. Staat in het geheugen van het proces
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 7. Staat in het geheugen van het proces
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 9. Stand in het geheugen
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 6. Staat die alleen in het geheugen leeft
+
+## Gelijktijdig schrijven, transacties en herhaalbaarheid (36)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 8. Het id van de AI-vraag wordt geraden als de laatste
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 11. De oude knop van de Uren-app is niet idempotent
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 11. Uitkomst in Gmail voor de commit
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 9. De rondes schrijven niet allemaal even voorzichtig
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 5. Een GET schrijft
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 7. Geen versiecontrole bij IBAN bevestigen en project kiezen
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 11. De PDF wordt gemaakt vóór de controle op de versie
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 2. Antwoord vóór verwerking
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 3. Volgorde van twee gebeurtenissen
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 3. Opnieuw tijdens een lopende ronde
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 15. De werklijst schrijft bij lezen
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 16. De keyset-cursor neemt geen momentopname
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 6. Een schrijver kan de tekst wijzigen terwijl de eigenaar hem beoordeelt
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 14. Verwijderen zonder versie en met een tijdgrens
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 1. Een ronde die de time-out haalt, loopt door
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 17. Een account wijzigen zonder versiecontrole
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 3. De goedkeuring en de audit lopen buiten de transactie van de mutatie
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 7. Instellingen van Financiën zonder versiecontrole
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 8. Een modelaanroep binnen een mutatie
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 8. Het AI-voorstel schrijft buiten `c`
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 10. De notitie is niet idempotent
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 9. Meer schrijvers van dezelfde orderstatus
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 15. Geen Idempotency-Key bij een deel van de schrijfroutes
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 9. Laatste schrijver wint bij Bewerken
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 13. Weghalen kent geen `row_version`
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 2. De facturen zonder transactie
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 5. De import overschrijft velden van een uur die in het portaal kunnen veranderen
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 8. Halve ronde en dezelfde sleutel
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 15. Weghalen zonder versie
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 8. Herhaalbaarheid is optioneel en niet overal mogelijk
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 9. `taak_bijwerken` zonder `row_version` overschrijft
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 11. `feedback_geven` schrijft buiten de transactie van de audit
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 8. Saldo bij gelijktijdig goedkeuren
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 6. Het opleverrapport kan dubbel in Reports komen
+- [service](../../v1/modules/werk/service/knelpunten.md) 8. Schrijven buiten `wijzig()`
+- [service](../../v1/modules/werk/service/knelpunten.md) 21. Een keuze in de overdracht zonder slot op de versie
+
+## Geschiedenis en audit (33)
+
+- [assistent-en-gesprek](../../v1/modules/command-kantoor-en-assistent/assistent-en-gesprek/knelpunten.md) 15. Het beheerscript laat geen spoor na
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 9. Een andere klant zonder audit
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 7. Een vergoede periode kan na een nieuwe import veranderen
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 9. Geen spoor van de import
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 7. Klantgegevens wijzigen vanaf een uitgegeven factuur
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 5. De batch onthoudt eerdere bestanden in de audit
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 8. Rapporten verwijderen is definitief en neemt versies mee
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 9. Plafonds geteld in de audit
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 2. Opnieuw schrijft geen audit
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 15. De reden van de koppelregel heeft niet altijd een tekst
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 16. Bestaande Gmail-concepten zijn niet te herleiden bij Verstuur buiten de stapel
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 11. Geen audit in de Content Hub en de import
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 9. Een aanroep van het model buiten een ronde wordt nergens bewaard
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 10. De meting van het model staat alleen in het serverlog
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 17. Het mechanisme laat geen spoor in de audit
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 5. De stappen van het script hebben geen audit
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 7. Idempotentie van het bord leunt op de audit
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 8. De audit als geheugen
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 12. Geen audit op een deel van de wijzigingen
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 4. Geen spoor van toevoegen, wijzigen en weghalen
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 18. Wie de wijziging deed, is alleen bekend binnen de mutatielaag
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 8. Daglimieten tellen in de audit
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 3. Overgeslagen zonder reden
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 11. De waarschuwing zonder nieuwe revisie
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 2. Een rit bewaart niet waar hij begon of hoe de km zijn bepaald
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 2. Aanpassen in de Uren-app is wissen plus opnieuw schrijven
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 8. Weghalen van een regel laat geen geschiedenis achter
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 9. Een tikfout herstellen telt als vervanging
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 5. Het akkoord verwijst niet naar zijn document
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 12. De import uit een plan zet geen bron
+- [projecten](../../v1/modules/werk/projecten/knelpunten.md) 9. Ongedaan na slepen leunt op de audit
+- [service](../../v1/modules/werk/service/knelpunten.md) 20. Overgeslagen werk laat geen regel na
+- [service](../../v1/modules/werk/service/knelpunten.md) 24. Schakelaars van de triagezeef zonder spoor
+
+## Prestaties: alles lezen, veel verzoeken (31)
+
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 5. De hele zoeklijst staat eerst in het geheugen
+- [care](../../v1/modules/klanten/care/knelpunten.md) 16. `GET /api/care` rekent per contract per afgelopen periode
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 16. Het overzicht in Command zoekt per bericht
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 8. Verzenden na de commit door te pollen
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 13. Alles lezen en daarna weglaten
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 7. Verversen door steeds te vragen
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 12. Kleine to-do's lezen de hele tabel per vraag
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 18. Elke ronde matcht alle meldingen van 60 dagen opnieuw
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 4. Elke koude lezing start een proces
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 19. `lijstMetPad` haalt alle mappen op die het token ziet
+- [server](../../v1/modules/platform/server/knelpunten.md) 24. `GET /api/lijsten` geeft alles in één keer
+- [server](../../v1/modules/platform/server/knelpunten.md) 25. `GET /api/ik` leest veel vlaggen per aanroep
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 2. Geen ordertabel: alles bij elk lezen
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 4. Home doet bij elke lading veel verzoeken, deels dubbel
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 5. Hele lijsten lezen voor één getal
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 9. Veel luisteraars en klokken per open tabblad
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 10. Dezelfde gegevens meer keren opgehaald
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 21. De keuring leest bij elk verzoek alle klanten en leveranciers
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 24. De regels worden bij elk verzoek van schijf gelezen
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 9. Elke zoekopdracht start per toegestane bron een query, allemaal tegelijk
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 26. Chat en mail in het venster vragen bij elke verversing tot vier extra aanroepen
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 6. De cijfers lezen bij elke aanvraag alles opnieuw
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 7. De kennisbank in één antwoord
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 4. Elke opslag van een bon koppelt alle open Amex-posten opnieuw
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 11. Elke ronde leest de mail van 120 dagen opnieuw
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 7. Per verzoek een nieuwe server met alle tools
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 17. De kennisbank wordt per aanroep helemaal opgehaald
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 9. Het teamoverzicht leest alles
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 14. De akkoordmail wacht door te pollen
+- [service](../../v1/modules/werk/service/knelpunten.md) 6. De brug leest elke ronde alles opnieuw
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 8. Elke wisseling van scherm vraagt de timer op
+
+## Toetsen (30)
+
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 10. Een toets die de vorm toetst, niet de inhoud
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 8. De toets van de terugmigratie draait niet
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 6. De lijst van bestanden die de CLI starten staat vast in de toets
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 21. De proef staat in het bestand van de route maar heeft geen toets op het starten van de CLI
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 45. De toetsen staan in de bronbestanden zelf
+- [datamodel](../../v1/modules/platform/datamodel/knelpunten.md) 3. De toetsen op terugdraaien lopen niet meer
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 17. De zelftoets van de store staat niet in de keten
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 14. Het toetsblok voor de terugmigratie van 1199 draait niet meer
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 15. Het script heeft geen toets
+- [server](../../v1/modules/platform/server/knelpunten.md) 16. Het opstartblok is niet getoetst
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 1. De toetsdatabase is aan Windows gebonden
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 2. De hoofdtoets is één script van 3108 regels over veel modules
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 3. Het toetscluster heeft geen wachtwoord
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 4. De datumregel telt, hij vergelijkt niet
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 5. De nulmeting van de datums is groot
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 6. De SQL-poort kijkt naar de schrijfwijze
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 7. 204 bestaande invoegingen staan als toegestaan
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 8. Vastleggen kent geen rem
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 9. De ratel gaat niet vanzelf omlaag
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 10. De stappen staan in één regel van `package.json`
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 12. `npm run toets:keten` gaat om de runner heen
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 13. Zonder git is de commit leeg en de werkmap schoon
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 14. Het tijdenlog groeit
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 15. Het toetsslot leunt op het proces-id
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 16. Code van de server die alleen voor toetsen bestaat
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 18. De poorten toetsen zichzelf bij elke import
+- [toetsen-en-poorten](../../v1/modules/platform/toetsen-en-poorten/knelpunten.md) 20. De regel voor terugdraaien is nog niet geraakt
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 10. De wachter en zijn toets
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 27. De toetsen lezen de bron als tekst
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 13. Het afkoppelen is niet getoetst
+
+## Grenzen, limieten en vensters (29)
+
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 14. Het weekrapport rekent over de laatste honderd rijen
+- [kantoor-hulp](../../v1/modules/command-kantoor-en-assistent/kantoor-hulp/knelpunten.md) 17. Een grens die alleen in commentaar staat
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 7. De daglimiet telt niet alles
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 12. Lijsten met een plafond zonder vervolg
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 10. Hooguit vijf per ronde zonder volgorde
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 14. Een raming als grens
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 7. Het bord toont hooguit 100 sessies
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 5. Betalingsvoorstellen kijken 400 dagen terug, hooguit 500 bijschrijvingen
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 15. De lijst heeft geen limiet
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 6. De lijst kapt af op 500
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 16. De labelronde wacht drie dagen
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 6. Geen weg naar oudere berichten
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 10. Wat buiten de lijst valt, is niet te zien
+- [mail-kern](../../v1/modules/mail-en-communicatie/mail-kern/knelpunten.md) 19. Eén token per mailbox voor de hele reeks, zonder grens op het aantal
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 5. Het venster van de mailronde is hooguit drie dagen
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 8. Gedeeld dagbudget voor concepten
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 24. Het dagbudget van de offertewijziging telt voor het resultaat
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 7. Grenzen van de lijst
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 8. `wekNa` kijkt hooguit 20 keer met 250 milliseconden ertussen
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 33. Het dagbudget van de vraag-push telt alle rijen in `push_bericht` van die dag
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 2. CVE-records boven de grens en mislukte records worden nooit meer opgehaald
+- [server](../../v1/modules/platform/server/knelpunten.md) 7. De grens op de body is één regel met alle uitzonderingen
+- [server](../../v1/modules/platform/server/knelpunten.md) 12. De grens van drie mutaties is niet meegegroeid met de pool
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 27. De voordeur begrenst de body op 1 MB
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 6. De verbodenlijst heeft een plafond
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 7. Geen volgende pagina
+- [ritten-en-reiskosten](../../v1/modules/uren-en-reizen/ritten-en-reiskosten/knelpunten.md) 4. Ritten nalopen kan de daglimiet opmaken
+- [service](../../v1/modules/werk/service/knelpunten.md) 7. Vaste grenzen met een "ponytail"
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 5. Wispr leest maar drie dagen terug
+
+## Gegevens die blijven staan of niet meelopen (26)
+
+- [kantoor-motor](../../v1/modules/command-kantoor-en-assistent/kantoor-motor/knelpunten.md) 12. De stemcache groeit
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 2. Wat uit Notion verdwijnt, blijft in het archief
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 5. Wat nog niet is vastgelegd, verandert niet mee
+- [care](../../v1/modules/klanten/care/knelpunten.md) 9. Heropenen laat de PDF staan en kan een tweede document geven
+- [care](../../v1/modules/klanten/care/knelpunten.md) 10. Het moment Termijn factureren sluit niet vanzelf
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 3. Bewaren hangt aan schrijven
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 15. Verlopen alleen bij lezen
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 9. Geen opruiming
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 5. Terug van gepubliceerd naar akkoord laat sporen staan
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 12. Bestand en rij kunnen uit elkaar lopen
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 13. Een afgebroken upload blijft staan
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 16. De samenvatting loopt los van de stand en wordt niet vernieuwd
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 8. Rijen van het type `deal` in `externe_bron` worden niet meer ververst
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 19. Een toestel dat de server niet bereikt wordt niet opgeruimd
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 15. Leads die niet goedgekeurd worden, blijven in de wachtrij
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 17. Opruimen van offline hangt aan het openen van Home
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 17. Documenten verdwijnen nooit
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 2. Afgevinkte todo's blijven in de tabel
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 14. Opruimen hangt aan een handeling van de gebruiker
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 15. Een ongelezen regel verloopt nooit
+- [harvest-en-overstap](../../v1/modules/uren-en-reizen/harvest-en-overstap/knelpunten.md) 4. Wat in Harvest verdwijnt, blijft hier
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 3. Na het voorstel geen bijwerking
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 1. De kopie volgt Drive niet vanzelf
+- [service](../../v1/modules/werk/service/knelpunten.md) 18. Bestanden in de omschrijving van de brug
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 15. Wissen laat versies staan
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 17. Tekst van een idee op schijf
+
+## Schaduwstanden, vlaggen en schakelaars (26)
+
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 2. De flag `ketens.postgres` wordt op twee plekken op een ander moment gelezen
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 7. Een signaal bestaat als rij zonder dat een mens het ziet als de flag uit staat
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 17. De schakelaars van deze module en van Fit in één script, buiten de app
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 12. De herinnering werkt ook in de schaduw
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 13. Drie schakelaars voor de herinnering
+- [klantportaal](../../v1/modules/klanten/klantportaal/knelpunten.md) 4. Beheerroutes zonder de flag van het portaal
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 2. De chat is aan, het menu staat achter een vlag
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 11. Maak ticket hangt af van schakelaars van een andere module
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 1. Twee soorten schakelaars voor hetzelfde patroon
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 3. De to-do-controle van de mailronde leest alleen de tabel
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 17. Twee lijsten bepalen wat aan kan
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 10. De ronde kijkt niet naar de flag
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 14. Een nieuwe stand werkt pas na de volgende ronde
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 15. Een gevraagde route zonder sleutel wordt stil `max`
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 32. De stand begint zonder rij op `uit`
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 36. De vlag en de stille uren worden één keer per ronde gelezen
+- [beveiliging](../../v1/modules/platform/beveiliging/knelpunten.md) 13. Een teammail in de schaduw gaat nooit alsnog weg
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 9. Het tweede slot begint in de schaduw
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 4. Het Ja wordt bewaard terwijl de vlag uit staat
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 3. Het rapport loopt los van de schakelaar van Groei
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 5. Wat in de schaduw is gezien, komt niet terug
+- [zoeken-en-inbox](../../v1/modules/schil-en-home/zoeken-en-inbox/knelpunten.md) 13. De link van een project verschilt per stand
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 14. De beginwaarde van de schakelaar is aan, met adressen in de migratie
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 8. Code achter een vlag die uit begint, met open punten
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 4. Projecten uit de schaduw krijgen nooit vanzelf een map
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 4. Gegevens uit de schaduw zichtbaar
+
+## Namen, commentaar en documentatie die niet kloppen (23)
+
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 9. Oude namen
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 13. Twee integratienamen voor Notion
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 13. De to-do-opslag heet `notion`
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 19. Commentaar midden in een aanroep in `jedag.js`
+- [rinkel](../../v1/modules/klanten/rinkel/knelpunten.md) 12. De route niet in de inventaris
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 12. Opmerkingen "ponytail" in de code
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 5. De naam Notion klopt niet meer met de inhoud
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 17. `CLAUDE.md` is één bestand van 4012 regels in volgorde van toevoegen
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 19. Documenten verwijzen naar plannen buiten de repo
+- [samenwerking](../../v1/modules/platform/samenwerking/knelpunten.md) 20. 48 van de 76 bestanden in `docs/` worden niet bij naam genoemd in `CLAUDE.md` of `AGENTS.md`
+- [server](../../v1/modules/platform/server/knelpunten.md) 27. De naam loopt achter
+- [prive](../../v1/modules/prive/prive/knelpunten.md) 13. Een vlag die de inventaris niet vindt
+- [kansen](../../v1/modules/sales/kansen/knelpunten.md) 4. Notion in teksten en namen terwijl de bron de database is
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 12. Bekende open punten in het commentaar
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 10. Commentaar dat op een andere regel is beland
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 8. Namen die niet meer kloppen met wat ze doen
+- [schil](../../v1/modules/schil-en-home/schil/knelpunten.md) 26. Herkomst van een bestand onbekend
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 14. Week 0 en de onboarding noemen systemen die veranderd zijn
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 10. `bron = 'ai'` op een regel
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 12. Commentaar en code lopen uiteen
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 4. De naam uren dekt de lading niet meer
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 11. De naam van de app verschilt per plek
+- [werk-scherm](../../v1/modules/werk/werk-scherm/knelpunten.md) 12. Hulp noemt niet alle schermen
+
+## De eigenaar en één persoon als uitgangspunt (22)
+
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 2. De eigenaar herkend aan een vast e-mailadres
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 3. Twee toetsen voor "eigenaar"
+- [notities](../../v1/modules/command-kantoor-en-assistent/notities/knelpunten.md) 5. De eigenaar en het team herkend aan e-mail en voornaam
+- [vandaag-en-dag](../../v1/modules/command-kantoor-en-assistent/vandaag-en-dag/knelpunten.md) 1. Alles voor één persoon
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 2. Alles is van één persoon
+- [bedrijf](../../v1/modules/geld/bedrijf/knelpunten.md) 8. Twee manieren om de eigenaar te herkennen
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 8. Projectlogregels blijven alleen voor de eigenaar
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 42. De ontvanger "eigenaar" wordt herkend aan een e-mailadres
+- [identiteit](../../v1/modules/platform/identiteit/knelpunten.md) 1. De eigenaar is een e-mailadres in de code
+- [server](../../v1/modules/platform/server/knelpunten.md) 3. De controle op de eigenaar komt uit een privémodule
+- [server](../../v1/modules/platform/server/knelpunten.md) 4. De eigenaar staat hard in de code
+- [server](../../v1/modules/platform/server/knelpunten.md) 18. Lokaal is de eigenaar
+- [server](../../v1/modules/platform/server/knelpunten.md) 19. Geldrechten hangen aan één e-mailadres
+- [uitrol-en-bewaking](../../v1/modules/platform/uitrol-en-bewaking/knelpunten.md) 8. Het adres van de eigenaar staat op drie plekken
+- [home](../../v1/modules/schil-en-home/home/knelpunten.md) 8. Meer dan één begrip van de eigenaar
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 11. De scripts gaan uit van de eigenaar op 127.0.0.1
+- [learning](../../v1/modules/team-en-leren/learning/knelpunten.md) 5. Het agent-account telt in de poort als eigenaar
+- [declaraties](../../v1/modules/uren-en-reizen/declaraties/knelpunten.md) 9. De eigenaar wordt op twee manieren herkend
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 13. De eigenaar wordt op twee plekken bepaald
+- [verlof](../../v1/modules/uren-en-reizen/verlof/knelpunten.md) 11. De eigenaar zonder HR-map
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 1. Drie manieren om de eigenaar te herkennen
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 2. Alles hangt aan de eigenaar
+
+## Gegevens naar het AI-model en het namenfilter (14)
+
+- [bank-en-amex](../../v1/modules/geld/bank-en-amex/knelpunten.md) 17. De automaat geeft het model elke zes uur open regels
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 8. Alle actieve klanten gaan naar het model
+- [gedeeld-uit-whatsapp](../../v1/modules/mail-en-communicatie/gedeeld-uit-whatsapp/knelpunten.md) 14. `zaak` is waar tenzij het model letterlijk `false` geeft
+- [marketing-en-content](../../v1/modules/marketing/marketing-en-content/knelpunten.md) 16. Geluid en tekst gaan naar buiten
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 22. Een naam die alleen in lopende tekst staat en in geen lijst of mailkop, blijft staan
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 23. Valse treffers bij de vaste patronen
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 24. Elke schrijfwijze krijgt een eigen code
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 25. Niet elke weg naar het model gaat door het filter
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 27. Alleen het serverproces heeft een geladen filter
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 28. De namenlijst is hooguit tien minuten oud
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 29. Met de stand `aan` en een fout van het filter gaat er niets naar het model
+- [achtergrond-en-ai](../../v1/modules/platform/achtergrond-en-ai/knelpunten.md) 31. Een naam met een aanhalingsteken, een backslash of een apenstaartje wordt overgeslagen
+- [profiel-en-team](../../v1/modules/schil-en-home/profiel-en-team/knelpunten.md) 9. Het model bepaalt punten zonder tussenstap
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 11. Alle actieve klantnamen naar het model
+
+## Afhankelijk van externe diensten (13)
+
+- [command](../../v1/modules/command-kantoor-en-assistent/command/knelpunten.md) 12. Uitloggen alleen met een eigen Google-sessie
+- [notion-archief](../../v1/modules/command-kantoor-en-assistent/notion-archief/knelpunten.md) 9. Imports hangen aan vaste id's en veldnamen uit Notion
+- [regels-en-ketens](../../v1/modules/command-kantoor-en-assistent/regels-en-ketens/knelpunten.md) 1. De ketens staan in de vorm van Notion
+- [facturen](../../v1/modules/geld/facturen/knelpunten.md) 10. De nummerreeks hangt aan het Harvest-archief
+- [inkoop](../../v1/modules/geld/inkoop/knelpunten.md) 4. Label weg is betaald
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 4. De velden in de vorm van Notion
+- [geheimen-en-koppelingen](../../v1/modules/platform/geheimen-en-koppelingen/knelpunten.md) 11. Lezen bij Notion gebeurt binnen de wijzigende aanvraag
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 11. Harvest-signalen hangen aan de lezer
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 14. Drive is verplicht voor een inkooporder
+- [orders-en-po](../../v1/modules/sales/orders-en-po/knelpunten.md) 17. De todo hangt aan Notion
+- [payroll](../../v1/modules/uren-en-reizen/payroll/knelpunten.md) 7. Gmail hangt aan de maandronde
+- [service](../../v1/modules/werk/service/knelpunten.md) 14. Nieuwe klus heeft nog een weg naar Linear
+- [verslag-en-opnames](../../v1/modules/werk/verslag-en-opnames/knelpunten.md) 7. Het verslag hangt aan de agenda
+
+## Het datamodel kent maar één geval (13)
+
+- [werknemers-en-locatie](../../v1/modules/command-kantoor-en-assistent/werknemers-en-locatie/knelpunten.md) 14. Intrekken van een toestel wist de stand van elk toestel
+- [klanten](../../v1/modules/klanten/klanten/knelpunten.md) 17. De klantreis per klant, niet per traject
+- [chat-en-teambord](../../v1/modules/mail-en-communicatie/chat-en-teambord/knelpunten.md) 5. Een gesprek ligt vast
+- [mail-naar-werk](../../v1/modules/mail-en-communicatie/mail-naar-werk/knelpunten.md) 9. Het leren van de duur is niet per persoon
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 6. Eén weging per gesprek
+- [mail-weging-en-concepten](../../v1/modules/mail-en-communicatie/mail-weging-en-concepten/knelpunten.md) 15. Het afzendergeheugen kijkt naar de keuze van elke mens
+- [offertes](../../v1/modules/sales/offertes/knelpunten.md) 8. Harvest: alleen de eerste btw
+- [hr-en-offboarding](../../v1/modules/team-en-leren/hr-en-offboarding/knelpunten.md) 1. Offboarding is voor één overdracht gemaakt
+- [uren](../../v1/modules/uren-en-reizen/uren/knelpunten.md) 18. De reisvraag met Ja legt één uur vast
+- [uren-mcp](../../v1/modules/uren-en-reizen/uren-mcp/knelpunten.md) 10. Twee gelijke uren op één dag kunnen niet via Claude
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 13. De modelfoto geldt in elk project
+- [project-documenten](../../v1/modules/werk/project-documenten/knelpunten.md) 15. De import kent één sheet
+- [project-uitvoering](../../v1/modules/werk/project-uitvoering/knelpunten.md) 15. Een quote met meer SLC's wordt overgeslagen

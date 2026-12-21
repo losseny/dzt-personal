@@ -1,6 +1,6 @@
 # Roadmap: het doel van v2
 
-> **Status:** eerste antwoorden van Losseny vastgelegd; nog niet uitgewerkt
+> **Status:** antwoorden van Losseny vastgelegd (twee rondes); nog niet uitgewerkt
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md).
@@ -16,7 +16,7 @@ moeten we ook rekeining mee houden."*
 
 | Punt | Wat Losseny zei | Wat de ontleding van v1 erover zegt |
 |---|---|---|
-| Veel bugs | *"Heel veel bugs"* | Per module staan knelpunten in `knelpunten.md` en verschillen in `verschillen-documentatie-en-code.md` (zie [../v1/modules/modules.md](../v1/modules/modules.md)). Een voorbeeld: de knop Vraag Chief op de Je dag-kaart doet niets (knelpunt 19 van vandaag-en-dag). Een overzicht over alle modules is er nog niet. |
+| Veel bugs | *"Heel veel bugs"* | De ontleding vond 997 knelpunten in 55 modules: [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md), ingedeeld in thema's in [knelpunten-v1/themas.md](knelpunten-v1/themas.md). Een voorbeeld: de knop Vraag Chief op de Je dag-kaart doet niets (knelpunt 19 van vandaag-en-dag). |
 | Geen structuur, niet te onderhouden | *"de code heeft gee enkel structuur en kan onmogelijk goed worden onderhoud"* | Voorbeelden uit de ontleding: `server.mjs` bevat routes en achtergrondtaken van bijna elke module en `app.js` (10.624 regels) schermen van bijna elk domein ([../v1/aanpak/indeling.md](../v1/aanpak/indeling.md), sectie Gedeelde bestanden). Twaalf hulpbestanden worden door veel modules gebruikt. |
 | Beter in alle gevallen | *"Kort het moet beter in alle gevallen"* | |
 | Naar de cloud | *"waarschijnlijk naar de cloud op een bepaald punt. Dus daar moeten we ook rekeining mee houden"* | Hoe v1 nu draait (eigen server, geplande taken, back-ups) staat in de module uitrol-en-bewaking ([../v1/modules/platform/uitrol-en-bewaking/uitrol-en-bewaking.md](../v1/modules/platform/uitrol-en-bewaking/uitrol-en-bewaking.md)). Wanneer en welke cloud: `[onbekend]`. |
@@ -39,6 +39,24 @@ en alles wat neryx met het portaal nu doet en meer"*
 | De klant, via Mijn DZT | *"my dzt voor de klant"* | Het klantportaal Mijn DZT (module klantportaal). |
 | Neryx | *"neryx moet toegang hebben om zijn meldingen te af te zetten en alles wat neryx met het portaal nu doet en meer"* | Zie hieronder. |
 
+### Meldingen van Neryx als tickets
+
+Losseny, 21 december 2026: *"Meldingen, storingen en adnere dingen van neryx komen als tickets binnen in het portaal zo weten wij of een
+camera niet werkt of dat er iets mis is. Maar ik weet niet zeker hoe, dus hier moeten we rekening mee houden"*.
+
+Hoe het in v1 gaat, volgens de ontleding: een monitoringmail van Neryx of van de watchtower van Neryx komt binnen als supportmail. De
+intake herkent hem aan het onderwerp. Een storing (offline of "not recording in Milestone") of een systeemmelding wordt geen los ticket
+maar een melding bij het apparaat. Dezelfde melding wordt samengevoegd; na 24 uur stilte begint een nieuwe reeks. Dit gebeurt in de
+eigen intake en in de brug uit Linear, achter de flag `werk.storing` (aan). Zie SVC-35
+([../v1/modules/werk/service/functionaliteiten/storingen/](../v1/modules/werk/service/functionaliteiten/storingen/)) en de knelpunten
+3 tot en met 5 van Service (onder meer: een bericht dat een apparaat weer online is bestaat niet, en de klant volgt uit woorden in de
+locatie).
+
+### Toegang van Neryx
+
+Losseny, 21 december 2026: *"ik denk sleutel per box is het best toch??"*. Zo werkt het in v1 al: elke box heeft per project een eigen
+sleutel, die op de server wordt aangemaakt en ingetrokken (PDO-46). Voorkeur van Losseny, nog geen besluit.
+
 ### Wat Neryx nu met het portaal doet (v1)
 
 Gezocht door Claude in de ontleding van v1 op 21 december 2026. In v1 heeft Neryx geen inlog of rol; Neryx werkt als systeem.
@@ -58,12 +76,13 @@ Gezocht door Claude in de ontleding van v1 op 21 december 2026. In v1 heeft Nery
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Wat bedoel je met *"zijn meldingen af te zetten"*: dat Neryx zijn meldingen (storingen) in het portaal kan plaatsen, of iets anders? In v1 komen meldingen van Neryx binnen als mail (SVC-35). | Losseny | |
-| 2 | Moet Neryx in v2 een eigen toegang krijgen naast de box-sleutel per project? | Losseny | |
-| 3 | Wat zijn de belangrijkste dingen die in v1 niet goed werken, naast de algemene bugs? | Losseny | |
-| 4 | Naar de cloud: is er al een voorkeur of een moment? | Losseny | |
+| 1 | Wat bedoel je met *"zijn meldingen af te zetten"*: dat Neryx zijn meldingen (storingen) in het portaal kan plaatsen, of iets anders? In v1 komen meldingen van Neryx binnen als mail (SVC-35). | Losseny | Meldingen, storingen en andere dingen van Neryx komen als tickets binnen; hoe precies weet Losseny niet zeker (21 december 2026). Zie "Meldingen van Neryx als tickets". Blijft open: hoe het in v2 moet gaan |
+| 2 | Moet Neryx in v2 een eigen toegang krijgen naast de box-sleutel per project? | Losseny | Voorkeur: een sleutel per box, zoals in v1 (21 december 2026: *"ik denk sleutel per box is het best toch??"*). Geen besluit |
+| 3 | Wat zijn de belangrijkste dingen die in v1 niet goed werken, naast de algemene bugs? | Losseny | Niets specifieks; *"kan je dat niet uot de analyse halen?? In ieder geval moet alles soort van beter"* (21 december 2026). Uit de analyse gehaald: [knelpunten-v1/](knelpunten-v1/knelpunten-v1.md) |
+| 4 | Naar de cloud: is er al een voorkeur of een moment? | Losseny | Nog niet bepaald (21 december 2026) |
 
 ## Logboek
 
 - **21 december 2026** (Losseny antwoordde op drie vragen van Claude; Claude schreef): eerste versie, met wat de ontleding van v1 over
   Neryx zegt.
+- **21 december 2026** (Losseny antwoordde op de vier open vragen; Claude schreef): de antwoorden, hoe meldingen van Neryx in v1 binnenkomen en de link naar het overzicht van de knelpunten.

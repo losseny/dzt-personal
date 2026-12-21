@@ -1,6 +1,6 @@
 # Roadmap: plan van aanpak voor DZT-portaal v2
 
-> **Status:** begonnen met het doel; twee onderwerpen vastgelegd
+> **Status:** begonnen met het doel; vijf onderwerpen vastgelegd
 > **Bijgewerkt tot:** 21 december 2026
 
 **Stand:** er is nog geen plan van aanpak; dat stellen Losseny en Claude samen op en het wordt eerst besproken (gezegd door Losseny,
@@ -23,6 +23,9 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 | Onderwerp | Stand | Bestand |
 |---|---|---|
 | Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
+| De knelpunten van v1: 997 uit de ontleding, met een indeling in thema's | overzicht, geen oplossingen | [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md) |
+| Een assistent in het portaal (mail, tickets, meelezen, alles beantwoorden) | wens van Losseny, niet besproken | [assistent.md](assistent.md) |
+| De chat op het niveau van Discord | wens van Losseny, niet besproken | [chat.md](chat.md) |
 | De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
 
 ## Open
@@ -36,3 +39,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (Losseny vroeg, Claude schreef): map en startbestand.
 - **21 december 2026** (Losseny: *"leg dit even vast in roadmap"*; Claude schreef): [techniekkeuze.md](techniekkeuze.md).
 - **21 december 2026** (Losseny antwoordde op de vragen waarom, wat en voor wie; Claude schreef): [doel.md](doel.md).
+- **21 december 2026** (Losseny antwoordde op de open vragen en noemde twee wensen; Claude schreef): [assistent.md](assistent.md), [chat.md](chat.md) en het overzicht [knelpunten-v1/](knelpunten-v1/knelpunten-v1.md) met `v1/scripts/knelpunten.py`.
