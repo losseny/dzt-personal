@@ -129,6 +129,10 @@ terug, maak er dan een regel van in §2 en haal "voorstel" weg zodra hij de rege
 
 | Datum | Wat Losseny zei | Wat er nu geldt |
 |---|---|---|
+| 21 december 2026 | *"je moet het ook als taken in de portaal"* en *"herinner dit voor de volgende keer"* | Werk zonder ticket of taak krijgt ook een projecttaak in het portaal (eigenaar Losseny, status klaar als het af is). Volgorde: eerst `taak_aanmaken`, dan `uren_schrijven` met het veld `taak`; achteraf koppelen kan niet. De taken staan in het voorstel, voor het akkoord |
+| 21 december 2026 | *"maak iets meer taken, dat kan nog wel en de taken blijven nog volwaardig"* en *"maak er meer volwaardige taken aan de hand van de dingen die ik heb gedaan om het uit te zoeken"* | Liever een regel per ding dat hij deed (onderzocht, gezet, gemaild, gesloten) dan één regel per ticket; een regel is minstens een kwartier |
+| 21 december 2026 | *"de onderzoek zelf was programmeer werk"* | Onderzoek in code of in een database gaat op de taak Programming, niet op Project Management. Bestaat Programming niet op het klantproject, dan op "DZT Intern - Neryx" als het werk in Neryx zat (*voorstel* Claude) |
+| 21 december 2026 | *"nee verdeel het over de gaten"* (over werk op zondag) | Werk in het weekend komt op een werkdag, met de dag waarop het gedaan is in de omschrijving |
 
 ## Logboek
 
@@ -137,3 +141,4 @@ terug, maak er dan een regel van in §2 en haal "voorstel" weg zodra hij de rege
   groeperen en het script met `--log`.
 - **17 december 2026** (Losseny: *"log wel automatisch"*; Claude deed het): Stop-hook met het ruwe log per dag; 1 tot en met 16 december 2026
   aangevuld uit de chats.
+- **21 december 2026** (Losseny gaf feedback bij de uren van 16 tot en met 21 december; Claude schreef): vier regels in "Deze skill verbeteren".

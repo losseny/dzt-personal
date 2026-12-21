@@ -109,3 +109,4 @@ niet gezien; of het al in de tekst van Dennie stond: [onbekend].
 - **11 december 2026** (Losseny: "schrijf de werkinstructie"): werkinstructie voor het bijwerken van Entry, versie 1.
 - **15 december 2026** (Losseny: "werkinstructie voor Net2"): werkinstructie Net2 bijwerken en verhuizen, versie 1.
 - **15 december 2026** (Losseny vroeg; Claude schreef): drie nieuwe artikelen in de kennisbank en vier artikelen van Dennie aangevuld (§3a).
+- **21 december 2026** (Losseny vroeg; Claude deed het): de zeven kennisartikelen van §3a als projecttaak in het portaal, PRO-1535 tot en met PRO-1541, op klaar. Zie [taken-in-portaal-2026-12-21.md](../../../planning/2026/december/taken-in-portaal-2026-12-21.md).

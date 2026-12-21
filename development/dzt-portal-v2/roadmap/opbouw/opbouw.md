@@ -21,6 +21,7 @@ besluiten over de overgang en de drie portalen en de knelpunten van v1.
 | De voorkant | [voorkant.md](voorkant.md) | 3 |
 | De database | [database.md](database.md) | 2 |
 | De regels die in de code template moeten | [regels-voor-de-template.md](regels-voor-de-template.md) | |
+| De code template voor de achterkant (NestJS): eerste versie, voorstel | [template-nestjs.md](template-nestjs.md) | |
 | De koppeling voor agents en Neryx | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) | 2 |
 
 ## De techniek

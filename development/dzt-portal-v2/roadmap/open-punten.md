@@ -37,7 +37,7 @@ verwijzing naar het bestand waar de vraag thuishoort. Het antwoord komt in dat b
 |---|---|---|---|
 | 14 | De opbouw van de achterkant omwerken naar NestJS; de richting van de lagen en de bibliotheek voor de database | De NestJS-template van Losseny in `~/Projects/inspirations` | [opbouw/achterkant.md](opbouw/achterkant.md) |
 | 15 | Hoe meldingen van Neryx in v2 binnenkomen | Het ontleden van Neryx | [doel.md](doel.md), open vraag 1; [opbouw/koppeling-agents-en-neryx.md](opbouw/koppeling-agents-en-neryx.md) |
-| 16 | De code templates van het portaal | Punt 14 | [uitgangspunten.md](uitgangspunten.md), besluiten 4 en 7 |
+| 16 | De code templates van het portaal | Punt 14 | [uitgangspunten.md](uitgangspunten.md), besluiten 4 en 7. **21 december 2026:** eerste versie van de template voor de achterkant gemaakt, niet goedgekeurd: [opbouw/template-nestjs.md](opbouw/template-nestjs.md) |
 | 17 | Het plan van aanpak en de template voor Neryx | Het ontleden van Neryx; de skill `plan-van-aanpak` is er sinds 21 december 2026 | [uitgangspunten.md](uitgangspunten.md), "Volgorde van het werk" |
 | 18 | De tasks per feature in GitHub Projects | Het begin van het werk aan een feature | [uitgangspunten.md](uitgangspunten.md), besluit 11 |
 
@@ -51,3 +51,4 @@ verwijzing naar het bestand waar de vraag thuishoort. Het antwoord komt in dat b
 ## Logboek
 
 - **21 december 2026** (Claude schreef): eerste versie, verzameld uit de bestanden van de roadmap.
+- **21 december 2026** (Claude schreef): punt 16 aangevuld met de eerste versie van de NestJS-template.

@@ -81,3 +81,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (besluit Losseny: *"akkoord"*; Claude schreef): stap 5 besloten, op de uitwerking van de achterkant na.
 - **21 december 2026** (Losseny: *"akkoord"* op de aanpak; Claude schreef de indeling en het script, twaalf schrijvers met Opus schreven de features): [milestones/](milestones/milestones.md), 18 milestones en 353 features.
 - **21 december 2026** (besluit Losseny: *"nee akkoord"*; Claude schreef): de milestones en features besloten; stap 7 als voorstel in [risicos.md](risicos.md) en [open-punten.md](open-punten.md).
+- **21 december 2026** (Losseny vroeg, Claude bouwde): eerste versie van de code template voor de achterkant in `~/Projects/templates/nestjs-api`; voorstel, niet goedgekeurd (*"ik ben er nog niet helemaal fan van"*). Zie [opbouw/template-nestjs.md](opbouw/template-nestjs.md).

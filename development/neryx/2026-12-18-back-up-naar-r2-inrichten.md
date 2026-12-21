@@ -133,3 +133,4 @@ Daarna per tabel `count(*)` op de test en op prod, met dezelfde query (alle tabe
 - **20 december 2026** (besluit Losseny: optie A; Claude bouwde, Losseny installeerde en testte op prod): nachtruns nagekeken, fase 4.
 - **20 december 2026** (Losseny vroeg; Claude deed het): taak PRO-1514 (kluis) en twee kennisartikelen.
 - **20 december 2026** (besluit Losseny: *"ja zet hem op klaar"*; Claude deed het): PRO-1456 in het portaal op klaar, met de uitkomst in de omschrijving.
+- **21 december 2026** (Losseny vroeg; Claude deed het): vijf projecttaken voor het back-upwerk in het portaal, PRO-1545 tot en met PRO-1549, op klaar; de twee kennisartikelen als PRO-1543 en PRO-1544. Zie [taken-in-portaal-2026-12-21.md](../../planning/2026/december/taken-in-portaal-2026-12-21.md).
