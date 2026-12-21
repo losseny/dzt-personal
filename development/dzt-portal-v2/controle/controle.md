@@ -15,3 +15,4 @@ Bestanden in `modules/`: 2623. Modules met bestanden: 55.
 | [achtergrondtaken-zonder-module.md](achtergrondtaken-zonder-module.md) | elke achtergrondtaak staat in een module | 86 van 86 |
 | [taal.md](taal.md) | komma voor "en", emoji's, e-mailadressen | 9 bevindingen |
 | [verkeerd-ingedeeld.md](verkeerd-ingedeeld.md) | wat de schrijvers als verkeerd ingedeeld meldden | meldingen, geen besluiten |
+| [indeling-nagelopen/](indeling-nagelopen/indeling-nagelopen.md) | de meldingen over de indeling nagelopen, per soort | voorstellen, geen besluiten |

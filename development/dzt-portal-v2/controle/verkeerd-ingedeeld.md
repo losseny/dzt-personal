@@ -2,7 +2,7 @@
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Overzicht van de controles: [controle.md](controle.md).
 
-Elke schrijver van een module kon melden dat een bestand uit zijn bronnen bij een andere module hoort, of andersom. Dit zijn die meldingen, letterlijk uit hun verslag. Het zijn meldingen van een schrijver (een AI-agent), geen besluiten: de indeling in `scripts/indeling.py` is alleen aangepast voor `adresteller.mjs` (naar `platform/server`, door Claude nagekeken in de code op 20 december 2026). De rest wacht op een besluit van Losseny.
+Elke schrijver van een module kon melden dat een bestand uit zijn bronnen bij een andere module hoort, of andersom. Dit zijn die meldingen, letterlijk uit hun verslag. Het zijn meldingen van een schrijver (een AI-agent), geen besluiten: de indeling in `scripts/indeling.py` is alleen aangepast voor `adresteller.mjs` (naar `platform/server`, door Claude nagekeken in de code op 20 december 2026). De rest wacht op een besluit van Losseny. Nagelopen op 21 december 2026: [indeling-nagelopen/indeling-nagelopen.md](indeling-nagelopen/indeling-nagelopen.md).
 
 Van Uren, `ritten-en-reiskosten` en de modules zonder melding staat hier niets.
 
