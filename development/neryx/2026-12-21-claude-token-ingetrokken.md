@@ -62,5 +62,9 @@ docker exec live-db-1 psql -U supportplus -d supportplus -c "SELECT started_at::
 ## Open
 
 - [ ] Besluit: wachten op Dennie (4 januari 2027) of nu een Claude-account van DZT regelen (Losseny).
-- [ ] Mahir antwoorden in SER-864.
+- [x] Mahir antwoorden in SER-864: interne opmerking `4517` (21 december 2026, Mahir gemeld).
+- [x] Mail aan Mahir en Jona (cc Dennie) met de vraag naar de inloggegevens van support@, waar de mail van Amine naartoe is
+      omgeleid (gezegd door Losseny): verstuurd 21 december 2026 ([mail](mail/2026-12-21-claude-token-ingetrokken-concept.md)).
+- [ ] Antwoord van Mahir of Jona over support@ afwachten; daarna inloggen op het Claude-account van Amine proberen, of toch
+      een account van DZT (README van neryx: de token moet naar een Claude-account van DZT).
 - [x] Nagaan of `exit 1` in de AI-analyse echt de ingetrokken token is: **ja**, getest op 21 december 2026 (zie "Test").

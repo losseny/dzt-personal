@@ -6,7 +6,7 @@
 - **Reageert op:** geen thread; nieuwe mail.
 - **Gevraagd door Losseny** (21 december 2026): *"maak een mail"*.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 21 december 2026.
-- **Stand:** versie 2, niet in Gmail, niet verstuurd.
+- **Verstuurd** door Claude op verzoek van Losseny (*"ja verstuur en als comment op de ticket"*), 21 december 2026, versie 2, als nieuwe mail (bericht en thread `1a2997ddcd9252a2`, aan Mahir en Jona, cc Dennie).
 - **Opmerkingen van Losseny:**
   - versie 1 (21 december 2026): *"naar mahir en jona met dennie in cc en dan vragen of ze de accunt credentials weten van
     support@ want daar heeft dennie amine zijn mail naar veradnert en gelijk de claude account"*. Verwerkt in versie 2:
