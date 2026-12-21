@@ -25,17 +25,18 @@ chat-en-teambord.
 
 ## Wat "Discord-niveau" kan betekenen
 
-Dit is nog niet ingevuld. Om er goed over na te denken, zoals Losseny vroeg, is eerst nodig wat het team van Discord mist in de chat
-van v1.
+Losseny, 21 december 2026: *"Alles wat te maken heeft berichten. Mischien niet per se de kanalen. Maar hier kunnen later dieper op
+gaan"*. Het gaat dus om alles rond berichten; kanalen zijn niet per se nodig. De uitwerking volgt later.
 
 ## Open
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Wat bedoel je met Discord-niveau: welke dingen uit Discord mis je in de chat van v1 (bijvoorbeeld kanalen per onderwerp, spraak of video, bestanden delen, zoeken, rollen per kanaal)? | Losseny | |
-| 2 | Wie chat er: alleen het team, of ook de klant of een partner? | Losseny | |
-| 3 | Hoe hangt de chat samen met de assistent die meeleest ([assistent.md](assistent.md))? | Losseny | |
+| 1 | Wat bedoel je met Discord-niveau: welke dingen uit Discord mis je in de chat van v1 (bijvoorbeeld kanalen per onderwerp, spraak of video, bestanden delen, zoeken, rollen per kanaal)? | Losseny | Alles wat met berichten te maken heeft; kanalen niet per se; later dieper (21 december 2026) |
+| 2 | Wie chat er: alleen het team, of ook de klant of een partner? | Losseny | Voor nu alleen het team; misschien later ook de klant (21 december 2026: *"voor nu alleen team mmisschien later ook de klant"*) |
+| 3 | Hoe hangt de chat samen met de assistent die meeleest ([assistent.md](assistent.md))? | Losseny | De admin-agent leest mee; de team-agent alleen in gekozen gesprekken (zie assistent.md, 21 december 2026) |
 
 ## Logboek
 
 - **21 december 2026** (Losseny noemde de wens; Claude schreef): eerste versie met wat de chat in v1 kan.
+- **21 december 2026** (Losseny antwoordde; Claude schreef): wat Discord-niveau betekent en wie chat.
