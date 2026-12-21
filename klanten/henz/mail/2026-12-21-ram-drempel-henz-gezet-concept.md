@@ -9,9 +9,10 @@
   van Henz.
 - **Gevraagd door Losseny** (21 december 2026): *"maak een concept mail aan jona en mahir met dennie in cc"*.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 21 december 2026.
-- **Stand:** versie 3. **Als concept in Gmail gezet** door Claude, 21 december 2026, in de thread `1a25cd3ba5647ca0`,
-  concept-id `r8088843100329618904`. Niet verstuurd; versturen doet Losseny. Eerdere concepten (versie 1
-  `r2633707577445230696`, versie 2 `r2943411490057237823`, tussenversie `r3484376719489197478`) zijn verwijderd.
+- **Verstuurd** door Claude op verzoek van Losseny (*"oke verstuur"*), 21 december 2026, versie 3 (bericht
+  `1a2996c0f7af2c4a`, thread `1a25cd3ba5647ca0`, aan Jona en Mahir, cc Dennie). Vooraf nagekeken: het concept in Gmail was
+  ongewijzigd. Het concept `r8088843100329618904` is daarna verwijderd. Eerdere concepten (`r2633707577445230696`,
+  `r2943411490057237823`, `r3484376719489197478`) waren al verwijderd.
 - **Opmerkingen van Losseny:**
   - versie 1 (21 december 2026): *"die vraag hoeft niet we weten al wie het heeft gedaan, was waarschijnlijk amine"*.
     Verwerkt in versie 2: de vraag over office-desktop eruit; de vaststelling blijft staan.
