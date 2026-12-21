@@ -9,12 +9,15 @@
   van Henz.
 - **Gevraagd door Losseny** (21 december 2026): *"maak een concept mail aan jona en mahir met dennie in cc"*.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 21 december 2026.
-- **Stand:** versie 2. **Als concept in Gmail gezet** door Claude, 21 december 2026, in de thread `1a25cd3ba5647ca0`,
-  concept-id `r2943411490057237823`. Niet verstuurd; versturen doet Losseny. Het concept van versie 1
-  (`r2633707577445230696`) is verwijderd.
+- **Stand:** versie 3. **Als concept in Gmail gezet** door Claude, 21 december 2026, in de thread `1a25cd3ba5647ca0`,
+  concept-id `r8088843100329618904`. Niet verstuurd; versturen doet Losseny. Eerdere concepten (versie 1
+  `r2633707577445230696`, versie 2 `r2943411490057237823`, tussenversie `r3484376719489197478`) zijn verwijderd.
 - **Opmerkingen van Losseny:**
   - versie 1 (21 december 2026): *"die vraag hoeft niet we weten al wie het heeft gedaan, was waarschijnlijk amine"*.
     Verwerkt in versie 2: de vraag over office-desktop eruit; de vaststelling blijft staan.
+  - versie 2 (21 december 2026): *"laten we ook gelijk dan de office-desktop oplossen"*. office-desktop is teruggezet naar
+    de standaard; versie 3 zegt dat. (Een tussenversie had "levert dat niet op", een voorspelling; vervangen door wat de
+    cijfers van de afgelopen week laten zien.)
 
 ---
 
@@ -32,8 +35,9 @@ bestaat. Alleen was er bij Henz nooit een waarde ingevuld, dus gold de standaard
 Mahir, dit is het punt over de RAM-melding van Henz uit de overdracht van Dennie. De drempel geldt alleen voor de site
 henz. Henz AI en Henz Client staan nog op de standaard van 75% oranje en 90% rood.
 
-Bij het nakijken zag ik ook dat de site office-desktop op 101% staat voor RAM. Die site geeft daardoor nooit een
-RAM-melding.
+Bij het nakijken zag ik ook dat de site office-desktop op 101% stond voor RAM, waardoor die nooit een RAM-melding gaf.
+Die heb ik teruggezet naar de standaard. In de afgelopen week kwam hij niet boven de 80%; met de standaard was er dus geen
+rode melding of ticket gekomen.
 
 Groet,
 Losseny

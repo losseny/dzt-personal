@@ -123,6 +123,7 @@ stelde ze op en las de uitvoer.*
 - Eén site had wel een eigen drempel: `office-desktop` (`03de6062-f964-4e7a-92e9-ece39ec49a10`) met
   `{"ram": {"red": 101, "orange": 101}}`. Daarmee geeft die site nooit een RAM-melding. Wie dat instelde: waarschijnlijk Amine (gezegd door Losseny,
   21 december 2026: *"we weten al wie het heeft gedaan, was waarschijnlijk amine"*); wanneer: [onbekend].
+  **Teruggezet naar de standaard** op 21 december 2026 (Losseny voerde uit; voorstel Claude), zie "office-desktop" hieronder.
 
 **Opdrachten** (op de server):
 
@@ -137,6 +138,25 @@ staan nog op de standaard (75/90). Terugzetten: dezelfde UPDATE met `NULL` in pl
 **Waarom een directe update werkt:** bij elk bericht van de agent wordt de site opnieuw uit de database gelezen
 (`server/routers/ingest.py:94`, geen cache); de API doet hetzelfde (`server/routers/sites.py:629`). Gelezen in neryx op
 commit `c264a95` (20 december 2026). Of de volgende meting inderdaad geen oranje melding meer geeft onder 85%: nog niet gezien.
+
+**office-desktop** (DZT-testmachine volgens `README.md:9` van neryx), 21 december 2026 [gecontroleerd]:
+
+- Stand vooraf: actief (laatste meting 21 december 2026, 16:20 UTC), `alert_recipients` = alleen Losseny, tier
+  `mission_critical` (wat die tier doet: niet nagekeken).
+- Hoe meldingen lopen (code): oranje alleen naar `alert_recipients`; rood altijd ook naar support@, waar DZT Service er
+  een ticket van maakt (`server/services/alert_engine.py:160` en `:676-678`).
+- RAM in de 7 dagen ervoor: 4036 metingen, min 64,3%, gemiddeld 71,3%, max 79,1%; 153 metingen op of boven 75%, 0 op of
+  boven 90%.
+- Opdrachten:
+
+```
+docker exec live-db-1 psql -U supportplus -d supportplus -x -c "SELECT name, role, site_type, monitoring_mode, tier, alert_recipients, last_agent_ingest_at, collection_status, created_at FROM sites WHERE id = '03de6062-f964-4e7a-92e9-ece39ec49a10';"
+docker exec live-db-1 psql -U supportplus -d supportplus -c "SELECT count(*) AS metingen, round(min(ram_pct)::numeric,1) AS min, round(avg(ram_pct)::numeric,1) AS gem, round(max(ram_pct)::numeric,1) AS max, count(*) FILTER (WHERE ram_pct >= 75) AS boven_75, count(*) FILTER (WHERE ram_pct >= 90) AS boven_90 FROM metric_snapshots WHERE site_id = '03de6062-f964-4e7a-92e9-ece39ec49a10' AND timestamp > now() - interval '7 days';"
+docker exec live-db-1 psql -U supportplus -d supportplus -c "UPDATE sites SET metric_thresholds = NULL WHERE id = '03de6062-f964-4e7a-92e9-ece39ec49a10' RETURNING id, name, metric_thresholds;"
+```
+
+- Uitkomst: `UPDATE 1`, `metric_thresholds` leeg; office-desktop valt onder de standaard (75/90). Terugzetten:
+  dezelfde UPDATE met `'{"ram": {"orange": 101, "red": 101}}'::jsonb` in plaats van `NULL`.
 
 ## Logboek
 
@@ -153,3 +173,4 @@ commit `c264a95` (20 december 2026). Of de volgende meting inderdaad geen oranje
 - **15 december 2026** (opgehaald door Claude): Gert-Jan meldt dat TeamViewer bij iedereen is bijgewerkt (Borne) ([mail](mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md)). Nieuw: .NET-lek (SER-902), Dennie doet Henz zelf ([mail](../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md)).
 - **21 december 2026** (Losseny voerde uit op productie; Claude stelde de opdrachten op en schreef): HZ-03 uitgevoerd, site `henz` op 85% oranje en 90% rood; gevonden dat de waarde van november nooit in productie stond, en dat `office-desktop` op 101/101 staat (§5.5).
 - **21 december 2026** (Losseny vroeg: *"maak een concept mail aan jona en mahir met dennie in cc"*; Claude schreef): concept in Gmail in de RAM-thread, versie 2 na een correctie van Losseny ([concept](mail/2026-12-21-ram-drempel-henz-gezet-concept.md)). Niet verstuurd.
+- **21 december 2026** (Losseny: *"laten we ook gelijk dan de office-desktop oplossen"*; Losseny voerde uit, Claude stelde op en schreef): office-desktop van 101/101 terug naar de standaard (§5.5); concept-mail bijgewerkt naar versie 3.
