@@ -2,7 +2,7 @@
 
 **Module:** [Kantoor-hulp](kantoor-hulp.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-Alle vijf eigen toetsbestanden staan in `toets:keten` (`package.json:18`). Gelezen: de koppen van de blokken, niet elke bewering.
+Alle vier eigen toetsbestanden staan in `toets:keten` (`package.json:18`). Gelezen: de koppen van de blokken, niet elke bewering.
 
 | Toetsbestand | In de keten | Wat het dekt |
 |---|---|---|
@@ -10,7 +10,8 @@ Alle vijf eigen toetsbestanden staan in `toets:keten` (`package.json:18`). Gelez
 | `kantoor/toets-offerte.mjs` | ja (`npm run toets:offerte-binnen`, `package.json:114`) | Herkennen met vaste regels (`:12-27`); keuren (`:28-54`); melding en push tegen een database, ook het privé-gesprek en een nieuwe versie (`:55-115`); de klik met de calculator en een verzonnen prijs (`:116-131`); Achtergrond en daglimiet (`:132-141`) |
 | `kantoor/toets-prijsaanvraag.mjs` | ja (`npm run toets:prijsaanvraag`, `package.json:115`) | Herkennen (`:33-46`); mailacties (`:47-56`, module mail); keuren (`:57-90`); offertewijziging (`:91-132`, module mail); de keten tegen de database (`:133-214`); de melding, de klik, adres onbekend, al gedaan, zonder klant, al een prijsaanvraag, keuring, beleid op pauze, merken, voorgekozen klant (`:215-358`); offertewijziging tegen de database (`:360-441`, module mail) |
 | `kantoor/toets-feedback.mjs` | ja (`npm run toets:feedback`, `package.json:94`) | Puur (`:11`); agent en velden (`:38-42`); melding met screenshot, uuid, indeling (`:43-57`); de oude knop (`:58-62`); check-in (`:63-71`); wie ziet wat (`:72-86`); belletje (`:87-108`); stand en besluit (`:109-126`); antwoord (`:127-134`); screenshot (`:135-138`); terugkoppeling aan de melder (`:139-147`); alleen een oordeel (`:148-165`); de eigenaar zelf (`:166-173`); kapotte inbox (`:174-183`); check-in van de week (`:184-222`); RLS (`:223-225`); log (`:226-227`); `keurZet` (`:228-235`); `rondeStand` (`:236-243`) |
-| `kantoor/toets-dashboardkeuze.mjs` | ja (`package.json:18`; geen eigen `toets:`-script gevonden) | Puur (`:10`); partner en agent, velden, rol (`:34-39`); kiezen, aanpassen, intrekken (`:40-48`); de telling met namen (`:49-56`); log (`:57`) |
+
+`kantoor/toets-dashboardkeuze.mjs` hoort sinds 21 december 2026 bij de module home ([toetsen van home](../../schil-en-home/home/toetsen.md)).
 
 Toetsen buiten de module die delen ervan raken: `releases/toets.mjs:10-91` (feedback en voortgang), `toets-offerte-uit-mail.mjs:182-187` (`dossierLijst`), `toets-offerteimport.mjs:169` (geen dossier bij een import), `portaal/toets.mjs:5`, `portaal/toets.mjs:23`, `portaal/toets.mjs:36` (sloten), `marketing/toets.mjs:52`, `urenapp/toets.mjs:119`, `achtergrond.mjs:381-389`, `voorstel-toets.mjs:8-9`.
 

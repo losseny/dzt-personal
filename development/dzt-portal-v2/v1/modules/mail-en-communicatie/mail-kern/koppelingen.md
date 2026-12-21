@@ -39,7 +39,7 @@
 | Offertes en facturen | `concept`, `conceptBestaat`, `zoekVerzonden`, `bijlage`, `volgConcept` | `gmail.mjs:152-214`, `gmail.mjs:280` |
 | Mail-weging-en-concepten | `parseAddressList`, `htmlToText` uit de normalisatie; `bouwBericht` en de compose-koppeling | `gmail.mjs:21`, `gmail.mjs:97` |
 | Project en klantkaart | `GET /api/v1/projectmail/:id`, `GET /api/v1/klantmail/:id` | `mail/routes.mjs:475` |
-| Mail-weging-en-concepten | `cc-dagzin.js` en `cc-datum.js` | `mail/acties.mjs:14-15` |
+| Mail-weging-en-concepten | `cc-datum.js` (`mail/acties.mjs` en `mail/cc-dagzin.js` gebruiken het; `mail/cc-dagzin.js` hoort sinds 21 december 2026 bij mail-weging-en-concepten) | `mail/acties.mjs:15`, `mail/cc-dagzin.js:3` |
 | Beheerscript | `vraagVerzonden`, `synchroniseerHandtekening`, de vlaggen | `scripts/mail.mjs:61-95`, `scripts/mail.mjs:170-177` |
 | Beheerscript tekstherstel (MLK-55) | `normalizeGmailMessage`, `GmailError`, `maakGmail` met `metLezer` en daarmee `lezer` | `scripts/mail-tekstherstel.mjs:14-15`, `scripts/mail-tekstherstel.mjs:75`, `scripts/mail-tekstherstel.mjs:79`, `mail/gmail/index.mjs:536-539` |
 

@@ -13,9 +13,9 @@ De module Identiteit stelt bij elke aanvraag vast wie het is en wat hij mag. Er 
 
 ## Afbakening en bestanden
 
-Erbij: het keuren van de Access-JWT; de Access-app per adres; lokaal als eigenaar; het agent-account als identiteit; inloggen en uitloggen met Google en de eigen sessie; de inlogpagina; de limiet per IP; van identiteit naar account met de eerste koppeling; `GET /api/ik` (de basisvelden); de pagina Geen toegang met `opslot.js`; rollen, rechten per rol, een module uit per persoon en de geldrechten van de eigenaar; accounts aanmaken, wijzigen, resetten en verwijderen met het scherm Accounts; de sloten per adres en per rol (het mechanisme); het tweede slot van de eigenaar.
+Erbij: het keuren van de Access-JWT; de Access-app per adres; lokaal als eigenaar; het agent-account als identiteit; inloggen en uitloggen met Google en de eigen sessie; de inlogpagina; de limiet per IP; van identiteit naar account met de eerste koppeling; `GET /api/ik` (de basisvelden); de pagina Geen toegang met `opslot.js`; rollen, rechten per rol, een module uit per persoon en de geldrechten van de eigenaar; accounts aanmaken, wijzigen, resetten en verwijderen met het scherm Accounts; de sloten per adres en per rol (het mechanisme); het tweede slot van de eigenaar met het script `scripts/eigenaar-slot.mjs`.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de inhoud van de lijsten per adres en per rol (bij de module van elke schil); de klantlogin op `mijn.` (module klantportaal); de tools van de koppeling op afstand en van de MCP-adressen (modules assistent-en-gesprek en uren-mcp); de mutatielaag, `csrf`, `STATISCH` en `GET /api/lijsten` (module server); `GET /api/audit` (niet als functionaliteit beschreven, zie [open vragen](open-vragen.md)); de vlagvelden in `GET /api/ik` (bij de modules van die onderdelen); het raamwerk van de achtergrondtaken (module achtergrond-en-ai); het script `scripts/eigenaar-slot.mjs` als bestand (module uitrol-en-bewaking, hier beschreven voor zover het `zetStand` en `herstel` aanroept).
+Niet erbij (zie [koppelingen](koppelingen.md)): de inhoud van de lijsten per adres en per rol (bij de module van elke schil); de klantlogin op `mijn.` (module klantportaal); de tools van de koppeling op afstand en van de MCP-adressen (modules assistent-en-gesprek en uren-mcp); de mutatielaag, `csrf`, `STATISCH` en `GET /api/lijsten` (module server); `GET /api/audit` (niet als functionaliteit beschreven, zie [open vragen](open-vragen.md)); de vlagvelden in `GET /api/ik` (bij de modules van die onderdelen); het raamwerk van de achtergrondtaken (module achtergrond-en-ai).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -155,7 +155,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

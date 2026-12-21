@@ -2,7 +2,7 @@
 
 **Module:** [Werk-scherm](../../werk-scherm.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-Inhoudelijk hoort dit scherm bij de module project-documenten (`werk/projectdoc.mjs`); de engineering ook bij Projecten (PRJ-56). Hier staat alleen welke schermen de schil ervoor heeft en welke routes ze gebruiken.
+Inhoudelijk hoort dit scherm bij de module project-documenten (`werk/projectdoc.mjs`); de engineering ook (`werk/engineering.mjs`, PDO-33 tot en met PDO-39). Hier staat alleen welke schermen de schil ervoor heeft en welke routes ze gebruiken.
 
 - **Wat:** per project de documentatie van de apparaten (camera's, servers, clients, netwerk, intercom, spares, documenten, inloggen op afstand): een lijst of tegels per soort, een profiel per apparaat, de plekken, een live overzicht met tekeningen, de engineering met kabels, foto's, wachtwoorden tonen, vervangen, de geschiedenis, verbindingen en het projectlog.
 - **Stand in v1:** aan. Met een schakelaar aan toont `#doc/<project>` tegels en lagen; welke schakelaar dat is, staat niet in het scherm (`r.punten`, `werk/scherm.js:2345-2348`) `[onbekend]`.

@@ -16,4 +16,4 @@ Geen taak, wel op de achtergrond binnen een verzoek:
 |---|---|
 | De actiepunten uit meetingnotities: het model loopt na het antwoord op het verzoek door (KTM-30) | `kantoor/routes.mjs:307-321` |
 | De dagzin (staat uit, KTM-24) | `kantoor/routes.mjs:110-114` |
-| Het schaduwantwoord van Vraag DZT van oktober (staat uit, KTM-46) | `kantoor/vraag.mjs:178-182` |
+| Het schaduwantwoord van Vraag DZT van oktober (staat uit; verplaatst naar ASS-50 in Assistent en gesprek, 21 december 2026) | `kantoor/vraag.mjs:178-182` |

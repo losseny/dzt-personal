@@ -19,7 +19,8 @@
   - Scripts in vaste volgorde: `dzt-schil.js`, `inbox.js`, `rekenaar.js`, `mailweergave.js`, `jedag.js`, `offertestatus.js`,
     `urenapp-logica.js`, `sales-schermen.js`, `ritten-schermen.js`, `orders.js`, `app.js`, daarna `locatie-scherm.js`,
     `financien-scherm.js`, `offboarding-scherm.js`, `zoek-scherm.js` (`index.html:1874-1887`). `app.js` leest `globalThis.jeDag`, dus
-    `jedag.js` moet ervoor (`jedag.js:7`).
+    `jedag.js` moet ervoor (`jedag.js:7`). `jedag.js` hoort sinds het besluit van Losseny van 21 december 2026 bij de module
+    vandaag-en-dag ([vandaag-en-dag](../../../vandaag-en-dag/vandaag-en-dag.md)); Command laadt en serveert het.
   - `app.js` tekent alles via `h()` en nooit met `innerHTML` uit data; alleen vaste SVG's gaan via `innerHTML` (`app.js:1`, `app.js:53`,
     `app.js:59`).
   - Met het toetsenbord open op de telefoon zet de app `--vvh`, `--vvtop` en `--tb` op de pagina, zodat knoppen en venster in beeld

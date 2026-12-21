@@ -2,60 +2,52 @@
 
 **Module:** [Uitrol en bewaking](../../uitrol-en-bewaking.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-**Gewijzigd (21 december 2026):** de scripts in deze lijst horen sinds het besluit van Losseny van 21 december 2026 in de indeling bij hun eigen module en zijn daar beschreven. Welke module en welke functionaliteit: [controle/indeling-nagelopen/doorgevoerd.md](../../../../../controle/indeling-nagelopen/doorgevoerd.md). De tekst hieronder is de lijst van voor de verplaatsing.
+**Verplaatst (21 december 2026):** de 43 bestanden in `scripts/` die hier als groep beschreven stonden, horen sinds het besluit van Losseny van 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*) elk bij hun eigen module; de beschrijving staat nu in de functionaliteiten in de tabel hieronder. De oude beschrijving is weggehaald (besluit Losseny, 21 december 2026: *"alles klopt"*). De volledige lijst van verplaatsingen: [controle/indeling-nagelopen/doorgevoerd.md](../../../../../controle/indeling-nagelopen/doorgevoerd.md).
 
-- **Wat:** de map `scripts/` bevat naast de scripts van deze module (UIT-01, UIT-35, UIT-36, UIT-37) een script per onderdeel van het portaal: schakelaars zetten en lezen, sleutels maken, een eenmalige import, een droogloop of een meting. Ze horen inhoudelijk bij de module van dat onderdeel en zijn hier alleen als groep beschreven.
-- **Stand in v1:** aan; elk script is een losse opdracht.
-- **Wie:** wie een terminal heeft op de server. 32 van de scripts openen de database met de eigenaar-rol (`openDb({ rol: 'eigenaar' })`), bijvoorbeeld `scripts/kantoor.mjs:37` en `scripts/eigenaar-slot.mjs:14`; het commentaar geeft als reden dat de app zelf schakelaars en sleutels niet kan zetten (`scripts/kantoor.mjs:4`, `scripts/eigenaar-slot.mjs:1`).
-- **Schermen:** geen scherm; veel hebben een eigen `npm run <naam>` in `package.json`.
-- **Routes, functie of taak:** geen routes.
-- **Regels:**
-  - Het vaste patroon van een schakelscript: `stand` toont, `aan` of `uit` werkt een rij in `feature_flag` bij (`scripts/kantoor.mjs:46-50`). 18 scripts raken `feature_flag`.
-  - Geen van de scripts in `scripts/` roept `eisProductie` aan (gezocht op de naam). Welke database een script raakt, hangt af van de omgeving: zonder `UREN_PG` of `UREN_PG_EIGENAAR` verbindt `openDb` met de database `dzt_uren` op `127.0.0.1:5432` (`db.mjs:17-26`).
-  - De scripts en de module waar ze bij horen, volgens hun kopregel:
+De kolom Functionaliteit noemt de bestanden in `functionaliteiten/` van de nieuwe module die het script noemen (gezocht met `grep -rl` op het pad van het script, 21 december 2026).
 
-| Script | Onderdeel volgens de kopregel |
-|---|---|
-| `scripts/codex.mjs` | de publicatieroute voor Codex (`codex/`) |
-| `scripts/concept-meting.mjs` | meting van AI-concepten in Mail |
-| `scripts/deel.mjs` | Gedeeld uit WhatsApp (`deel/`) |
-| `scripts/droogloop-offertewijziging.mjs` | droogloop van de offertewijziging uit mail |
-| `scripts/eigenaar-slot.mjs` | het tweede slot van de eigenaar (`eigenaarslot/`) |
-| `scripts/fit.mjs`, `scripts/groei.mjs`, `scripts/verbouwing.mjs` | privéonderdelen (alleen de vindplaats; inhoud niet beschreven) |
-| `scripts/harvest-afkoppelen.mjs`, `scripts/harvest-betaald.mjs` | Harvest en facturen |
-| `scripts/hr-plusmin.mjs`, `scripts/hr-vul.mjs` | HR (alleen de vindplaats; inhoud niet beschreven) |
-| `scripts/idee.mjs` | de idee-recorder (`idee/`) |
-| `scripts/inkoop.mjs` | inkoopfacturen terugvullen (`inkoop/`) |
-| `scripts/intake-droogloop.mjs` | droogloop van de intake van Service |
-| `scripts/kantoor.mjs`, `scripts/kantoor-bericht.mjs`, `scripts/kantoor-leads.mjs`, `scripts/vraag.mjs` | Kantoor en Vraag DZT |
-| `scripts/ketens.mjs` | ketens (`ketens/`) |
-| `scripts/klantmail.mjs` | de mail van de klantlogin (`klantportaal/`) |
-| `scripts/learning.mjs` | Learning |
-| `scripts/licentie-import.mjs` | licenties |
-| `scripts/locatie.mjs` | Locatie |
-| `scripts/mail.mjs`, `scripts/mail-tekstherstel.mjs` | Mail |
-| `scripts/marketing.mjs` | Marketing |
-| `scripts/meldingen.mjs` | meldingen aan de eigenaar |
-| `scripts/neryx-box.mjs` | de map `neryx/` |
-| `scripts/offerte-versie-samenvoegen.mjs` | offertes |
-| `scripts/oplevering.mjs` | de oplevering per project |
-| `scripts/opvolgen.mjs`, `scripts/sales-import.mjs`, `scripts/salesapp.mjs`, `scripts/webaanvraag.mjs` | Sales |
-| `scripts/rinkel.mjs` | Wie belt er (`rinkel/`) |
-| `scripts/sleutel-mcp.mjs` | het geheim van de MCP op afstand |
-| `scripts/stemnotitie.mjs` | stemnotities |
-| `scripts/strategie.mjs` | Strategie (alleen de vindplaats; inhoud niet beschreven) |
-| `scripts/triage.mjs` | de triagezeef |
-| `scripts/uren.mjs` | de schakelaars van Uren (beschreven in de module Uren, URN-46) |
-| `scripts/werk.mjs` | Werk |
-| `scripts/werknemers.mjs` | AI-werknemers |
-
-- **Gegevens:** per script verschillend; hoort bij de module van het onderdeel.
-- **Toets:** niet onderzocht per script.
-- **Zekerheid:** `[gecontroleerd]` voor de lijst en de kopregels; van deze scripts is alleen `scripts/kantoor.mjs` en `scripts/eigenaar-slot.mjs` helemaal gelezen. Wat elk script precies doet is hier `[onbekend]`.
-
-## Ingangen voor het vervolgonderzoek
-
-| Functie of onderdeel | Bestand en regel |
-|---|---|
-| Het patroon van een schakelscript | `scripts/kantoor.mjs:33-57` |
-| Een script dat alleen op de server een stand zet | `scripts/eigenaar-slot.mjs:10-29` |
+| Script | Module | Functionaliteit |
+|---|---|---|
+| `scripts/codex.mjs` | samenwerking | [SAM-05](../../../samenwerking/functionaliteiten/sam-05-een-publicatie-aanvragen.md), [SAM-06](../../../samenwerking/functionaliteiten/sam-06-een-aanvraag-reviewen.md), [SAM-09](../../../samenwerking/functionaliteiten/sam-09-een-goedgekeurde-aanvraag-publiceren.md), [SAM-10](../../../samenwerking/functionaliteiten/sam-10-een-publicatie-terugdraaien.md), [SAM-11](../../../samenwerking/functionaliteiten/sam-11-de-schakelaar-en-de-stand.md) |
+| `scripts/concept-meting.mjs` | mail-weging-en-concepten | [MLW-21](../../../../mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/ai-concepten/mlw-21-de-automatische-conceptronde.md) |
+| `scripts/deel.mjs` | gedeeld-uit-whatsapp | [DEL-11](../../../../mail-en-communicatie/gedeeld-uit-whatsapp/functionaliteiten/del-11-toestelsleutels-beheren.md) |
+| `scripts/droogloop-offertewijziging.mjs` | mail-naar-werk | `[onbekend]`: geen functionaliteit van mail-naar-werk noemt het script; het wordt genoemd in [MLW-47](../../../../mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/offertewijziging/mlw-47-een-offertewijziging-herkennen.md) en [MLW-48](../../../../mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/offertewijziging/mlw-48-de-twee-concepten-voorstellen-met-de-woordtoets.md) van mail-weging-en-concepten |
+| `scripts/eigenaar-slot.mjs` | identiteit | [IDT-40](../../../identiteit/functionaliteiten/eigenaarslot/idt-40-de-stand-zetten-en-herstel-op-de-pc.md) |
+| `scripts/fit.mjs` | prive | [PRV-02](../../../../prive/prive/functionaliteiten/algemeen/prv-02-schakelaars-zetten-met-een-script.md), [PRV-07](../../../../prive/prive/functionaliteiten/fit/prv-07-trainingsplan-inlezen.md) |
+| `scripts/groei.mjs` | prive | [PRV-02](../../../../prive/prive/functionaliteiten/algemeen/prv-02-schakelaars-zetten-met-een-script.md), [PRV-23](../../../../prive/prive/functionaliteiten/groei-leren/prv-23-eigen-boeken.md), [PRV-27](../../../../prive/prive/functionaliteiten/groei-leren/prv-27-weekbatch.md), [PRV-28](../../../../prive/prive/functionaliteiten/groei-rapport/prv-28-rapport-maken.md) |
+| `scripts/harvest-afkoppelen.mjs` | harvest-en-overstap | [HAR-02](../../../../uren-en-reizen/harvest-en-overstap/functionaliteiten/har-02-harvest-lezen-paginas-429-en-tijdgrens.md), [HAR-15](../../../../uren-en-reizen/harvest-en-overstap/functionaliteiten/har-15-harvest-afkoppelen.md) |
+| `scripts/harvest-betaald.mjs` | facturen | [FAC-21](../../../../geld/facturen/functionaliteiten/fac-21-een-harvest-factuur-op-betaald-zetten.md) |
+| `scripts/hr-plusmin.mjs` | hr-en-offboarding | [HRO-12](../../../../team-en-leren/hr-en-offboarding/functionaliteiten/hro-12-een-map-vullen-of-punten-overzetten-met-een-script.md) |
+| `scripts/hr-vul.mjs` | hr-en-offboarding | [HRO-12](../../../../team-en-leren/hr-en-offboarding/functionaliteiten/hro-12-een-map-vullen-of-punten-overzetten-met-een-script.md) |
+| `scripts/idee.mjs` | verslag-en-opnames | [VSL-25](../../../../werk/verslag-en-opnames/functionaliteiten/vsl-25-de-idee-recorder-beheren.md) |
+| `scripts/inkoop.mjs` | inkoop | [INK-21](../../../../geld/inkoop/functionaliteiten/ink-21-commandos-op-de-pc.md) |
+| `scripts/intake-droogloop.mjs` | service | [SVC-65](../../../../werk/service/functionaliteiten/supportmail/svc-65-droogloop-van-de-intake.md) |
+| `scripts/kantoor-bericht.mjs` | kantoor-motor | [KTM-49](../../../../command-kantoor-en-assistent/kantoor-motor/functionaliteiten/gesprek/ktm-49-een-bericht-van-buiten-in-het-gesprek-van-een-medewerker.md) |
+| `scripts/kantoor-leads.mjs` | kantoor-motor | [KTM-41](../../../../command-kantoor-en-assistent/kantoor-motor/functionaliteiten/leads/ktm-41-leads-importeren-en-uitsluiten.md), [KTM-43](../../../../command-kantoor-en-assistent/kantoor-motor/functionaliteiten/leads/ktm-43-lead-na-verbinden.md) |
+| `scripts/kantoor.mjs` | kantoor-motor | [KTM-44](../../../../command-kantoor-en-assistent/kantoor-motor/functionaliteiten/tips/ktm-44-tips-van-de-strategy-board-maken.md) |
+| `scripts/ketens.mjs` | regels-en-ketens | [RGL-16](../../../../command-kantoor-en-assistent/regels-en-ketens/functionaliteiten/ketens-lezen/rgl-16-ketens-lezen-met-geheugen.md), [RGL-34](../../../../command-kantoor-en-assistent/regels-en-ketens/functionaliteiten/ketens-opslag/rgl-34-schakelaars-droogloop-en-schaduw-nalezen.md) |
+| `scripts/klantmail.mjs` | klantportaal | [KPO-45](../../../../klanten/klantportaal/functionaliteiten/login/kpo-45-de-smtp-relay.md) |
+| `scripts/learning.mjs` | learning | [LRN-07](../../../../team-en-leren/learning/functionaliteiten/route-en-lesstof/lrn-07-lesstof-maken-de-batch.md), [LRN-09](../../../../team-en-leren/learning/functionaliteiten/route-en-lesstof/lrn-09-filmpjes-bij-een-stuk.md), [LRN-10](../../../../team-en-leren/learning/functionaliteiten/route-en-lesstof/lrn-10-vijf-vragen-aanvullen.md), [LRN-36](../../../../team-en-leren/learning/functionaliteiten/begeleider-en-eigenaar/lrn-36-wie-de-uren-keurt.md), [LRN-39](../../../../team-en-leren/learning/functionaliteiten/begeleider-en-eigenaar/lrn-39-beheer-met-de-opdrachtregel.md) |
+| `scripts/licentie-import.mjs` | project-uitvoering | [PUI-52](../../../../werk/project-uitvoering/functionaliteiten/licenties/pui-52-licenties-importeren-uit-een-plan.md) |
+| `scripts/locatie.mjs` | werknemers-en-locatie | [WNL-13](../../../../command-kantoor-en-assistent/werknemers-en-locatie/functionaliteiten/wnl-13-een-toestel-inrichten-en-de-schakelaars-van-locatie.md) |
+| `scripts/mail-tekstherstel.mjs` | mail-kern | [MLK-55](../../../../mail-en-communicatie/mail-kern/functionaliteiten/mailboxen-en-gmail/mlk-55-oude-berichten-eenmalig-tekst-en-bijlagen-herstellen.md) |
+| `scripts/mail.mjs` | mail-kern | [MLK-10](../../../../mail-en-communicatie/mail-kern/functionaliteiten/mailboxen-en-gmail/mlk-10-verzonden-eenmalig-verder-terug-aanvullen.md), [MLK-53](../../../../mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-53-de-handtekening-uit-gmail.md) |
+| `scripts/marketing.mjs` | marketing-en-content | [MKT-18](../../../../marketing/marketing-en-content/functionaliteiten/marketing/mkt-18-import-uit-notion.md) |
+| `scripts/meldingen.mjs` | vandaag-en-dag | [VND-50](../../../../command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-50-de-bundels.md), [VND-51](../../../../command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-51-het-weekbericht.md), [VND-52](../../../../command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-52-urgent-tussendoor.md), [VND-53](../../../../command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-53-de-vertrekmelding.md), [VND-59](../../../../command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-59-de-stand-van-de-meldingen-lezen.md) |
+| `scripts/neryx-box.mjs` | project-documenten | [PDO-46](../../../../werk/project-documenten/functionaliteiten/neryx/pdo-46-neryx-boxen-en-schakelaars-beheren.md) |
+| `scripts/offerte-versie-samenvoegen.mjs` | offertes | [OFF-26](../../../../sales/offertes/functionaliteiten/importeren/off-26-import-vastleggen-en-automatisch-koppelen.md), [OFF-40](../../../../sales/offertes/functionaliteiten/importeren/off-40-twee-imports-samenvoegen-tot-versies.md) |
+| `scripts/oplevering.mjs` | project-uitvoering | [PUI-11](../../../../werk/project-uitvoering/functionaliteiten/oplevering/pui-11-oplevering-aan-of-uit.md) |
+| `scripts/opvolgen.mjs` | kansen | [KNS-12](../../../../sales/kansen/functionaliteiten/sales-app/kns-12-de-schakelaars-van-sales-en-opvolgen.md) |
+| `scripts/rinkel.mjs` | rinkel | [RNK-07](../../../../klanten/rinkel/functionaliteiten/rnk-07-sleutel-aanmaken.md), [RNK-08](../../../../klanten/rinkel/functionaliteiten/rnk-08-sleutel-intrekken.md), [RNK-09](../../../../klanten/rinkel/functionaliteiten/rnk-09-stand-lezen.md) |
+| `scripts/sales-import.mjs` | kansen | [KNS-25](../../../../sales/kansen/functionaliteiten/kansen/kns-25-de-import-van-de-notion-pipeline.md) |
+| `scripts/salesapp.mjs` | kansen | [KNS-12](../../../../sales/kansen/functionaliteiten/sales-app/kns-12-de-schakelaars-van-sales-en-opvolgen.md) |
+| `scripts/sleutel-mcp.mjs` | geheimen-en-koppelingen | [GEH-29](../../../geheimen-en-koppelingen/functionaliteiten/geh-29-sleutel-mcp.md) |
+| `scripts/stemnotitie.mjs` | verslag-en-opnames | [VSL-20](../../../../werk/verslag-en-opnames/functionaliteiten/vsl-20-laptopsleutels-beheren.md) |
+| `scripts/strategie.mjs` | prive | [PRV-43](../../../../prive/prive/functionaliteiten/strategie/prv-43-import-uit-notion-archief.md) |
+| `scripts/triage.mjs` | service | [SVC-60](../../../../werk/service/functionaliteiten/linear/svc-60-de-triagezeef-van-linear.md) |
+| `scripts/uren.mjs` | uren | [URN-46](../../../../uren-en-reizen/uren/functionaliteiten/urn-46-de-schakelaars-van-uren-zetten-op-de-server.md) |
+| `scripts/verbouwing.mjs` | prive | [PRV-02](../../../../prive/prive/functionaliteiten/algemeen/prv-02-schakelaars-zetten-met-een-script.md) |
+| `scripts/vraag.mjs` | assistent-en-gesprek | [ASS-49](../../../../command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md) |
+| `scripts/webaanvraag.mjs` | kansen | [KNS-38](../../../../sales/kansen/functionaliteiten/webaanvraag/kns-38-het-token-en-een-losse-ronde.md) |
+| `scripts/werk.mjs` | service | [SVC-56](../../../../werk/service/functionaliteiten/linear/svc-56-de-overstap-en-het-slot-op-linear.md), [SVC-58](../../../../werk/service/functionaliteiten/linear/svc-58-vergelijken-met-linear.md) |
+| `scripts/werknemers.mjs` | werknemers-en-locatie | [WNL-01](../../../../command-kantoor-en-assistent/werknemers-en-locatie/functionaliteiten/wnl-01-een-werkplek-inrichten-sleutel-en-schakelaars.md) |

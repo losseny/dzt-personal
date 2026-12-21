@@ -8,20 +8,19 @@ Leeswijzer: een vindplaats is `bestand:regel` in de repo van het portaal op het 
 
 ## Wat het is
 
-De schil is wat elke pagina van het portaal deelt. Het script `dzt-schil.js` laadt op bijna elke pagina voor de app, zet het thema en levert de bouwstenen waarmee schermen tekenen en met de server praten. Op de host `portal.dztechnologies.dev` tekent het daarnaast het menu met de modules, de knoppen in de kopbalk, het zoekvenster en het feedbackvenster. Het stijlbestand `dzt-app.css` geeft alle schermen dezelfde vormgeving. `schilwerker.js` en de offline laag in het script laten Home en Learning zonder verbinding openen en lezen, achter een vlag. De map `huisstijl/` maakt documenten en mails in de huisstijl uit blokken, bedoeld voor de Claude-koppeling; `iconen/` en `manifest.json` leveren de iconen en het manifest voor het beginscherm.
+De schil is wat elke pagina van het portaal deelt. Het script `dzt-schil.js` laadt op bijna elke pagina voor de app, zet het thema en levert de bouwstenen waarmee schermen tekenen en met de server praten. Op de host `portal.dztechnologies.dev` tekent het daarnaast het menu met de modules, de knoppen in de kopbalk, het zoekvenster en het feedbackvenster. Het stijlbestand `dzt-app.css` geeft alle schermen dezelfde vormgeving. `schilwerker.js` en de offline laag in het script laten Home en Learning zonder verbinding openen en lezen, achter een vlag. De map `huisstijl/` maakt documenten en mails in de huisstijl uit blokken, bedoeld voor de Claude-koppeling; `iconen/` levert de iconen voor het beginscherm. Het manifest van Command (`manifest.json`) hoort sinds 21 december 2026 bij de module command.
 
 ## Afbakening en bestanden
 
-Erbij: het thema en de weergaven; de gedeelde bouwstenen (`h`, `vul`, `toast`, `api`, bevestiging, datumkiezer, avatar, kleurregel); het portaalmenu met groepen, tellers en het menu onder de avatar; de knoppen in de kopbalk; het zoekvenster als scherm; het feedbackvenster en de check-in als scherm; het ticketvenster als scherm; het sectiemenu; het inklapbare menu; de offline laag van het portaal en de gedeelde bouwsteen voor de servicewerkers; de gedeelde stijl; het manifest van Command en de iconen; de routes, de keuring, de opmaak, de controle en de scripts van de huisstijl.
+Erbij: het thema en de weergaven; de gedeelde bouwstenen (`h`, `vul`, `toast`, `api`, bevestiging, datumkiezer, avatar, kleurregel); het portaalmenu met groepen, tellers en het menu onder de avatar; de knoppen in de kopbalk; het zoekvenster als scherm; het feedbackvenster en de check-in als scherm; het ticketvenster als scherm; het sectiemenu; het inklapbare menu; de offline laag van het portaal en de gedeelde bouwsteen voor de servicewerkers; de gedeelde stijl; de iconen; de routes, de keuring, de opmaak, de controle en de scripts van de huisstijl.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de routes waar de schil alleen aanroeper van is (feedback en check-in: kantoor-hulp; zoeken: zoeken-en-inbox; Vraag DZT: assistent-en-gesprek; tickets: service; Volgende: home; chat: chat-en-teambord; mail: mail-kern; profiel: profiel-en-team); `/api/ik` en de sloten per host en rol (identiteit, server); `opslot.js` (identiteit); `inbox.js` en het belletje; de pagina's en servicewerkers van Home en Learning; de wachtrijen van Uren en Service; de MCP-tools zelf (uren-mcp); `care/rapport.css` en `factuur_pdf.mjs`; de eigen themakeuze van Command in `app.js`.
+Niet erbij (zie [koppelingen](koppelingen.md)): de routes waar de schil alleen aanroeper van is (feedback en check-in: kantoor-hulp; zoeken: zoeken-en-inbox; Vraag DZT: assistent-en-gesprek; tickets: service; Volgende: home; chat: chat-en-teambord; mail: mail-kern; profiel: profiel-en-team); `/api/ik` en de sloten per host en rol (identiteit, server); `opslot.js` (identiteit); `inbox.js` en het belletje; de pagina's en servicewerkers van Home en Learning; de wachtrijen van Uren en Service; de MCP-tools zelf (uren-mcp); `care/rapport.css` en `factuur_pdf.mjs`; de eigen themakeuze van Command in `app.js`; het manifest van Command (`manifest.json`, sinds 21 december 2026 bij command, zie CMD-46).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
 | `dzt-schil.js` | Thema, bouwstenen, datumkiezer, offline laag, ticketvenster, portaalmenu, feedback, check-in, kopbalk, zoekvenster, sectiemenu, inklapbaar menu | 1428 |
 | `schilwerker.js` | De gedeelde bouwsteen voor de servicewerkers van Home en Learning | 61 |
 | `dzt-app.css` | De gedeelde stijl (vaste kopie van `dzt-style`) | 694 |
-| `manifest.json` | Het manifest van Command | 31 |
 | `iconen/maak-iconen.py` | Maakt `icoon.svg` en de drie PNG-iconen | 20 |
 | `iconen/icoon.svg`, `iconen/icoon-180.png`, `iconen/icoon-192.png`, `iconen/icoon-512.png`, `iconen/logo-wit.png` | De beelden zelf | beeld |
 | `huisstijl/routes.mjs` | De vijf routes, de daglimiet, de controle van de PDF | 166 |
@@ -41,7 +40,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de routes waar de schil alleen a
 | `server.mjs` | De statische bestanden, de registratie van de routes, `portaal_offline` in `/api/ik`, het pad op het portaal | 2411 (deel) |
 | `urenmcp/mcp.mjs` | De drie tools van de groep stijl (module uren-mcp) | 1555 (deel) |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:170` (import), `server.mjs:930` (`maakHuisstijlRoutes`), `server.mjs:1195` (`/schilwerker.js`), `server.mjs:1202` (`/manifest.json`), `server.mjs:1204` (`/dzt-app.css`, `/dzt-schil.js`, `/logo-wit.png`), `server.mjs:1207` (de iconen), `server.mjs:1326` (de schilbestanden zonder aanmelding, voor de adresfilters), `server.mjs:267` (`stijldocumenten` in `PORTAAL_PAD`), `server.mjs:664` (`portaal_offline`), `server.mjs:235`, `server.mjs:241`, `server.mjs:251`, `server.mjs:257`, `server.mjs:345`, `server.mjs:351`, `server.mjs:361`, `server.mjs:366` (de lijsten per adres en rol). In `app.js` en `werk/scherm.js` staat geen scherm van deze module; ze gebruiken de bouwstenen. De module heeft geen achtergrondtaak op de server.
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:170` (import), `server.mjs:930` (`maakHuisstijlRoutes`), `server.mjs:1195` (`/schilwerker.js`), `server.mjs:1204` (`/dzt-app.css`, `/dzt-schil.js`, `/logo-wit.png`), `server.mjs:1207` (de iconen), `server.mjs:1326` (de schilbestanden zonder aanmelding, voor de adresfilters), `server.mjs:267` (`stijldocumenten` in `PORTAAL_PAD`), `server.mjs:664` (`portaal_offline`), `server.mjs:235`, `server.mjs:241`, `server.mjs:251`, `server.mjs:257`, `server.mjs:345`, `server.mjs:351`, `server.mjs:361`, `server.mjs:366` (de lijsten per adres en rol). In `app.js` en `werk/scherm.js` staat geen scherm van deze module; ze gebruiken de bouwstenen. De module heeft geen achtergrondtaak op de server.
 
 Gelezen, helemaal: `dzt-schil.js`, `schilwerker.js`, `manifest.json`, `iconen/maak-iconen.py`, `huisstijl/routes.mjs`, `huisstijl/document.mjs`, `huisstijl/mail.mjs`, `huisstijl/controle.py`, `huisstijl/bijwerken.mjs`, `huisstijl/stijl-cli.mjs`, `huisstijl/bron.json`, `huisstijl/regels.md`, `migraties/1340-mcp-stijl.sql`.
 
@@ -147,7 +146,7 @@ Het menu en de knoppen verbergen alleen; de server beslist per route. De rij rol
 | Code | Functionaliteit | Stand in v1 | Bestand |
 |---|---|---|---|
 | SCH-39 | De gedeelde stijl van alle schermen (`dzt-app.css`) | aan | [sch-39-de-gedeelde-stijl.md](functionaliteiten/stijl-en-iconen/sch-39-de-gedeelde-stijl.md) |
-| SCH-40 | Het manifest van Command voor het beginscherm | aan | [sch-40-manifest-van-command.md](functionaliteiten/stijl-en-iconen/sch-40-manifest-van-command.md) |
+| SCH-40 | Het manifest van Command voor het beginscherm | verplaatst naar CMD-46 | [sch-40-manifest-van-command.md](functionaliteiten/stijl-en-iconen/sch-40-manifest-van-command.md) |
 | SCH-41 | App-iconen en het witte logo | aan | [sch-41-app-iconen-en-logo.md](functionaliteiten/stijl-en-iconen/sch-41-app-iconen-en-logo.md) |
 
 ### Documenten en mail in de huisstijl (`functionaliteiten/huisstijl/`)
@@ -165,7 +164,7 @@ Het menu en de knoppen verbergen alleen; de server beslist per route. De rij rol
 | SCH-50 | De vaste kopieën van `dzt-style` bijwerken en controleren | aan (script) | [sch-50-vaste-kopieen-van-dzt-style.md](functionaliteiten/huisstijl/sch-50-vaste-kopieen-van-dzt-style.md) |
 | SCH-51 | De schakelaar `mcp.stijl` zetten en de stand lezen | aan (script) | [sch-51-de-schakelaar-mcp-stijl.md](functionaliteiten/huisstijl/sch-51-de-schakelaar-mcp-stijl.md) |
 
-De vijf routes van `huisstijl/routes.mjs` staan bij SCH-42 (`GET /api/huisstijl`), SCH-43 en SCH-47 (`POST /api/stijldocumenten`), SCH-48 (`GET /api/stijldocumenten`, `GET /api/stijldocumenten/:id/pdf`) en SCH-49 (`POST /api/stijlmail`). De statische paden staan bij SCH-38 (`/schilwerker.js`), SCH-39 (`/dzt-app.css`), SCH-40 (`/manifest.json`) en SCH-41 (de iconen en `/logo-wit.png`); `/dzt-schil.js` zelf draagt SCH-01 tot en met SCH-37.
+De vijf routes van `huisstijl/routes.mjs` staan bij SCH-42 (`GET /api/huisstijl`), SCH-43 en SCH-47 (`POST /api/stijldocumenten`), SCH-48 (`GET /api/stijldocumenten`, `GET /api/stijldocumenten/:id/pdf`) en SCH-49 (`POST /api/stijlmail`). De statische paden staan bij SCH-38 (`/schilwerker.js`), SCH-39 (`/dzt-app.css`) en SCH-41 (de iconen en `/logo-wit.png`); `/dzt-schil.js` zelf draagt SCH-01 tot en met SCH-37. Het statische pad `/manifest.json` (`server.mjs:1202`) hoort sinds 21 december 2026 bij de module command (CMD-46).
 
 ## De andere bestanden van deze module
 
@@ -186,7 +185,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De oude beschrijving in SCH-40 is weggehaald; die staat nu in CMD-46 (besluit Losseny, 21 december 2026: *"alles klopt"*). De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Weggegaan:**
 

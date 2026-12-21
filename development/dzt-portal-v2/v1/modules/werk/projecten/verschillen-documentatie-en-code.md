@@ -4,7 +4,6 @@
 
 | Wat de documentatie zegt | Wat de code doet |
 |---|---|
-| `CLAUDE.md:2822` (sectie "DZT Werk: Service zonder Linear, het teamoverleg en de overdracht"): het leiderschap van een project valt buiten de overdracht; het scherm zegt hoeveel projecten de collega nog leidt | De voorvertoning neemt de projecten die de collega leidt mee als soort `projectleider` (`werk/overleg.mjs:59-61`), een eigen keuze kan op `projectleider` (`werk/overleg.mjs:265`) en de ronde schrijft `project.leider_id` (`werk/overleg.mjs:108-109`); het scherm kent de soort Projectleider (`werk/scherm.js:3420`) |
 | `CLAUDE.md:2433` (sectie "DZT Werk: projectsoort en Vul aan met AI"): `PROJECTSOORTEN`, zeven soorten | Tien soorten: ook nieuwbouw, levering en tender (`werk/kern.mjs:167-187`, `migraties/1262-projectsoort-tender.sql:3-5`) |
 | `CLAUDE.md:2441-2442` en de kop van `werk/aanvulling.mjs:6-8`: naar het model gaan alleen de offerteregels met aantallen, de scope, de soort, de fasenamen en de standaardstappen | De route stuurt ook het laatste bericht van hooguit zes recente mailgesprekken, hooguit 30 dossierregels, hooguit 15 documenttitels en de calculatie (naam en aantal) mee (`werk/projecten.mjs:1052-1073`) |
 | `CLAUDE.md:2410`: bij akkoord krijgen kort en lang vijf standaardfases, Care geen | De soort volgt `soortVanOfferte`: een offerte met alleen licentie- of Care Plus-regels wordt `levering` met twee fases (`werk/kern.mjs:195-197`, `werk/kern.mjs:178`, `werk/projecten.mjs:150`) |
@@ -16,3 +15,5 @@
 | `migraties/1046-projectsoort.sql:7-8`: de stappen zijn een afvinklijst, geen eigen taken tot P4 | Sinds `migraties/1054-projecttaken.sql` en `1151` is de stap de enige projecttaak met status, wie, datum en prioriteit (`migraties/1151-projectstap-enige-taak.sql:1`) |
 | Kop van `werk/projecttaken.mjs:4`: "Drie regels" | Er volgen vier onderdelen: `importUitLinear`, `naarNotion`, `uitNotion`, `uitwisselen` (`werk/projecttaken.mjs:5-11`) |
 | `CLAUDE.md:2433` en `werk/kern.mjs:163`: dezelfde soortenlijst staat in `offertestatus.js` en de toets vergelijkt ze | Niet nagelopen in deze module `[onbekend]` |
+
+**Verplaatst (21 december 2026):** het verschil bij `CLAUDE.md:2822` (sectie "DZT Werk: Service zonder Linear, het teamoverleg en de overdracht": het leiderschap van een project valt buiten de overdracht, terwijl de overdracht de projectleider meeneemt, `werk/overleg.mjs:59-61`, `werk/overleg.mjs:108-109`) hoort met `werk/overleg.mjs` sinds het besluit van Losseny van 21 december 2026 bij Service; zie [verschillen van Service](../service/verschillen-documentatie-en-code.md).

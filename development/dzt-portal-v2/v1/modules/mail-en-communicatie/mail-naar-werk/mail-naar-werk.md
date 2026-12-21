@@ -12,9 +12,9 @@ Mail naar werk maakt van zakelijke mail werk in het portaal, grotendeels zonder 
 
 ## Afbakening en bestanden
 
-Erbij: de mailronde en Uit mail; de koppelregel; de mailregel in het projectlog en Werk project bij; bijlagen naar Drive; het werkblok (ronde, op zijn klik, leren, dichte dagen) met de gedeelde feestdagen; de uitvoerder van mailacties en Ongedaan; de schrijvers van to-do's; Kleine to-do's in PostgreSQL met de import; de offertewijziging.
+Erbij: de mailronde en Uit mail; de koppelregel; de mailregel in het projectlog en Werk project bij; bijlagen naar Drive; het werkblok (ronde, op zijn klik, leren, dichte dagen) met de gedeelde feestdagen; de uitvoerder van mailacties en Ongedaan; de schrijvers van to-do's; Kleine to-do's in PostgreSQL met de import; het beheerscript `scripts/droogloop-offertewijziging.mjs` (sinds 21 december 2026). De offertewijziging hoort hier alleen bij voor zover de uitvoerder van mailacties hem aanroept (MLN-29).
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de facade-routes en de schermen van DZT Mail (mail-kern); de weging, het plannen van mailacties en de concepten (mail-weging-en-concepten); het projectlog, de projecten en de documenten zelf (Projecten en werk); de routes van Vandaag en de MCP-tools voor to-do's; de agenda-koppeling (`agenda.mjs`); de klantgegevens (Klanten).
+Niet erbij (zie [koppelingen](koppelingen.md)): de facade-routes en de schermen van DZT Mail (mail-kern); de weging, het plannen van mailacties, de concepten en de offertewijziging zelf (`mail/offertewijziging.mjs`: herkennen, voorstellen, uitvoeren en melden; sinds 21 december 2026, MLW-47 tot en met MLW-49) (mail-weging-en-concepten); het projectlog, de projecten en de documenten zelf (Projecten en werk); de routes van Vandaag en de MCP-tools voor to-do's; de agenda-koppeling (`agenda.mjs`); de klantgegevens (Klanten).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -26,10 +26,10 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de facade-routes en de schermen 
 | `mail/planblok.mjs` | Het werkblok: ronde, indeling, slots, leren, op zijn klik, feestdagen | 575 |
 | `mail/notion-todo.mjs` | De uitvoerder van mailacties, Ongedaan, schrijvers van to-do's, de Notion-client | 420 |
 | `mail/todo-db.mjs` | Kleine to-do's in PostgreSQL met de vorm van Notion, de import en de overstap | 159 |
-| `mail/offertewijziging.mjs` | Herkennen, concepten voorstellen, uitvoeren en melden | 257 |
 | `mail/toets-mailronde.mjs` | Toets van de mailronde | 169 |
 | `mail/koppelregel-toets.mjs` | Toets van `kies` en `naamKern` | 39 |
 | `mail/toets-todo-db.mjs` | Toets van Kleine to-do's in PostgreSQL | 108 |
+| `scripts/droogloop-offertewijziging.mjs` | Beheerscript: wat de offertewijziging zou doen voor één klantbericht, alleen lezen; roept `mail/offertewijziging.mjs` en `keurHeropen` aan (MLW-47, MLW-48) | 38 |
 | `server.mjs` | De taken, `maakMailrondeRoutes`, `notionTodo`, het werkblok voor Groei en reiskosten | 2411 (deel) |
 | `werk/scherm.js` | Uit mail; de knop Ongedaan in het projectlog | 5067 (deel) |
 | `mailclient/scherm.js` | Het blok Project in het losse mailvenster | 306 (deel) |
@@ -37,7 +37,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de facade-routes en de schermen 
 | `werk/projectlog.mjs` | De route Ongedaan van het projectlog | 83 (deel) |
 | `migraties/129-mail-planblok.sql` | Kolommen voor het werkblok, `mail_planblok_dag` | 23 |
 | `migraties/600-mail-planblok-beleid.sql` | Beleid `planblok` | 8 |
-| `migraties/606-offertewijziging.sql` | Acties `offertewijziging` en `heropen`, beleid | 18 |
+| `migraties/606-offertewijziging.sql` | Acties `offertewijziging` en `heropen`, beleid `offertewijziging` en `offertetodo`, de soort `offertewijziging` in `kantoor_gemeld`; het deel over de offertewijziging dient ook mail-weging-en-concepten (MLW-47 tot en met MLW-49) | 18 |
 | `migraties/1210-todo.sql` | Tabel `todo`, flag `todo.postgres` | 25 |
 | `migraties/1345-mail-koppelregel.sql` | `mail_koppelregel`, `mail_thread_projects.bron`, beleid | 31 |
 | `migraties/1358-mail-projectlog.sql` | `mail_projectlog`, `mail_projectvoorstel`, kolommen op `project_log`, beleid | 43 |
@@ -46,7 +46,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de facade-routes en de schermen 
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `maakMailrondeRoutes` (`server.mjs:931`); de taken `mail-ronde`, `mail-koppelregel`, `mail-projectlog`, `mail-projectbijlage`, `mail-planblok` (`server.mjs:1864-1894`, `server.mjs:1919-1923`) en `voerActiesUit` in `mail-weging` (`server.mjs:1905`); `notionTodo` (`server.mjs:1719-1721`); het werkblok voor Groei (`server.mjs:1010-1011`) en reiskosten (`server.mjs:1926-1931`); de facade-routes in `mail/routes.mjs:662-667`, `mail/routes.mjs:698-711`, `mail/routes.mjs:737-743`; Uit mail in `werk/scherm.js:1912-1942`.
 
-Gelezen, helemaal: de twaalf bestanden uit de opdracht behalve de drie toetsbestanden; de migraties 129, 600, 606 (regels 1-20), 1210, 1345, 1358, 1359 en 1405. Gelezen, deels: `mail/toets-mailronde.mjs` en `mail/toets-todo-db.mjs` (de koppen en de beweringen die het zoeken opleverde); `mail/koppelregel-toets.mjs` (helemaal); `server.mjs` (925-935, 1005-1013, 1715-1723, 1860-1935, 460-466 en de regels die het zoeken opleverde); `mail/routes.mjs` (655-712, 736-744); `werk/scherm.js` (1895-1942, 2326-2336); `mailclient/scherm.js` (98-143); `werk/projectlog.mjs` (8, 32, 65-72); `mail/acties.mjs` (108-111, 304-305); `achtergrond.mjs` (39-41, 60, 148); `CLAUDE.md` (1282-1290, 1422-1426, 2010-2025, 3606-3630 en de regels die het zoeken opleverde); `docs/voorstel-doorzetten-inplannen.md` (1-5 en de regels over het werkblok); `mail/toets.mjs` en `kantoor/toets-prijsaanvraag.mjs` (de regels die het zoeken opleverde). Niet gelezen: de bestanden die in [open vragen](open-vragen.md) onder Niet onderzocht staan.
+Gelezen, helemaal: de twaalf bestanden uit de opdracht behalve de drie toetsbestanden (daarbij `mail/offertewijziging.mjs`, dat sinds 21 december 2026 bij mail-weging-en-concepten hoort); de migraties 129, 600, 606 (regels 1-20), 1210, 1345, 1358, 1359 en 1405. Gelezen, deels: `mail/toets-mailronde.mjs` en `mail/toets-todo-db.mjs` (de koppen en de beweringen die het zoeken opleverde); `mail/koppelregel-toets.mjs` (helemaal); `server.mjs` (925-935, 1005-1013, 1715-1723, 1860-1935, 460-466 en de regels die het zoeken opleverde); `mail/routes.mjs` (655-712, 736-744); `werk/scherm.js` (1895-1942, 2326-2336); `mailclient/scherm.js` (98-143); `werk/projectlog.mjs` (8, 32, 65-72); `mail/acties.mjs` (108-111, 304-305); `achtergrond.mjs` (39-41, 60, 148); `CLAUDE.md` (1282-1290, 1422-1426, 2010-2025, 3606-3630 en de regels die het zoeken opleverde); `docs/voorstel-doorzetten-inplannen.md` (1-5 en de regels over het werkblok); `mail/toets.mjs` en `kantoor/toets-prijsaanvraag.mjs` (de regels die het zoeken opleverde). Niet gelezen: de bestanden die in [open vragen](open-vragen.md) onder Niet onderzocht staan.
 
 ## Wie mag wat
 
@@ -67,7 +67,7 @@ Welke rechten een rol in productie heeft is `[onbekend]`.
 
 ## Functionaliteiten
 
-Meer dan dertig functionaliteiten, daarom in submappen van `functionaliteiten/`: `mailronde/`, `koppelregel/`, `projectlog-en-bijlagen/`, `werkblok/`, `mailacties-en-todos/` en `offertewijziging/`.
+Meer dan dertig functionaliteiten, daarom in submappen van `functionaliteiten/`: `mailronde/`, `koppelregel/`, `projectlog-en-bijlagen/`, `werkblok/`, `mailacties-en-todos/` en `offertewijziging/`. In `offertewijziging/` staan sinds 21 december 2026 alleen nog de verwijzingen MLN-34 tot en met MLN-36.
 
 | Code | Functionaliteit | Stand in v1 | Bestand |
 |---|---|---|---|
@@ -104,9 +104,9 @@ Meer dan dertig functionaliteiten, daarom in submappen van `functionaliteiten/`:
 | MLN-31 | Een losse todo, een todo uit het gesprek of heropenen | aan (de aanroeper beslist) | [mln-31](functionaliteiten/mailacties-en-todos/mln-31-een-todo-maken-of-heropenen.md) |
 | MLN-32 | Kleine to-do's in PostgreSQL of Notion | flag `todo.postgres` (false) | [mln-32](functionaliteiten/mailacties-en-todos/mln-32-kleine-to-dos-in-postgresql-of-notion.md) |
 | MLN-33 | De import en de overstap van to-do's | aan (opdrachtregel) | [mln-33](functionaliteiten/mailacties-en-todos/mln-33-de-import-en-de-overstap-van-to-dos.md) |
-| MLN-34 | Een offertewijziging herkennen | beleid `offertewijziging` (`schaduw`) | [mln-34](functionaliteiten/offertewijziging/mln-34-een-offertewijziging-herkennen.md) |
-| MLN-35 | De twee concepten voorstellen, met de woordtoets | via MLN-36 | [mln-35](functionaliteiten/offertewijziging/mln-35-de-twee-concepten-voorstellen-met-de-woordtoets.md) |
-| MLN-36 | De offertewijziging uitvoeren en melden | beleid van de actie | [mln-36](functionaliteiten/offertewijziging/mln-36-de-offertewijziging-uitvoeren-en-melden.md) |
+| MLN-34 | Een offertewijziging herkennen | verplaatst naar MLW-47 | [mln-34](functionaliteiten/offertewijziging/mln-34-een-offertewijziging-herkennen.md) |
+| MLN-35 | De twee concepten voorstellen, met de woordtoets | verplaatst naar MLW-48 | [mln-35](functionaliteiten/offertewijziging/mln-35-de-twee-concepten-voorstellen-met-de-woordtoets.md) |
+| MLN-36 | De offertewijziging uitvoeren en melden | verplaatst naar MLW-49 | [mln-36](functionaliteiten/offertewijziging/mln-36-de-offertewijziging-uitvoeren-en-melden.md) |
 
 ## De andere bestanden van deze module
 
@@ -129,10 +129,14 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing (zie de laatste alinea). De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 
 | Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
 |---|---|---|---|
 | `scripts/droogloop-offertewijziging.mjs` | `uitrol-en-bewaking` | 2 | 1 |
+
+**Weg naar een andere module (21 december 2026):** `mail/offertewijziging.mjs` (257 regels) hoort sinds het besluit van Losseny van 21 december 2026 (*"alles klopt"* op het advies van Claude) bij de module mail-weging-en-concepten, omdat het zelf vooral bestanden van die module gebruikt. De beschrijvingen MLN-34, MLN-35 en MLN-36 zijn daar MLW-47, MLW-48 en MLW-49 geworden; hier staat alleen nog een verwijzing. MLN-29 blijft: de uitvoerder van mailacties in `mail/notion-todo.mjs` roept `voerWijzigingUit` aan. Het beheerscript `scripts/droogloop-offertewijziging.mjs` blijft bij deze module. Op 21 december 2026 is `mail/offertewijziging.mjs` opnieuw helemaal gelezen voor de beschrijving in de nieuwe module.
+
+**De tabel onder Afbakening en bestanden (21 december 2026):** `mail/offertewijziging.mjs` staat er niet meer in; het hoort bij mail-weging-en-concepten. `migraties/606-offertewijziging.sql` blijft in de tabel, omdat de migratie niet alleen de offertewijziging dient: ze voegt ook de actie `heropen` toe en het beleid `offertetodo` voor heropenen en Klaar naar Waiting (`migraties/606-offertewijziging.sql:4-5`, `migraties/606-offertewijziging.sql:8-11`). Die tak voert deze module uit (MLN-29, `mail/notion-todo.mjs:211-213`). De migratie staat ook al in de tabel van mail-weging-en-concepten. `scripts/droogloop-offertewijziging.mjs` (38 regels) is aan de tabel toegevoegd, omdat het sinds 21 december 2026 bij deze module hoort. Erbij, Niet erbij en Wie mag wat noemen de offertewijziging zelf niet meer als deel van deze module; de lijst van functionaliteiten zet MLN-34, MLN-35 en MLN-36 op "verplaatst naar MLW-47", "MLW-48" en "MLW-49".

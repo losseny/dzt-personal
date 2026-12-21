@@ -2,7 +2,7 @@
 
 **Module:** [Command](command.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-De bronbestanden van Command (`index.html`, `app.js` voor zijn eigen deel, `jedag.js`, `sw.js`) lezen of schrijven geen tabel in de
+De bronbestanden van Command (`index.html`, `app.js` voor zijn eigen deel, `sw.js`; ook `jedag.js`, dat sinds 21 december 2026 bij vandaag-en-dag hoort) lezen of schrijven geen tabel in de
 database. Alles gaat via routes van andere modules (zie [koppelingen](koppelingen.md)). Wat Command zelf bewaart, staat op het toestel.
 
 ## Op het toestel

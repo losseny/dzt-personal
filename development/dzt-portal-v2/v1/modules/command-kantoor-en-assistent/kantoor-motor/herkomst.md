@@ -33,7 +33,7 @@
 | 22 oktober 2026 | Dennie | gezegd | "t mag context afhankelijk" (doorzetten naar wie niet past) | `kantoor/werkwoord.mjs:173` |
 | 22 oktober 2026 | [onbekend] | waarneming | Lek: sport, reis en privé gingen naar het model; daarna `zakelijkVoorChief` en de kolom `prive` | `kantoor/bronnen.mjs:159-168`; `migraties/514-kantoor-prive.sql:1-2` |
 | 25 oktober 2026 | Dennie | gezegd | Tips van de Strategy board: "je kan deze info ook gebruiken om de Strategy board mij concrete tips te laten geven" en "2/3x per week" | `kantoor/tips.mjs:2-3` |
-| 29 oktober 2026 | [onbekend] | regel | Vraag DZT voor het team; het model antwoordt alleen omdat de drie keuzes nog niet gemaakt waren | `kantoor/vraag.mjs:1-13`; `migraties/1016-vraag.sql:1-3` |
+| 29 oktober 2026 | [onbekend] | regel | Vraag DZT voor het team; het model antwoordt alleen omdat de drie keuzes nog niet gemaakt waren (sinds 21 december 2026 bij de module Assistent en gesprek, ASS-50) | `kantoor/vraag.mjs:1-13`; `migraties/1016-vraag.sql:1-3` |
 | 4 november 2026 | Dennie | besluit | Overstap naar DZT Service: "Ja, ombouwen" | `kantoor/linear.mjs:199-200` |
 | 1 december 2026 | Dennie | gezegd | "ik wil dat alle voorstellen ook uit command gaan ... zo simpel mogelijk" (op het portaal gaat `#kantoor` naar Concepten) | `app.js:112-113` |
 | 3 december 2026 | [onbekend] | besluit | Vraag DZT van oktober uit; de nieuwe Vraag DZT vervangt hem | `migraties/1344-vraagdzt.sql:8`, `migraties/1344-vraagdzt.sql:35`; `CLAUDE.md` (Vraag DZT: eerst regel, dan de eigen index, dan pas AI) |

@@ -22,7 +22,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): het maken van een ticket zelf (`
 | `deel/routes.mjs` | De ontvangst met toestelsleutel en rem (`maakDeel`), de herstart (`deelHerstart`), de ronde (`deelRonde`) en de vijf routes voor de eigenaar (`maakDeelRoutes`) | 141 |
 | `deel/toets.mjs` | Moduletoets | 204 |
 | `migraties/1152-deel.sql` | De tabellen `deel_toestel` en `deelbericht`, bron `deel` op `werkitem`, rechten van de runtime | 31 |
-| `scripts/deel.mjs` | Toestelsleutels maken, intrekken en de stand tonen (ingedeeld bij `uitrol-en-bewaking`, zie hieronder) | 31 |
+| `scripts/deel.mjs` | Toestelsleutels maken, intrekken en de stand tonen | 31 |
 | `server.mjs` | Import, de route `POST /api/deel` vóór de identiteit, het samenvoegen van de routes, de taak `deel` en de herstart | 2411 (deel) |
 | `werk/scherm.js` | Het scherm `#gedeeld`, het kaartje bij Mijn werk, de ontvangst van het Android-deelmenu | 5067 (deel) |
 | `werk/offline.js` | De soort `gedeeld` in de wachtrij van Werk | 448 (deel) |
@@ -37,7 +37,7 @@ Gelezen, deels: `deel/toets.mjs` (de kopregels van de blokken en de meldingen bi
 
 Niet gelezen: `kantoor/motor.mjs` (`vraagClaudeStroom`), `werk/kern.mjs` (`TEAM`), `werk/sw.js`, `dzt-schil.js`, `app.js` (geen verwijzing naar deze module gevonden met zoeken op `gedeeld` en `/api/deel`), de migratie van de schakelaars `werk` en `werk.schrijver`.
 
-`scripts/deel.mjs` staat volgens [indeling.md](../../../aanpak/indeling.md) bij `uitrol-en-bewaking` (`scripts/`). Het script beheert alleen de toestelsleutels van deze module; het staat daarom ook hier als DEL-11.
+`scripts/deel.mjs` beheert alleen de toestelsleutels van deze module en is hier beschreven als DEL-11. Sinds 21 december 2026 hoort het ook in de indeling bij deze module.
 
 ## Wie mag wat
 
@@ -86,7 +86,7 @@ Eén bestand per functionaliteit, in `functionaliteiten/`.
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

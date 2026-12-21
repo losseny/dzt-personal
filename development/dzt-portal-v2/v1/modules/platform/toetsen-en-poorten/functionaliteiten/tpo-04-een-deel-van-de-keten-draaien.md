@@ -10,9 +10,9 @@
 - **Regels:**
   - `--vanaf` met alleen cijfers is een stapnummer; met tekst is het de eerste stap waarvan het commando die tekst bevat. De stappen met een lager nummer vallen weg (`toets-keten.mjs:29`).
   - `--alleen` houdt alleen de stappen over waarvan het commando de tekst bevat (`toets-keten.mjs:30`).
-  - Blijft er geen stap over, dan volgt `✗ geen stap past bij --vanaf/--alleen` met exitcode 1 (`toets-keten.mjs:39`).
+  - Blijft er geen stap over, dan volgt een kruisje (teken U+2717) en dan `geen stap past bij --vanaf/--alleen` met exitcode 1 (`toets-keten.mjs:39`).
   - De stapnummers blijven die van de volle keten (`toets-keten.mjs:28`).
-  - Een run met `--vanaf` of `--alleen` eindigt bij succes met `✓ <n> stap(pen) groen in <duur> (gedeeltelijk: telt niet als keten groen)` en exitcode 0 (`toets-keten.mjs:55-56`).
+  - Een run met `--vanaf` of `--alleen` eindigt bij succes met een vinkje (teken U+2713) en dan `<n> stap(pen) groen in <duur> (gedeeltelijk: telt niet als keten groen)` en exitcode 0 (`toets-keten.mjs:55-56`).
   - De stappen van zo'n run komen wel in het tijdenlog, met `ok` (`toets-keten.mjs:48`). `--hervat` leest die regels later mee (zie [TPO-05](tpo-05-hervatten-op-dezelfde-commit.md)).
 - **Gegevens:** schrijft `logs/toets-tijden.jsonl`.
 - **Toets:** geen toets gevonden.

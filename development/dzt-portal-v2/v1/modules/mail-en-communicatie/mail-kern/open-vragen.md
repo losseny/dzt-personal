@@ -23,7 +23,7 @@
 
 - `docs/mail/` (`IMPLEMENTATIESTATUS.md`, `BEHEER.md`, `werklijst-concept.md`, `werklijst-bouwopdracht.md`, `onderzoek-inbox-13okt.md`, `pakket/`). `CLAUDE.md` is alleen gelezen op regels 418-445.
 - `mail/toets.mjs` regel voor regel (alleen de koppen en zoektreffers), `werklijst-toets.mjs`.
-- De regels van `mail/cc-dagzin.js` na regel 217 behalve 895-1000.
+- De regels van `mail/cc-dagzin.js` na regel 217 behalve 895-1000. Het bestand hoort sinds 21 december 2026 bij mail-weging-en-concepten en is daar beschreven in MLW-46.
 - De bestanden van de andere mailmodules die deze module aanroept: `mail/wachten.mjs`, `mail/planblok.mjs`, `mail/koppelregel.mjs`, `mail/projectvoorstel.mjs`, `mail/concepten.mjs`, `mail/concept-opdracht.mjs`, `mail/stapel.mjs`, `mail/verstuur.mjs`, `mail/verwijder.mjs`, `mail/naar-gmail.mjs`, `mail/notion-todo.mjs`, `mail/stil.mjs`, `mail/acties.mjs`, `mail/weging.mjs`.
 - De gedeelde wachtrij van Command (`synchroniseer`, `metWachtrij`, `app.js:5082-5333`, `app.js:6373`) en de concepten in Command (`app.js:4418-5081`).
 - `scripts/mail.mjs` is gelezen op regels 1-95 en 165-207, niet in de bronnen van deze module.

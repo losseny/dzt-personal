@@ -5,6 +5,8 @@
 | Datum | Wie | Soort | Wat | Bron |
 |---|---|---|---|---|
 | 28 oktober 2026 | `[onbekend]` | regel | Versturen van de bestelling blijft de knop van de eigenaar ("harde grens 28 okt") | `po/po.mjs:13-14` |
+| 29 oktober 2026 | Dennie | gevraagd | *"Kan ik dit allemaal nu in het project kaart dashboard zien?"* (inkoop): het ontstaan van `klanten/inkoop.mjs`. Ook in de [herkomst van Klanten](../../klanten/klanten/herkomst.md), voor het blok op het profiel | `klanten/inkoop.mjs:2`; `CLAUDE.md` regels 1028-1034 |
+| 4 november 2026 | Dennie | besluit | *"Ja, bouw dat"*: de inkoop uit `werkitem` na de overstap (`leesInkoopWerk`). Verhuisd uit de [herkomst van Klanten](../../klanten/klanten/herkomst.md) op 21 december 2026 | `klanten/inkoop.mjs:111-112` |
 | 6 november 2026 | Dennie | gevraagd | *"kan je zorgen dat je die prodcedure wel grotendeels if this than that maakt buiten AI om?"* en op het advies *"Volgens advies"*: PO binnen als regel | `po/po.mjs:1-3`; `migraties/1136-po.sql:1-2` |
 | 11 november 2026 | `[onbekend]` | besluit | Het orderoverzicht: een order is een offerte met akkoord of PO, geen ordertabel, alles afgeleid; alleen de eigenaar | `orders/orders.mjs:2-8`; `migraties/1156-orders.sql:1-3` |
 | 11 november 2026 | Dennie | gevraagd | *"automatisch updaten als we het bestellen en ook detecteren als er een blockade is"*, daarna *"Ja, bouw beide"*: de automatische inkoopstatus en de signalen | `orders/inkoopstatus.mjs:2`; `migraties/1157-orders-inkoopstatus.sql:1-2`; `orders/orders.mjs:13` |

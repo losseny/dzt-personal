@@ -18,7 +18,7 @@
 
 ## Niet onderzocht
 
-- `app.js` buiten de regels in [vandaag-en-dag.md](vandaag-en-dag.md); `jedag.js` (de opening en de voorstellen; module command).
+- `app.js` buiten de regels in [vandaag-en-dag.md](vandaag-en-dag.md). `jedag.js` hoort sinds 21 december 2026 bij deze module en is op die dag helemaal gelezen (VND-60 tot en met VND-67).
 - `kantoor/linear.mjs`, `kantoor/kern.mjs`, `kantoor/bronnen.mjs` (`zakelijkVoorChief`, `leesStand`), `mail/notion-todo.mjs`, `mail/planblok.mjs`, `werk/lezers.mjs`, `werk/signalen.mjs`, `uren.mjs`: alleen als koppeling gebruikt.
 - De binnenkant van `dag/kern.mjs` (behalve de gelezen functies en constanten), `dag/reis.mjs` (de lezers), `dag/voorbereiding.mjs` (behalve `checkVoor`, de SQL en de kop), `dag/denktank.mjs` (`SOORTEN` en de keuring), `dag/agendapunt.mjs` (behalve de kop en de functienamen) en `voorbereiding.mjs` (behalve de kop en de functienamen).
 - Van de toetsbestanden alleen de koppen van de blokken.

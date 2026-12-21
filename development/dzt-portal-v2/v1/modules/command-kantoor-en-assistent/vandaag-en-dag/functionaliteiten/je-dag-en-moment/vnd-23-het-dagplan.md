@@ -5,7 +5,7 @@
 - **Wat:** de getimede items van vandaag op volgorde met hun soort; alleen bij zakelijke items de titel. Een werkblok van DZT Mail draagt zijn zaak (gesprek, todo of stap); een reisblok zegt wat mee moet. Ook eerder vandaag (de laatste afspraak op locatie) en morgen voor de avond.
 - **Stand in v1:** aan (`vandaag/moment.mjs:106-177`).
 - **Wie:** de eigenaar, in het antwoord van `GET /api/moment` (`vandaag/moment.mjs:191`).
-- **Schermen:** Je dag en het startscherm (de opening van Chief in `jedag.js`, module command).
+- **Schermen:** Je dag en het startscherm (de opening van Chief in `jedag.js`; de zinnen van het dagplan maakt [VND-63](../jedag/vnd-63-het-dagplan-en-de-regels-op-locatie.md)).
 - **Routes, functie of taak:** `planVan` (`vandaag/moment.mjs:139`), `zaakUit` (`vandaag/moment.mjs:130`), `morgenVan` (`vandaag/moment.mjs:170`).
 - **Regels:**
   - Zonder titel: sport, privé, vlucht en alles vanaf `PRIVE_VANAF` = 18:00; een afspraak zonder zakelijk kenmerk heet `eigen` (`vandaag/moment.mjs:114`, `vandaag/moment.mjs:143-147`).

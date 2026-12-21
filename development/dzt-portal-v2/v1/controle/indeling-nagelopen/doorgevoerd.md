@@ -121,3 +121,29 @@ Alle twaalf zijn inmiddels beschreven (zie hierboven).
 - `scripts/triage.mjs` (nu bij `service`, beschreven bij `uitrol-en-bewaking` in 1 bestanden)
 - `scripts/vraag.mjs` (nu bij `assistent-en-gesprek`, beschreven bij `uitrol-en-bewaking` in 1 bestanden)
 - `werk/overleg.mjs` (nu bij `service`, beschreven bij `projecten` in 4 bestanden)
+
+## Tweede ronde: vraag 3 tot en met 6 (21 december 2026)
+
+**Besluit Losseny, 21 december 2026:** *"alles klopt"* op het advies van Claude bij vraag 3 tot en met 6. Bij `voorstel-toets.mjs` liet Losseny de keuze aan Claude (*"kies de meest logische"*). Claude koos `mail-weging-en-concepten`, omdat die module de conceptvoorstellen beschrijft en de toets al bij zes functionaliteiten noemde.
+
+**Wat is gedaan:** de toewijzing in `scripts/indeling.py` is aangepast door Claude. De beschrijvingen zijn verwerkt door twee schrijvers (AI-agents, model Opus); elk verplaatst bestand is helemaal gelezen in de kopie op het meetpunt. Volgens vraag 6 is de oude beschrijving weggehaald en staat er alleen een verwijzing; zo'n verwijzing telt niet meer mee als functionaliteit.
+
+| Bestand | Van | Naar | Oud, nu een verwijzing | Nieuw of aangevuld |
+|---|---|---|---|---|
+| `jedag.js` | `command` | `vandaag-en-dag` | CMD-42, CMD-43, CMD-44 | VND-60 tot en met VND-67 (nieuw, map `functionaliteiten/jedag/`) |
+| `kantoor/dashboardkeuze.mjs`, `kantoor/toets-dashboardkeuze.mjs` | `kantoor-hulp` | `home` | KTH-35, KTH-36 | HOM-70, HOM-71 (aangevuld) |
+| `kantoor/vraag.mjs`, `kantoor/dzt-voor-het-team.md` | `kantoor-motor` | `assistent-en-gesprek` | KTM-46 | ASS-50 (nieuw) |
+| `mail/offertewijziging.mjs` | `mail-naar-werk` | `mail-weging-en-concepten` | MLN-34, MLN-35, MLN-36 | MLW-47, MLW-48, MLW-49 (nieuw) |
+| `voorstel-toets.mjs` | `offertes` | `mail-weging-en-concepten` | geen (alleen genoemd in de afbakening en de toetsen) | de toetsen van mail-weging-en-concepten per blok |
+
+`werk/aanvulling.mjs`, `werk/toets-template.mjs` en de drie bestanden van de takenlijst in `vandaag/` zijn gebleven waar ze waren.
+
+### Wat de schrijvers in de code vonden dat niet klopte met de oude beschrijving
+
+- **De knop Vraag Chief op de Je dag-kaart doet niets** (oud CMD-43, nu VND-60 en knelpunt 19 van vandaag-en-dag): op `jedag.js:37` staat een commentaar midden in de aanroep van de knop, waardoor de eigenschappen van de knop, ook `onclick`, geen code zijn. Met `GEEN_CHAT = true` (`app.js:84`) wordt de knop ook niet getekend.
+- **Het dagplan** (oud CMD-34): verschijnt ook na het sporten en alleen op een kantoor-, klant- of trainingsdag (`jedag.js:400-403`), niet alleen in de ochtend.
+- **Toetsen die als onbekend of ontbrekend stonden** blijken er wel te zijn: `kortOpening` in `vandaag/toets-moment.mjs:1146-1157`; het dagplan in `vandaag/toets-moment.mjs:366-921`; `voerWijzigingUit` in `kantoor/toets-prijsaanvraag.mjs:399-426`; de dashboardkeuze zit in de keten (`package.json:18`).
+- **Regelnummers van toetsblokken** in `command/toetsen.md` en `vandaag-en-dag/toetsen.md` en een vindplaats in HOM-70 (`kantoor/dashboardkeuze.mjs:50` is commentaar; de code staat op `:59-62`) zijn rechtgezet.
+- **Het strategiestuk voor Vraag DZT** (oud KTM-46): de eerste regel zegt op het meetpunt `goedgekeurd: ja` (`kantoor/dzt-voor-het-team.md:1`), dus het gaat mee; de toets eist dat (`kantoor/toets-vraag.mjs:13`). Ontbrak ook: de vrager ziet het antwoord van een schaduwvraag nooit (`kantoor/vraag.mjs:144`); de vraag wordt eerst bewaard en daarna beantwoord (`kantoor/vraag.mjs:169`).
+- **De offertewijziging** (oud MLN-35 en MLN-36): het zijn de laatste vier berichten van het gesprek in beide richtingen, niet vier klantberichten (`mail/offertewijziging.mjs:175`, `:201`); de prijsaanvraag moet na het vroegste bericht van het hele gesprek staan en in dezelfde mailbox (`:160`, `:163`); de controle op een open concept gaat per concept in een eigen gesprek (`:243`).
+- **`voorstel-toets.mjs`** laadt geen enkel bestand van offertes (`voorstel-toets.mjs:19-22`); de open vraag daarover bij offertes is daarmee beantwoord.

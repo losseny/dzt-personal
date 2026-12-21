@@ -5,7 +5,7 @@
 ## Voor een mens (Dennie, Losseny)
 
 1. Welke flags staan in productie aan: `mail.weging`, `mail.weging.live`, `mail.concepten`, `mail.concepten.schaduw`, `mail.samenvatting`, `mail.afzender.live`? `docs/mail/IMPLEMENTATIESTATUS.md:148` noemt de weging in schaduw aan; de rest staat in de code op de beginwaarde.
-2. Welke stand heeft elke sleutel van `mail_actie_beleid` in productie?
+2. Welke stand heeft elke sleutel van `mail_actie_beleid` in productie? Daaronder `offertewijziging` (de vraag kwam op 21 december 2026 mee uit mail-naar-werk, met `mail/offertewijziging.mjs`).
 3. Is de push van de stille klantzaak bewust uit (geen sleutels in `server.mjs:2044`) terwijl `cc.push.stil` op true staat?
 4. Telt indelen als een klik voor een AI-concept in Gmail? `CLAUDE.md:2600` noemt dit als besluitenlijst A1 `[alleen documentatie]`.
 5. Zijn de waarden voor afspraakmomenten (een uur, een half uur marge, drie momenten) gekozen? Het commentaar noemt ze een aanname (`mail/concepten-ai.mjs:27`).
@@ -24,7 +24,7 @@
 ## Niet onderzocht
 
 - `gmail.mjs`: de functies van de Gmail-koppeling per persoon die de stapel, Pas aan en Zet in Gmail gebruiken en waar `weigerTweeling` en de vaste handtekening worden toegepast (module mail-kern).
-- `mail/notion-todo.mjs` (de uitvoerder van de mailacties, Ongedaan en het afsluitconcept), `mail/offertewijziging.mjs`, `mail/planblok.mjs` (module mail-naar-werk).
+- `mail/notion-todo.mjs` (de uitvoerder van de mailacties, Ongedaan en het afsluitconcept), `mail/planblok.mjs` (module mail-naar-werk). `mail/offertewijziging.mjs` hoort sinds 21 december 2026 bij deze module en is gelezen (MLW-47 tot en met MLW-49).
 - `mail/regeltabel.mjs`, `mail/regels.mjs`, `mail/werklijst.mjs`, `mailweergave.js` (module mail-kern).
 - `ai-route.mjs`, `privacyfilter.mjs`, `telModel` in `achtergrond.mjs`: de route, het filter en de kostenmeting van de AI-aanroep.
 - `agenda.mjs` (`vrijeMomenten`, de toestemming `verstuur`), `drive.mjs` (`toegang`), `geheimen.mjs`, `push.mjs`, `dag/reis.mjs`, `vandaag/wie.mjs`, `kantoor/prijsaanvraag.mjs`, `inkoop/inkoop.mjs`, `orders/inkoopstatus.mjs`, `ontvangst/ontvangst.mjs`, `payroll/payroll.mjs`.

@@ -25,8 +25,8 @@ De flags zet de eigenaar met `npm run kantoor -- aan|uit motor|meldingen|tips` (
 | `mailteam` | Vaste adressen van de drie mailontvangers voor een taakmail; zetten met `npm run kantoor -- mailteam <naam> <adres>` | `kantoor/motor.mjs:496-506`, `scripts/kantoor.mjs:32-46` |
 | `leads_uitsluiten` | De eigen uitsluitlijst voor leads | `kantoor/leads.mjs:60`, `kantoor/leads.mjs:66-73` |
 | `board_tips` | De dag van de laatste tipsronde, het aantal en de laatste foutcode | `kantoor/tips.mjs:397-402` |
-| `vraag_team` | Beleid van Vraag DZT van oktober: uit, schaduw, aan; begon op schaduw, staat sinds 1344 op uit | `migraties/1016-vraag.sql:21`, `migraties/1344-vraagdzt.sql:35`, `kantoor/vraag.mjs:109` |
-| `UREN_PG` (omgeving) | Gezet: de motor start niet, de lezers worden niet gezet, de tips en Vraag DZT roepen geen model aan | `kantoor/motor.mjs:1189`, `server.mjs:633`, `kantoor/tips.mjs:301`, `kantoor/vraag.mjs:105` |
+| `vraag_team` | Beleid van Vraag DZT van oktober: uit, schaduw, aan; begon op schaduw, staat sinds 1344 op uit (sinds 21 december 2026 bij de module Assistent en gesprek, ASS-50) | `migraties/1016-vraag.sql:21`, `migraties/1344-vraagdzt.sql:35`, `kantoor/vraag.mjs:109` |
+| `UREN_PG` (omgeving) | Gezet: de motor start niet, de lezers worden niet gezet, de tips en Vraag DZT roepen geen model aan (Vraag DZT van oktober hoort sinds 21 december 2026 bij Assistent en gesprek, ASS-50) | `kantoor/motor.mjs:1189`, `server.mjs:633`, `kantoor/tips.mjs:301`, `kantoor/vraag.mjs:105` |
 | `CLAUDE_BIN` (omgeving) | Pad naar de CLI, anders `~/.local/bin/claude` of `claude` | `kantoor/motor.mjs:58-62` |
 | `DZT_STEMMEN` (omgeving) | Map met het stemmodel en de cache | `kantoor/stem.mjs:14` |
 | `kantoor-kennis/<id>.md` (bestand) | De vaste kennis per medewerker, buiten git | `kantoor/motor.mjs:50-56` |
@@ -45,7 +45,7 @@ De flags zet de eigenaar met `npm run kantoor -- aan|uit motor|meldingen|tips` (
 | Board-lid, overleg | 600, 400 tekens | `kantoor/kern.mjs:228` |
 | Zoek uit per dag, zoekopdrachten per onderzoek, onderzoeksvraag, zoekvraag, bevindingen | 10, 8, 400, 300, 1500 | `kantoor/kern.mjs:227`, `kantoor/zoekvraag.mjs:10`, `kantoor/zoekvraag.mjs:82`, `kantoor/motor.mjs:250` |
 | Pogingen per chat, wachten na een fout, kennis, tussenstand | 3, 2 minuten, 4000 tekens, 400 ms | `kantoor/motor.mjs:47` |
-| Tijdslimiet chat, onderzoek, actiepunten, Vraag DZT, tips | 3 min, 6 min, 120 s, 120 s, 4 min | `kantoor/motor.mjs:81`, `kantoor/motor.mjs:150`, `kantoor/routes.mjs:307`, `kantoor/vraag.mjs:106`, `kantoor/tips.mjs:302` |
+| Tijdslimiet chat, onderzoek, actiepunten, Vraag DZT (Vraag DZT van oktober hoort sinds 21 december 2026 bij Assistent en gesprek, ASS-50), tips | 3 min, 6 min, 120 s, 120 s, 4 min | `kantoor/motor.mjs:81`, `kantoor/motor.mjs:150`, `kantoor/routes.mjs:307`, `kantoor/vraag.mjs:106`, `kantoor/tips.mjs:302` |
 | Gesprek getoond | 40 berichten | `kantoor/routes.mjs:26` |
 | Opener vers | 10 minuten | `kantoor/routes.mjs:338` |
 | Laatst genoemde rij, getypt ja of nee | 15 minuten | `kantoor/routes.mjs:175`, `kantoor/routes.mjs:201` |
@@ -59,7 +59,7 @@ De flags zet de eigenaar met `npm run kantoor -- aan|uit motor|meldingen|tips` (
 | Van het bureau gehaald | 12 regels, 14 dagen | `kantoor/kern.mjs:880`, `kantoor/bronnen.mjs:458` |
 | Tips | ma, wo, vr; 07:00 tot 12:00; 3 per ronde; 14 dagen zichtbaar | `kantoor/tips.mjs:29-31`, `kantoor/tips.mjs:416` |
 | Bericht via `npm run kantoor:bericht` (KTM-49) | 1 tot 6000 tekens, na bijknippen | `scripts/kantoor-bericht.mjs:11-12`, `migraties/201-kantoor.sql:14` |
-| Vraag DZT van oktober | 20 per dag, 4 tot 1000 tekens, context 60000 tekens | `kantoor/vraag.mjs:30-31`, `kantoor/vraag.mjs:163` |
+| Vraag DZT van oktober (sinds 21 december 2026 bij de module Assistent en gesprek, ASS-50) | 20 per dag, 4 tot 1000 tekens, context 60000 tekens | `kantoor/vraag.mjs:30-31`, `kantoor/vraag.mjs:163` |
 | Stemdeel | 220 tekens | `kantoor/stem.mjs:37` |
 
 ## Op het toestel

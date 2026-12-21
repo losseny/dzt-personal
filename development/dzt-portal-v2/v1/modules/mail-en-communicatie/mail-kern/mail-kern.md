@@ -12,9 +12,9 @@ Mail-kern is de basis van DZT Mail: mailboxen aanwijzen en met Gmail verbinden, 
 
 ## Afbakening en bestanden
 
-Erbij: de facade `mail/routes.mjs` met alle routes onder `/api/v1/`; de Gmail-sync (`mail/gmail/`, `mail/gmail-dienst.mjs`, `mail/verzonden.mjs`); het pakket (`mail/domain.mjs`, `mail/mail-board.mjs`, `mail/mail-visibility.mjs`); bakken, regels, filter en regeltabel; werk en uren op een gesprek (`mail/werk.mjs`); de werklijst (`mail/werklijst.mjs`); de leesweergave (`mailweergave.js`); het losse venster (`mailclient/`); de tweede Gmail-koppeling (`gmail.mjs`); de datumhulp uit het Command Center (`mail/cc-dagzin.js`, `mail/cc-datum.js`).
+Erbij: de facade `mail/routes.mjs` met alle routes onder `/api/v1/`; de Gmail-sync (`mail/gmail/`, `mail/gmail-dienst.mjs`, `mail/verzonden.mjs`); het pakket (`mail/domain.mjs`, `mail/mail-board.mjs`, `mail/mail-visibility.mjs`); bakken, regels, filter en regeltabel; werk en uren op een gesprek (`mail/werk.mjs`); de werklijst (`mail/werklijst.mjs`); de leesweergave (`mailweergave.js`); het losse venster (`mailclient/`); de tweede Gmail-koppeling (`gmail.mjs`); de datumhulp uit het Command Center (`mail/cc-datum.js`); sinds 21 december 2026 ook de beheerscripts `scripts/mail.mjs` en `scripts/mail-tekstherstel.mjs` en de toets `werklijst-toets.mjs`.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de weging, mailacties, concepten, de conceptenstapel, Verstuur, Verwijder, AI-concepten, Je wacht op en de samenvatting (mail-weging-en-concepten); de mailronde, koppelregel, projectlog, projectbijlage, het planblok en de todo's (mail-naar-werk); de chat en het teambord; Service (`support_bericht` lezen); het versturen van pushmeldingen; de agendakoppeling. Routes van die modules die in de facade staan, zijn hier beschreven voor zover de facade zelf iets doet (MLK-48 tot MLK-51).
+Niet erbij (zie [koppelingen](koppelingen.md)): de weging, mailacties, concepten, de conceptenstapel, Verstuur, Verwijder, AI-concepten, Je wacht op en de samenvatting (mail-weging-en-concepten); de dag uit een zin (`mail/cc-dagzin.js`, sinds 21 december 2026 bij mail-weging-en-concepten, MLW-46); de mailronde, koppelregel, projectlog, projectbijlage, het planblok en de todo's (mail-naar-werk); de chat en het teambord; Service (`support_bericht` lezen); het versturen van pushmeldingen; de agendakoppeling. Routes van die modules die in de facade staan, zijn hier beschreven voor zover de facade zelf iets doet (MLK-48 tot MLK-51).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -34,7 +34,6 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de weging, mailacties, concepten
 | `mail/regeltabel.mjs` | De regeltabel en haar routes | 148 |
 | `mail/werk.mjs` | Project, uren, ticket en Linear op een gesprek | 165 |
 | `mail/werklijst.mjs` | Vangnet, werklijst, werkitems, relaties, Plan in agenda | 740 |
-| `mail/cc-dagzin.js` | Dag uit een zin (gekopieerd uit het CC) | 1362 |
 | `mail/cc-datum.js` | Datumhulp (gekopieerd uit het CC) | 95 |
 | `mailweergave.js` | Berichttekst in stukken, links, de pure regels van de werklijst en de stapel | 598 |
 | `mailclient/mail.html`, `mailclient/scherm.js`, `mailclient/mail.webmanifest` | Het losse venster `/mail` | 56, 306, 15 |
@@ -46,6 +45,8 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de weging, mailacties, concepten
 | `mail/weergave-toets.mjs` | Toets van `mailweergave.js` | 157 |
 | `mail/gmail/toets-prullenbak.mjs` | Toets: concept in de prullenbak | 14 |
 | `scripts/mail-tekstherstel.mjs` | Beheerscript: oude berichten eenmalig tekst en bijlagen herstellen (MLK-55) | 89 |
+| `scripts/mail.mjs` | Beheerscript `npm run mail`: schakelaars en stand van DZT Mail, onder meer Verzonden verder terug (MLK-10) en de handtekening uit Gmail (MLK-53) | 207 |
+| `werklijst-toets.mjs` | Toets van de pure regels van de werklijst in `mailweergave.js`, ook vanuit `toets.mjs:3029` (MLK-34) | 345 |
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:267-268` (portaal), `server.mjs:377-384` (agent), `server.mjs:461-466` (`naKlaar`, `maakMail`), `server.mjs:925` (regeltabel), `server.mjs:1188-1191` (`/mailweergave.js`, `/mail`, `/mail.js`, `/mail.webmanifest`), `server.mjs:1595` (Access voor Verstuur), `server.mjs:1607-1614` (de ingang), `server.mjs:1713-1714` (de twee Gmail-koppelingen), `server.mjs:1840-1856` (`mail-sync`), `server.mjs:1885` (`mail-filter`), `server.mjs:2262-2271` (`handtekening`); `app.js:368` en `app.js:533` (schermen en menu), `app.js:3060-3100` (Regels), `app.js:3319-3502` (lijst, bakken, Je wacht op), `app.js:4079-4416` (gesprek, bord, instellingen), `app.js:5334-5375` (offline), `app.js:5377-6370` (werklijst en relaties); `dzt-schil.js:678-718`, `dzt-schil.js:917` (menu en teller); `mcp-tools.mjs:283-302` (MCP).
 
@@ -53,7 +54,7 @@ Gelezen, helemaal: `mail/routes.mjs`, `mail/domain.mjs`, `mail/mail-board.mjs`, 
 
 Gelezen, deels: `mailweergave.js` (1-205, 420-597 en de functiekoppen); `mail/cc-dagzin.js` (1-217 koppen, 895-1000); `mail/toets.mjs` (1-30 en de koppen van de blokken); `mail/weergave-toets.mjs` (koppen); `server.mjs` (262-275, 370-390, 455-470, 600-615, 995-1002, 1188-1191, 1590-1620, 1664-1670, 1705-1730, 1835-1890, 2255-2275 en zoektreffers); `app.js` (528-536, 3060-3100, 3319-3525, 4079-4418, 5334-5423, 6164-6370 en zoektreffers); `dzt-schil.js` (674-718); `mcp-tools.mjs` (275-302); `hulp.mjs` (18-19, 45); `scripts/mail.mjs` (1-95, 165-207); `CLAUDE.md` (418-445, 1172-1182); `mail/toets.mjs` (3038-3082, voor MLK-55); `dag/routes.mjs` (145-153); de migraties 018, 105, 132, 1041, 1125, 1126 en de regels met de vlaggen en tabellen van deze module.
 
-Niet gelezen: de bestanden van de andere mailmodules (zie [open-vragen](open-vragen.md)), `docs/mail/`, `werklijst-toets.mjs`, de gedeelde wachtrij van Command.
+Niet gelezen: de bestanden van de andere mailmodules (zie [open-vragen](open-vragen.md)), `docs/mail/`, `werklijst-toets.mjs` buiten de kopregels (de kop is op 21 december 2026 gelezen), de gedeelde wachtrij van Command.
 
 ## Wie mag wat
 
@@ -133,7 +134,7 @@ Meer dan dertig functionaliteiten: in `functionaliteiten/` per onderdeel in een 
 | MLK-51 | Werk project bij (projectvoorstel) in de facade | aan, alleen de eigenaar | [mlk-51](functionaliteiten/doorgegeven/mlk-51-werk-project-bij-projectvoorstel-in-de-facade.md) |
 | MLK-52 | De tweede Gmail-koppeling: concepten per persoon | aan na koppelen per persoon | [mlk-52](functionaliteiten/gmail-concepten/mlk-52-de-tweede-gmail-koppeling-concepten-per-persoon.md) |
 | MLK-53 | De handtekening uit Gmail | aan, dagelijks | [mlk-53](functionaliteiten/gmail-concepten/mlk-53-de-handtekening-uit-gmail.md) |
-| MLK-54 | Een dag uit een zin lezen (gedeelde hulp) | aan als bibliotheek | [mlk-54](functionaliteiten/gmail-concepten/mlk-54-een-dag-uit-een-zin-lezen-gedeelde-hulp.md) |
+| MLK-54 | Datumhulp uit het Command Center (gedeelde hulp) | aan als bibliotheek; het deel over `mail/cc-dagzin.js` is verplaatst naar MLW-46 | [mlk-54](functionaliteiten/gmail-concepten/mlk-54-een-dag-uit-een-zin-lezen-gedeelde-hulp.md) |
 | MLK-55 | Oude berichten eenmalig tekst en bijlagen herstellen | aan, op verzoek met het script; stopt als `mail.gmail` uit staat | [mlk-55](functionaliteiten/mailboxen-en-gmail/mlk-55-oude-berichten-eenmalig-tekst-en-bijlagen-herstellen.md) |
 
 ## De andere bestanden van deze module
@@ -156,7 +157,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. Het deel van MLK-54 over `mail/cc-dagzin.js` is weggehaald; de beschrijving staat in MLW-46 (besluit Losseny, 21 december 2026: *"alles klopt"*). De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

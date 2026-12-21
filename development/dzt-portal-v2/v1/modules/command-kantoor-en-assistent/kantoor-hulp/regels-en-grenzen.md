@@ -17,7 +17,7 @@
 
 ## Logs
 
-- Alleen ids en codes, nooit mailtekst, bedragen, de tekst van een melding of het besluit (`kantoor/dossier.mjs:14`, `kantoor/offerte-binnen.mjs:14`, `kantoor/prijsaanvraag.mjs:15`, `kantoor/feedback.mjs:10`, `kantoor/feedback.mjs:287`, `kantoor/dashboardkeuze.mjs:6`, `kantoor/dashboardkeuze.mjs:63`).
+- Alleen ids en codes, nooit mailtekst, bedragen, de tekst van een melding of het besluit (`kantoor/dossier.mjs:14`, `kantoor/offerte-binnen.mjs:14`, `kantoor/prijsaanvraag.mjs:15`, `kantoor/feedback.mjs:10`, `kantoor/feedback.mjs:287`).
 
 ## Audit
 
@@ -27,7 +27,7 @@
 | `offerte.dossier_inkoop` | Verstuurde prijsaanvraag met de hand gekoppeld | `kantoor/dossier.mjs:250` |
 | `kantoor.<soort>`, `kantoor.nee_<soort>` | Ja of Nee op een voorstel in het Kantoor (`offerte`, `prijsaanvraag`, `opvolgconcept`) | `kantoor/routes.mjs:142`, `kantoor/routes.mjs:167` (module kantoor-motor) |
 
-De routes van feedback en de dashboardkeuze schrijven geen audit; alleen een logregel met id en code (`kantoor/feedback.mjs:230`, `kantoor/feedback.mjs:253`, `kantoor/feedback.mjs:287`, `kantoor/feedback.mjs:298`, `kantoor/dashboardkeuze.mjs:63`). `[gecontroleerd]`
+De routes van feedback schrijven geen audit; alleen een logregel met id en code (`kantoor/feedback.mjs:230`, `kantoor/feedback.mjs:253`, `kantoor/feedback.mjs:287`, `kantoor/feedback.mjs:298`). `[gecontroleerd]` De regels van de dashboardkeuze staan sinds 21 december 2026 bij de module home.
 
 ## Eén keer
 
@@ -40,7 +40,7 @@ De routes van feedback en de dashboardkeuze schrijven geen audit; alleen een log
 
 - De melder ziet zijn eigen meldingen zonder de indeling van het model, zonder het besluit van de eigenaar en zonder commit (`kantoor/feedback.mjs:183-190`).
 - De eigenaar ziet alles met naam (`kantoor/feedback.mjs:163-178`). Alleen hij zet de stand (`kantoor/feedback.mjs:261`).
-- De agent nooit (`kantoor/feedback.mjs:93`, `kantoor/dashboardkeuze.mjs:35`).
+- De agent nooit (`kantoor/feedback.mjs:93`).
 
 ## Werkdagen en stille uren
 

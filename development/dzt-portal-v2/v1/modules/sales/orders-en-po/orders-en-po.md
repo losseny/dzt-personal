@@ -12,9 +12,9 @@ De module heeft drie delen. Het orderoverzicht (`orders/`) laat de eigenaar elke
 
 ## Afbakening en bestanden
 
-Erbij: het orderoverzicht en zijn scherm; PO koppelen en project koppelen; de inkooptaken bij akkoord en de knop; de automatische inkoopstatus en Ongedaan; de PO-ronde met PDF lezen, koppelen, quote, factuurvoorstel, bestelvoorstel en todo; inkooporders maken, lezen, intrekken en de PDF; de MCP-tools van orders en inkooporders.
+Erbij: het orderoverzicht en zijn scherm; PO koppelen en project koppelen; de inkooptaken bij akkoord en de knop; de automatische inkoopstatus en Ongedaan; de PO-ronde met PDF lezen, koppelen, quote, factuurvoorstel, bestelvoorstel en todo; inkooporders maken, lezen, intrekken en de PDF; de inkoopwerklijst per project in `klanten/inkoop.mjs`; de MCP-tools van orders en inkooporders.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de offerte zelf en de statuswissel naar akkoord (module `offertes`); Ja en Nee op het factuurvoorstel en de facturen (module `facturen`); Zet in Gmail en de actieronde van de mail (modules `mail-kern` en `mail-weging-en-concepten`); de regel `order_blokkade` (module `regels-en-ketens`); Onderweg, Binnen, licenties en pakbonnen, die functies van deze module gebruiken (module `project-uitvoering`); de inkoopwerklijst van `klanten/inkoop.mjs` (module `klanten`); projecttaken en + Taak (module `projecten`).
+Niet erbij (zie [koppelingen](koppelingen.md)): de offerte zelf en de statuswissel naar akkoord (module `offertes`); Ja en Nee op het factuurvoorstel en de facturen (module `facturen`); Zet in Gmail en de actieronde van de mail (modules `mail-kern` en `mail-weging-en-concepten`); de regel `order_blokkade` (module `regels-en-ketens`); Onderweg, Binnen, licenties en pakbonnen, die functies van deze module gebruiken (module `project-uitvoering`); projecttaken en + Taak (module `projecten`).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -32,6 +32,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de offerte zelf en de statuswiss
 | `inkooporder/scherm.js` | Het scherm `/inkooporder` | 85 |
 | `inkooporder/inkooporder.html` | De pagina `/inkooporder` | 29 |
 | `inkooporder/toets.mjs` | Moduletoets | 159 |
+| `klanten/inkoop.mjs` | De inkoopwerklijst per project uit Linear of `werkitem` (`inkoopRegel`, `orderTabel`), gelezen door de signalen (ORD-04) en de inkoopstatus (ORD-17); beschreven in ORD-04 | 134 |
 | `server.mjs` | Import, routes, portaalsloten, agentlijst, statische paden, de taak `po`, de aanroep voor DZT Regels, de Harvest-lezer | 2411 (deel) |
 | `app.js` | `#orders` in Command, menu, doorsturen naar het portaal | 10624 (deel) |
 | `sales/sales.js` | `#orders` op `/sales` | 185 (deel) |
@@ -55,7 +56,9 @@ Gelezen, helemaal: `orders/orders.mjs`, `orders/inkoopstatus.mjs`, `orders/inkoo
 
 Gelezen, deels: `server.mjs` (250-251, 276-300, 309, 316, 378-393, 925-945, 970, 1228-1239, 1742-1757, 1950-1980, 2280-2290, 2368-2380); `app.js` (110-145, 238-245, 368, 384-395, 536-540, 2526-2528, 3124); `sales/sales.js` (86-87, 148, 155); `dzt-schil.js` (665-675); `mcp-tools.mjs` (57, 320-380); `urenmcp/mcp.mjs` (885-911, 1214-1236); `sales.mjs` (30-31, 335-345); `mail/routes.mjs` (23, 860-880); `mail/acties.mjs` (330-345); `regels/kern.mjs` (123-140); `facturen.mjs` (443-476, alleen de regels met `povoorstel` en `po_order`); `harvest.mjs` (205-220); `volgende/volgende.mjs` (36-45); `salesapp/salesapp.js` (340-350); `portaal/portaal.js` (125-135); de migraties 1261 (1-10), 1331 (58-70), 1020 (135), 1151 (6-9), 1099 (11-13); `CLAUDE.md` (275, 314-322, 405-418, 1711-1716, 1729-1752, 3629-3650, 3797-3830); `docs/handboek/moduleoverzicht.md` (78); de toetsbestanden (de kopregels van de blokken).
 
-Niet gelezen: `klanten/inkoop.mjs`, `werk/kern.mjs`, `werk/spiegel.mjs` buiten regel 19, `kantoor/leveranciers.mjs`, `mail/notion-todo.mjs`, `mail/concepten.mjs`, `docmap/docmap.mjs`, `werk/projectdoc-rapport.mjs`, `factuur_pdf.mjs`, `licentie/licentie.mjs` en `ontvangst/ontvangst.mjs` buiten hun imports (andere modules; alleen de aanroep gelezen); `root-CLAUDE.md` en `mail-toets.md` (buiten de repo).
+Gelezen, helemaal op 21 december 2026: `klanten/inkoop.mjs` (beschreven in ORD-04).
+
+Niet gelezen: `werk/kern.mjs`, `werk/spiegel.mjs` buiten regel 19, `kantoor/leveranciers.mjs`, `mail/notion-todo.mjs`, `mail/concepten.mjs`, `docmap/docmap.mjs`, `werk/projectdoc-rapport.mjs`, `factuur_pdf.mjs`, `licentie/licentie.mjs` en `ontvangst/ontvangst.mjs` buiten hun imports (andere modules; alleen de aanroep gelezen); `root-CLAUDE.md` en `mail-toets.md` (buiten de repo).
 
 ## Wie mag wat
 
@@ -149,7 +152,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

@@ -13,9 +13,9 @@ Service is het ticketsysteem van DZT: tickets en dev-items in de tabel `werkitem
 
 ## Afbakening en bestanden
 
-Erbij: de routes in `werk/routes.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs` en `werk/troubleshoot.mjs`; de rondes in `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/push.mjs`, `werk/stagepool.mjs` en `werk/terugkerend.mjs`; de lezers voor andere modules (`werk/lezers.mjs`, `werk/signalen.mjs`); de taaktemplates (`klus/`) en de triagezeef van Linear (`triage/`); sinds 21 december 2026 ook Vraag update en de overdracht van werk (`werk/overleg.mjs`), de droogloop van de intake (`scripts/intake-droogloop.mjs`) en het beheerscript van de triagezeef (`scripts/triage.mjs`); van `werk/scherm.js` de schermen Mijn werk, Tickets, het ticketdetail, Zoeken, Wie doet wat, het Dev-bord, Cijfers en Beheer; van `app.js` de Linear-triage en het blok Nieuwe klus.
+Erbij: de routes in `werk/routes.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs` en `werk/troubleshoot.mjs`; de rondes in `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/push.mjs`, `werk/stagepool.mjs` en `werk/terugkerend.mjs`; de lezers voor andere modules (`werk/lezers.mjs`, `werk/signalen.mjs`); de taaktemplates (`klus/`) en de triagezeef van Linear (`triage/`); sinds 21 december 2026 ook Vraag update en de overdracht van werk (`werk/overleg.mjs`), de droogloop van de intake (`scripts/intake-droogloop.mjs`), het beheerscript van de triagezeef (`scripts/triage.mjs`) en het beheerscript `scripts/werk.mjs`; van `werk/scherm.js` de schermen Mijn werk, Tickets, het ticketdetail, Zoeken, Wie doet wat, het Dev-bord, Cijfers en Beheer; van `app.js` de Linear-triage en het blok Nieuwe klus.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): projecten en projecttaken (module projecten); het raamwerk van de Werk-schil, offline en de servicewerker (module werk-scherm); de projectdocumentatie (module project-documenten); de klantkaart; Mijn DZT; de securitybot; Vraag DZT; het seizoen; de uren zelf; de Team-MCP; het script `scripts/werk.mjs` (module uitrol-en-bewaking).
+Niet erbij (zie [koppelingen](koppelingen.md)): projecten en projecttaken (module projecten); het raamwerk van de Werk-schil, offline en de servicewerker (module werk-scherm); de projectdocumentatie (module project-documenten); de klantkaart; Mijn DZT; de securitybot; Vraag DZT; het seizoen; de uren zelf; de Team-MCP; sinds 21 december 2026 ook het samenvoegen en de regel tegen dubbele projecten (`werk/dubbel.mjs`), de rol partner (`werk/partner.mjs`) en de toetsen `werk/toets-partner.mjs` en `werk/toets-klantoverzicht.mjs` (module projecten) en het manifest van de Werk-schil (`werk/werk.webmanifest`, module werk-scherm).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -36,22 +36,20 @@ Niet erbij (zie [koppelingen](koppelingen.md)): projecten en projecttaken (modul
 | `werk/push.mjs` | Push bij een ticket op je naam | 58 |
 | `werk/foto.mjs` | Foto's bij een opmerking | 36 |
 | `werk/overleg.mjs` | Vraag update en de overdracht van werk: routes, voorvertoning en de ronde (SVC-61 tot en met SVC-64) | 274 |
-| `werk/partner.mjs` | De rol partner (alleen `isPartnerRol` wordt hier gebruikt) | 18 |
-| `werk/dubbel.mjs` | Projecten en klanten samenvoegen (geen Service) | 116 |
 | `werk/OVERSTAP.md` | De overstap van Linear naar het portaal | 88 |
-| `werk/werk.webmanifest` | Manifest van de Werk-schil met `share_target` | 21 |
 | `klus/templates.mjs` | Nieuwe klus uit een taaktemplate | 115 |
 | `scripts/intake-droogloop.mjs` | De droogloop van de intake over de Linear-intake (SVC-65) | 108 |
 | `scripts/triage.mjs` | Het beheerscript van de triagezeef: schakelaars, stand en droogloop (SVC-60) | 36 |
+| `scripts/werk.mjs` | Het beheerscript `npm run werk`: de schakelaars van Werk, de spiegel, de overstap en terug, de vergelijking met Linear (SVC-56, SVC-58) | 200 |
 | `triage/routes.mjs`, `triage/ronde.mjs`, `triage/triagezeef.mjs`, `triage/bulkmail.mjs` | De triagezeef van Linear-team Service | 16, 119, 195, 232 |
 | `werk/scherm.js` | Schermen van Service en het Dev-bord | 5067 (deel) |
 | `server.mjs` | Host `service.` en `projecten.`, `WERK_PAD`, `STAGIAIR_ROUTES`, de route-aanroepen, het slot op Linear, zeven achtergrondtaken | 2411 (deel) |
 | `app.js` | Linear-triage in Instellingen, Nieuwe klus op de klantpagina | 10624 (deel) |
 | `hulp.mjs` | De module Werk per persoon uit | 87 (deel) |
 | Migraties | `505`, `1020`, `1045`, `1080`, `1091`, `1099`, `1120`, `1121`, `1122`, `1126`, `1127`, `1128`, `1135`, `1137`, `1140`, `1168`, `1169`, `1170`, `1186`, `1222`, `1289`, `1298`, `1319`, `1336`, `1357`, `1370`, `1390`, `1431`, `1456`, `1510` | zie [gegevens.md](gegevens.md) |
-| Toetsen | `werk/toets*.mjs` (14 bestanden uit de opdracht), `klus/toets.mjs`, `triage/toets.mjs` | zie [toetsen.md](toetsen.md) |
+| Toetsen | `werk/toets*.mjs` (12 bestanden: `werk/toets.mjs`, `toets-a`, `toets-b`, `toets-dev`, `toets-escalatie`, `toets-geencontract`, `toets-lezers`, `toets-service`, `toets-stagepool`, `toets-storing`, `toets-template`, `toets-troubleshoot`), `klus/toets.mjs`, `triage/toets.mjs` | zie [toetsen.md](toetsen.md) |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:80`, `server.mjs:93`, `server.mjs:133`, `server.mjs:96-97`, `server.mjs:106`, `server.mjs:112`, `server.mjs:131-135`, `server.mjs:145`, `server.mjs:152` (imports); `server.mjs:243-252` (hosts en `WERK_PAD`); `server.mjs:327-331`, `server.mjs:337` (`STAGIAIR_ROUTES`); `server.mjs:585-587` (lezers); `server.mjs:1040`, `server.mjs:1047`, `server.mjs:1049`, `server.mjs:1053` (routes); `server.mjs:1220-1223` (`STATISCH`); `server.mjs:1337-1339`, `server.mjs:1584`, `server.mjs:1597-1602` (host en manifest); `server.mjs:1715-1716` (slot); `server.mjs:2059`, `server.mjs:2084`, `server.mjs:2136`, `server.mjs:2147`, `server.mjs:2155`, `server.mjs:2160`, `server.mjs:2167`, `server.mjs:2203` (achtergrondtaken); `app.js:3135`, `app.js:8541-8554`, `app.js:8972-8990`.
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:80`, `server.mjs:93`, `server.mjs:133`, `server.mjs:96-97`, `server.mjs:106`, `server.mjs:112`, `server.mjs:131-135`, `server.mjs:145`, `server.mjs:152` (imports); `server.mjs:243-252` (hosts en `WERK_PAD`); `server.mjs:327-331`, `server.mjs:337` (`STAGIAIR_ROUTES`); `server.mjs:585-587` (lezers); `server.mjs:1040`, `server.mjs:1047`, `server.mjs:1049`, `server.mjs:1053` (routes); `server.mjs:1220-1223` (`STATISCH`); `server.mjs:1337-1339`, `server.mjs:1584` (host; het manifest van Werk op `server.mjs:1597-1602` hoort sinds 21 december 2026 bij werk-scherm); `server.mjs:1715-1716` (slot); `server.mjs:2059`, `server.mjs:2084`, `server.mjs:2136`, `server.mjs:2147`, `server.mjs:2155`, `server.mjs:2160`, `server.mjs:2167`, `server.mjs:2203` (achtergrondtaken); `app.js:3135`, `app.js:8541-8554`, `app.js:8972-8990`.
 
 Gelezen, helemaal: `werk/routes.mjs`, `werk/kern.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/escalatie-schakelaar.mjs`, `werk/troubleshoot.mjs`, `werk/uitleg.mjs`, `werk/aanvulling.mjs`, `werk/dubbel.mjs`, `werk/foto.mjs`, `werk/lezers.mjs`, `werk/partner.mjs`, `werk/push.mjs`, `werk/signalen.mjs`, `werk/stagepool.mjs`, `werk/terugkerend.mjs`, `werk/OVERSTAP.md`, `werk/werk.webmanifest`, `klus/templates.mjs`, `klus/toets.mjs`, `triage/routes.mjs`, `triage/ronde.mjs`; op 21 december 2026 ook `werk/overleg.mjs`, `scripts/intake-droogloop.mjs`, `scripts/triage.mjs` en de migratie 1168; de migraties 505, 1020, 1045, 1091, 1099, 1120, 1121, 1122, 1126, 1127, 1128, 1135, 1137, 1140, 1170, 1186, 1289, 1298, 1336, 1357, 1370, 1390, 1431, 1510.
 
@@ -168,13 +166,13 @@ De beginwaarden van de flags komen uit de migraties; de stand in productie is `[
 | Knelpunten | [knelpunten.md](knelpunten.md) |
 | Open vragen en niet onderzocht | [open-vragen.md](open-vragen.md) |
 
-Geen bestand `offline-en-toestellen.md`: offline en de servicewerker van de Werk-schil horen bij de module werk-scherm; de pushtoestellen bij Uren; Service gebruikt alleen `push_toestel.werk` (zie SVC-47).
+Geen bestand `offline-en-toestellen.md`: offline en de servicewerker van de Werk-schil horen bij de module werk-scherm; de pushtoestellen bij Uren; Service gebruikt alleen `push_toestel.werk` (zie SVC-47). Het offline-gedrag van Vraag update staat in [koppelingen](koppelingen.md), in de rij Werk-scherm.
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

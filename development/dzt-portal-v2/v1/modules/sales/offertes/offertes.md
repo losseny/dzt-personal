@@ -26,7 +26,8 @@ Niet erbij (zie [koppelingen](koppelingen.md)): kansen en deals (module `kansen`
 (module `facturen`), de webofferte en Mijn DZT (module `klantportaal`), het offertedossier en de prijsaanvraag (module `kantoor-hulp`),
 Care-contracten (module `care`), projectfases bij akkoord (module `projecten`), de Notion-koppeling en de deallijst
 (`koppeling.mjs`, module `geheimen-en-koppelingen`), Gmail-concepten (`gmail.mjs`, module `mail-kern`) en de MCP-tools (modules
-`assistent-en-gesprek` en `uren-mcp`).
+`assistent-en-gesprek` en `uren-mcp`). De toets van de conceptvoorstellen voor mail (`voorstel-toets.mjs`) hoort sinds 21 december 2026 bij
+de module `mail-weging-en-concepten`.
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -39,6 +40,7 @@ Care-contracten (module `care`), projectfases bij akkoord (module `projecten`), 
 | `offerte_pdf.py` | De offertekit aanroepen en de voorwaarden achter de PDF zetten | 111 |
 | `offertestatus.js` | Statuswissel in het scherm (vragen en serveraanroep) | 53 |
 | `producten.mjs` | Productroutes (`maakProductRoutes`), prijsberekening per product, foto's, leveranciers | 496 |
+| `foto_verklein.py` | Een productfoto of een tekening voor de lange offerte verkleinen tot PNG (OFF-14, OFF-32) | 36 |
 | `producten-notion.mjs` | Catalogus uit Notion naar `product` (geen aanroep meer, zie OFF-36) | 114 |
 | `termijnen.mjs` | Betalingsschema en termijnfacturen | 96 |
 | `rekenaar.js` | Rekensom Care en NERYX voor het scherm | 166 |
@@ -56,7 +58,7 @@ Care-contracten (module `care`), projectfases bij akkoord (module `projecten`), 
 | `app.js` | Scherm Producten, menu, doorsturen naar het portaal | 10624 (deel) |
 | `index.html` | Laadt `rekenaar.js`, `offertestatus.js` en `sales-schermen.js` in Command | 1888 (deel) |
 | Migraties | `001`, `002`, `004`, `005`, `012`, `013`, `014`, `510`, `603`, `604`, `981`, `983`, `985`, `986`, `1000`, `1012`, `1013`, `1158`, `1280`, `1288`, `1294`, `1299`, `1300`, `1586`, `1587` | zie [gegevens](gegevens.md) |
-| Toetsen | `offertestatus-toets.mjs`, `termijnen-toets.mjs`, `rekenaar-toets.mjs`, `voorstel-toets.mjs`, `toets-offerte-uit-mail.mjs`, `toets-offerteimport.mjs`, `sales/toets.mjs`, deel van `toets.mjs` | zie [toetsen](toetsen.md) |
+| Toetsen | `offertestatus-toets.mjs`, `termijnen-toets.mjs`, `rekenaar-toets.mjs`, `toets-offerte-uit-mail.mjs`, `toets-offerteimport.mjs`, `sales/toets.mjs`, deel van `toets.mjs` | zie [toetsen](toetsen.md) |
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:923-924` (`maakSalesRoutes`), `server.mjs:945`
 (`maakProductRoutes`), `server.mjs:280-309` en `server.mjs:310-315` (sloten op het portaal), `server.mjs:1116` (`ZONDER_BON`),
@@ -171,7 +173,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 
@@ -181,3 +183,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | `scripts/offerte-versie-samenvoegen.mjs` | `uitrol-en-bewaking` | 0 | 1 |
 
 Beschreven op 21 december 2026 in OFF-40.
+
+**Weg naar een andere module (21 december 2026):** `voorstel-toets.mjs` (229 regels) hoort sinds het besluit van Losseny van 21 december 2026 bij de module mail-weging-en-concepten (*"alles klopt"* op het advies van Claude; bij dit bestand liet Losseny de keuze aan Claude: *"kies de meest logische"*). Het toetst de conceptvoorstellen voor mail, die mail-weging-en-concepten beschrijft; de beschrijving staat in [toetsen van mail-weging-en-concepten](../../mail-en-communicatie/mail-weging-en-concepten/toetsen.md). Deze module had er geen functionaliteit over; alleen de vermelding in de bestandentabel en in [toetsen](toetsen.md) is weggehaald. Het bestand is op 21 december 2026 helemaal gelezen: het laadt geen bestand van deze module (`voorstel-toets.mjs:19-22`, `voorstel-toets.mjs:191`, `voorstel-toets.mjs:196`). Eén gesprek in de toets heeft een offerte als onderwerp, maar wordt als gewone mail behandeld (`voorstel-toets.mjs:169-172`).

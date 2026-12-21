@@ -12,9 +12,9 @@ Deze module is geen scherm voor het team maar de manier waarop aan het portaal w
 
 ## Afbakening en bestanden
 
-Erbij: `AGENTS.md`, `CLAUDE.md` als geheel en als overzicht, de map `docs/` als overzicht, de regels en de twee routes van de publicatieroute (`codex/`), de routes en het schrijven van release notes (`releases/`), de migraties 1199 en 1506.
+Erbij: `AGENTS.md`, `CLAUDE.md` als geheel en als overzicht, de map `docs/` als overzicht, de regels en de twee routes van de publicatieroute (`codex/`), het script `scripts/codex.mjs` dat de stappen van de publicatieroute uitvoert, de routes en het schrijven van release notes (`releases/`), de migraties 1199 en 1506.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): het script `scripts/codex.mjs` dat de stappen van de publicatieroute uitvoert en het productieslot (uitrol-en-bewaking); het scherm Feedback in het portaal (home); het inboxpaneel waar het venster Wat is er nieuw in staat (zoeken-en-inbox); de feedbackronde en de voortgang van een melding (kantoor-hulp); de tool `wat_is_nieuw` (uren-mcp); de toetsketen (toetsen-en-poorten); de inhoud van de secties van `CLAUDE.md` en van de documenten in `docs/` over andere modules. Omdat de stappen van de publicatieroute zonder het script niet te beschrijven zijn, staan ze hier als functionaliteit met de vindplaats in `scripts/codex.mjs` en de naam van de module erbij.
+Niet erbij (zie [koppelingen](koppelingen.md)): het productieslot (uitrol-en-bewaking); het scherm Feedback in het portaal (home); het inboxpaneel waar het venster Wat is er nieuw in staat (zoeken-en-inbox); de feedbackronde en de voortgang van een melding (kantoor-hulp); de tool `wat_is_nieuw` (uren-mcp); de toetsketen (toetsen-en-poorten); de inhoud van de secties van `CLAUDE.md` en van de documenten in `docs/` over andere modules.
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -29,7 +29,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): het script `scripts/codex.mjs` d
 | `migraties/1199-releases.sql` | `release`, `release_gezien`, `feedback.uitvoer_op`, rechten | 38 |
 | `migraties/terug/1199-releases.sql` | De terugmigratie van 1199 | 5 |
 | `migraties/1506-codex-publicatie.sql` | `codex_publicatie`, de vlag `codex.publicatie`, rechten | 25 |
-| `scripts/codex.mjs` | De opdrachten `aanvraag`, `review`, `publiceer`, `terug`, `aan`, `uit` en `stand` (module uitrol-en-bewaking) | 106 |
+| `scripts/codex.mjs` | De opdrachten `aanvraag`, `review`, `publiceer`, `terug`, `aan`, `uit` en `stand` | 106 |
 | `server.mjs` | De twee routefabrieken inhangen, de paden per host en rol, `ik.access`, `ZONDER_BON` | 2411 (deel) |
 | `portaal/portaal.js` | Het blok Codex wil publiceren in het scherm Feedback | 2827 (deel) |
 | `inbox/inbox.js` | Het venster Wat is er nieuw en de versieknop | 431 (deel) |
@@ -118,7 +118,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

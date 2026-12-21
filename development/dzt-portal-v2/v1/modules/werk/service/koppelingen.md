@@ -12,7 +12,7 @@
 | Inbox | `inbox_meld` en `inbox_naam` voor Vraag update en de overdracht (soort `update`) | `werk/overleg.mjs:124`, `werk/overleg.mjs:175`, `werk/overleg.mjs:216` |
 | Projecten | Vul aan met AI (`werk/aanvulling.mjs`): Service gebruikt alleen `verbodenVan` en `maskeer` | `werk/routes.mjs:18`, `werk/uitleg.mjs:7`, `werk/troubleshoot.mjs:26` |
 | Projecten | `isPartnerRol` (geen melding geen contract voor een partner) | `werk/routes.mjs:19`, `werk/routes.mjs:313` |
-| Werk-scherm | De Werk-schil: router, menu, offline, servicewerker; de Service-schermen staan erin | `werk/scherm.js:4947-5067` |
+| Werk-scherm | De Werk-schil: router, menu, offline, servicewerker; de Service-schermen staan erin. Offline: de open updatevragen (`GET /api/werkupdates`, SVC-62) staan in de lijst die altijd bewaard mag worden; Vraag update en de overdracht staan niet in de wachtrij en vragen dus verbinding (dit stond tot 21 december 2026 bij Projecten) | `werk/scherm.js:4947-5067`, `werk/offline.js:29-35`, `werk/offline.js:40` |
 | Project-documenten | `projectdoc` voor In het kort, storingen en Troubleshoot | `werk/routes.mjs:370-385`, `werk/storing.mjs:101-126`, `werk/troubleshoot.mjs:171` |
 | Mail-kern | De Gmail-sync vult `support_bericht`; `supportConcept` en `supportConceptBestaat` voor het antwoordconcept; `AUTOMATISCH` voor automatische antwoorden; `bouwBericht` en `handtekeningVan` | `werk/support.mjs:21`, `werk/support.mjs:23`, `werk/support.mjs:310`, `werk/support.mjs:318` |
 | Mail-kern | `vraagClaudeCli` als model voor Leg uit en Troubleshoot | `werk/routes.mjs:114`, `werk/troubleshoot.mjs:139` |

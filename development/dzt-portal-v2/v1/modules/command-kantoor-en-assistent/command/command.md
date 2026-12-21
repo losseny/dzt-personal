@@ -12,7 +12,8 @@ hoofdmap. Elke functionaliteit heeft één regel Zekerheid; wijkt een losse bewe
 Command (eerder DZT Uren, sinds 14 oktober 2026 DZT Command) is de pagina op `/` van `app.dztechnologies.dev` (en het oude adres
 `uren.dztechnologies.dev`) met een eigen menu, een router op het adres (`#naam/arg`), een lokale kopie met wachtrij voor werken zonder
 verbinding en een servicewerker voor de schil en push (`index.html`, `app.js`, `sw.js`). De eigenaar begint op het startscherm Open
-(`#vandaag`) met voorstellen, een momentkaart per moment van de dag en een autostand onderweg; de logica daarvan staat in `jedag.js`.
+(`#vandaag`) met voorstellen, een momentkaart per moment van de dag en een autostand onderweg; de logica daarvan staat in `jedag.js`
+(sinds 21 december 2026 module vandaag-en-dag).
 Sinds 19 december 2026 stuurt Command elk scherm met een eigen plek naar het portaal (`portal.dztechnologies.dev`) en draait de rest daar
 als module op `/command`, alleen voor de eigenaar (`app.js:109-160`, `server.mjs:1587`). Bijna alle schermen in `app.js` horen bij een
 andere module; deze module beschrijft het geraamte.
@@ -22,20 +23,20 @@ andere module; deze module beschrijft het geraamte.
 Erbij: de pagina en haar opbouw, het menu en de tellers, de router en de standaardschermen, Alles, Hulp, de vensters, het thema,
 Instellingen als raamwerk met de tabbladen Persoonlijk en Schakelaars, uitloggen, het doorsturen naar het portaal, de verzoeklaag `api()`,
 de lokale kopie, de wachtrij, synchroniseren, klaarzetten, de netbalk, de start, de servicewerker (schil, push, delen) en het startscherm
-van de eigenaar met alles uit `jedag.js`. Sinds 21 december 2026 ook het manifest voor het beginscherm (`manifest.json`).
+van de eigenaar: het tekenen en afhandelen in `app.js`. Sinds 21 december 2026 ook het manifest voor het beginscherm (`manifest.json`).
 
 Niet erbij: de inhoud van de schermen in `app.js` (zie de tabel hieronder en [koppelingen](koppelingen.md)), het gedeelde menu en de
 helpers `h`, `vul` en `toast` (`dzt-schil.js`, module schil), de routes op de server
-(andere modules), het gesprek met Chief en het scherm-kanaal (module assistent-en-gesprek), Open als lijst (module vandaag-en-dag).
+(andere modules), het gesprek met Chief en het scherm-kanaal (module assistent-en-gesprek), Open als lijst (module vandaag-en-dag),
+de rekenregels van het startscherm in `jedag.js` (sinds 21 december 2026 module vandaag-en-dag; Command laadt het in `index.html:1877`);
+de toets van de werklijst-logica in `mailweergave.js`, `werklijst-toets.mjs` (sinds 21 december 2026 module mail-kern).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
 | `index.html` | De pagina: kop, zijbalk, lade, onderbalk, vensters, alle opmaak van Command en de volgorde van de scripts | 1888 |
 | `app.js` | Geraamte van Command plus de schermen van bijna elke module | 10624 (deel) |
-| `jedag.js` | Pure logica van het startscherm: voorstellen, opening per moment, autostand, Flitsmeister, spraak | 855 |
 | `sw.js` | Servicewerker: schil zonder verbinding, push, delen naar Content | 132 |
 | `manifest.json` | Manifest voor het beginscherm: naam, startadres, kleuren en iconen | 31 |
-| `werklijst-toets.mjs` | Toets van de werklijst-logica in `mailweergave.js`; hoort bij module mail-kern (zie onder) | 345 |
 | `server.mjs` | `STATISCH` voor `/`, `/app.js`, `/jedag.js`, `/sw.js`, `/manifest.json` en de iconen; `/command` op het portaal; de sloten | 2411 (deel) |
 | `toets.mjs` | De toetsen van `sw.js`, `api()`, het manifest en de scriptvolgorde | 3108 (deel) |
 
@@ -43,8 +44,8 @@ Routes, taken en schermen van deze module in gedeelde bestanden: geen eigen rout
 `server.mjs:1257-1258`, `server.mjs:1404`, `server.mjs:1550`, `server.mjs:1587` (Command op het portaal), `server.mjs:1589` (stagiair).
 Geen achtergrondtaak.
 
-Gelezen, helemaal: `jedag.js`, `sw.js`, `manifest.json`, `app.js:1-660`, `app.js:3120-3200`, `app.js:5080-5390`, `app.js:6370-6520`, `app.js:6955-7660`;
-de koppen van `index.html` (regels 1-5, de commentaarregels van de opmaak, 1849-1888); van `werklijst-toets.mjs` de kop en de
+Gelezen, helemaal: `jedag.js` (voor 21 december 2026; nu module vandaag-en-dag), `sw.js`, `manifest.json`, `app.js:1-660`, `app.js:3120-3200`, `app.js:5080-5390`, `app.js:6370-6520`, `app.js:6955-7660`;
+de koppen van `index.html` (regels 1-5, de commentaarregels van de opmaak, 1849-1888); van `werklijst-toets.mjs` (nu module mail-kern) de kop en de
 blokkoppen. Gelezen, deels: `app.js:3918-4002` (scherm-kanaal), de definities van alle schermfuncties in `app.js` (alleen de regel waar
 ze beginnen); `server.mjs:268`, `1185-1215`, `1250-1300`, `1330-1360`, `1393-1420`, `1528-1534`, `1550`, `1584-1606`; `toets.mjs:2560-2675`, `2988-3040`;
 `vandaag/toets.mjs` (de blokkoppen 497, 1000, 1300, 1450, 1503, 1583); `portaal/toets.mjs:36-42`; `CLAUDE.md:577-608`, `997-1004`,
@@ -159,9 +160,9 @@ Meer dan dertig: daarom in vijf groepen in `functionaliteiten/`: `opbouw-en-navi
 | CMD-39 | Volg mijn rit | aan | [cmd-39](functionaliteiten/startscherm/cmd-39-volg-mijn-rit.md) |
 | CMD-40 | Naar huis | aan | [cmd-40](functionaliteiten/startscherm/cmd-40-naar-huis.md) |
 | CMD-41 | Flitsmeister bij vertrek | aan, alleen Android | [cmd-41](functionaliteiten/startscherm/cmd-41-flitsmeister-bij-vertrek.md) |
-| CMD-42 | De korte opening op Je dag | aan (gebruikt door Je dag in vandaag-en-dag) | [cmd-42](functionaliteiten/startscherm/cmd-42-de-korte-opening.md) |
-| CMD-43 | Je dag-kaart: samenvatting, Let op en Misschien vergeten | niet in beeld | [cmd-43](functionaliteiten/startscherm/cmd-43-je-dag-kaart.md) |
-| CMD-44 | Spraak verbeteren | aan (gebruikt door de microfoon van het Kantoor) | [cmd-44](functionaliteiten/startscherm/cmd-44-spraak-verbeteren.md) |
+| CMD-42 | De korte opening op Je dag | verplaatst naar VND-66 | [cmd-42](functionaliteiten/startscherm/cmd-42-de-korte-opening.md) |
+| CMD-43 | Je dag-kaart: samenvatting, Let op en Misschien vergeten | verplaatst naar VND-60 | [cmd-43](functionaliteiten/startscherm/cmd-43-je-dag-kaart.md) |
+| CMD-44 | Spraak verbeteren | verplaatst naar VND-67 | [cmd-44](functionaliteiten/startscherm/cmd-44-spraak-verbeteren.md) |
 | CMD-45 | Het gesprek op het startscherm filteren | uit beeld (`GEEN_CHAT`) | [cmd-45](functionaliteiten/startscherm/cmd-45-het-gesprek-op-het-startscherm-filteren.md) |
 | CMD-46 | Command op het beginscherm van het toestel | aan | [cmd-46](functionaliteiten/opbouw-en-navigatie/cmd-46-command-op-het-beginscherm-van-het-toestel.md) |
 
@@ -187,7 +188,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 
@@ -202,3 +203,5 @@ Beschreven op 21 december 2026 in CMD-46.
 | Bestand | Ging naar | Genoemd in deze module | Genoemd in de nieuwe module |
 |---|---|---|---|
 | `werklijst-toets.mjs` | `mail-kern` | 0 | 1 |
+
+**`jedag.js` naar vandaag-en-dag:** besluit Losseny, 21 december 2026 (*"alles klopt"* op het advies van Claude): `jedag.js` gaat van deze module naar de module vandaag-en-dag. Het bestand wordt gebruikt door Command (`app.js`, `index.html`, `sw.js`) en door de server van vandaag-en-dag (`vandaag/moment.mjs`, `vandaag/open.mjs`); de toetsen staan in `vandaag/`. De toewijzing in `scripts/indeling.py` is aangepast. CMD-42, CMD-43 en CMD-44 gingen alleen over `jedag.js`: hun oude beschrijving is weggehaald en ze verwijzen nu naar VND-66, VND-60 en VND-67. CMD-30 tot en met CMD-41 en CMD-45 beschrijven het startscherm van Command, dat `jedag.js` gebruikt; ze blijven staan en verwijzen naar de beschrijving in vandaag-en-dag (VND-61 tot en met VND-65). CMD-01 noemt dat Command het bestand laadt.

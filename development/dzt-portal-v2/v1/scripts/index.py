@@ -26,6 +26,7 @@ def kort(s):
 
 rijen = defaultdict(lambda: defaultdict(list))
 zonder = []
+verplaatst = []
 for r, ds, fs in os.walk(MOD):
     if "/functionaliteiten" not in r.replace(os.sep, "/"):
         continue
@@ -39,6 +40,10 @@ for r, ds, fs in os.walk(MOD):
         dom, mod = rel.split("/")[:2]
         if not k:
             zonder.append(rel)
+            continue
+        if "**Verplaatst" in t and "- **Wat:**" not in t:
+            # Alleen nog een verwijzing na een verplaatsing (besluit Losseny, 21 december 2026): telt niet mee.
+            verplaatst.append((k.group(1), int(k.group(2)), k.group(3).strip(), rel))
             continue
         s = STAND.search(t)
         rijen[dom][mod].append((k.group(1), int(k.group(2)), k.group(3).strip(), kort(s.group(1)) if s else "[onbekend]", rel))
@@ -71,6 +76,9 @@ for dom in sorted(rijen):
             d += f"| [{code}-{nr:02d}](../modules/{rel}) | {naam} | {stand} |\n"
     schrijf(f"{dom}.md", d)
 uit += f"\nTotaal: **{totaal}** functionaliteiten in {sum(len(v) for v in rijen.values())} modules.\n"
+if verplaatst:
+    uit += "\n## Verplaatst\n\nDeze functionaliteiten zijn na een verplaatsing in de indeling alleen nog een verwijzing naar de nieuwe plek; ze tellen niet mee.\n\n| Code | Functionaliteit | Bestand |\n|---|---|---|\n"
+    uit += "".join(f"| {c}-{n:02d} | {naam} | [{rel}](../modules/{rel}) |\n" for c, n, naam, rel in sorted(verplaatst))
 if zonder:
     uit += "\n## Bestanden in `functionaliteiten/` zonder kop in de vorm `# CODE-NN naam`\n\n" + "".join(f"- `{z}`\n" for z in zonder)
 schrijf("index.md", uit)

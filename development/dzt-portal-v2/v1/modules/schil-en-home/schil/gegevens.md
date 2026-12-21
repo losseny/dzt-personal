@@ -2,7 +2,7 @@
 
 **Module:** [Schil](schil.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-De schil zelf (`dzt-schil.js`, `schilwerker.js`, `dzt-app.css`, `manifest.json`, `iconen/`) heeft geen tabellen: wat hij bewaart staat op het toestel (zie [flags en instellingen](flags-en-instellingen.md) en [offline en toestellen](offline-en-toestellen.md)). De tabellen hieronder zijn van het onderdeel huisstijl.
+De schil zelf (`dzt-schil.js`, `schilwerker.js`, `dzt-app.css`, `iconen/`) heeft geen tabellen: wat hij bewaart staat op het toestel (zie [flags en instellingen](flags-en-instellingen.md) en [offline en toestellen](offline-en-toestellen.md)). De tabellen hieronder zijn van het onderdeel huisstijl.
 
 | Tabel | Wat erin staat | Gemaakt in (migratie) | Gelezen of geschreven door |
 |---|---|---|---|

@@ -33,7 +33,7 @@ De bron is vrijwel steeds een commentaar in de code. `CLAUDE.md` heeft geen eige
 | 26 november 2026 | Dennie | gevraagd | "maak even 1 settings page in portal waar alles wat je kan instellen samen komt" | `portaal/portaal.js:1857` |
 | 30 november 2026 | Dennie | besluit | "maak maar als nieuwe skin eroverheen maar wel met de optie om te schakelen tussen de skins, nieuw en oud": eerst alleen de eigenaar | `portaal/portaal.js:472-474` |
 | 30 november 2026 | Dennie | gezegd | "kleur kaart urgentie / type taak ... of miss urgentie met aantal sterren"; hij koos de balk met wachtdagen | `portaal/portaal.js:351-352` |
-| 30 november 2026 | Dennie | gevraagd | Kies je dashboard: "... dat mensen via het portaal kunnen kiezen welk interface ze het mooiste vinden ... meerdere keuzes"; op de vraag waar: "In het portaal" | `migraties/1326-dashboardkeuze.sql:1-3` |
+| 30 november 2026 | Dennie | gevraagd | Kies je dashboard: "... dat mensen via het portaal kunnen kiezen welk interface ze het mooiste vinden ... meerdere keuzes"; op de vraag waar: "In het portaal" | `migraties/1326-dashboardkeuze.sql:1-3`, `kantoor/dashboardkeuze.mjs:2-3` |
 | 30 november 2026 | Dennie | gezegd | "een aanwezigheids switch ... in de portal" | `portaal/portaal.js:1211` |
 | 1 december 2026 | Dennie | gezegd | "Het vandaag te doen weg halen mag wat smoother. Misschien gewoon verwerken in de interface en daarna gebundeld op de achtergrond verwerken?" | `portaal/portaal.js:1044-1045` |
 | 1 december 2026 | Dennie | gezegd | "ik wil dat alle voorstellen ook uit command gaan. En in de portal"; "Ik zie nog steeds open in command" | `portaal/portaal.js:1947`, `portaal/portaal.js:1054` |

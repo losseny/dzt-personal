@@ -3,7 +3,7 @@
 **Module:** [Command](command.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Het scherm toont, de server beslist.** `app.js` vraagt en toont; elke regel over rechten, bedragen of uren ligt op de server
-  (`app.js:2`). `jedag.js` is puur: geen model, alleen bestaande bronnen; een bron die ontbreekt laat zijn regel weg (`jedag.js:176-183`).
+  (`app.js:2`). `jedag.js` (module vandaag-en-dag sinds 21 december 2026) is puur: geen model, alleen bestaande bronnen; een bron die ontbreekt laat zijn regel weg (`jedag.js:176-183`).
 - **Geen HTML uit data.** Alles via `h()`; `innerHTML` alleen voor vaste SVG's (`app.js:1`, `app.js:53`, `app.js:59`, `app.js:7261`,
   `app.js:7277`).
 - **Idempotentie.** Elke `POST` krijgt een `idempotency-key` (behalve `/api/fit`); de wachtrij verstuurt opnieuw met dezelfde sleutel

@@ -11,7 +11,7 @@ Wat de module altijd afdwingt of nooit doet, los van één functionaliteit.
 - **Eén tegelijk, op vier plekken.** De volle keten per computer (`toets-slot.mjs:13-26`); het aanmaken van het cluster (`toetsdb.mjs:41-51`); het bouwen van het sjabloon (`toetsdb.mjs:73`); het terugzetten naar fase 1 in de hoofdtoets (`toets.mjs:41-42`).
 - **Opruimen ook na een fout.** De toetsdatabase gaat weg bij het einde van het proces en bij een signaal (`toetsdb.mjs:124-125`); wat blijft liggen gaat weg na 3 uur bij een volgende run (`toetsdb.mjs:105-108`). Het toetsslot gaat terug bij het einde en bij een signaal (`toets-slot.mjs:40-41`).
 - **Rood stopt.** De keten stopt bij de eerste rode stap (`toets-keten.mjs:49-52`). De poorten stoppen met exitcode 1 (`bouwpoort.mjs:85`, `sql-poort.mjs:127`).
-- **Groen is een letterlijke regel.** Alleen een run zonder `--vanaf` en `--alleen` kan `✓ keten groen` zeggen (`toets-keten.mjs:55-57`).
+- **Groen is een letterlijke regel.** Alleen een run zonder `--vanaf` en `--alleen` kan een vinkje (teken U+2713) en dan `keten groen` zeggen (`toets-keten.mjs:55-57`).
 - **Poorten lezen, ze voeren niets uit.** De bouwpoort en de SQL-poort lezen bestanden en de uitvoer van `git ls-files`; ze maken geen verbinding met een database (`bouwpoort.mjs:10-12`, `sql-poort.mjs:10-12`).
 - **Poorten zijn een ratel.** Beide vergelijken een telling met een nulmeting in een JSON-bestand; meer dan de nulmeting is rood, minder niet (`bouwpoort.mjs:77-78`, `sql-poort.mjs:122`). De nulmeting gaat niet vanzelf omlaag.
 - **Nieuwe bestanden tellen mee.** Beide poorten nemen ook bestanden die nog niet zijn gecommit (`--others`) en slaan over wat `.gitignore` uitsluit (`--exclude-standard`) (`bouwpoort.mjs:67`, `sql-poort.mjs:85-86`).

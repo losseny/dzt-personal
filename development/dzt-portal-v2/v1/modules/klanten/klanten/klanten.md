@@ -15,7 +15,7 @@ De module Klanten laat zien wie een klant is en wat er met hem loopt. Er zijn tw
 
 Erbij: het overzicht en profiel in Command; de klantkaart, de lijst en de feiten voor het team; het lezen van klantgegevens uit Notion of PostgreSQL en de herkenning van mail en afspraken per klant; profiel, contactpersonen en technisch contact bewaren; een klant aanmaken, wijzigen en samenvoegen; rapporten (`klant_document`) met zicht en bewerken als webpagina; de inkoop en de klantreis op het profiel; Nieuwe klant?; de overstap van het CRM naar PostgreSQL.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): Mijn DZT en het klantportaal (Klantportaal), Care-contracten, de Care-reis en het Care-rapport (Care), het klantdossier en notities (Notities), projecten, projecttaken, `projectStanden` en samenvoegen in `werk/dubbel.mjs` (Projecten), tickets en de escalatieklok (Service), kansen en offertes (Kansen, Offertes), facturen (Facturen), de koppeling met Notion in `koppeling.mjs` (Geheimen en koppelingen), de teamkoppeling (Uren-MCP) en de lokale koppeling (Assistent en gesprek).
+Niet erbij (zie [koppelingen](koppelingen.md)): Mijn DZT en het klantportaal (Klantportaal), Care-contracten, de Care-reis en het Care-rapport (Care), het klantdossier en notities (Notities), projecten, projecttaken, `projectStanden` en samenvoegen in `werk/dubbel.mjs` (Projecten), de functies in `klanten/inkoop.mjs` die de inkoop per project lezen (sinds 21 december 2026 Orders en PO; het profiel roept ze aan, zie KLA-07), tickets en de escalatieklok (Service), kansen en offertes (Kansen, Offertes), facturen (Facturen), de koppeling met Notion in `koppeling.mjs` (Geheimen en koppelingen), de teamkoppeling (Uren-MCP) en de lokale koppeling (Assistent en gesprek).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -25,7 +25,6 @@ Niet erbij (zie [koppelingen](koppelingen.md)): Mijn DZT en het klantportaal (Kl
 | `klanten/crm-db.mjs` | Klantgegevens lezen uit PostgreSQL; import uit het Notion-archief; verhuizen naar één klantrecord (scripts) | 151 |
 | `klanten/crm-schrijf.mjs` | Profiel en contactpersonen keuren en bewaren | 144 |
 | `klanten/documenten.mjs` | Rapporten: lezen, toevoegen, PDF, verwijderen; zicht | 93 |
-| `klanten/inkoop.mjs` | Inkoop per project uit Linear of `werkitem` | 134 |
 | `klanten/reis.mjs` | De klantreis | 79 |
 | `klanten/logo.mjs` | Het logo veilig ophalen | 104 |
 | `klanten/feiten.mjs` | De tekst van de klantfeiten en `compact` | 48 |
@@ -91,7 +90,7 @@ Eén bestand per functionaliteit, in zes groepen in `functionaliteiten/`: `comma
 | KLA-04 | Klantlogo | aan | [kla-04](functionaliteiten/command-overzicht-en-profiel/kla-04-klantlogo.md) |
 | KLA-05 | Integrator en eindklanten op het profiel | aan | [kla-05](functionaliteiten/command-overzicht-en-profiel/kla-05-integrator-en-eindklanten-op-het-profiel.md) |
 | KLA-06 | Projectstand per locatie op het profiel | flag `werk` (false) | [kla-06](functionaliteiten/command-overzicht-en-profiel/kla-06-projectstand-per-locatie-op-het-profiel.md) |
-| KLA-07 | Inkoop per project op het profiel | aan; bron hangt af van `werk.schrijver` (false) | [kla-07](functionaliteiten/command-overzicht-en-profiel/kla-07-inkoop-per-project-op-het-profiel.md) |
+| KLA-07 | Inkoop per project op het profiel | aan; bron hangt af van `werk.schrijver` (false); het deel over `klanten/inkoop.mjs` is verplaatst naar ORD-04 | [kla-07](functionaliteiten/command-overzicht-en-profiel/kla-07-inkoop-per-project-op-het-profiel.md) |
 | KLA-08 | Klantreis | aan | [kla-08](functionaliteiten/command-overzicht-en-profiel/kla-08-klantreis.md) |
 | KLA-09 | Koppelvoorstellen naar een Notion-klant | aan | [kla-09](functionaliteiten/command-overzicht-en-profiel/kla-09-koppelvoorstellen-naar-een-notion-klant.md) |
 | KLA-10 | Klantgegevens lezen uit Notion of PostgreSQL | aan; bron hangt af van `crm.postgres` en `crm.klanttabel` (beide false) | [kla-10](functionaliteiten/klantgegevens/kla-10-klantgegevens-lezen-uit-notion-of-postgresql.md) |
@@ -147,7 +146,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Weggegaan:**
 

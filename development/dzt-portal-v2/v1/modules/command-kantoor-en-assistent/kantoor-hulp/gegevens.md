@@ -14,9 +14,8 @@
 | | `besluit`, `besluit_op` | `migraties/1162-feedback-besluit.sql:5` | `kantoor/feedback.mjs:275-278` |
 | | `uitvoer_op` | `migraties/1199-releases.sql:25` | `kantoor/feedback.mjs:276-278`, `kantoor/feedback-claude.mjs:105` |
 | | `werk`, `werk_reden`, `learning`, `tools`, `verbeter_id` | `migraties/1223-checkin.sql:8-13` | `kantoor/feedback.mjs:211-226` |
-| `dashboard_keuze` | Per persoon per rol (`it`, `dev`) de gekozen borden (1 tot 15) en een opmerking | `migraties/1326-dashboardkeuze.sql:5-12` | `kantoor/dashboardkeuze.mjs:42-62` |
 
-Rijbeveiliging: `feedback` en `dashboard_keuze` hebben policies op `learning.ik()` en `learning.eigenaar()` (`migraties/1062-feedback.sql:36-41`, `migraties/1326-dashboardkeuze.sql:13-17`). De routes zetten die context met `inLearning` (`learning/stof.mjs:334-340`). Bij `dashboard_keuze` mag de eigenaar alles lezen maar alleen zijn eigen rijen schrijven.
+Rijbeveiliging: `feedback` heeft policies op `learning.ik()` en `learning.eigenaar()` (`migraties/1062-feedback.sql:36-41`). De routes zetten die context met `inLearning` (`learning/stof.mjs:334-340`). De tabel `dashboard_keuze` staat sinds 21 december 2026 bij de module home ([gegevens van home](../../schil-en-home/home/gegevens.md)).
 
 ## Tabellen van andere modules die deze module gebruikt
 

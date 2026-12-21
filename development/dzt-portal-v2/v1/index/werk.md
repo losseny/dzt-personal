@@ -174,12 +174,7 @@ Module: [projecten](../modules/werk/projecten/projecten.md).
 | [PRJ-48](../modules/werk/projecten/functionaliteiten/log-notities-en-meetings/prj-48-een-notitie-bewerken-of-opnieuw-laten-verwerken.md) | Een notitie bewerken of opnieuw laten verwerken | aan achter de vlag `werk` |
 | [PRJ-49](../modules/werk/projecten/functionaliteiten/log-notities-en-meetings/prj-49-meetings-bij-een-project.md) | Meetings bij een project | aan achter de vlag `werk` |
 | [PRJ-50](../modules/werk/projecten/functionaliteiten/log-notities-en-meetings/prj-50-een-meetingverslag-als-pdf.md) | Een meetingverslag als PDF | aan achter de vlag `werk` |
-| [PRJ-51](../modules/werk/projecten/functionaliteiten/overleg/prj-51-een-update-vragen.md) | Een update vragen (Vraag update) | alleen met de vlaggen `werk` en `werk |
-| [PRJ-52](../modules/werk/projecten/functionaliteiten/overleg/prj-52-een-gevraagde-update-geven.md) | Een gevraagde update geven | lezen met de vlag `werk` |
-| [PRJ-53](../modules/werk/projecten/functionaliteiten/overleg/prj-53-een-overdracht-van-werk-plannen-en-bijstellen.md) | Een overdracht van werk plannen en bijstellen | lezen met de vlag `werk` |
-| [PRJ-54](../modules/werk/projecten/functionaliteiten/overleg/prj-54-een-overdracht-uitvoeren.md) | Een overdracht uitvoeren (de ronde) | achter de vlaggen `werk |
 | [PRJ-55](../modules/werk/projecten/functionaliteiten/lezers-en-rekenkern/prj-55-de-stand-van-projecten-voor-klantkaart-en-overzicht.md) | De stand van projecten voor de klantkaart en het overzicht | `projectStanden` heeft zelf geen vlag |
-| [PRJ-56](../modules/werk/projecten/functionaliteiten/lezers-en-rekenkern/prj-56-engineering-kabellijst-en-tekeningen-rekenkern.md) | Engineering: kabellijst en tekeningen (rekenkern) | aan |
 
 ## service
 

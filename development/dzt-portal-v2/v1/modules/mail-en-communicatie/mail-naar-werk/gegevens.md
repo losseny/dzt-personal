@@ -36,7 +36,7 @@ Tabellen van andere modules die deze module leest of schrijft:
 | `mail_thread_projects` | `107-mail-werk-en-uren.sql` | lezen; schrijven door de koppelregel |
 | `mail_actie`, `mail_actie_beleid` | `118-mail-acties.sql` | lezen en schrijven (werkblok, uitvoerder); beleid lezen |
 | `mail_threads`, `mail_messages`, `mailboxes`, `mailbox_grants`, `app_users` | `101-mail-basis.sql` | lezen |
-| `mail_weging`, `mail_weging_dag` | `113-mail-weging.sql` | lezen; `mail_weging_dag.concepten` ophogen (offertewijziging) |
+| `mail_weging`, `mail_weging_dag` | `113-mail-weging.sql` | lezen. Het ophogen van `mail_weging_dag.concepten` door de offertewijziging hoort sinds 21 december 2026 bij mail-weging-en-concepten (`mail/offertewijziging.mjs:236`) |
 | `mail_werkitem` | `122-mail-werkitem.sql` | lezen |
 | `mail_bak`, `mail_bak_correcties`, `mail_afzender_regels` | `110-mail-bakken.sql` | lezen (werkblok, potlood) |
 | `mail_drafts` | `106-mail-concepten.sql` | `voorstel` zetten, lezen bij Ongedaan |

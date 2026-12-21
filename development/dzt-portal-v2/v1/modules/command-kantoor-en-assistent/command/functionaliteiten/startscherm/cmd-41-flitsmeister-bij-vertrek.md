@@ -8,7 +8,7 @@
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** de autostand (`app.js:7184-7187`); de instelling in Persoonlijk
   ([CMD-17](../instellingen/cmd-17-persoonlijk-weergave-onderweg-en-agenda.md)).
-- **Routes, functie of taak:** `FLITS` en `flitsmeister` (`jedag.js:775-786`); `flitsNu`, `vertrekNu` (`app.js:7035-7042`).
+- **Routes, functie of taak:** `FLITS` en `flitsmeister` (`jedag.js:775-786`); `flitsNu`, `vertrekNu` (`app.js:7035-7042`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-64](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-64-vertrek-naar-huis-en-flitsmeister.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:** openen alleen op een tik (een gebaar), want zonder gebaar mag een browser geen andere app openen (`jedag.js:778-780`,
   `app.js:7040`); geen app geïnstalleerd: de Play Store (`jedag.js:782`).
 - **Gegevens:** `localStorage` `dzt-flits`.

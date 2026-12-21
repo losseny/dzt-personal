@@ -197,7 +197,9 @@ uit = "# Controle van de modules\n\n**Meetpunt:** `dzt-portal`, branch `module-1
 if os.path.exists(os.path.join(BASIS, "controle", "verkeerd-ingedeeld.md")):
     som.append(("[verkeerd-ingedeeld.md](verkeerd-ingedeeld.md)", "wat de schrijvers als verkeerd ingedeeld meldden", "meldingen, geen besluiten"))
 if os.path.exists(os.path.join(BASIS, "controle", "indeling-nagelopen", "indeling-nagelopen.md")):
-    som.append(("[indeling-nagelopen/](indeling-nagelopen/indeling-nagelopen.md)", "de meldingen over de indeling nagelopen, per soort", "voorstellen, geen besluiten"))
+    som.append(("[indeling-nagelopen/](indeling-nagelopen/indeling-nagelopen.md)", "de meldingen over de indeling nagelopen, per soort", "besloten en doorgevoerd (Losseny, 21 december 2026)"))
+if os.path.exists(os.path.join(BASIS, "controle", "tweede-lezer", "tweede-lezer.md")):
+    som.append(("[tweede-lezer/](tweede-lezer/tweede-lezer.md)", "een tweede lezer: klopt de bewering bij een vindplaats (steekproef van 13 per domein)", "met de hand ingevuld; zie het bestand"))
 uit += "Dit is een mechanische controle: tellen en zoeken. Hij zegt of iets genoemd wordt en of een vindplaats bestaat, niet of de beschrijving klopt.\n\n"
 uit += f"Bestanden in `modules/`: {len(docs)}. Modules met bestanden: {len(per_module)}.\n\n| Controle | Wat | Uitkomst |\n|---|---|---|\n" + "".join(f"| {a} | {b} | {c} |\n" for a, b, c in som)
 schrijf("controle.md", uit)

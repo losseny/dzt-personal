@@ -22,7 +22,8 @@ Er is geen ordertabel en geen opgeslagen orderstatus: een order is een rij in `o
 |---|---|---|
 | `offerte`, `offerte_versie`, `klant`, `project` | `001-basis.sql`, `005-offerteversies.sql`, `001-basis.sql`, `001-basis.sql` | gelezen; `offerte.project_id` en `row_version` geschreven door `orders/orders.mjs:367`, `orders/orders.mjs:382`; `project.row_version` door alle drie de schrijvers |
 | `projectstap` (kolom `orderstatus` 1 tot 5) | `1046-projectsoort.sql`; kolom `migraties/1151-projectstap-enige-taak.sql:7` | gelezen; geschreven door `orders/inkooptaken.mjs:107`, `orders/inkoopstatus.mjs:100`, `orders/orders.mjs:411`, `inkooporder/inkooporder.mjs:184`, `inkooporder/inkooporder.mjs:212` |
-| `werkitem` (kolom `orderstatus`) | `1020-werk.sql`; kolom `migraties/1099-werk-brug-inkoop.sql:13` | alleen gelezen |
+| `werkitem` (kolom `orderstatus`) | `1020-werk.sql`; kolom `migraties/1099-werk-brug-inkoop.sql:13` | alleen gelezen, ook door `leesInkoopWerk` (`klanten/inkoop.mjs:120-124`) |
+| `werkbericht`, `werk_linear_project`, `projectstap_opmerking` | `1020-werk.sql`, `1020-werk.sql`, `1057-projecttaak-opmerking.sql` | alleen gelezen door `leesInkoopWerk` voor de laatste beweging en het Linear-project (`klanten/inkoop.mjs:121-126`) |
 | `projectfase`, `projectstap_relatie`, `project_partner` | `1020-werk.sql`, `1151-projectstap-enige-taak.sql`, `1139-partner.sql` | alleen gelezen |
 | `factuur`, `factuur_regel`, `factuur_mail` | `011-facturen.sql`, `011-facturen.sql`, `015-factuur-mail-betaling.sql` | alleen gelezen |
 | `harvest_factuur` | `1317-harvest-facturen.sql` | gelezen door `po/po.mjs:305` en via `harvestUitArchief` (`harvest.mjs:211-219`) |
@@ -40,6 +41,6 @@ Er is geen ordertabel en geen opgeslagen orderstatus: een order is een rij in `o
 
 - Bedragen in centen; in `GET /api/orders` als tekst (`orders/orders.mjs:310`, `orders/orders.mjs:322`); bedragen excl. btw (`orders/orders.mjs:180`, `po/po.mjs:122`).
 - Orderstatus van een inkoopregel: 1 offerte, 2 akkoord, 3 besteld, 4 bevestigd, 5 binnen; een taak op `klaar` telt als 5 (`orders/orders.mjs:48-49`, `orders/orders.mjs:219`).
-- Datums als `JJJJ-MM-DD` in de tijdzone Europe/Amsterdam (`orders/orders.mjs:39`, `inkooporder/inkooporder.mjs:28`).
+- Datums als `JJJJ-MM-DD` in de tijdzone Europe/Amsterdam (`orders/orders.mjs:39`, `inkooporder/inkooporder.mjs:28`, `klanten/inkoop.mjs:15`). De vindplaats in `klanten/inkoop.mjs` is op 21 december 2026 verhuisd uit [gegevens van Klanten](../../klanten/klanten/gegevens.md).
 - Werkdagen via `werkdagenTussen` (`orders/orders.mjs:27`).
 - Een inkooporder bevat nooit een bedrag, ook niet in de database (`migraties/1410-inkooporder.sql:16`).

@@ -8,7 +8,7 @@
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** de momentkaart en de autostand.
 - **Routes, functie of taak:** `naarHuisNodig`, `naarHuisTekst` (`jedag.js:240-255`); `huisCheck` (`app.js:7122-7139`); `POST
-  /api/naarhuis` (module vandaag-en-dag, `app.js:7136`).
+  /api/naarhuis` (module vandaag-en-dag, `app.js:7136`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-64](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-64-vertrek-naar-huis-en-flitsmeister.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Nooit een adres: het antwoord is alleen minuten en een tijd (`jedag.js:242`, `app.js:7126`).
   - File vanaf 3 minuten, anders "rustig op de weg" (`jedag.js:244`).

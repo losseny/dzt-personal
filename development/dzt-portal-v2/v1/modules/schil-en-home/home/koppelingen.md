@@ -12,6 +12,9 @@ Home is vooral een scherm bovenop andere modules. De module per route hieronder 
 |---|---|---|
 | `eis`, `mag` | `hulp.mjs` (module server) | `sectie/sectie.mjs:11`, `volgende/volgende.mjs:10` |
 | `DICHT_SQL`, `amsterdam` | `werk/kern.mjs` (module service) | `sectie/sectie.mjs:12` |
+| `eis` | `hulp.mjs` (module server) | `kantoor/dashboardkeuze.mjs:8` |
+| `isFitEigenaar` (toets op de eigenaar) | `fit/routes.mjs` (module prive, alleen de vindplaats) | `kantoor/dashboardkeuze.mjs:9`, `fit/routes.mjs:17` |
+| `inLearning` (context voor de rijbeveiliging) | `learning/stof.mjs` (module learning) | `kantoor/dashboardkeuze.mjs:10`, `learning/stof.mjs:334-340` |
 
 ### Routes die de twee eigen routes intern aanroepen
 
@@ -63,7 +66,7 @@ Home is vooral een scherm bovenop andere modules. De module per route hieronder 
 | HR | `/api/hr`, `/api/hritem` | hr-en-offboarding | HOM-56 |
 | Offertes, Kansen | `/api/offertes`, `/api/kansen` | offertes, kansen | HOM-57, HOM-58 |
 | Beveiliging, Orders | `/api/beveiliging`, `/api/orders` | beveiliging, orders-en-po | HOM-25 |
-| Kies je dashboard | `/api/dashboardkeuze` | kantoor-hulp (`kantoor/dashboardkeuze.mjs`) | HOM-69 tot en met HOM-71 |
+| Kies je dashboard | `/api/dashboardkeuze` | home zelf (`kantoor/dashboardkeuze.mjs`, sinds 21 december 2026; daarvoor kantoor-hulp) | HOM-69 tot en met HOM-71 |
 
 ### Uit de schil
 
@@ -89,7 +92,7 @@ Home registreert `/learning-sw.js`, `/werk-sw.js` en `/uren-sw.js` (`portaal/por
 |---|---|---|
 | module schil | `GET /api/volgende` voor de knop in de kop | `dzt-schil.js:1025` |
 | module schil | De link `/#sectie/<naam>` op de naam van een groep in het menu en de links naar `/#profiel`, `/#team`, `/#concepten` en de andere hashes | `dzt-schil.js:672-691`, `dzt-schil.js:911` |
-| module server | Importeert `maakSectieRoutes` en `maakVolgendeRoutes`; serveert de statische paden | `server.mjs:81-82`, `server.mjs:1194-1195`, `server.mjs:1224` |
+| module server | Importeert `maakSectieRoutes`, `maakVolgendeRoutes` en `maakDashboardKeuzeRoutes`; serveert de statische paden | `server.mjs:81-82`, `server.mjs:124`, `server.mjs:645`, `server.mjs:1022`, `server.mjs:1194-1195`, `server.mjs:1224` |
 | `volgende/toets.mjs` | Leest de kleurregel uit `dzt-schil.js` | `volgende/toets.mjs:12-13` |
 | Uren en Learning | Hun oude pushabonnement op scope `/` kan bij de werker van Home terechtkomen | `portaal/sw.js:4-8` |
 | Command | Stuurt schermen door naar een plek in het portaal (`portaalPlek` in `app.js`, niet gelezen) | `portaal/toets.mjs:606`, `CLAUDE.md:3876` |

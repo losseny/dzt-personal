@@ -7,6 +7,13 @@
 - `GET /api/sectie` en `GET /api/volgende` schrijven niets en gebruiken geen model. Het commentaar noemt dat zo en de code heeft geen schrijvende query (`sectie/sectie.mjs:6`, `sectie/sectie.mjs:71-76`, `volgende/volgende.mjs:4`) `[gecontroleerd]`.
 - De module schrijft geen audit-acties: in `sectie/sectie.mjs` en `volgende/volgende.mjs` staat geen aanroep van `audit` `[gecontroleerd]`. Schrijfacties vanaf de schermen worden vastgelegd door de route die ze uitvoert, in de module van die route `[onbekend]` per route.
 
+## Kies je dashboard schrijft
+
+- De routes van Kies je dashboard zijn de enige van de module die schrijven: `POST /api/dashboardkeuze` schrijft of wist de eigen rij in `dashboard_keuze` (`kantoor/dashboardkeuze.mjs:59-62`). Een regel, geen model (`kantoor/dashboardkeuze.mjs:6`).
+- Geen audit; het log noemt alleen id, rol en het aantal borden (`kantoor/dashboardkeuze.mjs:63`).
+- Het agent-account en de rollen partner, marketing, klant en finance krijgen 404 (`kantoor/dashboardkeuze.mjs:14`, `kantoor/dashboardkeuze.mjs:35`).
+- De telling met namen alleen voor de eigenaar (`kantoor/dashboardkeuze.mjs:40-47`); de rijbeveiliging dwingt de eigen rijen af (`migraties/1326-dashboardkeuze.sql:13-17`).
+
 ## Rechten gelden via de bron
 
 - Een getal komt uit een bestaande route met dezelfde gebruiker (`intern`), zodat de rechten van die route gelden (`sectie/sectie.mjs:57`, `volgende/volgende.mjs:37`, `server.mjs:1056`, `server.mjs:1058`).

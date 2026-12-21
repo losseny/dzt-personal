@@ -4,7 +4,7 @@
 
 **Voor Dennie of Losseny**
 
-- Staan `mail.ronde`, `mail.ronde.schaduw` en `todo.postgres` in productie aan? In welke stand staan de beleidssleutels `koppelregel`, `projectlog`, `projectbijlage`, `planblok` en `offertewijziging`?
+- Staan `mail.ronde`, `mail.ronde.schaduw` en `todo.postgres` in productie aan? In welke stand staan de beleidssleutels `koppelregel`, `projectlog`, `projectbijlage` en `planblok`? De vraag naar de sleutel `offertewijziging` staat sinds 21 december 2026 bij mail-weging-en-concepten (open vraag 2).
 - Draait de Mac-taak `dzt-mail-portaal` nog naast de mailronde (`mail/mailronde.mjs:3`, `CLAUDE.md:3609`)?
 - Is de overstap van Kleine to-do's naar PostgreSQL gedaan? Worden to-do's nog in Notion aangemaakt?
 - Is het de bedoeling dat het leren van de duur van een werkblok over iedereen gaat (knelpunt 9)?

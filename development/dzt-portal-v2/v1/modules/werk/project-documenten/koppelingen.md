@@ -6,7 +6,7 @@
 
 | Module | Wat | Vindplaats |
 |---|---|---|
-| Projecten | De projectpagina toont het vak Bestanden (leest `documenten`), het vak Documenten met de link naar de documentatie, de Drive-map en de knop voor de documentatiemap; de telling van apparaten en meldingen komt uit `werk/projecten.mjs`. `drive_map_id` kan ook met de hand via `PUT /api/werkprojecten/:id`. De rekenregels van engineering (`werk/engineering.mjs`) en de rol partner (`werk/partner.mjs`) staan daar | `werk/projecten.mjs:397-398`, `werk/projecten.mjs:415-416`, `werk/projecten.mjs:518`, `werk/scherm.js:2273-2285`, `werk/projectdoc.mjs:10-11`, `werk/projectdoc.mjs:9` |
+| Projecten | De projectpagina toont het vak Bestanden (leest `documenten`), het vak Documenten met de link naar de documentatie, de Drive-map en de knop voor de documentatiemap; de telling van apparaten en meldingen komt uit `werk/projecten.mjs`. `drive_map_id` kan ook met de hand via `PUT /api/werkprojecten/:id`. De rol partner (`werk/partner.mjs`) staat daar; de rekenregels van engineering (`werk/engineering.mjs`) horen sinds 21 december 2026 bij deze module | `werk/projecten.mjs:397-398`, `werk/projecten.mjs:415-416`, `werk/projecten.mjs:518`, `werk/scherm.js:2273-2285`, `werk/projectdoc.mjs:10-11`, `werk/projectdoc.mjs:9` |
 | Projecten (projectlog en notities) | Een regel in het projectlog kan naar een document wijzen (`document_id`); het blok Notitie onder de documentatie (`notitieBlok`) en de verwerking van notities die `PUT /api/projectdocrij/:id` aanroepen | `werk/projectlog.mjs:50`, `werk/scherm.js:3985`, `werk/scherm.js:4013-4015` |
 | Project-uitvoering (oplevering) | `GET /api/projectdocrapport/:id` staat in `oplevering/oplevering.mjs` en gebruikt `installatieVan`, `installatieDeel` en `documentHtml`; het opleverrapport neemt het installatiedeel op | `oplevering/oplevering.mjs:30-31`, `oplevering/oplevering.mjs:183`, `oplevering/oplevering.mjs:321-331` |
 | Project-uitvoering (pakbon, inkooporder, voortgang) | Gebruiken `documentHtml`, `esc`, `tellers` en `badge` voor hun eigen PDF; Voortgang leest de plekken | `pakbon/pakbon.mjs:23`, `inkooporder/inkooporder.mjs:22`, `voortgang/voortgang.mjs:10` |
@@ -17,7 +17,8 @@
 | Beveiliging (securitybot) | Het paneel Software in het apparaatprofiel roept `/api/projectdocsoftware/:id` aan; die tabel en route horen daar | `werk/scherm.js:1440-1448`, `werk/scherm.js:3123` |
 | Werknemers en locatie | `sleutelHash` voor de sleutel van een Neryx-box | `neryx/doc.mjs:13`, `locatie/kern.mjs:58` |
 | Mail (kluis) | `createVault` en het geheim `mail-sleutel` versleutelen de wachtwoorden | `werk/projectdoc.mjs:6-7`, `werk/projectdoc.mjs:48-56` |
-| Facturen | `maakPdf`, `ASSETS` en `POPPINS` uit `factuur_pdf.mjs` | `werk/projectdoc.mjs:12`, `werk/projectdoc-rapport.mjs:9` |
+| Facturen | `maakPdf`, `ASSETS` en `POPPINS` uit `factuur_pdf.mjs` | `werk/projectdoc.mjs:12`, `werk/projectdoc-rapport.mjs:9`, `werk/engineering.mjs:11` |
+| Project-uitvoering (scope en voortgang) | Lezen een xlsx met `leesXlsx` uit `werk/engineering.mjs`, met een tabblad op naam; de toets van Voortgang gebruikt ook `maakXlsx` (PDO-37). Tot 21 december 2026 stond dit bij Projecten | `scope/scope.mjs:14`, `scope/scope.mjs:25`, `voortgang/routes.mjs:19`, `voortgang/routes.mjs:74`, `voortgang/toets.mjs:8` |
 | Care | De CSS van het rapport komt uit `care/rapport.css` | `werk/projectdoc-rapport.mjs:11` |
 | Sales | Een offerte hoort in Sales; koppelen als document wordt geweigerd | `documenten/routes.mjs:85`, `documenten/routes.mjs:95` |
 | Geheimen en koppelingen | `drive.toegang` met de geheimen voor Drive; de sleutelscripts `sleutel-drive-lezen.mjs` en `sleutel-drive-docmap.mjs` | `server.mjs:215`, `server.mjs:1945`, `package.json:33`, `package.json:35` |

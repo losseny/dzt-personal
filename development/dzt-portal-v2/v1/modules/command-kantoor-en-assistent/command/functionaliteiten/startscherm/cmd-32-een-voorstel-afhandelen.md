@@ -11,7 +11,7 @@
 - **Schermen:** de kaarten op `#vandaag`.
 - **Routes, functie of taak:** `doe` (`app.js:7418-7510`). `POST /api/open` met `rust`, `tot` of `rustUit` (module vandaag-en-dag,
   `app.js:7423`, `app.js:7427`); `POST /api/v1/threads/:id/ai-draft` en `GET /api/v1/threads/:id` (module mail-weging-en-concepten,
-  `app.js:7453`, `app.js:7460`); `zaakKlaar` (`app.js:7806`); `POST /api/kantoor` (module kantoor-motor, `app.js:7487`, `app.js:7495`).
+  `app.js:7453`, `app.js:7460`); `zaakKlaar` (`app.js:7806`); `POST /api/kantoor` (module kantoor-motor, `app.js:7487`, `app.js:7495`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-61](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-61-voorstellen-uit-open-voor-het-startscherm.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Later: rust tot de eerstvolgende maandag; Herinner me: morgen (alleen op een werkdag), maandag, volgende week of een eigen datum tot
     366 dagen vooruit; elk met Ongedaan; in Gmail en Notion verandert niets (`app.js:7420-7431`, `jedag.js:156-163`, `app.js:7003-7011`).

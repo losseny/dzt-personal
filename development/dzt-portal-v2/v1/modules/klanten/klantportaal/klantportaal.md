@@ -13,9 +13,9 @@ Mijn DZT (in het scherm "My DZT") is het portaal voor klanten op de host `mijn.d
 
 ## Afbakening en bestanden
 
-Erbij: het scherm en de routes van Mijn DZT; de voorvertoning en het meekijken; de toegang van klantaccounts; de klantlogin met MFA, passkeys, herstelcodes, code per mail, sessie en de uitgever voor apps; de klantmail en de SMTP-relay; de democlant en de proefserver; de zendingen en de kabelimport die in `klantportaal/routes.mjs` staan; de webofferte met upload, serveren, opmerkingen, besluiten, antwoorden, meekijkers, persoonlijke links met code en offline lezen.
+Erbij: het scherm en de routes van Mijn DZT; de voorvertoning en het meekijken; de toegang van klantaccounts; de klantlogin met MFA, passkeys, herstelcodes, code per mail, sessie en de uitgever voor apps; de klantmail met het beheerscript `scripts/klantmail.mjs` en de SMTP-relay; de democlant en de proefserver; de zendingen en de kabelimport die in `klantportaal/routes.mjs` staan; de webofferte met upload, serveren, opmerkingen, besluiten, antwoorden, meekijkers, persoonlijke links met code en offline lezen.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de offertes zelf, Sales en Akkoord bevestigen (Offertes); de tickets, projecttaken en het bericht aan de klant vanuit Werk (Service, Projecten); de projectdocumentatie, de modelfoto en het installatierapport (Projectdocumenten); oplevering, het online akkoord op het opleverrapport en voortgang (Projectuitvoering); Care-uren en het Care-rapport (Care); de beveiligingsupdates (Beveiliging); het slot van de eigenaar (Identiteit); de klantkaart als geheel (Klanten); de voordeur en `scripts/klantmail.mjs` (Uitrol en bewaking; `scripts/klantmail.mjs` is wel beschreven in KPO-45 omdat het alleen de klantmail dient).
+Niet erbij (zie [koppelingen](koppelingen.md)): de offertes zelf, Sales en Akkoord bevestigen (Offertes); de tickets, projecttaken en het bericht aan de klant vanuit Werk (Service, Projecten); de projectdocumentatie, de modelfoto en het installatierapport (Projectdocumenten); oplevering, het online akkoord op het opleverrapport en voortgang (Projectuitvoering); Care-uren en het Care-rapport (Care); de beveiligingsupdates (Beveiliging); het slot van de eigenaar (Identiteit); de klantkaart als geheel (Klanten); de voordeur (Uitrol en bewaking).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -27,6 +27,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de offertes zelf, Sales en Akkoo
 | `klantportaal/login.html` | De inlogpagina (`/`, `/welkom`, `/aanmelden` op `mijn.`) | 124 |
 | `klantportaal/klantmail.mjs` | De drie vaste klantmails, het plafond en de schaduw; `maakMail` | 116 |
 | `klantportaal/smtp.mjs` | De SMTP-relay | 122 |
+| `scripts/klantmail.mjs` | `npm run klantmail`: het relay-account opslaan, een proefmail, de stand en de vlag `klantlogin.mail` aan of uit (KPO-45) | 53 |
 | `klantportaal/inlogfout.mjs` | Foute codes en wachtwoorden tellen | 28 |
 | `klantportaal/webauthn.mjs` | De controle van passkeys | 114 |
 | `klantportaal/login-cli.mjs` | `npm run login` | 42 |
@@ -176,7 +177,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

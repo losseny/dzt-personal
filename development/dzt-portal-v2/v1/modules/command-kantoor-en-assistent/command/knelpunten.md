@@ -21,7 +21,7 @@
    servicewerker (`app.js:5135`, `app.js:6466`); app. stuurt met verbinding en een lege wachtrij door (`app.js:136-143`). Wat er op het
    portaal gebeurt met een wijziging zonder verbinding (de database is niet gekozen, `app.js:5104`) is niet nagegaan `[onbekend]`.
 8. **Code die niet meer in beeld komt.** `toonVandaag` (`app.js:366-367`, `app.js:7834`), het vrije gesprek (`GEEN_CHAT`, `app.js:84`),
-   de Je dag-kaart (`jedag.js:12-76`) en `vang` (`app.js:7386-7404`) staan er nog en worden niet getoond of alleen via het gesprek
+   de Je dag-kaart (`jedag.js:12-76`; sinds 21 december 2026 module vandaag-en-dag, VND-60) en `vang` (`app.js:7386-7404`) staan er nog en worden niet getoond of alleen via het gesprek
    gebruikt.
 9. **Oude namen.** De database op het toestel heet `dzt-uren-<id>` (`app.js:5113`) en een melding zonder titel heet "DZT Uren"
    (`sw.js:91`).

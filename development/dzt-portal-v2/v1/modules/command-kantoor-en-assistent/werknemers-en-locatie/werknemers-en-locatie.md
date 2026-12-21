@@ -13,7 +13,7 @@ De module heeft twee onderdelen die alleen voor de eigenaar zijn. **AI-werknemer
 
 ## Afbakening en bestanden
 
-Erbij: de hook, het sein, de stand per sessie, het bord en zijn scherm, het belletje, het opruimen van sessies; het seintje, de stand thuis, kantoor of weg, de rust, de chip en de avondstand, de herinnering bij aankomst op kantoor, het opruimen van de stand en de functies die andere modules gebruiken (`inRust`, `huidigeStand`, `huidig`). De scripts `scripts/werknemers.mjs` en `scripts/locatie.mjs` zijn hier beschreven omdat ze de enige weg zijn om sleutels en schakelaars van deze module te zetten; volgens de indeling horen ze bij uitrol-en-bewaking.
+Erbij: de hook, het sein, de stand per sessie, het bord en zijn scherm, het belletje, het opruimen van sessies; het seintje, de stand thuis, kantoor of weg, de rust, de chip en de avondstand, de herinnering bij aankomst op kantoor, het opruimen van de stand en de functies die andere modules gebruiken (`inRust`, `huidigeStand`, `huidig`). De scripts `scripts/werknemers.mjs` en `scripts/locatie.mjs` zijn de enige weg om sleutels en schakelaars van deze module te zetten; ze horen sinds 21 december 2026 ook in de indeling bij deze module.
 
 Niet erbij (zie [koppelingen](koppelingen.md)): het pushsysteem en `werkStil` zelf (achtergrond-en-ai), Vandaag en Wat nu als geheel (command, vandaag-en-dag), `POST /api/naarhuis` (vandaag-en-dag), het kantoorscherm, het teambord en Wie is waar met `aanwezig_zelf` (profiel-en-team), de to-do's en het veld Bij aankomst (mail-naar-werk), de inbox (zoeken-en-inbox), de schil van het portaal (home, schil).
 
@@ -105,7 +105,7 @@ Routes van deze module: `POST /api/werknemers/sein` (WNL-03), `GET /api/werkneme
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

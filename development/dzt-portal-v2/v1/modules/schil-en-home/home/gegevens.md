@@ -2,14 +2,14 @@
 
 **Module:** [Home](home.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
-De module heeft geen eigen tabellen. De twee eigen routes lezen alleen; de schermen lezen en schrijven via routes van andere modules.
+De module heeft één tabel die alleen zij gebruikt: `dashboard_keuze`, sinds `kantoor/dashboardkeuze.mjs` op 21 december 2026 bij deze module hoort. `GET /api/sectie` en `GET /api/volgende` lezen alleen; de routes van Kies je dashboard lezen en schrijven `dashboard_keuze`; de andere schermen lezen en schrijven via routes van andere modules.
 
 | Tabel | Wat erin staat | Gemaakt in (migratie) | Gelezen of geschreven door |
 |---|---|---|---|
 | `werkitem` | Tickets en ander werk. De sectie Werk telt per week de tickets die zijn gemaakt en de dichte tickets die zijn gewijzigd | `1020-werk.sql` | Gelezen door `sectie/sectie.mjs:71-76` (de module Werk is eigenaar) |
 | `feature_flag` | De sleutels `portaal.offline`, `portaal.offline.team`, `portaal.offline.account:<id>`, `home.dagproef.account:<id>` en `sales.eigen_pipeline` | `006-koppelingen-en-flags.sql`; rijen in `migraties/1194-portaal-offline.sql:5-7` en `migraties/006-koppelingen-en-flags.sql:9` | Gelezen door `server.mjs:664`, `server.mjs:666`, `server.mjs:672`; geschreven door `scripts/uren.mjs:46-50` |
 | `gebruiker` | Het account van de eigenaar wordt opgezocht voor de persoonlijke Home | `[onbekend]` (niet nagekeken) | Gelezen door `scripts/uren.mjs:45` |
-| `dashboard_keuze` | Per gebruiker en rol (`it`, `dev`) de gekozen borden (1 tot 15) en een opmerking van hooguit 500 tekens | `migraties/1326-dashboardkeuze.sql:5-12` | Niet door de bestanden van deze module zelf: `kies/scherm.js` leest en schrijft via `GET` en `POST /api/dashboardkeuze` (`kantoor/dashboardkeuze.mjs:38`, `kantoor/dashboardkeuze.mjs:51`; module kantoor-hulp) |
+| `dashboard_keuze` | Per gebruiker en rol (`it`, `dev`) de gekozen borden (1 tot 15) en een opmerking van hooguit 500 tekens, met de tijd in `op`; sleutel gebruiker en rol | `migraties/1326-dashboardkeuze.sql:5-12` | Gelezen en geschreven door `kantoor/dashboardkeuze.mjs:42-62` (`GET` en `POST /api/dashboardkeuze`), aangeroepen door `kies/scherm.js:122` en `kies/scherm.js:136`. Rijbeveiliging: lezen de eigen rijen of de eigenaar; schrijven, bijwerken en wissen alleen de eigen rijen (`migraties/1326-dashboardkeuze.sql:13-17`); de context zet `inLearning` (`learning/stof.mjs:334-340`) |
 
 Alle andere gegevens op de schermen komen uit routes van andere modules; de lijst staat in [koppelingen](koppelingen.md). Welke tabellen die routes raken staat bij die modules.
 

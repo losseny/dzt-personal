@@ -28,8 +28,8 @@ uitsluiting van privé uit de bedrijfsback-up voor zover de onderdelen die regel
 Niet erbij (zie [koppelingen](koppelingen.md)): de CEO-route in Learning die het leerscherm toont (`learning.js`, `learning/ceo.mjs`,
 module Learning); de gedeelde leermotor `leren/motor.mjs` (module Learning); de bank, Amex, facturen, offertes en inkoop waar Financiën
 uit leest (modules Bank en Amex, Facturen, Offertes, Inkoop); het pushsysteem (module Achtergrond en AI); de agenda en Je dag
-(module Vandaag en dag); de board-tips (module Kantoor-motor); het menu van de schil (module Schil); de scripts in `scripts/` en
-`backup.mjs` (module Uitrol en bewaking); de MCP-server zelf (module Assistent en gesprek).
+(module Vandaag en dag); de board-tips (module Kantoor-motor); het menu van de schil (module Schil); `backup.mjs` en de andere
+scripts in `scripts/` (module Uitrol en bewaking); de MCP-server zelf (module Assistent en gesprek).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -60,6 +60,10 @@ uit leest (modules Bank en Amex, Facturen, Offertes, Inkoop); het pushsysteem (m
 | `strategie/routes.mjs` | Routes van Strategie | 80 |
 | `strategie/kern.mjs` | Keuring van een vraag, de Notion-tekst lezen, de vaste prompt (inhoud niet overgenomen) | 95 |
 | `strategie/toets.mjs` | Moduletoets Strategie | 127 |
+| `scripts/fit.mjs` | `npm run fit`: de schakelaar van Fit zetten of de stand lezen (PRV-02) | 41 |
+| `scripts/verbouwing.mjs` | `npm run verbouwing`: de schakelaar van Verbouwing zetten of de stand lezen (PRV-02) | 12 |
+| `scripts/groei.mjs` | `npm run groei`: de schakelaars van Groei, de weekbatch of het rapport meteen draaien en boeken inlezen (PRV-02) | 155 |
+| `scripts/strategie.mjs` | `npm run strategie -- import`: de vragen, adviseurs en documenten uit het Notion-archief overnemen (PRV-43) | 69 |
 | `migraties/502-fit.sql`, `503-fit-coach.sql` | Schema `personal_fit`, vlaggen van Fit en de coach | 159, 9 |
 | `migraties/602-verbouwing.sql` | Schema `personal_verbouwing`, vlag | 61 |
 | `migraties/605-groei.sql`, `607-groei-leren.sql`, `608-groei-antwoord.sql`, `609-groei-leren-vraag.sql`, `1010-groei-rapport.sql` | Schema `personal_groei`, vlaggen | 74, 76, 4, 23, 24 |
@@ -180,7 +184,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

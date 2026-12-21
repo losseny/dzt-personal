@@ -4,9 +4,8 @@
 
 | Sleutel | Wat hij aan of uit zet | Beginwaarde | Vindplaats |
 |---|---|---|---|
-| `werk` | Alle routes van Projecten, het projectlog, de notities, Vraag update en de overdracht; uit = 404 | false | `migraties/1020-werk.sql:135`; `werk/spiegel.mjs:19`; `werk/projecten.mjs:175` |
-| `werk.schrijver` | Vraag update, het antwoord en de overdracht (maken en uitvoeren) bestaan pas als die aan staat; de import uit Linear is dan dicht | false | `migraties/1091-werk-schrijver.sql:6`; `werk/spiegel.mjs:22`; `werk/routes.mjs:121-125`; `werk/overleg.mjs:90`; `werk/projecttaken.mjs:59` |
-| `werk.overdracht` | De ronde van de overdracht; uit = de ronde doet niets, plan en voorvertoning werken | true | `migraties/1168-service-los.sql:69`; `werk/overleg.mjs:18`, `werk/overleg.mjs:90` |
+| `werk` | Alle routes van Projecten, het projectlog en de notities; uit = 404 | false | `migraties/1020-werk.sql:135`; `werk/spiegel.mjs:19`; `werk/projecten.mjs:175` |
+| `werk.schrijver` | Staat die aan, dan is de import uit Linear dicht | false | `migraties/1091-werk-schrijver.sql:6`; `werk/spiegel.mjs:22`; `werk/projecttaken.mjs:59` |
 | `projecttaken.notion` | De uitwisseling van projecttaken met Notion | false | `migraties/1055-projecttaken-notion.sql:43`; `werk/projecttaken.mjs:29`; `server.mjs:2068` |
 | `klantportaal` | Klantaccounts op de projectpagina en "Ook voor de klant" bij een opmerking | false | `migraties/1189-klantportaal.sql:72`; `werk/projecten.mjs:432`, `werk/projecten.mjs:1003` |
 | `learning`, `learning.kennis` | Handleidingen bij een taak | false, true | `migraties/961-learning.sql:189`; [inventaris/vlaggen.md](../../../inventaris/vlaggen.md); `werk/projecten.mjs:955` |
@@ -34,8 +33,8 @@
 | Agenda vooruit | 120 dagen (`DAGEN_VOORUIT`) | `werk/projectauto.mjs:20` |
 | Projecten die aandacht vragen | 5 (`HOME_MAX`) | `werk/projectauto.mjs:20` |
 | Standregel | rood binnen 7 dagen onder 80%; oranje binnen 14 dagen onder 50%; geen uitvoerder binnen 30 dagen | `werk/projectauto.mjs:190-193` |
-| Overdracht | 1 tot 10 ontvangers; lijst 10 overdrachten | `werk/overleg.mjs:146`, `werk/overleg.mjs:227` |
-| Vraag update | vraag 300, antwoord 4000 tekens | `werk/overleg.mjs:161`, `werk/overleg.mjs:208` |
+
+**Verplaatst (21 december 2026):** wat de vlaggen `werk` en `werk.schrijver` voor Vraag update en de overdracht doen (`werk/routes.mjs:121-125`, `werk/overleg.mjs:90`), de vlag `werk.overdracht` en de grenzen van de overdracht en Vraag update horen met `werk/overleg.mjs` sinds het besluit van Losseny van 21 december 2026 bij Service; zie [flags en instellingen van Service](../service/flags-en-instellingen.md).
 
 ## Wat het scherm op het toestel bewaart
 

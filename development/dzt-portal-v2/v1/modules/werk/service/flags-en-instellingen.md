@@ -30,7 +30,7 @@ De beginwaarde komt uit de migratie die de flag maakt; een latere migratie die h
 | `cc.triage.live` | De triagezeef zet echt dicht; uit = schaduw | false | idem, `triage/ronde.mjs:60` |
 | `werk.overdracht` | De ronde van de overdracht voert uit; uit = de ronde doet niets, plannen en de voorvertoning blijven werken | true | `migraties/1168-service-los.sql:68-69`, `werk/overleg.mjs:18`, `werk/overleg.mjs:90` |
 
-`cc.triage` en `cc.triage.live` worden gezet met `npm run triage -- aan | uit | live | schaduw` (`scripts/triage.mjs:12`, `scripts/triage.mjs:16`; zie SVC-60). De ronde van de overdracht vraagt ook `werk.schrijver` (`werk/overleg.mjs:90`).
+`cc.triage` en `cc.triage.live` worden gezet met `npm run triage -- aan | uit | live | schaduw` (`scripts/triage.mjs:12`, `scripts/triage.mjs:16`; zie SVC-60). De ronde van de overdracht vraagt ook `werk.schrijver` (`werk/overleg.mjs:90`). Vraag update, het antwoord en het maken en wijzigen van een overdracht bestaan pas als `werk.schrijver` aan staat; anders 404 (`werk/routes.mjs:121-125`, `werk/overleg.mjs:137`, `werk/overleg.mjs:159`, `werk/overleg.mjs:203`). Lezen (`GET /api/werkupdates`, `GET /api/werkupdate`, `GET /api/werkoverdracht`) vraagt alleen `werk` (`werk/overleg.mjs:182`, `werk/overleg.mjs:192`, `werk/overleg.mjs:226`). Tot 21 december 2026 stond dit bij de module Projecten.
 | `klantportaal` (module Mijn DZT) | Bericht aan de klant; `mijn_dzt` in het detail | false | `werk/routes.mjs:393`, `werk/routes.mjs:604` |
 | `learning`, `learning.kennis` (module Learning) | Kennissuggesties | false, true | `werk/support.mjs:291` |
 

@@ -8,7 +8,7 @@
   neem op of Zelf notities blijft.
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** bovenaan de momentkaart, behalve in de gym, bij privé, op reis of op een vrije dag (`jedag.js:643-648`).
-- **Routes, functie of taak:** `meetingRond` (`jedag.js:322-345`); `POST /api/meeting` (module vandaag-en-dag, `app.js:7295-7298`).
+- **Routes, functie of taak:** `meetingRond` (`jedag.js:322-345`); `POST /api/meeting` (module vandaag-en-dag, `app.js:7295-7298`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-62](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-62-de-opening-per-moment.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:** alleen afspraken met een id en een titel (`jedag.js:331`); vooraf binnen 10 minuten (`jedag.js:332`); na afloop minder dan
   twee uur (`jedag.js:338`). Geen push vooraf (`jedag.js:323-324`). De link naar Teams, Meet of Zoom staat op de meetingkaart
   (`jedag.js:329`, `jedag.js:625`).

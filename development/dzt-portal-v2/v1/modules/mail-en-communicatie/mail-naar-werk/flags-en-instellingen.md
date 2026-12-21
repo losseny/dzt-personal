@@ -13,7 +13,6 @@ Twee soorten schakelaars: flags in `feature_flag` en standen (`uit`, `schaduw`, 
 | `projectlog` | `mail_actie_beleid` | Mailregel in het projectlog | `schaduw` | `migraties/1358-mail-projectlog.sql:33`, `mail/projectlog-regel.mjs:19` |
 | `projectbijlage` | `mail_actie_beleid` | Bijlagen naar Drive en Documenten | `schaduw` | `migraties/1359-project-alias-doc-geinstalleerd.sql:28`, `mail/projectbijlage.mjs:26` |
 | `planblok` | `mail_actie_beleid` | Werkblokken door de ronde | `schaduw` | `migraties/600-mail-planblok-beleid.sql:4`, `mail/planblok.mjs:311` |
-| `offertewijziging` | `mail_actie_beleid` | De actie offertewijziging | `schaduw` | `migraties/606-offertewijziging.sql:11`, `mail/offertewijziging.mjs:61` |
 | De sleutel van elke mailactie | `mail_actie_beleid` | Alleen met `aan` voert `voerActiesUit` de actie uit | per sleutel (andere module) | `mail/notion-todo.mjs:198-199` |
 | `werk.schrijver` | `feature_flag` | Teamticket in DZT Service in plaats van Linear | false | `migraties/1091-werk-schrijver.sql:6`, `mail/notion-todo.mjs:274` |
 | `mail.gmail` | `feature_flag` | Gmail-koppeling bij het label | false | `migraties/105-mail-v1.sql:52`, `mail/notion-todo.mjs:261`, `mail/notion-todo.mjs:390` |
@@ -44,7 +43,8 @@ Vaste grenzen in de code:
 | Werkblok: route-geheugen, mislukte route | 500 regels; drie uur | `mail/planblok.mjs:249-253` |
 | Uitvoerder: acties per tik, pogingen | 3; 5 | `mail/notion-todo.mjs:35` |
 | Notion-client: versie, time-out, pogingen bij 429 | `2025-09-03`; 30 s; 3, wachten hooguit 10 s | `mail/notion-todo.mjs:35`, `mail/notion-todo.mjs:53-56` |
-| Offertewijziging: vragen, model | 8 vragen van 10 tot 300 tekens; `sonnet` drie minuten | `mail/offertewijziging.mjs:96`, `mail/offertewijziging.mjs:182` |
+
+De beleidssleutel `offertewijziging` en de grenzen van de offertewijziging (vragen, model) staan sinds 21 december 2026 bij [mail-weging-en-concepten](../mail-weging-en-concepten/flags-en-instellingen.md), met `mail/offertewijziging.mjs` (MLW-47 tot en met MLW-49).
 
 Geheimen (alleen de naam van de plek): `notion-cc` (`server.mjs:1719`, `mail/todo-db.mjs:148`); `linear-lezen` (`server.mjs:1716`). Vaste ids in de code: de Notion-bron van Kleine to-do's (`mail/notion-todo.mjs:34`).
 

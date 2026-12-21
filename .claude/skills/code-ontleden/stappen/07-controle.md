@@ -31,6 +31,12 @@ bestanden die alleen taken van een eigen zelftoets bevatten.
 één had verwisselde regelnummers en noemde functies als gebruikt die niet worden aangeroepen. De controle zag dat niet. Zeg dit er
 altijd bij en vraag Losseny of een tweede lezer de modules moet nalopen.
 
+**De tweede lezer** (zo gedaan bij het portaal op 21 december 2026): trek met `scripts/steekproef.py` per domein 13 beweringen met
+een vaste startwaarde en laat ze nalopen door lezers (agents met Opus, twee domeinen per lezer, twee tegelijk). Elke lezer opent elke
+vindplaats in de kopie op het meetpunt en geeft `klopt`, `klopt deels` of `klopt niet`. Bij het portaal: 141 van 156 klopten, 15
+deels, 0 niet. Zet de uitkomst in `controle/tweede-lezer/tweede-lezer.md`. Pas `UITSLUITEN` in het script aan op beschrijvingen die
+nog veranderen.
+
 ## Herstellen
 
 - **Vindplaatsen die niet bestaan:** kijk eerst naar de soort. Bij het portaal waren alle 110 een schrijfwijze: een migratie zonder

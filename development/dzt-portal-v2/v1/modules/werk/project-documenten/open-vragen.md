@@ -19,7 +19,7 @@
 
 ## Niet onderzocht
 
-- `werk/engineering.mjs` (de rekenregels van kabels, de xlsx-lezer en `engineeringHtml`) is alleen op de genoemde regels gelezen; het bestand hoort bij Projecten.
+- `werk/engineering.mjs` (de rekenregels van kabels, de xlsx-lezer en `engineeringHtml`) was bij het schrijven alleen op de genoemde regels gelezen, omdat het bij Projecten hoorde. Sinds het besluit van Losseny van 21 december 2026 hoort het bij deze module; het is op 21 december 2026 helemaal gelezen en beschreven in PDO-33, PDO-34, PDO-37, PDO-38 en PDO-39.
 - `werk/offline.js` is alleen op de regels over de documentatie gelezen.
 - Wat Mijn DZT met `voor_klant`, vervangingen en kabels doet (`klantportaal/routes.mjs`).
 - `schrijf` en `intern` in `urenmcp/mcp.mjs`; de mutatielaag (`muteer`) van de server.

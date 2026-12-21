@@ -36,7 +36,7 @@ Beheer, de timerkaart) en van Projecten (het bord, de projectpagina, Bespreken, 
 | `werk/werk.html` | De pagina met de eigen CSS van Werk en de volgorde van de scripts | 425 |
 | `werk/toets-offline.mjs` | De toets van offline werken en van een paar regels in `scherm.js`, `sw.js`, `werk.html` en het manifest | 240 |
 | `server.mjs` | `SUPPORT`, `PROJECTEN`, `WERK_PAD`, `WERK_SCHIL`, `PARTNER_STATISCH`, `STATISCH` voor `/werk`, de voorpagina per host, het manifest per host, `portaal_offline` in `/api/ik`, `x-dzt-als` en `x-dzt-geschreven` in `muteer` | 2411 (deel) |
-| `werk/werk.webmanifest` | Het manifest (installeren, Delen); bij de indeling toegewezen aan Service | 21 |
+| `werk/werk.webmanifest` | Het manifest (installeren, Delen) | 21 |
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:243-251` (hosts en paden), `server.mjs:345` (partner),
 `server.mjs:662-664` (`portaal_offline`), `server.mjs:1121-1123` en `server.mjs:1142-1145` (koppen van de wachtrij), `server.mjs:1219-1223`
@@ -157,7 +157,7 @@ van de timerkaart) staat in [flags en instellingen](flags-en-instellingen.md).
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 
