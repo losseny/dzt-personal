@@ -1,6 +1,6 @@
 # Opbouw: de achterkant
 
-> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny
+> **Status:** om te werken: dit voorstel is voor C# geschreven; op 21 december 2026 is NestJS besloten. Wat blijft: lagen, een deel per module, de toets op de grens tussen modules, een vaste vorm voor achtergrondtaken, het spoor van wijzigingen en de API waaruit de voorkant haar aanroepen maakt
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md), stap 5 van het plan van aanpak.

@@ -13,7 +13,7 @@ vast hoe tabellen en migraties worden gemaakt.
 | Keuze | Voorstel | Waar het vandaan komt |
 |---|---|---|
 | Database | PostgreSQL blijven gebruiken | V1 draait erop en de voorbeelden van Losseny ook (Npgsql) |
-| Toegang | Entity Framework Core, met een configuratie per entiteit | [wat-losseny-al-bouwde.md](wat-losseny-al-bouwde.md) |
+| Toegang | ~~Entity Framework Core~~ Eén bibliotheek voor de database bij NestJS; welke volgt uit de template van Losseny | [../techniekkeuze.md](../techniekkeuze.md) |
 | Eén database, een schema per domein | `uren`, `klanten`, `werk`, ... | De grens tussen modules is dan ook in de database te zien |
 | Migraties | Per wijziging een migratie met een weg terug | In v1 hebben de meeste migraties vanaf 1190 geen terugscript (knelpunt 1 van datamodel) |
 | Eenheden | Geld in hele centen, tijd in hele minuten, datums zonder tijdzone waar het een dag is | Zo doet v1 het al (`CLAUDE.md` van het portaal, Opbouw) |

@@ -30,7 +30,7 @@ Losseny de hele lijst goed (*"dit is goed"*); sindsdien geldt elke eis als beslo
 
 ## Nog geen eis
 
-- **De techniek** (C# met Angular): een overweging, niet besloten ([techniekkeuze.md](techniekkeuze.md)).
+- **De techniek:** besloten op 21 december 2026: NestJS met Angular en PostgreSQL ([techniekkeuze.md](techniekkeuze.md)). Staat niet als eis in de lijst; het is een keuze voor de uitvoering.
 - **Wat een agent zelf mag doen** en waarvoor eerst een Ja nodig is: later te bepalen ([assistent.md](assistent.md)).
 - **Hoe de chat er precies uitziet:** later dieper uitwerken ([chat.md](chat.md)).
 

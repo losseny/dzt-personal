@@ -27,7 +27,7 @@ Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*); stap 4 is later d
 | 2 | Overgang | In één keer vervangen of module voor module naast v1; hoe we bijhouden wat v1 na het meetpunt verandert | besloten op vier punten; drie vragen open | [overgang.md](overgang.md) |
 | 3 | Afbakening | Per module: gaat hij mee zoals hij is, anders of niet | besloten voor alle 55 modules; één vraag open | [afbakening/afbakening.md](afbakening/afbakening.md) |
 | ~~4~~ | ~~Ontwerpregels~~ | ~~Per thema van de knelpunten wat v2 anders moet doen~~ | vervallen als losse stap (Losseny, 21 december 2026: *"Ik denk dat stap 4 niet nu moet toch?? dat kan bij het plannen en oppaken van het werk zelf"*). De regels komen bij het oppakken van het werk, per feature; de paar regels die de code templates raken gaan mee in stap 5 | |
-| 5 | Techniek en opbouw | C# met Angular, de lagen, het inloggen, de koppeling voor agents en Neryx | voorstel van Claude met twaalf vragen; nog door te nemen | [opbouw/opbouw.md](opbouw/opbouw.md) |
+| 5 | Techniek en opbouw | C# met Angular, de lagen, het inloggen, de koppeling voor agents en Neryx | de techniek besloten (NestJS, Angular, PostgreSQL); de opbouw is een voorstel, de achterkant wordt omgewerkt naar NestJS | [opbouw/opbouw.md](opbouw/opbouw.md) |
 | 6 | Milestones, features en tasks | Welke module eerst, wat hangt waarvan af en per milestone wanneer hij klaar is | niet gestart | |
 | 7 | Risico's en open punten | Wat kan misgaan en wie beslist erover | niet gestart | |
 
@@ -49,7 +49,7 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 | Inloggen in v2 (Auth0 of zelf hosten) | uitgesteld tot na het voorstel over on-prem | [inloggen.md](inloggen.md) |
 | Het portaal in drie delen (algemeen, Mijn DZT, ontwikkeling) | besloten: drie portalen op één systeem (21 december 2026) | [drie-portalen.md](drie-portalen.md) |
 | De chat op het niveau van Discord | wens van Losseny, niet besproken | [chat.md](chat.md) |
-| De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
+| De keuze van de techniek | besloten: NestJS met Angular en PostgreSQL (21 december 2026) | [techniekkeuze.md](techniekkeuze.md) |
 
 ## Open
 
@@ -74,3 +74,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (besluit Losseny; Claude schreef): de afbakening besloten; offboarding gaat mee.
 - **21 december 2026** (Losseny; Claude schreef): de afbakening herzien (wat voor één persoon is gebouwd gaat mee; facturen kernmodule) en stap 4 vervallen als losse stap.
 - **21 december 2026** (Claude schreef, op de werkwijze van stap 3): [opbouw/](opbouw/opbouw.md), een voorstel voor de techniek en de opbouw met twaalf vragen.
+- **21 december 2026** (besluit Losseny: *"oke nou dan zit het vast"*; Claude schreef): de techniek: NestJS met Angular en PostgreSQL.

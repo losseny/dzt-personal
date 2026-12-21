@@ -1,6 +1,6 @@
 # Roadmap v2: de keuze van de techniek
 
-> **Status:** overweging, niet besloten
+> **Status:** besloten (Losseny, 21 december 2026): NestJS met Angular en PostgreSQL
 > **Bijgewerkt tot:** 21 december 2026
 
 **Stand:** Losseny denkt aan C# met Angular voor v2 van het portaal. Claude vindt dat voor het portaal een goede keuze, omdat
@@ -82,6 +82,18 @@ kennis, niet nagezocht; de template van Losseny is nog niet gezien):
 
 Claude raadde eerder C# aan omdat Losseny erin werkt; dat argument is zwakker nu hij ook een template voor NestJS heeft.
 
+## Het besluit
+
+| Datum | Besluit | Wie |
+|---|---|---|
+| 21 december 2026 | V2 van het portaal: NestJS (achterkant), Angular (voorkant), PostgreSQL (database) | Losseny (*"oke nou dan zit het vast"*, op het advies van Claude, nadat hij over NestJS vergeleken met C# zei: *"even goed, misschen zelfs beter"*) |
+
+Waar de template op moet letten nu het TypeScript is (advies Claude): waardeobjecten voor geld en tijd en strenge instellingen van de
+taal, omdat TypeScript minder afdwingt dan C#; één bibliotheek voor de database; een vaste vorm voor een achtergrondtaak met de stand in
+de database.
+
+De overweging over C# hierboven is blijven staan als herkomst.
+
 ## Neryx (gevonden door Claude, 21 december 2026; globaal bekeken)
 
 Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 en de keuze hangt samen.
@@ -105,8 +117,8 @@ Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 e
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Wordt het C# met Angular voor v2 van het portaal? | Losseny | Nog open; NestJS met Angular is het alternatief (21 december 2026) |
-| 5 | Hoe goed kent Losseny NestJS vergeleken met C#, en heeft hij er iets met een database en regels mee gebouwd? | Losseny | |
+| 1 | Wordt het C# met Angular voor v2 van het portaal? | Losseny | Nee: NestJS met Angular en PostgreSQL (besluit, 21 december 2026) |
+| 5 | Hoe goed kent Losseny NestJS vergeleken met C#? | Losseny | *"even goed, misschen zelfs beter"* (21 december 2026) |
 | 2 | Wie bouwt en onderhoudt v2: Losseny zelf, met het team, met AI-agents? | Losseny | Jona en Losseny, met AI (21 december 2026; [uitgangspunten.md](uitgangspunten.md), besluit 6). Of Jona C# en Angular kent: `[onbekend]` |
 | 3 | Moet Dennie over de techniek meebeslissen? | Losseny | |
 | 4 | Geldt de keuze ook voor Neryx, of blijft Neryx in zijn eigen techniek? | Losseny | |
@@ -116,3 +128,4 @@ Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 e
 - **21 december 2026** (Losseny vroeg, Claude schreef): eerste versie, na het bekijken van `~/Projects/inspirations` en globaal van
   de repo's van Neryx.
 - **21 december 2026** (Losseny vroeg naar NestJS; Claude schreef): de vergelijking tussen NestJS en C# voor de achterkant.
+- **21 december 2026** (besluit Losseny: *"oke nou dan zit het vast"*; Claude schreef): NestJS met Angular en PostgreSQL.
