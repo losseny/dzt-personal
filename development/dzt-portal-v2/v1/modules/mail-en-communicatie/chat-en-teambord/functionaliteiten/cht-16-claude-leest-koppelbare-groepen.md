@@ -3,7 +3,7 @@
 **Module:** [Chat en teambord](../chat-en-teambord.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
 - **Wat:** de eigenaar laat Claude op zijn eigen pc de koppelbare groepen waar hij lid van is opsommen en de berichten van één groep lezen, door het privacyfilter, zonder iets te wijzigen.
-- **Stand in v1:** achter de flag `chat.koppeling` (false) (`chat/routes.mjs:78`).
+- **Stand in v1:** achter de flag `chat.koppeling` (`chat/routes.mjs:15`, getoetst op `chat/routes.mjs:78`, anders 404); de flag staat uit (`migraties/1436-chat-koppelbaar.sql:11`).
 - **Wie:** alleen de eigenaar: niet de agent, `ik.lokaal`, recht `cc.eigenaar` en e-mail gelijk aan de eigenaar (`alleenEigenaar`, `chat/routes.mjs:76-79`; `isFitEigenaar`, `fit/routes.mjs:17`). Iedereen anders krijgt 404. `chatkoppeling` staat in `AGENT_NOOIT` (`server.mjs:392`).
 - **Schermen:** geen scherm; de MCP-tools `chat_groepen` en `chat_lezen` (`mcp-tools.mjs:618-640`), alleen in de lokale stdio-MCP (`mcp.mjs:274`, `chat: true`; `mcp-tools.mjs:56`, `mcp-tools.mjs:75`). In `mcp-http.mjs` komt "chat" niet voor.
 - **Routes, functie of taak:** `GET /api/chatkoppeling` (`chat/routes.mjs:231-239`), `GET /api/chatkoppeling/:id?na=&limiet=` (`chat/routes.mjs:242-255`).

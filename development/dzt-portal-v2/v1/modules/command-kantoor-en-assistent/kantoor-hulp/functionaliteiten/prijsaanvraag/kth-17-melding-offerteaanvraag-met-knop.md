@@ -4,7 +4,7 @@
 
 - **Wat:** bij een geplande mailactie `prijsaanvraag` schrijft de secretaris in het Kantoor dat er een offerteaanvraag binnen is en vraagt of de calculator prijsaanvragen aan de leveranciers als concept klaarzet. Er is altijd een knop. Hoort het domein van de klant bij precies één klant, dan is die voorgekozen.
 - **Stand in v1:** alleen met het beleid `prijsaanvraag` op `aan` (`kantoor/prijsaanvraag.mjs:145`; beginwaarde `schaduw`, `migraties/123-mail-offerteaanvraag.sql:7`) en het recht `prijsaanvraag` van de secretaris in `kantoor_recht` niet op `uit` (`kantoor/motor.mjs:1134-1135`). De stand in productie is `[onbekend]`.
-- **Wie:** het bericht en de knop zijn van de eigenaar (`kantoor/prijsaanvraag.mjs:156`).
+- **Wie:** het bericht komt van de secretaris en is gericht aan de eigenaar, met de knop in `actie` (`kantoor/prijsaanvraag.mjs:156`). Wie de knop mag gebruiken, staat niet op die regel `[onbekend]`.
 - **Schermen:** het gesprek van de secretaris in het Kantoor; via `over` (`vraag:<thread>`) ook het startscherm als de aanvraag urgent is (`kantoor/prijsaanvraag.mjs:155-156`, module command).
 - **Routes, functie of taak:** `zoekAanvragen` (`kantoor/prijsaanvraag.mjs:139-146`), `klantVoorAanvraag` (`kantoor/prijsaanvraag.mjs:169-176`), `meldingAanvraag` (`kantoor/prijsaanvraag.mjs:152-159`), in `meldRonde` (`kantoor/motor.mjs:1131-1141`); de knop via `POST /api/kantoor` en `doeZelf` (`kantoor/motor.mjs:574-577`).
 - **Regels:**

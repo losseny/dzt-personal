@@ -6,7 +6,7 @@
   "minder hiervan" geven en bij een herhaalvraag kiezen tussen "wist ik" en "even terugkijken".
 - **Stand in v1:** achter de flags `cc.groei` en `groei.leren` (beide false).
 - **Wie:** de eigenaar.
-- **Schermen:** Learning, de CEO-route (`learning.js:203-205`, module Learning).
+- **Schermen:** Learning, de CEO-route (module Learning): de knoppen voor gelezen, antwoord, oordeel en herhaling (`learning.js:870`, `learning.js:920-932`) gaan via `ceoDoe` naar `POST /api/leren` (`learning.js:203-206`).
 - **Routes, functie of taak:** `POST /api/leren` met precies één van `gelezen` (`groei/leren.mjs:635-640`), `antwoord`
   (`groei/leren.mjs:641-646`), `oordeel` (`groei/leren.mjs:647-652`) of `herhaal` (`groei/leren.mjs:653-661`). Het antwoord is het hele
   overzicht (`groei/leren.mjs:626-632`, `groei/leren.mjs:687`).

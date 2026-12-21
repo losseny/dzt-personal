@@ -60,8 +60,9 @@ De 15 keer `klopt deels` zijn van drie soorten:
 - Bij de verplaatsingen van 21 december 2026 lazen schrijvers zeven bestanden helemaal opnieuw. Daar vonden ze meer afwijkingen,
   waaronder een die de werking raakt: de knop Vraag Chief doet niets (zie [../indeling-nagelopen/doorgevoerd.md](../indeling-nagelopen/doorgevoerd.md)).
   Waar een bestand helemaal opnieuw gelezen wordt, komt dus meer boven dan in deze steekproef.
-- De 15 afwijkingen zijn niet hersteld in de beschrijvingen; ze staan per bewering met de juiste vindplaats in het bestand van het domein.
+- De 15 afwijkingen zijn op 21 december 2026 hersteld in de beschrijvingen (Losseny: *"verbeter de 15 afwijkingen"*). Claude keek elke vindplaats van de lezer eerst zelf na in de kopie op het meetpunt; de tabellen per domein tonen de bewering zoals die bij het lezen was.
 
 ## Logboek
 
 - **21 december 2026** (Losseny: *"doe wat je denkt dat het beste is"*; Claude deed het): steekproef getrokken, gelezen door zes lezers met Opus en nageteld.
+- **21 december 2026** (Losseny: *"verbeter de 15 afwijkingen"*; Claude deed het): de 15 beweringen met `klopt deels` verbeterd in hun functionaliteit, na eigen controle in de code. Daarbij bleek de lengtetoets van KTM-29 op `kantoor/routes.mjs:605` te staan, niet op 604.

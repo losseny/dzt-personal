@@ -5,7 +5,7 @@
 - **Wat:** twee mappen, Pluspunten en Minpunten, voor het eigen oordeel van de eigenaar, met een optionele categorie. Ze tellen mee in de stand en de cijfers (HRO-10).
 - **Stand in v1:** aan (`migraties/1333-hr-plus-min.sql:6-9`).
 - **Wie:** alleen de eigenaar; Claude via `hr_schrijven` (HRO-11).
-- **Schermen:** portaal `/#hr/<id>`, de knoppen Pluspunten en Minpunten en het veld Categorie in het venster (`portaal/portaal.js:2686`, `portaal/portaal.js:2692`).
+- **Schermen:** portaal `/#hr/<id>`, de tabbladen Pluspunten en Minpunten (gemaakt uit `HR_MAP`, `portaal/portaal.js:2523`, op `portaal/portaal.js:2729`) en het veld Categorie in het venster (`portaal/portaal.js:2686`, `portaal/portaal.js:2692`).
 - **Routes, functie of taak:** `POST /api/hr/:id/item` en `PUT /api/hritem/:id` met `map` `plus` of `min`.
 - **Regels:**
   - Categorie is `afspraken`, `kwaliteit`, `initiatief`, `houding` of `communicatie` (`hr/kern.mjs:12`, `hr/kern.mjs:84`).
