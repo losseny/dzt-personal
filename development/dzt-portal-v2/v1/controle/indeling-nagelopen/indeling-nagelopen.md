@@ -1,6 +1,6 @@
 # Indeling nagelopen: de 157 meldingen van de schrijvers
 
-> **Status:** deels uitgevoerd. Vraag 1 en 2 zijn besloten en doorgevoerd op 21 december 2026 ([doorgevoerd.md](doorgevoerd.md)); vraag 3 tot en met 6 zijn nog niet besloten.
+> **Status:** alle vragen besloten. Vraag 1 en 2 zijn doorgevoerd op 21 december 2026 ([doorgevoerd.md](doorgevoerd.md)); vraag 3 tot en met 6 zijn besloten op 21 december 2026 en nog niet doorgevoerd. Bij vraag 3 staat de module van `voorstel-toets.mjs` nog open.
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
@@ -31,12 +31,13 @@ Het bewijs uit de code: [gebruik-per-bestand.md](gebruik-per-bestand.md) en [geb
 |---|---|---|
 | 1 | `scripts/` per bestand verdelen volgens [scripts.md](scripts.md)? | Ja (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). Doorgevoerd: [doorgevoerd.md](doorgevoerd.md) |
 | 2 | De 11 verplaatsingen onder "Overnemen" in [hele-bestanden.md](hele-bestanden.md) doorvoeren? | Ja (zelfde besluit). Doorgevoerd; `werk/dubbel.mjs` staat bij `projecten` en `mail/cc-datum.js` is bij `mail-kern` gebleven |
-| 3 | De 7 gevallen onder "Besluit nodig": per geval de module. | |
-| 4 | Een eigen module voor gedeelde hulp onder `platform/`, of laten staan ([gedeelde-hulp.md](gedeelde-hulp.md))? | |
-| 5 | In `aanpak/indeling.md` per gedeeld bestand de regels per module opnemen ([delen-van-gedeelde-bestanden.md](delen-van-gedeelde-bestanden.md))? | |
-| 6 | Na een verplaatsing: de beschrijving laten mee verhuizen of de ontvangende module opnieuw laten schrijven? | |
+| 3 | De 7 gevallen onder "Besluit nodig": per geval de module. | besluit Losseny, 21 december 2026: *"alles klopt"* op het advies van Claude: `werk/aanvulling.mjs` en `werk/toets-template.mjs` blijven bij `service`; `voorstel-toets.mjs` gaat weg bij `offertes`, de nieuwe module is nog niet gekozen; `jedag.js` naar `vandaag-en-dag`; `kantoor/vraag.mjs` en `kantoor/dzt-voor-het-team.md` naar `assistent-en-gesprek`; `kantoor/dashboardkeuze.mjs` en `kantoor/toets-dashboardkeuze.mjs` naar `home`; `mail/offertewijziging.mjs` naar `mail-weging-en-concepten`; `vandaag/takenlijst.mjs`, `vandaag/tekst.html` en `vandaag/tekst.js` blijven bij `vandaag-en-dag` |
+| 4 | Een eigen module voor gedeelde hulp onder `platform/`, of laten staan ([gedeelde-hulp.md](gedeelde-hulp.md))? | Laten staan en per bestand noteren welke modules het gebruiken (besluit Losseny, 21 december 2026: *"alles klopt"* op het advies van Claude) |
+| 5 | In `aanpak/indeling.md` per gedeeld bestand de regels per module opnemen ([delen-van-gedeelde-bestanden.md](delen-van-gedeelde-bestanden.md))? | Nee; het deel staat al beschreven in de module waar het hoort (besluit Losseny, 21 december 2026: *"alles klopt"* op het advies van Claude) |
+| 6 | Na een verplaatsing: de beschrijving laten mee verhuizen of de ontvangende module opnieuw laten schrijven? | De oude beschrijving weghalen en alleen een verwijzing naar de nieuwe module laten staan (besluit Losseny, 21 december 2026: *"alles klopt"* op het advies van Claude) |
 
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg, Claude schreef): eerste versie.
 - **21 december 2026** (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*; Claude deed het): 55 bestanden verplaatst in `scripts/indeling.py` (43 scripts en 12 andere bestanden), met een sectie in het hoofdbestand van elke betrokken module en het overzicht [doorgevoerd.md](doorgevoerd.md).
+- **21 december 2026** (besluit Losseny: *"alles klopt"* op het advies van Claude): vraag 3 tot en met 6 besloten; zie de tabel. Nog niet doorgevoerd. De module voor `voorstel-toets.mjs` is nog niet gekozen.
