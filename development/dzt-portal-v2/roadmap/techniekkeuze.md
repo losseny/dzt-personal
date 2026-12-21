@@ -58,6 +58,30 @@ door AI-agents wordt gebouwd zoals v1 en niemand in het team sterk is in C#. Dat
 **Het grootste risico is niet de taal:** wat van de 1980 functionaliteiten naar v2 gaat, bepaalt het werk veel meer dan de keuze
 tussen deze twee.
 
+## NestJS als alternatief voor de achterkant
+
+Losseny, 21 december 2026: *"wat denk je over nestjs??"*. Eerder die dag zei hij een template voor NestJS te hebben, voor het geval het
+toch NestJS wordt ([uitgangspunten.md](uitgangspunten.md), besluit 7). Advies van Claude (voorstel, 21 december 2026; uit algemene
+kennis, niet nagezocht; de template van Losseny is nog niet gezien):
+
+| | NestJS (TypeScript) | C# |
+|---|---|---|
+| Taal | Dezelfde als de voorkant (Angular): regels voor het keuren van invoer en de vorm van gegevens zijn te delen tussen scherm en server. Raakt het thema "dezelfde regel op meer plekken" (80 knelpunten) | Twee talen; wat nu in browser en server draait moet dubbel of naar de server |
+| Leren | Modules en services werken zoals in Angular; één manier van denken voor een junior | Een tweede taal en een tweede raamwerk |
+| Agents | De tools voor Claude in v1 zijn JavaScript; bibliotheken voor agents zijn in TypeScript het verst | Kan, maar meer eigen werk |
+| Geld en regels | Minder streng af te dwingen | Waardeobjecten die zichzelf controleren, zoals in `dotnet-extreme` |
+| Database | Keuze uit meerdere bibliotheken | Entity Framework als standaard, door Losseny al gebruikt met PostgreSQL |
+| Achtergrondwerk (86 taken in v1) | Voor zwaardere wachtrijen meestal een extra onderdeel dat on-prem ook beheerd moet worden | Een vaste voorziening |
+| Aansluiting | Het dashboard en de apps van Neryx zijn ook TypeScript | Milestone is .NET |
+
+- Is Losseny in beide ongeveer even sterk, dan heeft NestJS met Angular bij dit project een lichte voorkeur: één taal over drie
+  portalen, een junior in het team en veel werk aan agents.
+- Is hij in C# duidelijk sterker, dan C#.
+- De drie portalen op één kern, de afbakening, de overgang per module, PostgreSQL en de tien regels voor de template blijven bij beide
+  gelijk; alleen de invulling van de achterkant verandert ([opbouw/achterkant.md](opbouw/achterkant.md)).
+
+Claude raadde eerder C# aan omdat Losseny erin werkt; dat argument is zwakker nu hij ook een template voor NestJS heeft.
+
 ## Neryx (gevonden door Claude, 21 december 2026; globaal bekeken)
 
 Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 en de keuze hangt samen.
@@ -81,7 +105,8 @@ Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 e
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Wordt het C# met Angular voor v2 van het portaal? | Losseny | |
+| 1 | Wordt het C# met Angular voor v2 van het portaal? | Losseny | Nog open; NestJS met Angular is het alternatief (21 december 2026) |
+| 5 | Hoe goed kent Losseny NestJS vergeleken met C#, en heeft hij er iets met een database en regels mee gebouwd? | Losseny | |
 | 2 | Wie bouwt en onderhoudt v2: Losseny zelf, met het team, met AI-agents? | Losseny | Jona en Losseny, met AI (21 december 2026; [uitgangspunten.md](uitgangspunten.md), besluit 6). Of Jona C# en Angular kent: `[onbekend]` |
 | 3 | Moet Dennie over de techniek meebeslissen? | Losseny | |
 | 4 | Geldt de keuze ook voor Neryx, of blijft Neryx in zijn eigen techniek? | Losseny | |
@@ -90,3 +115,4 @@ Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 e
 
 - **21 december 2026** (Losseny vroeg, Claude schreef): eerste versie, na het bekijken van `~/Projects/inspirations` en globaal van
   de repo's van Neryx.
+- **21 december 2026** (Losseny vroeg naar NestJS; Claude schreef): de vergelijking tussen NestJS en C# voor de achterkant.
