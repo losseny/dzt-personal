@@ -4,7 +4,8 @@
 > **Bijgewerkt tot:** 21 december 2026
 
 **Stand:** v1 van het portaal is per functionaliteit beschreven (55 modules, 1980 functionaliteiten) en staat in [v1/](v1/v1.md). De map
-[roadmap/](roadmap/roadmap.md) is aangemaakt voor het plan van aanpak voor v2; daar staat nog niets in. Het diepere onderzoek tot op
+[roadmap/](roadmap/roadmap.md) is aangemaakt voor het plan van aanpak voor v2; daar staat alleen de overweging over de techniek
+([roadmap/techniekkeuze.md](roadmap/techniekkeuze.md)), niet besloten. Het diepere onderzoek tot op
 functie en bestand (fase 2) doen we niet.
 
 **Waarom dit bestand bestaat:** Losseny wil van het DZT-portaal een v2 maken (gezegd door Losseny, 20 december 2026: *"oke we gaan

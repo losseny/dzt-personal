@@ -1,9 +1,11 @@
 # Roadmap: plan van aanpak voor DZT-portaal v2
 
-> **Status:** niet gestart
+> **Status:** niet gestart; één onderwerp vastgelegd
 > **Bijgewerkt tot:** 21 december 2026
 
-**Stand:** de map is aangemaakt. Er is nog geen plan van aanpak; dat stellen Losseny en Claude samen op.
+**Stand:** er is nog geen plan van aanpak; dat stellen Losseny en Claude samen op en het wordt eerst besproken (gezegd door Losseny,
+21 december 2026: *"de raodmap bespreken we nog dus je hoeft daar nog niet aan te beginnen"*). Eén onderwerp is op zijn verzoek al
+vastgelegd: de overweging over de techniek.
 
 **Waarom dit bestand bestaat:** gezegd door Losseny, 21 december 2026: *"ik wil ook een roadmap forlder hebben waar we de dan een
 plan van aanpak samenstellen voor de v2"*.
@@ -16,7 +18,11 @@ het plan van aanpak voor v2 daar ook een plek krijgt, is niet besloten `[onbeken
 
 ## Wat hier komt
 
-Nog niets vastgelegd. Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
+Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
+
+| Onderwerp | Stand | Bestand |
+|---|---|---|
+| De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
 
 ## Open
 
@@ -27,3 +33,4 @@ Nog niets vastgelegd. Een bestand per onderwerp, met dit bestand als lijst van w
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg, Claude schreef): map en startbestand.
+- **21 december 2026** (Losseny: *"leg dit even vast in roadmap"*; Claude schreef): [techniekkeuze.md](techniekkeuze.md).
