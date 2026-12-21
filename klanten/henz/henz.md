@@ -155,7 +155,10 @@ docker exec live-db-1 psql -U supportplus -d supportplus -c "SELECT count(*) AS 
 docker exec live-db-1 psql -U supportplus -d supportplus -c "UPDATE sites SET metric_thresholds = NULL WHERE id = '03de6062-f964-4e7a-92e9-ece39ec49a10' RETURNING id, name, metric_thresholds;"
 ```
 
-- Uitkomst: `UPDATE 1`, `metric_thresholds` leeg; office-desktop valt onder de standaard (75/90). Terugzetten:
+- **Stand nu: 85% oranje en 90% rood** (later op 21 december 2026). Aanleiding: om 16:45 UTC kreeg Losseny de mail
+  "[ORANGE] office-desktop — RAM at 75.4%", een gevolg van het terugzetten naar de standaard. Opdracht: dezelfde UPDATE
+  met `'{"ram": {"orange": 85, "red": 90}}'::jsonb`; uitkomst `UPDATE 1` [gecontroleerd].
+- Eerdere uitkomst: `UPDATE 1`, `metric_thresholds` leeg; office-desktop viel toen onder de standaard (75/90). Terugzetten:
   dezelfde UPDATE met `'{"ram": {"orange": 101, "red": 101}}'::jsonb` in plaats van `NULL`.
 
 ## Logboek
@@ -177,3 +180,4 @@ docker exec live-db-1 psql -U supportplus -d supportplus -c "UPDATE sites SET me
 - **21 december 2026** (Claude, op verzoek van Losseny: *"oke verstuur"* en *"en zet ook comment bij de ticket zelf"*): mail versie 3 verstuurd aan Jona en Mahir, cc Dennie (bericht `1a2996c0f7af2c4a`); interne opmerking met oorzaak, aanpassing en opdrachten gezet bij SER-896 ("henz: ORANGE — RAM at 76.9%", de 13 RAM-meldingen van 8 tot en met 11 december 2026; op 16 december 2026 vanzelf gesloten), opmerking `4511`.
 - **21 december 2026** (Claude, op verzoek van Losseny: *"ook 864"*): interne opmerking bij SER-864 voor Mahir (opmerking `4512`, Mahir gemeld): drempel 85/90 gezet, wijkt af van zijn voorstel 92% kritiek, verwijzing naar SER-896. Gevonden in SER-864: Mahir vroeg Losseny op 21 december 2026 (14:05 UTC) waarom hij bij Henz via Neryx niets kan opvragen terwijl de agent op CCTV-SERVER draait (taak SupportPlusAgent Running sinds 16 december 2026); RAM-nulmeting Mahir 74% van 31,8 GB. **Open:** die vraag over de agent beantwoorden.
 - **21 december 2026** (Losseny heropende SER-896 om zichzelf toe te wijzen; Claude sloot het op zijn verzoek: *"je kan weer dicht maken"*): SER-896 op klaar, met afsluitende opmerking (Gedaan/Status/Kennisbank, opmerking `4515`) en oplossing; toegewezen aan Losseny.
+- **21 december 2026** (Losseny voerde uit; voorstel Claude): office-desktop van de standaard naar 85/90, na een oranje melding bij 75,4% (§5.5). De verstuurde mail over de RAM-drempel en de opmerking bij SER-896 noemen nog de standaard.
