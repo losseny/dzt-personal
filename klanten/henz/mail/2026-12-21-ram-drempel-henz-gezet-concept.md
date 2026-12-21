@@ -9,7 +9,7 @@
   van Henz.
 - **Gevraagd door Losseny** (21 december 2026): *"maak een concept mail aan jona en mahir met dennie in cc"*.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 21 december 2026.
-- **Stand:** versie 1, niet in Gmail, niet verstuurd.
+- **Stand:** versie 1. **Als concept in Gmail gezet** door Claude, 21 december 2026, op verzoek van Losseny, in de thread `1a25cd3ba5647ca0`, concept-id `r2633707577445230696`. Niet verstuurd; versturen doet Losseny.
 
 ---
 
