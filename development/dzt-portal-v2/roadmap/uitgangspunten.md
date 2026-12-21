@@ -1,6 +1,6 @@
 # Roadmap: de uitgangspunten
 
-> **Status:** besloten op acht punten (Losseny, 21 december 2026); drie vragen open
+> **Status:** besloten op elf punten (Losseny, 21 december 2026); één vraag open
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md). Dit is stap 1 van het plan van aanpak.
@@ -20,6 +20,9 @@ wat er wanneer moet liggen. Losseny gaf op 21 december 2026 antwoord op vier vra
 | 6 | Aan het portaal werken Jona en Losseny, met AI. Aan Neryx werkt voorlopig Losseny, met AI waar AI gebruikt mag worden. | *"jona en ik aan het portaal met ai en neryx voorlopig ik met ai, waar ai gebruik mag"* |
 | 7 | Een code template is een leeg project waar we vanuit beginnen. De projecten in `~/Projects/inspirations` dienen als basis voor een template voor C# en Angular; er is ook een template voor NestJS, voor het geval het toch NestJS wordt. | *"ja gewoon een template waar we vanuit beginnen. We kunnen de projecten uit inspirations gebruiken om een template te maken voor bijvoorbeel c#, angular. ook heb een nestjs template die we kunnen gebruiken als we toch voor nestjs kiezen"* |
 | 8 | Het onderzoek waarna het echte besluit over on-prem valt, is het voorstel met kosten dat Dennie voor 5 januari 2027 vraagt. | *"ja de voortstel"* |
+| 9 | Een milestone krijgt een zin die zegt wanneer hij af is. | *"vaar a ja"* |
+| 10 | Een feature noemt de functionaliteiten van v1 die hij vervangt, als code met titel: `URN-02 - Een uur schrijven`. | *"vraag b wil code plus een titel dus: URN-02 - Titel van de feature. IS beter toch?? en lost op wat je benoemde toch??"* |
+| 11 | De tasks: voor nu de documenten volgens de opbouw van Logidon samen met GitHub Projects. Later komt er in het portaal iets dat op GitHub Projects lijkt; vanaf dan wordt dat gebruikt. | *"Voor nu docs aan de hand van de logidon docs template en github projects. En dan een soort gelijk github projects in het portaal bouwen en het voortaan daar gebruiken."* |
 
 ## On-prem: waar het vandaan komt
 
@@ -70,15 +73,16 @@ Dennie is vrij tot en met maandag 4 januari 2027 en terug op dinsdag 5 januari; 
 
 ## Waar de tasks staan
 
-Losseny, 21 december 2026: *"in de docs folder met een project template die ik heb gestuurd over logidon, of github projects of jira, of
-in het portaal zelf. Of combos van verscillende. zoals de docs en portaal."* Niet besloten; dit zijn de mogelijkheden die hij noemt.
+**Besloten op 21 december 2026 (besluit 11):** voor nu de documenten volgens de opbouw van Logidon samen met GitHub Projects; later een
+eigen onderdeel in het portaal. Daarvoor noemde Losseny de mogelijkheden: *"in de docs folder met een project template die ik heb gestuurd
+over logidon, of github projects of jira, of in het portaal zelf. Of combos van verscillende. zoals de docs en portaal."*
 
 De opbouw van Logidon staat in
 [de bron van 12 december 2026](../../../intern/klantdocumentatie/bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md): genummerde
 hoofdmappen, een index per map, sjablonen en bovenaan elk document een statusblok (status, geldt voor, gecontroleerd tegen welke commit,
 code, bronnen).
 
-Advies van Claude (voorstel, 21 december 2026): **de documenten samen met het portaal.**
+Advies van Claude van voor het besluit (voorstel, 21 december 2026; niet overgenomen voor de tasks): **de documenten samen met het portaal.**
 
 | Wat | Waar | Waarom |
 |---|---|---|
@@ -97,14 +101,17 @@ Advies van Claude (voorstel, 21 december 2026): **de documenten samen met het po
 |---|---|---|---|
 | 1 | Wie bouwt en onderhoudt v2: jij zelf, met het team, met AI-agents? | Losseny | Jona en Losseny aan het portaal, met AI; aan Neryx voorlopig Losseny, met AI waar het mag (besluit 6) |
 | 2 | Wat bedoel je met de code templates? | Losseny | Een leeg project waar we vanuit beginnen (besluit 7) |
-| 3 | Waar staan de tasks: in de documenten van de roadmap, als projecttaken in het portaal, of ergens anders? | Losseny | Mogelijkheden genoemd, niet besloten; zie "Waar de tasks staan" met het advies van Claude |
+| 3 | Waar staan de tasks: in de documenten van de roadmap, als projecttaken in het portaal, of ergens anders? | Losseny | Voor nu de documenten volgens Logidon samen met GitHub Projects; later in het portaal (besluit 11) |
 | 4 | Welk onderzoek bedoel je bij besluit 2? | Losseny | Het voorstel dat Dennie voor 5 januari 2027 vraagt (besluit 8) |
-| 5 | Krijgt een milestone een zin die zegt wanneer hij af is, en noemt een feature welke functionaliteiten van v1 hij vervangt? | Losseny | Losseny begreep de vraag niet (*"wat bedoel je? Deze punt snap ik nog niet zo goed."*); Claude legde hem opnieuw uit met een voorbeeld. Nog open |
-| 6 | Waar mag AI bij Neryx niet gebruikt worden? | Losseny | |
-| 7 | Waar staat de template voor NestJS? In `~/Projects/inspirations` staan alleen de twee .NET-projecten en het Angular-project. | Losseny | |
+| 5 | Krijgt een milestone een zin die zegt wanneer hij af is, en noemt een feature welke functionaliteiten van v1 hij vervangt? | Losseny | Ja op beide; de functionaliteiten als code met titel (besluiten 9 en 10). Claude leest "Titel van de feature" als de titel van de functionaliteit uit v1 `[niet bevestigd]` |
+| 6 | Waar mag AI bij Neryx niet gebruikt worden? | Losseny | Vanwege de WBSO: *"wegens wbso bedoel ik. Kan ik niet overal ai gebruiken bij neryx"* (21 december 2026). Welke onderdelen: uit te zoeken bij het plan van aanpak voor Neryx |
+| 7 | Waar staat de template voor NestJS? In `~/Projects/inspirations` staan alleen de twee .NET-projecten en het Angular-project. | Losseny | Die voegt Losseny later toe (21 december 2026) |
+| 8 | Kent Jona C# en Angular? | Losseny | *"hij is nog een junior"* (21 december 2026). Weegt mee bij stap 5 |
+| 9 | Het portaal in drie delen: zie [drie-portalen.md](drie-portalen.md) | Losseny | |
 
 ## Logboek
 
 - **21 december 2026** (Losseny antwoordde op vier vragen en noemde milestones, features en tasks; Claude schreef): eerste versie.
 - **21 december 2026** (Losseny: *"features zijn onder milestones"* en *"milestone is een bak met gerelateerde features"*; Claude schreef): de omschrijving van milestone en feature aangepast.
 - **21 december 2026** (Losseny antwoordde op de vijf open vragen; Claude schreef): de besluiten 6, 7 en 8, de mogelijkheden voor de plek van de tasks met een advies en twee nieuwe vragen.
+- **21 december 2026** (Losseny antwoordde; Claude schreef): de besluiten 9, 10 en 11, de WBSO als reden voor de grens aan AI bij Neryx, en het idee van drie portalen in een eigen bestand.

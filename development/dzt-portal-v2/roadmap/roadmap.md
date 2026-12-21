@@ -23,7 +23,7 @@ Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*). Per stap een voor
 
 | Stap | Onderdeel | Wat we beslissen | Stand | Bestand |
 |---|---|---|---|---|
-| 1 | Uitgangspunten | Wie beslist, wie bouwt, cloud of on-prem, wat er wanneer ligt | besloten op acht punten; drie vragen open | [uitgangspunten.md](uitgangspunten.md) |
+| 1 | Uitgangspunten | Wie beslist, wie bouwt, cloud of on-prem, wat er wanneer ligt | besloten op elf punten; één vraag open | [uitgangspunten.md](uitgangspunten.md) |
 | 2 | Overgang | In één keer vervangen of module voor module naast v1; hoe we bijhouden wat v1 na het meetpunt verandert | niet gestart | |
 | 3 | Afbakening | Per module: gaat hij mee zoals hij is, anders of niet | niet gestart | |
 | 4 | Ontwerpregels | Per thema van de knelpunten wat v2 anders moet doen, zonder al een oplossing vast te leggen | niet gestart | |
@@ -37,11 +37,12 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 
 | Onderwerp | Stand | Bestand |
 |---|---|---|
-| De uitgangspunten (stap 1) | besloten op acht punten (21 december 2026) | [uitgangspunten.md](uitgangspunten.md) |
+| De uitgangspunten (stap 1) | besloten op elf punten (21 december 2026) | [uitgangspunten.md](uitgangspunten.md) |
 | De eisen voor v2: een korte lijst van twaalf, uit wat Losseny zei of besloot | besloten (21 december 2026) | [eisen.md](eisen.md) |
 | Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
 | De knelpunten van v1: 997 uit de ontleding, met een indeling in thema's | overzicht, geen oplossingen | [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md) |
 | Een assistent in het portaal (mail, tickets, meelezen, alles beantwoorden) | opzet met drie agents; twee besluiten (21 december 2026) | [assistent.md](assistent.md) |
+| Het portaal in drie delen (algemeen, Mijn DZT, ontwikkeling) | idee van Losseny met een advies; niet besloten | [drie-portalen.md](drie-portalen.md) |
 | De chat op het niveau van Discord | wens van Losseny, niet besproken | [chat.md](chat.md) |
 | De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
 
@@ -60,3 +61,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (Losseny: *"maak een korte lijst eisen voor v2"*; Claude schreef): [eisen.md](eisen.md).
 - **21 december 2026** (besluit Losseny: *"dit is goed"*): de eisen in [eisen.md](eisen.md) goedgekeurd.
 - **21 december 2026** (besluiten Losseny; Claude schreef): het plan in zeven stappen en [uitgangspunten.md](uitgangspunten.md); eis 3 vervangen door on-prem, voorlopig.
+- **21 december 2026** (Losseny antwoordde en vroeg om een mening; Claude schreef): de besluiten 9 tot en met 11 in [uitgangspunten.md](uitgangspunten.md) en [drie-portalen.md](drie-portalen.md).
