@@ -1,6 +1,6 @@
 # Roadmap: de milestones
 
-> **Status:** voorstel (Claude, 21 december 2026); de indeling en de volgorde zijn nog door te nemen met Losseny
+> **Status:** besloten (Losseny, 21 december 2026: *"nee akkoord"* op de vraag of er iets anders moest); het voorstel is van Claude en de features zijn geschreven door twaalf schrijvers (AI-agents, model Opus)
 
 **Hoort bij:** [../roadmap.md](../roadmap.md). Dit is stap 6 van het plan van aanpak.
 

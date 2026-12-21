@@ -146,7 +146,7 @@ def schrijf(pad, tekst):
 
 
 MEET = "**Meetpunt van v1:** commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/milestones.py`."
-uit = "# Roadmap: de milestones\n\n> **Status:** voorstel (Claude, 21 december 2026); de indeling en de volgorde zijn nog door te nemen met Losseny\n\n"
+uit = "# Roadmap: de milestones\n\n> **Status:** besloten (Losseny, 21 december 2026: *\"nee akkoord\"* op de vraag of er iets anders moest); het voorstel is van Claude en de features zijn geschreven door twaalf schrijvers (AI-agents, model Opus)\n\n"
 uit += "**Hoort bij:** [../roadmap.md](../roadmap.md). Dit is stap 6 van het plan van aanpak.\n\n" + MEET + "\n\n"
 uit += "Een milestone is een bak met gerelateerde features, met een zin die zegt wanneer hij af is. Een feature staat onder een milestone en noemt de functionaliteiten van v1 die hij vervangt, als code met titel ([../uitgangspunten.md](../uitgangspunten.md), besluiten 9 en 10). De tasks komen in GitHub Projects als het werk aan een feature begint (besluit 11).\n\n"
 uit += "| # | Milestone | Klaar als | Modules van v1 | Features | Functionaliteiten van v1 |\n|---|---|---|---|---|---|\n"

@@ -107,7 +107,7 @@ Advies van Claude van voor het besluit (voorstel, 21 december 2026; niet overgen
 | 6 | Waar mag AI bij Neryx niet gebruikt worden? | Losseny | Vanwege de WBSO: *"wegens wbso bedoel ik. Kan ik niet overal ai gebruiken bij neryx"* (21 december 2026). Welke onderdelen: uit te zoeken bij het plan van aanpak voor Neryx |
 | 7 | Waar staat de template voor NestJS? In `~/Projects/inspirations` staan alleen de twee .NET-projecten en het Angular-project. | Losseny | Die voegt Losseny later toe (21 december 2026) |
 | 8 | Kent Jona C# en Angular? | Losseny | *"hij is nog een junior"* (21 december 2026). Weegt mee bij stap 5 |
-| 9 | Het portaal in drie delen: zie [drie-portalen.md](drie-portalen.md) | Losseny | |
+| 9 | Het portaal in drie delen: zie [drie-portalen.md](drie-portalen.md) | Losseny | Besloten op 21 december 2026: drie portalen op één systeem ([drie-portalen.md](drie-portalen.md), Besluiten) |
 
 ## Logboek
 
