@@ -1,0 +1,7 @@
+{
+  "naam": "<naam van het project, zoals de map van de repo>",
+  "branch": "<branch van het meetpunt>",
+  "commit": "<de volledige commit van het meetpunt>",
+  "datum": "<datum van de commit, voluit: 20 december 2026>",
+  "milestones_status": "voorstel (Claude, <datum>); nog door te nemen met Losseny"
+}

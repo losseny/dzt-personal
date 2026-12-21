@@ -177,6 +177,7 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 | `uren-van-de-dag` | "Log vandaag", "log: gebeld met Dennie", "maak mijn uren": Claude houdt per dag een log bij, groepeert wat bij elkaar hoort en zet het na akkoord in het portaal |
 | `schrijf-mail` | Een mail, antwoord of WhatsApp-bericht namens Losseny opstellen of verbeteren, in zijn eigen stijl (niet AI-achtig); met voorbeelden van zijn eigen mails |
 | `code-ontleden` | "Ontleed de code van <project>", "breng alle functionaliteiten in kaart": een codebase per module en per functionaliteit beschrijven met vindplaatsen, zonder oordeel; voorbeeld `development/dzt-portal-v2/v1/` |
+| `plan-van-aanpak` | "Tijd voor een plan van aanpak", "maak een roadmap voor <project>": samen met Losseny van doel en eisen via overgang, afbakening en techniek naar milestones en features; na het ontleden met `code-ontleden`; voorbeeld `development/dzt-portal-v2/roadmap/` |
 
 ## Logboek
 
@@ -197,3 +198,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **17 december 2026** (Losseny: *"laten we dit in prios opzetten en dan een skill voor maken"*; Claude schreef): `planning/prioriteiten.md` en de skill `prioriteiten`.
 - **20 december 2026** (besluit Losseny: *"Dit moet sowieso een standaard regel zijn in dzt personal"*; Claude schreef): de regel "Geen megabestanden" in §2; `development/dzt-portal-v2/` voor het ontleden van v1 van het portaal.
 - **21 december 2026** (besluit Losseny: *"eerst wil ik een skill hebben deze ontledening proces dat we hebben gedaan"*; Claude schreef): skill `code-ontleden`; in `development/dzt-portal-v2/` de mappen `v1/` (de ontleding) en `roadmap/` (het plan van aanpak voor v2).
+- **21 december 2026** (besluit Losseny: *"de manier hoe we de pva/roadmap maken wordt een skill zodat we hetzelfde kunne doen voor neryx"*; Claude schreef): skill `plan-van-aanpak`.

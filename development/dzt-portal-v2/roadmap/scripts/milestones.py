@@ -160,6 +160,9 @@ for i, (mp, titel, klaar, mods) in enumerate(MILESTONES, 1):
     m = f"# Milestone {i}: {titel}\n\n> **Status:** gepland\n> **Klaar als:** {klaar}.\n\n**Hoort bij:** [../milestones.md](../milestones.md). {MEET}\n\n"
     for x in mods + (["nieuw"] if features[(mp, "nieuw")] else []):
         fs = features[(mp, x)]
+        if x != "nieuw" and x not in modules:
+            m += f"## Module {x}\n\nDeze module bestaat niet in de ontleding; zie de fouten in [../milestones.md](../milestones.md).\n\n"
+            continue
         if x == "nieuw":
             m += "## Nieuw werk (geen module van v1)\n\n"
         else:

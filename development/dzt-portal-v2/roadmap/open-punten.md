@@ -38,7 +38,7 @@ verwijzing naar het bestand waar de vraag thuishoort. Het antwoord komt in dat b
 | 14 | De opbouw van de achterkant omwerken naar NestJS; de richting van de lagen en de bibliotheek voor de database | De NestJS-template van Losseny in `~/Projects/inspirations` | [opbouw/achterkant.md](opbouw/achterkant.md) |
 | 15 | Hoe meldingen van Neryx in v2 binnenkomen | Het ontleden van Neryx | [doel.md](doel.md), open vraag 1; [opbouw/koppeling-agents-en-neryx.md](opbouw/koppeling-agents-en-neryx.md) |
 | 16 | De code templates van het portaal | Punt 14 | [uitgangspunten.md](uitgangspunten.md), besluiten 4 en 7 |
-| 17 | Het plan van aanpak en de template voor Neryx | De skill voor het plan van aanpak en het ontleden van Neryx | [uitgangspunten.md](uitgangspunten.md), "Volgorde van het werk" |
+| 17 | Het plan van aanpak en de template voor Neryx | Het ontleden van Neryx; de skill `plan-van-aanpak` is er sinds 21 december 2026 | [uitgangspunten.md](uitgangspunten.md), "Volgorde van het werk" |
 | 18 | De tasks per feature in GitHub Projects | Het begin van het werk aan een feature | [uitgangspunten.md](uitgangspunten.md), besluit 11 |
 
 ## Niet nagezocht

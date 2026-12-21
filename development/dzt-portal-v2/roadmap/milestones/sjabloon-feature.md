@@ -14,7 +14,7 @@ bovenaan volgt de opbouw van Logidon.
 2. **Een feature is niet te groot en niet te klein:** wat een gebruiker als één ding herkent. De groepen waarin de ontleding de
    functionaliteiten van een module zet, zijn het begin; splits een groep als er duidelijk verschillende dingen in zitten.
 3. **Geen oplossingen en geen ontwerp.** Onder "Wat anders moet dan in v1" staan de knelpunten van v1 die de feature raken, met het
-   nummer en de titel uit `knelpunten.md` van de module, en wat de afbakening over de module besloot. Niet hoe v2 het oplost.
+   nummer en de titel uit `knelpunten.md` van de module en wat de afbakening over de module besloot. Niet hoe v2 het oplost.
 4. **Geen schattingen:** geen uren, dagen of data.
 5. **Niet overnemen:** namen van klanten, persoonsgegevens, e-mailadressen, geheimen en de inhoud van privé-onderdelen.
 6. **Taal:** Nederlands, kort en feitelijk, geen emoji's, geen komma voor "en".
@@ -34,7 +34,7 @@ bovenaan volgt de opbouw van Logidon.
 
 ## Wat de gebruiker kan
 
-Twee tot vier zinnen: wat een gebruiker of beheerder met deze feature kan, en wie (rol).
+Twee tot vier zinnen: wat een gebruiker of beheerder met deze feature kan en wie (rol).
 
 ## Vervangt uit v1
 
