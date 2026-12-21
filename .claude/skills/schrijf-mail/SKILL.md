@@ -88,7 +88,7 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   taken"*.)
 - **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
   alleen op de oude nuc"*.; opnieuw 16 december 2026: *"de loondiesnt info komt direct
-  van dennie, dus je hoeft niet nog een ker te vragen"*.)
+  van dennie, dus je hoeft niet nog een ker te vragen"*; opnieuw 21 december 2026, over wie een instelling in Neryx had gezet: *"die vraag hoeft niet we weten al wie het heeft gedaan, was waarschijnlijk amine"*. **Regel:** een vaststelling mag in de mail; een vraag erbij alleen als Losseny het antwoord echt niet weet. Bij twijfel eerst Losseny vragen, niet de lezers.)
 
 ## Te vermijden (AI-stijl)
 
@@ -163,3 +163,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **16 december 2026** (correctie Losseny): bericht aan de interne groep over de dag: alleen wat Losseny gaat doen, geen vragen.
 - **16 december 2026** (correctie Losseny bij de mail aan SubVice): lange tekstvoorstellen in een bijlage; niet vragen wat al bevestigd is.
 - **17 december 2026** (feedback Losseny bij het bericht over 1Password en het portaal; *"Verwerk alleen de essenties"*): oplossingen uitleggen, gevolgen in de praktijk, alles voor de keuze in een mail, geen bezwaar dat al is opgelost, eerst bespreken en dan schrijven.
+- **21 december 2026** (correctie Losseny bij de mail over de RAM-drempel van Henz): geen vraag aan de lezers over iets wat Losseny al weet; bij twijfel hem eerst vragen.

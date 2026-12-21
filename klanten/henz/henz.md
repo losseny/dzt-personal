@@ -121,7 +121,8 @@ stelde ze op en las de uitvoer.*
   (`ae7fc738-8a9f-44ea-8c22-9b0af5af44cd`) en `Henz Client` (`d6b09e92-0c19-4593-b0d9-4a9d990651ba`). Bij alle drie was
   `metric_thresholds` leeg. De 90/95 van november is dus nooit gezet of later verloren gegaan; welke van de twee: [onbekend].
 - Eén site had wel een eigen drempel: `office-desktop` (`03de6062-f964-4e7a-92e9-ece39ec49a10`) met
-  `{"ram": {"red": 101, "orange": 101}}`. Daarmee geeft die site nooit een RAM-melding. Wie dat instelde en wanneer: [onbekend].
+  `{"ram": {"red": 101, "orange": 101}}`. Daarmee geeft die site nooit een RAM-melding. Wie dat instelde: waarschijnlijk Amine (gezegd door Losseny,
+  21 december 2026: *"we weten al wie het heeft gedaan, was waarschijnlijk amine"*); wanneer: [onbekend].
 
 **Opdrachten** (op de server):
 
@@ -151,3 +152,4 @@ commit `c264a95` (20 december 2026). Of de volgende meting inderdaad geen oranje
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie over 85/90 verstuurd, bericht `1a26acf38d74cd8f`. Volgende stap: HZ-03 uitvoeren (eerst kijken in productie).
 - **15 december 2026** (opgehaald door Claude): Gert-Jan meldt dat TeamViewer bij iedereen is bijgewerkt (Borne) ([mail](mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md)). Nieuw: .NET-lek (SER-902), Dennie doet Henz zelf ([mail](../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md)).
 - **21 december 2026** (Losseny voerde uit op productie; Claude stelde de opdrachten op en schreef): HZ-03 uitgevoerd, site `henz` op 85% oranje en 90% rood; gevonden dat de waarde van november nooit in productie stond, en dat `office-desktop` op 101/101 staat (§5.5).
+- **21 december 2026** (Losseny vroeg: *"maak een concept mail aan jona en mahir met dennie in cc"*; Claude schreef): concept in Gmail in de RAM-thread, versie 2 na een correctie van Losseny ([concept](mail/2026-12-21-ram-drempel-henz-gezet-concept.md)). Niet verstuurd.

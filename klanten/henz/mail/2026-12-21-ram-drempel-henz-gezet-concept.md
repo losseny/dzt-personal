@@ -9,7 +9,12 @@
   van Henz.
 - **Gevraagd door Losseny** (21 december 2026): *"maak een concept mail aan jona en mahir met dennie in cc"*.
 - **Geschreven met** de skill `schrijf-mail`. **Opgesteld door:** Claude, 21 december 2026.
-- **Stand:** versie 1. **Als concept in Gmail gezet** door Claude, 21 december 2026, op verzoek van Losseny, in de thread `1a25cd3ba5647ca0`, concept-id `r2633707577445230696`. Niet verstuurd; versturen doet Losseny.
+- **Stand:** versie 2. **Als concept in Gmail gezet** door Claude, 21 december 2026, in de thread `1a25cd3ba5647ca0`,
+  concept-id `r2943411490057237823`. Niet verstuurd; versturen doet Losseny. Het concept van versie 1
+  (`r2633707577445230696`) is verwijderd.
+- **Opmerkingen van Losseny:**
+  - versie 1 (21 december 2026): *"die vraag hoeft niet we weten al wie het heeft gedaan, was waarschijnlijk amine"*.
+    Verwerkt in versie 2: de vraag over office-desktop eruit; de vaststelling blijft staan.
 
 ---
 
@@ -28,7 +33,7 @@ Mahir, dit is het punt over de RAM-melding van Henz uit de overdracht van Dennie
 henz. Henz AI en Henz Client staan nog op de standaard van 75% oranje en 90% rood.
 
 Bij het nakijken zag ik ook dat de site office-desktop op 101% staat voor RAM. Die site geeft daardoor nooit een
-RAM-melding. Weet een van jullie wie dat zo heeft ingesteld en of dat zo bedoeld is?
+RAM-melding.
 
 Groet,
 Losseny
