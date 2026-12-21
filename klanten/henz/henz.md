@@ -49,7 +49,7 @@ onderliggende probleem (alertruis in Neryx v1) staat als B7 in de inventaris en 
 | Id | Actie | Wanneer | Eigenaar | Stand |
 |---|---|---|---|---|
 | HZ-02 | Uitzoeken hoe de drempels (thresholds) van Neryx aangepast kunnen worden, na een ORANGE-melding "RAM at 76.6%" op 9 december 2026 ([mail](mail/2026-12-09-ram-drempel-neryx-dennie.md)) | [onbekend]; geen termijn genoemd | Losseny (gevraagd door Dennie, aan Losseny en Jona) | ~~open~~ uitgezocht in de code op 10 december 2026, zie §5. Nog open: in productie nakijken of de waarde voor Henz er staat, en ~~Dennie antwoorden~~ ~~het antwoord aan Dennie staat als concept in Gmail, verzending gepland op 11 december 2026 rond 07:59; nog niet verstuurd~~ **verstuurd** op 11 december 2026, 08:06 ([tekst](mail/2026-12-11-antwoord-drempels-neryx-concept.md)); **Dennie antwoordde** om 08:51: Henz voor nu op 85% ([mail](mail/2026-12-11-drempels-neryx-reactie-dennie.md)). Zie HZ-03 |
-| HZ-03 | In productie nakijken wat er bij Henz staat (en of de wijziging van 23 november 2026 draait), daarna de RAM-drempel van Henz op **85%** zetten (besluit Dennie, 11 december 2026, [mail](mail/2026-12-11-drempels-neryx-reactie-dennie.md)). ~~Nog navragen: is 85% de grens voor oranje of rood, en wat wordt de andere?~~ **Besluit Losseny, 12 december 2026:** 85% oranje en 90% rood, alleen Henz; de standaard voor alle sites blijft staan tot de slimmere meldingen (voorstel Dennie, geen besluit). Antwoord aan Dennie: [concept-antwoord-dennie-ram-85.md](concept-antwoord-dennie-ram-85.md) | [onbekend]; geen termijn | Losseny | open |
+| HZ-03 | In productie nakijken wat er bij Henz staat (en of de wijziging van 23 november 2026 draait), daarna de RAM-drempel van Henz op **85%** zetten (besluit Dennie, 11 december 2026, [mail](mail/2026-12-11-drempels-neryx-reactie-dennie.md)). ~~Nog navragen: is 85% de grens voor oranje of rood, en wat wordt de andere?~~ **Besluit Losseny, 12 december 2026:** 85% oranje en 90% rood, alleen Henz; de standaard voor alle sites blijft staan tot de slimmere meldingen (voorstel Dennie, geen besluit). Antwoord aan Dennie: [concept-antwoord-dennie-ram-85.md](concept-antwoord-dennie-ram-85.md) | [onbekend]; geen termijn | Losseny | **uitgevoerd** op 21 december 2026 (site `henz` op 85/90, zie §5.5). Nog open: Dennie de oorzaak laten weten. Volgens de overdracht van 19 december 2026 is Mahir eigenaar van de Henz-tickets |
 | HZ-01 | Controle van de monitoring bij Henz inplannen (agent-parameters, restricties, ruis) | "niet per se deze week" (B28) | [onbekend]; "iemand" (B28) | open |
 
 ## 5. Drempels van Neryx: hoe ze werken en hoe je ze aanpast (HZ-02)
@@ -108,6 +108,35 @@ Drie mogelijke oorzaken, geen ervan nagegaan (inschatting Claude, 10 december 20
 - De tekst van de mail ("Restart Milestone services to release memory") past niet bij een server die bewust rond 83%
   draait (dzt-docs, zie §2).
 
+### 5.5 Uitgevoerd in productie, 21 december 2026
+
+*Losseny voerde de opdrachten uit op de productieserver (`administrator@100.64.0.2`, container `live-db-1`); Claude
+stelde ze op en las de uitvoer.*
+
+**Gevonden** [gecontroleerd]:
+
+- Migratie `079_site_metric_thresholds` is gedraaid (`alembic_version` = `079_site_metric_thresholds`) en de kolom
+  `metric_thresholds` bestaat. Oorzaak 3 uit §5.3 valt af.
+- Er zijn drie Henz-sites: `henz` (`9510fa72-f713-4a19-9f78-cfb669d12a82`), `Henz AI`
+  (`ae7fc738-8a9f-44ea-8c22-9b0af5af44cd`) en `Henz Client` (`d6b09e92-0c19-4593-b0d9-4a9d990651ba`). Bij alle drie was
+  `metric_thresholds` leeg. De 90/95 van november is dus nooit gezet of later verloren gegaan; welke van de twee: [onbekend].
+- Eén site had wel een eigen drempel: `office-desktop` (`03de6062-f964-4e7a-92e9-ece39ec49a10`) met
+  `{"ram": {"red": 101, "orange": 101}}`. Daarmee geeft die site nooit een RAM-melding. Wie dat instelde en wanneer: [onbekend].
+
+**Opdrachten** (op de server):
+
+```
+docker exec live-db-1 psql -U supportplus -d supportplus -c "SELECT version_num FROM alembic_version;" -c "SELECT column_name FROM information_schema.columns WHERE table_name='sites' AND column_name='metric_thresholds';" -c "SELECT id, name, metric_thresholds FROM sites WHERE name ILIKE '%henz%';" -c "SELECT id, name, metric_thresholds FROM sites WHERE metric_thresholds IS NOT NULL AND metric_thresholds::text <> '{}';"
+docker exec live-db-1 psql -U supportplus -d supportplus -c "UPDATE sites SET metric_thresholds = '{\"ram\": {\"orange\": 85, \"red\": 90}}'::jsonb WHERE id = '9510fa72-f713-4a19-9f78-cfb669d12a82' RETURNING id, name, metric_thresholds;"
+```
+
+**Uitkomst** [gecontroleerd]: `UPDATE 1`; `henz` staat op `{"ram": {"red": 90, "orange": 85}}`. `Henz AI` en `Henz Client`
+staan nog op de standaard (75/90). Terugzetten: dezelfde UPDATE met `NULL` in plaats van de JSON.
+
+**Waarom een directe update werkt:** bij elk bericht van de agent wordt de site opnieuw uit de database gelezen
+(`server/routers/ingest.py:94`, geen cache); de API doet hetzelfde (`server/routers/sites.py:629`). Gelezen in neryx op
+commit `c264a95` (20 december 2026). Of de volgende meting inderdaad geen oranje melding meer geeft onder 85%: nog niet gezien.
+
 ## Logboek
 
 - **3 december 2026** (Losseny leverde B28 aan; Claude verwerkte): eerste versie.
@@ -121,3 +150,4 @@ Drie mogelijke oorzaken, geen ervan nagegaan (inschatting Claude, 10 december 20
 - **12 december 2026** (besluit Losseny; Claude schreef): HZ-03 ingevuld met 85% oranje en 90% rood, alleen Henz; concept-antwoord aan Dennie.
 - **12 december 2026** (Claude, op verzoek van Losseny): antwoord aan Dennie over 85/90 verstuurd, bericht `1a26acf38d74cd8f`. Volgende stap: HZ-03 uitvoeren (eerst kijken in productie).
 - **15 december 2026** (opgehaald door Claude): Gert-Jan meldt dat TeamViewer bij iedereen is bijgewerkt (Borne) ([mail](mail/2026-12-14-teamviewer-borne-gelukt-gert-jan.md)). Nieuw: .NET-lek (SER-902), Dennie doet Henz zelf ([mail](../../intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md)).
+- **21 december 2026** (Losseny voerde uit op productie; Claude stelde de opdrachten op en schreef): HZ-03 uitgevoerd, site `henz` op 85% oranje en 90% rood; gevonden dat de waarde van november nooit in productie stond, en dat `office-desktop` op 101/101 staat (§5.5).
