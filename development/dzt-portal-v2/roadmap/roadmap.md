@@ -19,14 +19,14 @@ het plan van aanpak voor v2 daar ook een plek krijgt, is niet besloten `[onbeken
 
 ## Plan
 
-Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*). Per stap een voorstel van Claude, een besluit van Losseny en een eigen bestand.
+Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*); stap 4 is later die dag vervallen als losse stap. Per stap een voorstel van Claude, een besluit van Losseny en een eigen bestand.
 
 | Stap | Onderdeel | Wat we beslissen | Stand | Bestand |
 |---|---|---|---|---|
 | 1 | Uitgangspunten | Wie beslist, wie bouwt, cloud of on-prem, wat er wanneer ligt | besloten op elf punten; één vraag open | [uitgangspunten.md](uitgangspunten.md) |
 | 2 | Overgang | In één keer vervangen of module voor module naast v1; hoe we bijhouden wat v1 na het meetpunt verandert | besloten op vier punten; drie vragen open | [overgang.md](overgang.md) |
 | 3 | Afbakening | Per module: gaat hij mee zoals hij is, anders of niet | besloten voor alle 55 modules; één vraag open | [afbakening/afbakening.md](afbakening/afbakening.md) |
-| 4 | Ontwerpregels | Per thema van de knelpunten wat v2 anders moet doen, zonder al een oplossing vast te leggen | niet gestart | |
+| ~~4~~ | ~~Ontwerpregels~~ | ~~Per thema van de knelpunten wat v2 anders moet doen~~ | vervallen als losse stap (Losseny, 21 december 2026: *"Ik denk dat stap 4 niet nu moet toch?? dat kan bij het plannen en oppaken van het werk zelf"*). De regels komen bij het oppakken van het werk, per feature; de paar regels die de code templates raken gaan mee in stap 5 | |
 | 5 | Techniek en opbouw | C# met Angular, de lagen, het inloggen, de koppeling voor agents en Neryx | niet gestart; overweging in [techniekkeuze.md](techniekkeuze.md) | |
 | 6 | Milestones, features en tasks | Welke module eerst, wat hangt waarvan af en per milestone wanneer hij klaar is | niet gestart | |
 | 7 | Risico's en open punten | Wat kan misgaan en wie beslist erover | niet gestart | |
@@ -71,3 +71,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (besluiten Losseny; Claude schreef): stap 2 in [overgang.md](overgang.md), met het voorstel [overgang-regel-voor-v1.md](overgang-regel-voor-v1.md).
 - **21 december 2026** (Losseny vroeg Claude de afbakening zelf te doen; Claude schreef): [afbakening/](afbakening/afbakening.md), een voorstel voor alle 55 modules.
 - **21 december 2026** (besluit Losseny; Claude schreef): de afbakening besloten; offboarding gaat mee.
+- **21 december 2026** (Losseny; Claude schreef): de afbakening herzien (wat voor één persoon is gebouwd gaat mee; facturen kernmodule) en stap 4 vervallen als losse stap.

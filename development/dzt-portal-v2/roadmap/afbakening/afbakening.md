@@ -1,6 +1,6 @@
 # Roadmap: de afbakening per module
 
-> **Status:** besloten (Losseny, 21 december 2026); één vraag open (Codex) en twee punten na te gaan
+> **Status:** besloten (Losseny, 21 december 2026), daarna herzien: wat voor één persoon is gebouwd gaat ook mee; één vraag open (Codex)
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [../roadmap.md](../roadmap.md). Dit is stap 3 van het plan van aanpak.
@@ -23,15 +23,14 @@ elke vraag geldt dus wat Claude voorstelde, behalve bij offboarding.
 
 ## Uitkomst
 
-Na het besluit van 21 december 2026.
+Na de besluiten van 21 december 2026, met de herziening.
 
 | Gaat mee? | Modules | Functionaliteiten |
 |---|---|---|
-| ja, zoals het is | 23 | 700 |
+| ja, zoals het is | 28 | 835 |
 | ja, maar anders | 21 | 983 |
 | samenvoegen | 3 | 107 |
-| deels | 4 | 124 |
-| niet in de eerste versie | 2 | 32 |
+| deels | 1 | 21 |
 | niet | 2 | 30 |
 | **Totaal** | **55** | **1976** |
 
@@ -76,7 +75,7 @@ Besloten op 21 december 2026: 15 modules, samen 673 functionaliteiten. Dit zijn 
 | projecten | 51 |
 | service | 65 |
 
-`facturen` is een kernmodule als het team er vanaf 1 januari 2027 mee factureert; dat is nog na te gaan.
+`facturen` is een kernmodule (Losseny, 21 december 2026: *"facturen is een kern module"*).
 
 ## De tien vragen en wat is besloten
 
@@ -84,25 +83,30 @@ Losseny, 21 december 2026: *"offboarding gaat mee en voor de rest is het goed."*
 
 | # | Vraag | Modules | Besloten |
 |---|---|---|---|
-| 1 | Gaan de privé-onderdelen van Dennie mee naar v2: Groei, Fit, Verbouwing en Financiën? Strategie is van het bedrijf. | prive | Strategie mee; de vier privé-onderdelen niet in het bedrijfsportaal. Dit raakt Dennie persoonlijk |
-| 2 | Gaan de hulpmiddelen mee die voor één persoon zijn gebouwd: de idee-recorder, de stemnotities, de Wispr-lezer, gedeeld uit WhatsApp, de aanwezigheid via wifi en het bord van de AI-sessies? | verslag-en-opnames, gedeeld-uit-whatsapp, werknemers-en-locatie | Niet in de eerste versie van v2; later bekijken of het team er iets aan heeft |
+| 1 | Gaan de privé-onderdelen van Dennie mee naar v2: Groei, Fit, Verbouwing en Financiën? Strategie is van het bedrijf. | prive | ~~Strategie mee; de vier privé-onderdelen niet in het bedrijfsportaal.~~ Herzien: alle vijf gaan mee |
+| 2 | Gaan de hulpmiddelen mee die voor één persoon zijn gebouwd: de idee-recorder, de stemnotities, de Wispr-lezer, gedeeld uit WhatsApp, de aanwezigheid via wifi en het bord van de AI-sessies? | verslag-en-opnames, gedeeld-uit-whatsapp, werknemers-en-locatie | ~~Niet in de eerste versie van v2.~~ Herzien: gaan mee |
 | 3 | Vervalt wat aan Notion, Linear en Harvest hangt, nu Dennie die opzegt of heeft afgekoppeld? Moeten de archieven leesbaar blijven? | geheimen-en-koppelingen, service, mail-naar-werk, notities, regels-en-ketens, notion-archief, harvest-en-overstap | De koppelingen en imports vervallen; de gegevens verhuizen mee en blijven leesbaar |
 | 4 | Gaat Command op in het algemene portaal, zonder eigen app? | command, werk-scherm | Ja; Dennie is daar in v1 zelf al mee begonnen |
-| 5 | Ketens en stappen kwamen uit Notion; DZT Regels doet voorstellen en meldingen. Gaan ze mee en als wat? | regels-en-ketens | Regels mee als vaste regels in het portaal; ketens alleen als ze nog gebruikt worden |
+| 5 | Ketens en stappen kwamen uit Notion; DZT Regels doet voorstellen en meldingen. Gaan ze mee en als wat? | regels-en-ketens | Regels mee als vaste regels in het portaal; ~~ketens alleen als ze nog gebruikt worden~~ herzien: ketens gaan ook mee (voorstel Claude) |
 | 6 | Gaat punten en seizoen mee? | profiel-en-team | Later; geen kern |
 | 7 | Offboarding is voor één overdracht gemaakt. Gaat het mee? | hr-en-offboarding | HR en offboarding gaan allebei mee (Losseny: *"offboarding gaat mee"*); Claude stelde voor offboarding niet mee te nemen |
 | 8 | De publicatieroute voor Codex: werkt Codex in v2 nog mee? | samenwerking | Nog open: hangt af van hoe Losseny en Jona met AI werken |
 | 9 | De vijf onderdelen van kantoor-hulp verdelen over Sales, het ontwikkelportaal en Home? | kantoor-hulp | Ja |
-| 10 | Zijn facturen en mail kernmodules? | facturen, mail-kern | Facturen ja, als het team er vanaf 1 januari 2027 mee factureert; mail nee, behalve het inlezen van de supportmail voor de tickets |
+| 10 | Zijn facturen en mail kernmodules? | facturen, mail-kern | Facturen ja (*"facturen is een kern module"*); mail nee, behalve het inlezen van de supportmail voor de tickets |
 
-## Nog na te gaan
+## Herziening van 21 december 2026
 
-| # | Punt | Bij wie |
-|---|---|---|
-| 1 | Werkt Codex in v2 nog mee (vraag 8)? | Losseny |
-| 2 | Worden de ketens in v1 nog gebruikt (vraag 5)? | Losseny, of na te gaan in productie |
-| 3 | Factureert het team vanaf 1 januari 2027 met het portaal (vraag 10)? | Losseny |
-| 4 | De vragen 1 en 2 gaan over wat Dennie voor zichzelf bouwde; weet hij dat dit niet meegaat? | Losseny, met Dennie |
+Losseny reageerde op de punten die Claude wilde nagaan:
+
+| # | Punt | Antwoord van Losseny | Gevolg |
+|---|---|---|---|
+| 1 | Werkt Codex in v2 nog mee? | *"dat weet ik niet zeker. Mag open blijven"* | Blijft open |
+| 2 | Worden de ketens nog gebruikt? | *"wat zijn dat??"* | Claude legde uit wat ketens zijn en stelt voor ze mee te nemen (eis 1); Losseny kan nog anders beslissen |
+| 3 | Factureert het team vanaf 1 januari 2027 met het portaal? | *"facturen is een kern module"* | `facturen` is een kernmodule, zonder voorwaarde |
+| 4 | Weet Dennie dat wat hij voor zichzelf bouwde niet meegaat? | *"Nee deze moeten mee. Waarom zouden ze niet mee moeten gaan??"* | De vragen 1 en 2 hierboven zijn herzien: de privé-onderdelen en de hulpmiddelen voor één persoon gaan mee, afgeschermd met rollen en rechten |
+
+Waarom Claude ze er eerst uit liet: ze zijn voor één persoon gebouwd en privézaken in een bedrijfsportaal vragen een extra afscherming.
+Dat weegt niet op tegen eis 1 (v2 kan alles wat v1 kan).
 
 ## Wat deze afbakening niet zegt
 
@@ -114,3 +118,4 @@ Losseny, 21 december 2026: *"offboarding gaat mee en voor de rest is het goed."*
 
 - **21 december 2026** (Losseny vroeg; Claude schreef): eerste versie voor alle 55 modules, met tien twijfelgevallen.
 - **21 december 2026** (besluit Losseny: *"offboarding gaat mee en voor de rest is het goed."*; Claude schreef): de afbakening van voorstel naar besluit; de elf modules met twijfel ingevuld.
+- **21 december 2026** (Losseny antwoordde op de vier punten; Claude schreef): de herziening: wat voor één persoon is gebouwd gaat mee, facturen is een kernmodule, Codex blijft open.
