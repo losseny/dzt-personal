@@ -22,7 +22,7 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 
 | Onderwerp | Stand | Bestand |
 |---|---|---|
-| De eisen voor v2: een korte lijst van twaalf, uit wat Losseny zei of besloot | voorstel, nog goed te keuren | [eisen.md](eisen.md) |
+| De eisen voor v2: een korte lijst van twaalf, uit wat Losseny zei of besloot | besloten (21 december 2026) | [eisen.md](eisen.md) |
 | Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
 | De knelpunten van v1: 997 uit de ontleding, met een indeling in thema's | overzicht, geen oplossingen | [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md) |
 | Een assistent in het portaal (mail, tickets, meelezen, alles beantwoorden) | opzet met drie agents; twee besluiten (21 december 2026) | [assistent.md](assistent.md) |
@@ -42,3 +42,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (Losseny antwoordde op de vragen waarom, wat en voor wie; Claude schreef): [doel.md](doel.md).
 - **21 december 2026** (Losseny antwoordde op de open vragen en noemde twee wensen; Claude schreef): [assistent.md](assistent.md), [chat.md](chat.md) en het overzicht [knelpunten-v1/](knelpunten-v1/knelpunten-v1.md) met `v1/scripts/knelpunten.py`.
 - **21 december 2026** (Losseny: *"maak een korte lijst eisen voor v2"*; Claude schreef): [eisen.md](eisen.md).
+- **21 december 2026** (besluit Losseny: *"dit is goed"*): de eisen in [eisen.md](eisen.md) goedgekeurd.

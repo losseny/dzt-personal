@@ -1,6 +1,6 @@
 # Roadmap: eisen voor v2
 
-> **Status:** voorstel (de lijst en de formulering zijn van Claude); elke eis komt uit wat Losseny zei of besloot
+> **Status:** besloten (Losseny, 21 december 2026: *"dit is goed"*); de formulering is van Claude, elke eis komt uit wat Losseny zei of besloot
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md).
@@ -8,7 +8,8 @@
 **Waarom dit bestand bestaat:** gevraagd door Losseny, 21 december 2026: *"maak een korte lijst eisen voor v2"*.
 
 **Hoe te lezen:** de kolom Soort zegt hoe vast een eis is. **Besluit** is besloten door Losseny. **Gezegd** is wat Losseny zei, nog
-niet als besluit. **Voorkeur** is een voorkeur van Losseny. Een eis wordt pas vast als Losseny de lijst goedkeurt.
+niet als besluit. **Voorkeur** is een voorkeur van Losseny. De kolom laat zien waar een eis vandaan komt. Op 21 december 2026 keurde
+Losseny de hele lijst goed (*"dit is goed"*); sindsdien geldt elke eis als besloten.
 
 ## De eisen
 
@@ -36,3 +37,4 @@ niet als besluit. **Voorkeur** is een voorkeur van Losseny. Een eis wordt pas va
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg; Claude schreef): eerste versie, uit doel.md, assistent.md en chat.md.
+- **21 december 2026** (besluit Losseny: *"dit is goed"*): de lijst goedgekeurd.
