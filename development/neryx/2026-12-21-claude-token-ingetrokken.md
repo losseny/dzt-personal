@@ -18,8 +18,7 @@
    26 november 2026 brak een sessie af door een herstart van de server.
 3. **De AI-analyse (First Mate AI) ligt plat sinds 3 december 2026.** Tabel `analysis_runs`: laatste run zonder fout
    3 december 2026, 09:44 UTC. Daarna elke run `cli_error` met fout `exit 1`, 120 tot 130 per dag, tot en met
-   21 december 2026. De fouttekst noemt de token niet; dat het dezelfde oorzaak is, volgt uit de code (zie hieronder) en is
-   niet apart bewezen.
+   21 december 2026. De fouttekst noemt de token niet; dat het dezelfde oorzaak is, is bewezen met de test hieronder.
 4. **Los daarvan:** in november 2026 2 tot 5 `parse_error` per dag in de AI-analyse (antwoord paste niet in het formaat,
    bijvoorbeeld `findings.1.evidence` geen lijst, of `why_line` langer dan een zin).
 
@@ -30,6 +29,19 @@
 - `README.md:73` van neryx: die token *"hangt nu aan het Max-abonnement van Amine"* en *"moet naar een Claude-account van
   DZT"*; `README.md:95`: Dennie regelt dat account. Amine is sinds 30 november 2026 weg. De token is vermoedelijk op
   3 december 2026 rond 09:44 UTC ingetrokken.
+
+## Test, 21 december 2026 [gecontroleerd]
+
+Losseny voerde uit in de server-container (`live-server-1`); de token zelf komt niet in beeld, alleen de lengte:
+
+```
+docker exec live-server-1 sh -c 'echo "tokenlengte: ${#CLAUDE_CODE_OAUTH_TOKEN}"; claude -p "Antwoord alleen met OK" --tools "" --output-format json; echo "exit: $?"'
+```
+
+Uitkomst: `tokenlengte: 108` (er staat een token); `"api_error_status":401`, `"api_error_type":"authentication_error"`,
+`"result":"Failed to authenticate: OAuth token revoked. Please log in again or contact your administrator."`; `exit: 1`.
+Dezelfde exitcode als in `analysis_runs`. Herhaal dezelfde test na het vervangen van de token: dan hoort er `OK` en
+`exit: 0` te staan.
 
 ## Oplossing (volgens de README, niet getest)
 
@@ -51,5 +63,4 @@ docker exec live-db-1 psql -U supportplus -d supportplus -c "SELECT started_at::
 
 - [ ] Besluit: wachten op Dennie (4 januari 2027) of nu een Claude-account van DZT regelen (Losseny).
 - [ ] Mahir antwoorden in SER-864.
-- [ ] Nagaan of `exit 1` in de AI-analyse echt de ingetrokken token is (bijvoorbeeld `claude -p` met de hand in de
-      server-container).
+- [x] Nagaan of `exit 1` in de AI-analyse echt de ingetrokken token is: **ja**, getest op 21 december 2026 (zie "Test").
