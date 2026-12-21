@@ -1,6 +1,6 @@
 # Afbakening: Klanten
 
-> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny
+> **Status:** besloten (Losseny, 21 december 2026: *"offboarding gaat mee en voor de rest is het goed."*); het voorstel is van Claude
 
 **Hoort bij:** [afbakening.md](afbakening.md). De cijfers komen uit de ontleding van v1; "Knelpunten" uit [../knelpunten-v1/knelpunten-v1.md](../knelpunten-v1/knelpunten-v1.md).
 
