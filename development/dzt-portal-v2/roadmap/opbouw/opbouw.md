@@ -1,0 +1,70 @@
+# Roadmap: techniek en opbouw
+
+> **Status:** voorstel (Claude, 21 december 2026); nog door te nemen met Losseny; twaalf vragen
+> **Bijgewerkt tot:** 21 december 2026
+
+**Hoort bij:** [../roadmap.md](../roadmap.md). Dit is stap 5 van het plan van aanpak.
+
+**Waarom dit bestand bestaat:** de code templates worden gemaakt uit wat hier wordt besloten ([../uitgangspunten.md](../uitgangspunten.md),
+besluiten 4 en 7). Claude werkte het voorstel uit op de manier die Losseny voor stap 3 koos: zelf doen, bij twijfel vragen en daarna
+doornemen.
+
+**Waar het op steunt:** de code van de drie projecten in `~/Projects/inspirations` (gelezen op 21 december 2026), de eisen, de
+besluiten over de overgang en de drie portalen en de knelpunten van v1.
+
+## Wat er in deze map staat
+
+| Onderwerp | Bestand | Twijfelgevallen |
+|---|---|---|
+| Wat Losseny al in deze techniek bouwde | [wat-losseny-al-bouwde.md](wat-losseny-al-bouwde.md) | |
+| De achterkant | [achterkant.md](achterkant.md) | 4 |
+| De voorkant | [voorkant.md](voorkant.md) | 3 |
+| De database | [database.md](database.md) | 2 |
+| De regels die in de code template moeten | [regels-voor-de-template.md](regels-voor-de-template.md) | |
+| De koppeling voor agents en Neryx | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) | 2 |
+
+## De techniek
+
+De overweging staat in [../techniekkeuze.md](../techniekkeuze.md). Voorstel van Claude: **C# met Angular en PostgreSQL**, omdat Losseny
+erin werkt, de opbouw in lagen een probleem van v1 oplost en de database dezelfde blijft. Welke versies: de versies met lange
+ondersteuning op het moment van beginnen; niet nagezocht. De voorbeelden gebruiken .NET 8 en Angular 18.
+
+## Het voorstel in het kort
+
+- **Achterkant:** één toepassing in de vier lagen van `dotnet-extreme`, met in elke laag een map per module en een toets die de
+  grens tussen modules bewaakt.
+- **Voorkant:** één Angular-project met drie toepassingen (algemeen, Mijn DZT, ontwikkeling) en gedeelde bibliotheken, met de
+  bouwstenen in de vijf lagen van `pitaqueen-frontend-v4`.
+- **Database:** PostgreSQL met een schema per domein en per wijziging een migratie met een weg terug.
+- **Tien regels** uit de knelpunten van v1 die de template afdwingt.
+- **Eén API** voor de schermen, de agents en Neryx, met dezelfde rechten.
+- **Uitgesteld en open te houden in de template:** de inlogdienst ([../inloggen.md](../inloggen.md)) en waar v2 draait
+  ([../uitgangspunten.md](../uitgangspunten.md), besluit 2).
+
+## De vragen aan Losseny
+
+| # | Vraag | Wat Claude zou doen | Bestand |
+|---|---|---|---|
+| 1 | Wordt het C# met Angular en PostgreSQL? | Ja | [../techniekkeuze.md](../techniekkeuze.md) |
+| 2 | Services met repositories of commands met MediatR? | Services met repositories | [achterkant.md](achterkant.md) |
+| 3 | De richting van de lagen omkeren, zodat Application de database niet kent? | Omkeren | [achterkant.md](achterkant.md) |
+| 4 | AutoMapper houden? | Niet in de template | [achterkant.md](achterkant.md) |
+| 5 | Vier projecten met een map per module, of grote domeinen als eigen project? | Beginnen met vier | [achterkant.md](achterkant.md) |
+| 6 | Angular Material met Tailwind, of de huisstijl van DZT als basis? | De huisstijl als basis, Material voor de werking | [voorkant.md](voorkant.md) |
+| 7 | Offline in de template? | Nee, later per module | [voorkant.md](voorkant.md) |
+| 8 | De losse schermen bij welke toepassing? | Kantoorscherm bij algemeen; pagina's zonder inlog bij Mijn DZT | [voorkant.md](voorkant.md) |
+| 9 | Dezelfde PostgreSQL-server als v1? | Een eigen database op dezelfde server | [database.md](database.md) |
+| 10 | Hoe leest v2 tijdelijk uit v1? | Via een eigen laag, alleen lezen | [database.md](database.md) |
+| 11 | De tools voor een agent al in de template? | De plek wel, de inhoud later | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) |
+| 12 | De vorm van de meldingen van Neryx na het ontleden van Neryx? | Ja | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) |
+
+## Wat hier niet in staat
+
+- **De template voor Neryx:** Neryx is Python met React; de template volgt na het ontleden van Neryx en de keuze van de techniek daar.
+- **De template voor NestJS:** die voegt Losseny later toe.
+- **Kosten en versies** van de onderdelen zijn niet nagezocht.
+
+## Logboek
+
+- **21 december 2026** (Losseny: *"merge maar en dan gaan we verder"*; Claude schreef): eerste versie, na het lezen van de code in
+  `~/Projects/inspirations`.
