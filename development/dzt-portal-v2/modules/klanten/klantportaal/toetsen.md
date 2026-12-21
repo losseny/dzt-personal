@@ -1,0 +1,16 @@
+# Klantportaal: toetsen
+
+**Module:** [Klantportaal](klantportaal.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Toetsbestand | In de keten | Wat het dekt |
+|---|---|---|
+| `klantportaal/toets.mjs` | ja (`package.json:18`); los met `npm run toets:klantportaal` (`package.json:54`) | De pure regels: Waiting for you, de titel voor de klant, bedrag null, de contractperiode, `laatsteVersies`, de kabellijst (`:10-89`); het tweede slot (`:90`); de democlant (`:105`); het project v3 (`:111`); de vlag uit (`:138`); toegang geven (`:142`); wat de klant ziet en nooit ziet (`:154`); storing, Care-uren, beurten, contact, facturen (`:182`); bewaakt (`:195`); bestanden en modelfoto (`:207`, `:212`); de webversie van een document (`:223`); alleen offertes (`:238`); het slot en meekijken (`:255-261`); het adres `mijn.` (`:274-277`); de vraag en Request a change (`:282`, `:289`); het akkoord (`:296`); facturen (`:307`); meekijken zonder geld (`:317`); zendingen (`:329`); de kabelimport (`:343`); plek eerst (`:358`) |
+| `klantportaal/toets-login.mjs` | ja (`package.json:18`) | TOTP volgens RFC 6238 (`:12`); de link (`:68`); zonder aanmelding (`:77`); instellen (`:87`); herstelcodes (`:100`, `:140`); een sessie van `mijn.` telt nergens anders (`:109`); aanmelden en het slot (`:113-127`); Security (`:150`); passkeys (`:161`, `:210`); een login voor de klant (`:219`); afmelden en een nieuwe link (`:242`, `:246`); de limiet per IP (`:254`, `:266`); het geheim niet leesbaar (`:273`); de app-uitgever (`:280`); SQL-injectie (`:317`); de audit (`:333`) |
+| `klantportaal/toets-klantmail.mjs` | ja (`package.json:18`) | De SMTP-client zonder netwerk (`:14-32`); uitnodigen per mail (`:91`); een code vragen (`:101`); code en wachtwoord (`:111`); MFA verplicht (`:122`); nieuw toestel (`:128`); drie per uur (`:140`); MFA aan (`:153`); met MFA (`:165`, `:174`); adres raden (`:178`); uitzetten kan niet (`:191`); de vlag uit (`:199`); wachtwoordrem en mailcode raden (`:207`, `:230`); 300 ms (`:225`); Overal afmelden (`:260`); ingetrokken (`:277`); nooit een geheim in `klant_mail` of audit (`:284`) |
+| `klantportaal/toets-webauthn.mjs` | nee (niet in `package.json:18` of `:54`); gebruikt door `eigenaarslot/toets.mjs:10` | De WebAuthn-controle: ES256, RS256, EdDSA en elke weigering (`:1-2`) |
+| `webofferte/toets.mjs` | ja (`package.json:18`, `package.json:54`) | Zip en version.json, totaal, wie ziet wat, opmerkingen en besluiten, melding, Akkoord bevestigen, raming, verlopen, meekijken, antwoord van DZT, de persoonlijke link (`:10-407`) |
+| `webofferte/toets-zip.mjs` | nee: een hulpbestand dat zips maakt (`webofferte/toets-zip.mjs:1`) | Gebruikt door de toets, de demo en `urenmcp/toets.mjs:435` |
+
+Alleen de koppen van de blokken zijn gelezen, niet elke bewering.
+
+**Niet gedekt, voor zover te zien aan de koppen:** de reactie bij een actie of ticket (`POST /api/mijnreactie`); de voorkeuren (`POST /api/mijnvoorkeur`); de systeemdocumentatie als PDF; de integrator met eindklanten; de upload in twee stappen binnen `webofferte/toets.mjs`; de servicewerker; het scherm `klantportaal/scherm.js` en `klantportaal/login.js`; `klantportaal/login-cli.mjs`; de linkcode als eigen blok `[onbekend]` (valt mogelijk onder `webofferte/toets.mjs:294`).

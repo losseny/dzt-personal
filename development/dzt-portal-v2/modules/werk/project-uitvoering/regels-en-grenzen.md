@@ -1,0 +1,30 @@
+# Project-uitvoering: regels en grenzen
+
+**Module:** [Project-uitvoering](project-uitvoering.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+## Wat de module altijd afdwingt
+
+- **Een regel, geen AI.** Geen enkel deel roept een model aan; de mailteksten zijn vast (`voortgang/voortgang.mjs:110-123`, `oplevering/oplevering.mjs:199-205`, `oplevering/akkoord.mjs:31-52`, `licentie/licentie.mjs:306-311`). De licentie-PDF gaat nooit naar een model (commentaar `licentie/licentie.mjs:6-7`).
+- **Nooit een bedrag naar buiten of naar het team.** Een bedrag in een taaktitel of offerteregel gaat eruit (`oplevering/oplevering.mjs:41-45`, `pakbon/pakbon.mjs:40`, `pakbon/pakbon.mjs:54`); de scope-route leest geen prijzen (`scope/scope.mjs:146-149`); een quote geeft nooit prijzen of datums (`licentie/licentie.mjs:74-89`, `licentie/licentie.mjs:149`).
+- **Nooit vanzelf verstuurd aan een klant.** Mailvoorstellen staan in Command; Zet in Gmail en Verstuur zijn een eigen klik (commentaar `voortgang/routes.mjs:6-8`, `oplevering/oplevering.mjs:16-19`). De uitzondering is het online akkoord: een vaste mail na een uitnodiging van de eigenaar, achter een vlag die uit begint (commentaar `oplevering/akkoord.mjs:3-5`, `oplevering/akkoord.mjs:16`). De afloopmail gaat alleen naar de eigenaar (`licentie/licentie.mjs:313-318`).
+- **De ontvanger is nooit vrije invoer** voor het mailvoorstel: alleen een contactpersoon van de klant of zijn integrator (`voortgang/routes.mjs:173-175`, `voortgang/routes.mjs:127`, `oplevering/oplevering.mjs:276`). Bij het online akkoord typt de eigenaar het adres wel zelf (`oplevering/akkoord.mjs:7`, `oplevering/akkoord.mjs:129`).
+- **Niets wissen.** Items buiten de sheet krijgen `in_bron = false` (`voortgang/routes.mjs:101-102`); de scope-import haalt niets weg (`scope/scope.mjs:112`); een oplevering en haar punten hebben geen DELETE (`migraties/1229-oplevering.sql:46-48`); een pakbon ligt vast (`migraties/1301-pakbon.sql:24-27`); een akkoord is onveranderlijk (`migraties/1290-oplevering-akkoord.sql:60-62`); een los pakket gaat op `weg` (`ontvangst/ontvangst.mjs:216`); een oude licentierij blijft als geschiedenis (`licentie/licentie.mjs:146`).
+- **Wat getekend wordt, is wat op het scherm stond.** De stand (sha256) moet bij tekenen en afronden gelijk zijn (`oplevering/oplevering.mjs:245`); de pagina vergelijkt vlak ervoor nog eens (`oplevering/scherm.js:156-157`).
+- **Eerst vastleggen, dan sturen.** De push zet eerst `gemeld` (`ontvangst/ontvangst.mjs:238`); de akkoordmail en de afloopmail schrijven eerst een rij `bezig` en proberen het nooit opnieuw (`oplevering/akkoord.mjs:76`, `licentie/licentie.mjs:325`).
+- **Sloten.** Een advisory lock op het pakbonnummer (`pakbon/pakbon.mjs:130`), per SLC (`licentie/licentie.mjs:142`, `licentie/licentie.mjs:376`, `licentie/licentie.mjs:455`) en op het beleid `orders.inkoopstatus` (`licentie/licentie.mjs:170`); `FOR UPDATE` bij Binnen, Ongedaan, samenvoegen, uitnodigen en de akkoordcode (`ontvangst/ontvangst.mjs:164`, `ontvangst/ontvangst.mjs:194`, `voortgang/routes.mjs:81`, `oplevering/akkoord.mjs:125`, `oplevering/akkoord.mjs:169`).
+- **Teruglezen.** Na Binnen, licentie vanzelf binnen, de hand-invoer en de import wordt de rij opnieuw gelezen (`ontvangst/ontvangst.mjs:177`, `licentie/licentie.mjs:188`, `licentie/licentie.mjs:385`, `scripts/licentie-import.mjs:67-70`).
+- **Idempotentie.** Eén mailvoorstel per project per dag (Voortgang) en per project en document (oplevering) via de sleutel van het concept (`voortgang/routes.mjs:130`, `oplevering/oplevering.mjs:281`); een licentie per SLC, bericht en bestand (`licentie/licentie.mjs:143`); een bericht één keer (`licentie/licentie.mjs:255`, `licentie/licentie.mjs:452`); één ontvangstrij per gesprek en per inkoopregel (`migraties/1260-ontvangst.sql:8-9`).
+- **Privacy in log en audit.** Alleen ids en codes (commentaar `voortgang/routes.mjs:12`, `ontvangst/ontvangst.mjs:14`, `licentie/licentie.mjs:12`, `oplevering/akkoord.mjs:17`); token, sessie en code alleen als sha256 (`migraties/1290-oplevering-akkoord.sql:9`).
+- **Publieke pagina.** De akkoordpagina heeft `no-referrer` en `noindex`; het token staat na `#` en gaat alleen in de body van een POST mee (`server.mjs:1376`, `oplevering/akkoord.html:3`, `oplevering/akkoord.js:1-2`).
+- **Installatiedeel van het rapport.** Hooguit 60 MB aan foto's, anders 413 (`werk/projectdoc.mjs:24`, `werk/projectdoc.mjs:790`; module Project-documenten).
+
+## Audit-acties die de module schrijft
+
+`voortgang.bron`, `voortgang.bijgewerkt`, `voortgang.status` (`voortgang/routes.mjs:181`, `:193`, `:203`, `:235`, `:241`); `document.opgeslagen` (`voortgang/routes.mjs:123`, `oplevering/oplevering.mjs:262`, `pakbon/pakbon.mjs:141`, `pakbon/pakbon.mjs:163`); `scope.import` (`scope/scope.mjs:196`); `oplevering.punt`, `oplevering.punt_erbij`, `oplevering.opmerking`, `oplevering.getekend`, `oplevering.afgerond`, `oplevering.mailvoorstel`, `oplevering.heropend` (`oplevering/oplevering.mjs:347`, `:358`, `:367`, `:264`, `:266`, `:401`); `oplevering.uitnodiging`, `oplevering.akkoord` (`oplevering/akkoord.mjs:135`, `:215`); `pakbon.gemaakt`, `pakbon.getekend` (`pakbon/pakbon.mjs:142`, `:164`); `ontvangst.binnen`, `ontvangst.ongedaan`, `ontvangst.koppel`, `ontvangst.weg` (`ontvangst/ontvangst.mjs:188`, `:200`, `:211`, `:217`); `licentie.gelezen`, `order.inkoop_vanzelf`, `licentie.hand`, `licentie.care_melding` (`licentie/licentie.mjs:153`, `:190`, `:386`, `:462`); `licentie.import` (`scripts/licentie-import.mjs:71`).
+
+## Wat de module nooit doet
+
+- Een uitkomst in de oplevering wijzigt geen taak (commentaar `oplevering/oplevering.mjs:10`).
+- Er wordt niets in Gmail of Drive gewijzigd: Drive alleen lezen (`voortgang/routes.mjs:23`, `voortgang/routes.mjs:62-77`), Gmail alleen zoeken en lezen (`licentie/licentie.mjs:208-229`, `licentie/licentie.mjs:237`).
+- Een pakketmail zonder bekende leverancier of `[OF-…]` en een privégesprek komen nooit op Onderweg (`ontvangst/ontvangst.mjs:83`, `ontvangst/ontvangst.mjs:89`).
+- De push bij Binnen gaat nooit naar de eigenaar (`ontvangst/ontvangst.mjs:243`).

@@ -1,0 +1,20 @@
+# PDO-10 De documentatie van een project lezen
+
+**Module:** [Project-documenten](../../project-documenten.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+- **Wat:** de lijst van apparaten, toegangsregels en documenten van een project (camera's, servers, clients, netwerk, intercom, spares, documenten, inloggen op afstand), zonder wachtwoorden, met zoeken, filteren op stand, groeperen per dek en sorteren.
+- **Stand in v1:** aan. Er zijn twee schermen: zonder de vlag `projectdoc.punten` het oude scherm met alles onder elkaar, met de vlag een scherm met tegels (`werk/scherm.js:2345-2348`). De vlag begint uit (`migraties/1420-projectdoc-punten.sql:37-39`). `[gecontroleerd]`.
+- **Wie:** `werk.gebruiken` of een partner die aan het project gekoppeld is; niet het agent-account; de vlag `werk` moet aan staan (`werk/projectdoc.mjs:164-166`, `werk/partner.mjs:9-10`). Storingstellingen, "gevonden op het netwerk" en "meldingen zonder documentatie" alleen voor het team (`werk/projectdoc.mjs:245`, `werk/projectdoc.mjs:259-260`, `werk/projectdoc.mjs:268`, `werk/projectdoc.mjs:271`).
+- **Schermen:** Werk `#doc/<project>` (`werk/scherm.js:5005`); het oude scherm `documentatie` (`werk/scherm.js:2342-2387`): groepen per soort die openklappen, chips per stand, zoeken op naam, label, plek, model, IP, serie, beugel en notitie, Per dek, knoppen Live, Rapport (PDF), Engineering, Offline beschikbaar en + Regel. Het scherm met tegels `docLaag` (`werk/scherm.js:2390-2449`): tegels Plekken, per soort of eigen groep, Tekeningen en live, Engineering; `#doc/<project>/soort/<soort>` en `#doc/<project>/groep/<naam>` geven de lijst (`werk/scherm.js:2401-2420`). De tabel `docTabel` (`werk/scherm.js:2906-2937`): sorteren op een kolom, per dek inklappen, een kleur per apparaat uit de monitoring (`docKleur`, `werk/scherm.js:2940-2942`). Vanaf de projectpagina een link "Documentatie" met het aantal apparaten (`werk/scherm.js:2278-2279`).
+- **Routes, functie of taak:** `GET /api/projectdoc/:id` (`werk/projectdoc.mjs:235-277`).
+- **Regels:** volgorde op soort zoals in `SOORTEN` en daarna op id (`werk/projectdoc.mjs:17`, `werk/projectdoc.mjs:239`). Geen wachtwoord, alleen `heeft_wachtwoord` (`werk/projectdoc.mjs:85`). Per rij de foto-id's, storingen in 30 dagen, of het apparaat in de laatste 24 uur gemeld is, of het in de monitoring staat, `voor_klant`, `bewaakt` en de vervangingen (`werk/projectdoc.mjs:85-91`). Een modelfoto telt als er een eigen foto is of precies één catalogusproduct met foto het model in de naam heeft (`werk/projectdoc.mjs:240-244`, `werk/projectdoc.mjs:255-258`). De kabels van het project worden aan het apparaat gehangen waar ze op passen (`werk/projectdoc.mjs:246-254`). `mag_voor_klant` alleen voor de eigenaar of de projectleider uit het team (`werk/projectdoc.mjs:263-264`). Met de vlag `projectdoc.punten` ook de plekken, de samenvatting en het aantal tekeningen (`werk/projectdoc.mjs:266`, `werk/projectdoc.mjs:274-276`). Hooguit 200 voorstellen van Neryx en 100 losse meldingen (`werk/projectdoc.mjs:268-273`).
+- **Gegevens:** leest `projectdoc`, `project`, `klant`, `projectdoc_foto`, `apparaat`, `apparaat_melding`, `projectdoc_vervanging`, `projectdoc_modelfoto`, `product`, `product_media`, `projectdoc_kabel`, `projectdoc_punt`, `projectdoc_tekening`, `neryx_waarneming`, `neryx_box`.
+- **Toets:** `werk/toets-projectdoc.mjs:65`, `werk/toets-projectdoc.mjs:78` (een stagiair ziet niets), `werk/toets-partner.mjs:14`.
+- **Zekerheid:** `[gecontroleerd]`.
+
+## Ingangen voor het vervolgonderzoek
+
+| Functie of onderdeel | Bestand en regel |
+|---|---|
+| `maakProjectdocRoutes`, `toegang`, `KOLOMMEN`, `'GET /api/projectdoc/:id'` | `werk/projectdoc.mjs:147`, `werk/projectdoc.mjs:164`, `werk/projectdoc.mjs:85`, `werk/projectdoc.mjs:235` |
+| `documentatie`, `docLaag`, `docTabel`, `docKleur`, routering `#doc` | `werk/scherm.js:2342`, `werk/scherm.js:2390`, `werk/scherm.js:2906`, `werk/scherm.js:2940`, `werk/scherm.js:5005` |

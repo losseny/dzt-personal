@@ -2,7 +2,7 @@
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026). Gemaakt met `scripts/controle.py`; overzicht in [controle.md](controle.md).
 
-Modules met bestanden: 16.
+Modules met bestanden: 42.
 
 ## Ontbreekt
 

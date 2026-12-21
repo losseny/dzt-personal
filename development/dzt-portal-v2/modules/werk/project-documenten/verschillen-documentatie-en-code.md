@@ -1,0 +1,15 @@
+# Project-documenten: verschillen tussen documentatie en code
+
+**Module:** [Project-documenten](project-documenten.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Wat de documentatie zegt | Wat de code doet |
+|---|---|
+| Commentaar `server.mjs:1993-1994`: de taak `docmap` zet `drive_map_id` en de Voortgang-bron; commentaar `werk/scherm.js:4405`: "de map, de sheet en de bron in Voortgang"; label `werk/scherm.js:2280`: "(sheet, tekeningen, foto's)" | Sinds 13 december 2026 slaat de kopie een spreadsheet over en komt er geen Voortgang-bron (`docmap/docmap.mjs:6-8`, `docmap/docmap.mjs:71`) |
+| Commentaar `werk/projectdoc-rapport.mjs:2-3`: nooit login, wachtwoord of interne notitie, het rapport kan naar de werf of de klant | Het deel Plekken toont per plek de notitie en de volgende stap (`werk/projectdoc-rapport.mjs:103`) en komt in het installatierapport als de vlag `projectdoc.punten` aan staat (`werk/projectdoc.mjs:781`, `oplevering/oplevering.mjs:329`). Het opleverrapport en Mijn DZT zetten de plekken op `null` met de opmerking dat ze intern zijn (`oplevering/oplevering.mjs:183`, `klantportaal/routes.mjs:400`) |
+| `migraties/1226-projectdoc-engineering.sql:4`: één stand per project, opnieuw inlezen vervangt hem | Sinds 1228 voegt inlezen samen per kabelnummer en haalt nooit iets weg; de kolom `kabels` wordt niet meer gebruikt (`migraties/1228-projectdoc-kabel.sql:53-54`, `werk/projectdoc.mjs:695-697`) |
+| `migraties/1138-projectdoc.sql:21`: stand `open`, `check`, `vraag`, `ok` | Sinds 1359 ook `geinstalleerd` (`migraties/1359-project-alias-doc-geinstalleerd.sql:8`, `werk/projectdoc.mjs:19`). De sortering op stand in het scherm kent `geinstalleerd` niet (`werk/scherm.js:2903`) |
+| Commentaar `werk/projectdoc.mjs:2`: wie `werk.gebruiken` heeft of partner is, ziet en wijzigt de lijst | Klopt voor de lijst; wijzigen in de engineering, de modelfoto, gevonden op het netwerk, meldingen koppelen en de storingen zijn alleen voor het team (`werk/projectdoc.mjs:155`, `werk/projectdoc.mjs:504`, `werk/projectdoc.mjs:302`, `werk/projectdoc.mjs:281`, `werk/projectdoc.mjs:467`) |
+| `documenten/routes.mjs:4`: koppelen kan het team in Projecten en via Claude | In `werk/scherm.js` is geen aanroep van `POST /api/projectdocumenten/:id` gevonden; het vak Bestanden toont alleen (`werk/scherm.js:2273-2277`) |
+| `CLAUDE.md:3088`: kopie van Google-documenten als PDF, tot 25 MB | Een export van Google boven de grens van Google geeft `te_groot`; het commentaar noemt daarvoor 10 MB (`documenten/routes.mjs:152-153`). De grens van 25 MB geldt voor gewone bestanden en het lezen (`documenten/routes.mjs:165`, `documenten/routes.mjs:171`) |
+
+Niet als verschil gevonden in de gelezen secties: documenten per project (`CLAUDE.md:3085-3089`), het projectrapport (`CLAUDE.md:3227-3237`), RustDesk en verbindingen (`CLAUDE.md:3775-3795`) en de keuring van Neryx (`CLAUDE.md:23-24`) komen op de gelezen punten overeen met de code. `CLAUDE.md` heeft geen eigen sectie voor de documentatie per project van 8 november 2026 en geen voor de documentatiemap; gezocht op `projectdoc`, `docmap` en `documentatiemap`.

@@ -1,0 +1,17 @@
+# Project-uitvoering: verschillen tussen documentatie en code
+
+**Module:** [Project-uitvoering](project-uitvoering.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Wat de documentatie zegt | Wat de code doet |
+|---|---|
+| `CLAUDE.md:3476-3488` (Voortgang per project): de bron is één tabblad van een Google Sheet; de status vanzelf vanaf 17:30 met dagstatus aan | Sinds 13 december 2026 zijn de plekken in Documentatie de items als een project er heeft; de sheet wordt dan niet meer gelezen (`voortgang/routes.mjs:34-53`, `voortgang/routes.mjs:188`, `voortgang/routes.mjs:225-230`). Sinds 11 december 2026 leest de dagronde ook elke bron zonder dagstatus één keer per dag in (`voortgang/routes.mjs:9-11`, `voortgang/routes.mjs:233-238`). Beide staan niet in die sectie |
+| `CLAUDE.md:3477-3478` en `migraties/1316-voortgang.sql:1-2`: Voortgang voor integratorklussen | De route kent geen soort project of integrator: elk project met een bron of plekken heeft Voortgang (`voortgang/routes.mjs:155-161`, `voortgang/routes.mjs:41-53`) |
+| `migraties/1290-oplevering-akkoord.sql:56`: `oplevering_akkoord` heeft een kolom `document_id`; `oplevering/akkoord.mjs:13-14`: daarna een nieuwe versie van het rapport in Reports | Het akkoord wordt vastgelegd zonder `document_id` (`oplevering/akkoord.mjs:207-208`); het nieuwe document gaat naar `oplevering.document_id` (`oplevering/akkoord.mjs:213`). Een trigger weigert elke latere UPDATE van het akkoord (`migraties/1290-oplevering-akkoord.sql:60-62`) |
+| `CLAUDE.md` heeft geen eigen sectie over het online akkoord (migratie 1290), de licentieronde uit Gmail (migratie 1331) en de klantstand uit Documentatie (migratie 1430) | De code bestaat: `oplevering/akkoord.mjs`, `licentie/licentie.mjs:1-12` en `licentie/licentie.mjs:236-259`, `voortgang/routes.mjs:34-53`. Gezocht op `1290`, `1331`, `1430` en "online akkoord" in `CLAUDE.md` `[gecontroleerd]` |
+| `CLAUDE.md:3264-3268` (Onderweg en Binnen): een stagiair (`werk.eigen`) mag afvinken | De routes laten `werk.eigen` toe (`ontvangst/ontvangst.mjs:115`), maar op `app.` laat `STAGIAIR_ROUTES` geen route van Onderweg door (`server.mjs:327-337`, `server.mjs:1589`). De documentatie noemt die grens per host niet |
+| `oplevering/oplevering.mjs:14` en `CLAUDE.md:3220`: wie is het team (`werk.gebruiken`); `CLAUDE.md:3220`: geen stagiair, partner, finance of de koppeling | De route controleert alleen `werk.gebruiken`, geen agent en de vlag `werk` (`oplevering/oplevering.mjs:214`). Of finance `werk.gebruiken` heeft, hangt af van de rollen `[onbekend]` |
+| `licentie/licentie.mjs:6`: de ronde zoekt het agreement van een vaste afzender; `ontvangst/ontvangst.mjs:9-10` en `CLAUDE.md:3276-3278`: belletje niet voor wie afvinkte | Klopt: de afzenders staan vast (`licentie/licentie.mjs:28`, `licentie/licentie.mjs:197`); `inbox_meld` slaat de handelende gebruiker over (`migraties/1222-mijn-gesprek.sql:22`). Geen verschil |
+
+Niet als verschil gevonden in de gelezen secties: de oplevering (punten, stand, tekenen, afronden, heropenen, mailvoorstel, Mijn DZT), de pakbonnen, de scope en de licenties van 15 december 2026 komen op de gelezen punten overeen met de code.
+
+Buiten `CLAUDE.md` en `docs/`: `inventaris/vlaggen.md:67` noemt `licentie.mail` "niet gevonden in code"; de code gebruikt hem via de constante `MAIL` (`licentie/licentie.mjs:302`, `licentie/licentie.mjs:320`).

@@ -1,0 +1,19 @@
+# Verlof: knelpunten
+
+**Module:** [Verlof](verlof.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+1. **Een dag is een vijfde van de werkweek.** `dagMin` deelt de contracturen door vijf; het commentaar zegt zelf dat een contract van vier dagen dan een dag te kort telt (`verlof/routes.mjs:30-31`). Er is geen veld voor werkdagen.
+2. **Vrije uren van het saldo tellen als verlof in de overwerkweek.** De week telt alle goedgekeurde dagen behalve overwerk, ook vrije uren met `van_saldo` (`verlof/routes.mjs:155-156`). Opgenomen saldo kan zo het overwerk van die week verhogen. Of dat zo bedoeld is, is `[onbekend]`.
+3. **Geen grens aan vakantie tegen het recht.** Aanvragen en goedkeuren kijken niet naar `over`; `over` kan negatief worden (`verlof/routes.mjs:81`, `verlof/routes.mjs:90-122`, `verlof/routes.mjs:220-240`); het scherm toont dan een minteken (`urenapp/urenapp.js:1513`).
+4. **Geen controle op overlap.** Twee aanvragen voor dezelfde dag worden niet tegengehouden; alleen overwerk heeft één opgave per week (`verlof/routes.mjs:90-122`, `migraties/1550-verlof.sql:41`).
+5. **Een beslissing is definitief.** Goedgekeurd of afgewezen is niet terug te draaien of in te trekken; er is geen route voor en de rij mag niet weg (`verlof/routes.mjs:228`, `migraties/1550-verlof.sql:60`).
+6. **De geschreven uren zijn een ruwe som.** Overwerk telt `sum(duur_min)` van alle rijen in `uur` van die week, zonder onderscheid naar correctieregels, reisuren of de stand van de week (`verlof/routes.mjs:151-152`). Wat dat in de praktijk doet, is `[onbekend]`.
+7. **Overwerk in een lopende week.** Een week die begonnen is mag al opgegeven worden (`verlof/routes.mjs:118`), met de uren tot vandaag (`verlof/routes.mjs:151-152`, `verlof/routes.mjs:203`); daarna is er één opgave per week (`verlof/routes.mjs:205`).
+8. **Saldo bij gelijktijdig goedkeuren.** Bij goedkeuren wordt alleen de eigen rij vastgezet; het saldo komt uit de andere rijen (`verlof/routes.mjs:225`, `verlof/routes.mjs:231-233`). Of twee gelijktijdige goedkeuringen samen het saldo kunnen overschrijden, is `[onbekend]`.
+9. **Het teamoverzicht leest alles.** Voor de eigenaar leest `GET /api/verlof` bij elk verzoek alle rijen van `verlof` (`verlof/routes.mjs:188`).
+10. **Overwerk ouder dan acht weken.** Het scherm toont acht weken (`urenapp/urenapp.js:1583`, `urenapp/urenapp.js:1601`); de route neemt een oudere week aan tot 366 dagen terug (`verlof/routes.mjs:97`, `verlof/routes.mjs:203`). Alleen via de API bereikbaar.
+11. **De eigenaar zonder HR-map.** De route laat de eigenaar zonder HR-map vrije uren aanvragen (`verlof/routes.mjs:200`); het scherm toont hem dan geen eigen blok en geen knoppen (`urenapp/urenapp.js:1583`, `urenapp/urenapp.js:1595`).
+12. **Het scherm staat in het bestand van een andere module.** Verlof heeft geen eigen schermbestand; het staat in `urenapp/urenapp.js:1512-1604`, met het commentaar "Functioneel; Codex werkt het af".
+13. **Namen en adressen in de code.** De naam van de eigenaar staat in foutteksten en schermteksten (`verlof/routes.mjs:101`, `verlof/routes.mjs:115`, `verlof/routes.mjs:200`, `urenapp/urenapp.js:1531`, `urenapp/urenapp.js:1562`, `urenapp/urenapp.js:1564`, `urenapp/urenapp.js:1603`, `verlof/beheer.mjs:16`), in commentaar en een pad (`verlof/routes.mjs:2`), in de toelichting van een vlag (`migraties/1550-verlof.sql:55`); e-mailadressen in `server.mjs:316`, `verlof/toets.mjs:65` en `scripts/proef.mjs:142-150` (namen niet overgenomen).
+14. **Halve dag op een vaste tijd.** Wie is waar gebruikt 12:30 als grens voor ochtend en middag, voor iedereen (`verlof/routes.mjs:247`).
+15. **Grens van het verlofrecht verschilt tussen scherm en server.** Het HR-scherm laat tot 3000 uur toe (`portaal/portaal.js:2668`); server en database tot 200000 minuten (`hr/kern.mjs:45`, `migraties/1550-verlof.sql:13`).

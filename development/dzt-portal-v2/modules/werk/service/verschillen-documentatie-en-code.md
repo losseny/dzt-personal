@@ -1,0 +1,22 @@
+# Service: verschillen tussen documentatie en code
+
+**Module:** [Service](service.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+| Wat de documentatie zegt | Wat de code doet |
+|---|---|
+| `CLAUDE.md:2548`: de intake bekijken met `GET /api/werkintake` vraagt `werk.beheren` | De route vraagt `werk.gebruiken` (`werk/support.mjs:359`); het commentaar daarboven zegt sinds 19 december 2026 voor het team (`werk/support.mjs:356-357`); ook `CLAUDE.md:2554` zegt dat het team de schaduw ziet |
+| `CLAUDE.md:2544` en `migraties/1127-werk-intake.sql:28`, `migraties/1127-werk-intake.sql:43`: de bak heet "Ruis vandaag" | Het scherm en de route heten Overig op support en tonen 7 dagen (`werk/support.mjs:328-332`, `werk/scherm.js:565-580`) |
+| `CLAUDE.md:3568` en `migraties/1390-support-escalatie.sql:6`: alleen de eigenaar zet het rooster; ook de kop van `werk/toets-escalatie.mjs:2` zegt dat | Ook de rol techlead zet het rooster (`werk/escalatie.mjs:204-206`); `werk/scherm.js:1387` noemt de techlead wel |
+| `CLAUDE.md:3572-3574`: trap 2 = het team (`werk.gebruiken`, zonder de eigenaar en zonder stagiair), trap 3 = het team en de eigenaar | Sinds 18 december 2026: trap 1 en 3 naar de verantwoordelijke (zonder rooster het team), trap 3 ook naar de eigenaar; trap 2 naar wie in de laatste 8 weken dienst had plus de vervanger, anders het hele team (`werk/escalatie.mjs:17-20`, `werk/escalatie.mjs:129-133`, `werk/escalatie.mjs:151`). De kop van `werk/escalatie.mjs:6-7` zegt nog het oude |
+| `CLAUDE.md:3575` en `migraties/1390-support-escalatie.sql:3`: nooit mail (K5) | Bij trap 3 één mail (`werk/escalatie.mjs:162-172`); `migraties/1431-escalatie-mail.sql:1-4` en `CLAUDE.md:3582-3587` leggen de wijziging vast |
+| `CLAUDE.md:3577`: de escalatie begint in de schaduw | `migraties/1431-escalatie-mail.sql:8-9` zet hem aan en de schaduw uit; `CLAUDE.md:3582-3587` noemt dat |
+| Kop van `werk/routes.mjs:6-7` en `werk/OVERSTAP.md:17`: er is geen verzendcode, een opmerking is altijd intern en gaat nooit naar de klant | Met `voor_klant` plaatst het team een bericht dat de klant in Mijn DZT leest (`werk/routes.mjs:591-609`); er gaat geen mail of push |
+| Kop van `werk/storing.mjs:5-7`: alleen offline en "not recording in Milestone"; iets anders (CPU, schijf, First Mate) blijft een gewoon ticket | Sinds 8 november 2026 wordt zo'n melding een systeemmelding bij het apparaat (`werk/storing.mjs:13-16`, `werk/storing.mjs:64-73`); in de intake is elke monitoringmail ruis (`werk/support.mjs:177-179`) |
+| `migraties/1135-storingen.sql:3-4`: een monitoringmail wordt een melding bij het apparaat | `apparaat_melding.soort` kende eerst alleen offline en neemt niet op; `migraties/1140-triage-hardware.sql:11-13` voegt `monitoring` toe |
+| `docs/werk-fase1-dennie.md` (Hoe het in elkaar zit): admin, manager en medewerker zien alles (`werk.gebruiken`) | Ook de techlead heeft `werk.gebruiken` (`migraties/1560-techlead-rechten.sql:30`); het document is van 29 oktober 2026 |
+| `docs/werk-fase1-dennie.md` (Wat fase 1 niet doet): Werk zet zelf nooit een status, maakt niets in Linear en verstuurt geen mail | Na de overstap zet Service statussen, maakt Nieuwe klus voor de overstap een Linear-issue (`klus/templates.mjs:106`) en stuurt de escalatie een mail (`werk/escalatie.mjs:162-172`); het document beschrijft fase 1 |
+| `CLAUDE.md:2550`: de brug staat in productie uit | De migratie zet `werk.brug` op true (`migraties/1510-werk-brug.sql:4-6`); de stand in productie is `[onbekend]` |
+| `CLAUDE.md:2557-2561`: heropenen bij een klantmail moet de eigenaar nog bevestigen; tot zijn Ja blijft `werk.intake` in de schaduw | De regel staat achter een eigen flag `werk.intake.heropen` (false) sinds 17 november 2026 (`migraties/1186-overdracht-leider-heropen.sql:7-10`, `werk/support.mjs:203`); de kop van `werk/support.mjs:9-10` noemt de eigen flag niet |
+| `CLAUDE.md:761`: `npm run triage -- stand | aan | uit | live | schaduw | droogloop` | Het script is niet gelezen `[alleen documentatie]` |
+| `werk/OVERSTAP.md:41`: op de overstapdag `cc.triage.live` en `cc.triage` uit; de zeef verdwijnt | De taak `triage` staat nog in de server (`server.mjs:2084`) en de code van `triage/` bestaat nog; het scherm is verborgen als het portaal schrijft (`app.js:3135`), de route `GET /api/triage` niet (`triage/routes.mjs:7-14`) |
+| `CLAUDE.md:3567`: de knop Ik pak hem op staat ook op Home van de eigenaar en in de Morning sync | Niet in de gelezen bestanden van deze module teruggevonden `[alleen documentatie]` |

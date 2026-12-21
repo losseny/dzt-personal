@@ -22,32 +22,32 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [uren](uren-en-reizen/uren/uren.md) | URN | uren schrijven, weken, indienen en goedkeuren, de Uren-app | geschreven | 46 |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [uren-mcp](uren-en-reizen/uren-mcp/uren-mcp.md) | MCP | de team-MCP: de koppeling van Claude voor het team, met zijn groepen tools | geschreven | 68 |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [ritten-en-reiskosten](uren-en-reizen/ritten-en-reiskosten/ritten-en-reiskosten.md) | RIT | ritten, het vertrekadres, de routeberekening en reiskosten | geschreven | 31 |
-| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | declaraties | DEC | declaraties en bonnen | niet gestart |  |
-| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | verlof | VRL | verlof, vrije uren en overwerk | niet gestart |  |
-| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | payroll | PAY | uren naar payroll | niet gestart |  |
-| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | harvest-en-overstap | HAR | de import uit Harvest en de overstap | niet gestart |  |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | service | SVC | tickets en support: Mijn werk, storingen, escalatie, troubleshoot, taaktemplates en de triage | niet gestart |  |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | projecten | PRJ | projecten, projecttaken, uitvoering uit de agenda, projectlog, projectnotities en overleg | niet gestart |  |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | werk-scherm | WSC | de pagina van Werk als geheel: opbouw, navigatie, offline en de servicewerker | niet gestart |  |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | project-documenten | PDO | documenten per project, projectdocumentatie, de documentatiemap in Drive en Neryx-documentatie | niet gestart |  |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | project-uitvoering | PUI | voortgang, scope en levering, oplevering, pakbonnen, Onderweg en Binnen en licenties | niet gestart |  |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | verslag-en-opnames | VSL | van meeting naar verslag, de Wispr-lezer, stemnotities en de idee-recorder | niet gestart |  |
-| [Klanten](klanten/klanten.md) | klanten | KLA | klantprofielen, de klantkaart, klantdocumenten en een nieuwe klant | niet gestart |  |
-| [Klanten](klanten/klanten.md) | care | CAR | Care en het Care-rapport | niet gestart |  |
-| [Klanten](klanten/klanten.md) | klantportaal | KPO | Mijn DZT: het klantportaal, de klantlogin en de offerte als webpagina | niet gestart |  |
-| [Klanten](klanten/klanten.md) | rinkel | RNK | wie belt er | niet gestart |  |
-| [Sales](sales/sales.md) | kansen | KNS | Deals, kansen, Vandaag in Sales, opvolgen, acquisitie en aanvragen van de website | niet gestart |  |
-| [Sales](sales/sales.md) | offertes | OFF | offertes maken, importeren, de PDF, producten, termijnen en voorwaarden | niet gestart |  |
-| [Sales](sales/sales.md) | orders-en-po | ORD | het orderoverzicht, PO binnen en inkooporders | niet gestart |  |
-| [Geld](geld/geld.md) | facturen | FAC | facturen, de factuur-PDF en geld als eenheid | niet gestart |  |
-| [Geld](geld/geld.md) | bank-en-amex | BNK | de bankimport en AMEX per periode | niet gestart |  |
-| [Geld](geld/geld.md) | inkoop | INK | inkoopfacturen uit de mail | niet gestart |  |
-| [Geld](geld/geld.md) | bedrijf | BDR | het bedrijfsoverzicht | niet gestart |  |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | mail-kern | MLK | DZT Mail: mailboxen, gesprekken, de werklijst, de koppeling met Gmail, regels en het losse mailvenster | niet gestart |  |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | mail-weging-en-concepten | MLW | de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten | niet gestart |  |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | mail-naar-werk | MLN | van mail naar werk: de mailronde, koppelregels, projectlog en bijlagen, het planblok en todo's | niet gestart |  |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | chat-en-teambord | CHT | de chat voor het team en het teambord | niet gestart |  |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | gedeeld-uit-whatsapp | DEL | gedeeld uit WhatsApp | niet gestart |  |
+| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [declaraties](uren-en-reizen/declaraties/declaraties.md) | DEC | declaraties en bonnen | geschreven | 24 |
+| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [verlof](uren-en-reizen/verlof/verlof.md) | VRL | verlof, vrije uren en overwerk | geschreven | 16 |
+| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [payroll](uren-en-reizen/payroll/payroll.md) | PAY | uren naar payroll | geschreven | 14 |
+| [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [harvest-en-overstap](uren-en-reizen/harvest-en-overstap/harvest-en-overstap.md) | HAR | de import uit Harvest en de overstap | geschreven | 19 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [service](werk/service/service.md) | SVC | tickets en support: Mijn werk, storingen, escalatie, troubleshoot, taaktemplates en de triage | geschreven | 60 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [projecten](werk/projecten/projecten.md) | PRJ | projecten, projecttaken, uitvoering uit de agenda, projectlog, projectnotities en overleg | geschreven | 56 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [werk-scherm](werk/werk-scherm/werk-scherm.md) | WSC | de pagina van Werk als geheel: opbouw, navigatie, offline en de servicewerker | geschreven | 30 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [project-documenten](werk/project-documenten/project-documenten.md) | PDO | documenten per project, projectdocumentatie, de documentatiemap in Drive en Neryx-documentatie | geschreven | 48 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [project-uitvoering](werk/project-uitvoering/project-uitvoering.md) | PUI | voortgang, scope en levering, oplevering, pakbonnen, Onderweg en Binnen en licenties | geschreven | 52 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [verslag-en-opnames](werk/verslag-en-opnames/verslag-en-opnames.md) | VSL | van meeting naar verslag, de Wispr-lezer, stemnotities en de idee-recorder | geschreven | 26 |
+| [Klanten](klanten/klanten.md) | [klanten](klanten/klanten/klanten.md) | KLA | klantprofielen, de klantkaart, klantdocumenten en een nieuwe klant | geschreven | 39 |
+| [Klanten](klanten/klanten.md) | [care](klanten/care/care.md) | CAR | Care en het Care-rapport | geschreven | 33 |
+| [Klanten](klanten/klanten.md) | [klantportaal](klanten/klantportaal/klantportaal.md) | KPO | Mijn DZT: het klantportaal, de klantlogin en de offerte als webpagina | geschreven | 60 |
+| [Klanten](klanten/klanten.md) | [rinkel](klanten/rinkel/rinkel.md) | RNK | wie belt er | geschreven | 9 |
+| [Sales](sales/sales.md) | [kansen](sales/kansen/kansen.md) | KNS | Deals, kansen, Vandaag in Sales, opvolgen, acquisitie en aanvragen van de website | geschreven | 38 |
+| [Sales](sales/sales.md) | [offertes](sales/offertes/offertes.md) | OFF | offertes maken, importeren, de PDF, producten, termijnen en voorwaarden | geschreven | 39 |
+| [Sales](sales/sales.md) | [orders-en-po](sales/orders-en-po/orders-en-po.md) | ORD | het orderoverzicht, PO binnen en inkooporders | geschreven | 32 |
+| [Geld](geld/geld.md) | [facturen](geld/facturen/facturen.md) | FAC | facturen, de factuur-PDF en geld als eenheid | geschreven | 29 |
+| [Geld](geld/geld.md) | [bank-en-amex](geld/bank-en-amex/bank-en-amex.md) | BNK | de bankimport en AMEX per periode | geschreven | 30 |
+| [Geld](geld/geld.md) | [inkoop](geld/inkoop/inkoop.md) | INK | inkoopfacturen uit de mail | geschreven | 22 |
+| [Geld](geld/geld.md) | [bedrijf](geld/bedrijf/bedrijf.md) | BDR | het bedrijfsoverzicht | geschreven | 11 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-kern](mail-en-communicatie/mail-kern/mail-kern.md) | MLK | DZT Mail: mailboxen, gesprekken, de werklijst, de koppeling met Gmail, regels en het losse mailvenster | geschreven | 54 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-weging-en-concepten](mail-en-communicatie/mail-weging-en-concepten/mail-weging-en-concepten.md) | MLW | de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten | geschreven | 45 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-naar-werk](mail-en-communicatie/mail-naar-werk/mail-naar-werk.md) | MLN | van mail naar werk: de mailronde, koppelregels, projectlog en bijlagen, het planblok en todo's | geschreven | 36 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [chat-en-teambord](mail-en-communicatie/chat-en-teambord/chat-en-teambord.md) | CHT | de chat voor het team en het teambord | geschreven | 27 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [gedeeld-uit-whatsapp](mail-en-communicatie/gedeeld-uit-whatsapp/gedeeld-uit-whatsapp.md) | DEL | gedeeld uit WhatsApp | geschreven | 11 |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | command | CMD | het Command-scherm van de eigenaar als geheel | niet gestart |  |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | kantoor-motor | KTM | het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor | niet gestart |  |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | kantoor-hulp | KTH | het dossier, feedback, kies je dashboard, offerte binnen en de prijsaanvraag | niet gestart |  |
@@ -62,4 +62,4 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Marketing](marketing/marketing.md) | marketing-en-content | MKT | de contentagenda en de Content Hub | niet gestart |  |
 | [Alleen de eigenaar (privé)](prive/prive.md) | prive | PRV | Groei, Fit, Verbouwing, Financiën en Strategie | niet gestart |  |
 
-Functionaliteiten in geschreven modules: 627.
+Functionaliteiten in geschreven modules: 1487.
