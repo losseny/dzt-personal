@@ -1,6 +1,6 @@
 # Roadmap: plan van aanpak voor DZT-portaal v2
 
-> **Status:** niet gestart; één onderwerp vastgelegd
+> **Status:** begonnen met het doel; twee onderwerpen vastgelegd
 > **Bijgewerkt tot:** 21 december 2026
 
 **Stand:** er is nog geen plan van aanpak; dat stellen Losseny en Claude samen op en het wordt eerst besproken (gezegd door Losseny,
@@ -22,15 +22,17 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 
 | Onderwerp | Stand | Bestand |
 |---|---|---|
+| Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
 | De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
 
 ## Open
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Waar beginnen we het plan van aanpak mee? | Losseny | |
+| 1 | Waar beginnen we het plan van aanpak mee? | Losseny | Met het doel (advies van Claude, 21 december 2026; Losseny beantwoordde de drie vragen). Zie [doel.md](doel.md) |
 
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg, Claude schreef): map en startbestand.
 - **21 december 2026** (Losseny: *"leg dit even vast in roadmap"*; Claude schreef): [techniekkeuze.md](techniekkeuze.md).
+- **21 december 2026** (Losseny antwoordde op de vragen waarom, wat en voor wie; Claude schreef): [doel.md](doel.md).
