@@ -82,7 +82,7 @@ Neryx hoort niet bij deze roadmap, maar Losseny wil het ook voorbereiden op v2 e
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
 | 1 | Wordt het C# met Angular voor v2 van het portaal? | Losseny | |
-| 2 | Wie bouwt en onderhoudt v2: Losseny zelf, met het team, met AI-agents? | Losseny | |
+| 2 | Wie bouwt en onderhoudt v2: Losseny zelf, met het team, met AI-agents? | Losseny | Jona en Losseny, met AI (21 december 2026; [uitgangspunten.md](uitgangspunten.md), besluit 6). Of Jona C# en Angular kent: `[onbekend]` |
 | 3 | Moet Dennie over de techniek meebeslissen? | Losseny | |
 | 4 | Geldt de keuze ook voor Neryx, of blijft Neryx in zijn eigen techniek? | Losseny | |
 

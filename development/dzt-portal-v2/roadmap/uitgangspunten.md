@@ -1,6 +1,6 @@
 # Roadmap: de uitgangspunten
 
-> **Status:** besloten op vijf punten (Losseny, 21 december 2026); vijf vragen open
+> **Status:** besloten op acht punten (Losseny, 21 december 2026); drie vragen open
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md). Dit is stap 1 van het plan van aanpak.
@@ -17,6 +17,9 @@ wat er wanneer moet liggen. Losseny gaf op 21 december 2026 antwoord op vier vra
 | 3 | Het plan van aanpak wordt in zeven stappen gemaakt (zie [roadmap.md](roadmap.md), Plan). | *"ja is goed"* |
 | 4 | Als Dennie terug is, liggen er: het plan van aanpak voor het portaal en voor Neryx en de code templates van beide. De manier waarop we het plan van aanpak maken wordt een skill, zodat hetzelfde voor Neryx kan. | *"de plan van aanpak voor portaal en neryx en de code templates van beide. Dus de manier hoe we de pva/roadmap maken wordt een skill zodat we hetzelfde kunne doen voor neryx"* |
 | 5 | Het plan werkt met milestones, features en tasks. | *"Ook wil ik werken met milstones features en tasks."* |
+| 6 | Aan het portaal werken Jona en Losseny, met AI. Aan Neryx werkt voorlopig Losseny, met AI waar AI gebruikt mag worden. | *"jona en ik aan het portaal met ai en neryx voorlopig ik met ai, waar ai gebruik mag"* |
+| 7 | Een code template is een leeg project waar we vanuit beginnen. De projecten in `~/Projects/inspirations` dienen als basis voor een template voor C# en Angular; er is ook een template voor NestJS, voor het geval het toch NestJS wordt. | *"ja gewoon een template waar we vanuit beginnen. We kunnen de projecten uit inspirations gebruiken om een template te maken voor bijvoorbeel c#, angular. ook heb een nestjs template die we kunnen gebruiken als we toch voor nestjs kiezen"* |
+| 8 | Het onderzoek waarna het echte besluit over on-prem valt, is het voorstel met kosten dat Dennie voor 5 januari 2027 vraagt. | *"ja de voortstel"* |
 
 ## On-prem: waar het vandaan komt
 
@@ -65,17 +68,43 @@ Voorstel van Claude (21 december 2026), omdat het een op het ander bouwt:
 Dennie is vrij tot en met maandag 4 januari 2027 en terug op dinsdag 5 januari; de strategiesessie is op 8 januari 2027
 ([overdracht](../../../intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md)).
 
+## Waar de tasks staan
+
+Losseny, 21 december 2026: *"in de docs folder met een project template die ik heb gestuurd over logidon, of github projects of jira, of
+in het portaal zelf. Of combos van verscillende. zoals de docs en portaal."* Niet besloten; dit zijn de mogelijkheden die hij noemt.
+
+De opbouw van Logidon staat in
+[de bron van 12 december 2026](../../../intern/klantdocumentatie/bronnen/2026-12-12-logidon-odoo-documentatie-structuur.md): genummerde
+hoofdmappen, een index per map, sjablonen en bovenaan elk document een statusblok (status, geldt voor, gecontroleerd tegen welke commit,
+code, bronnen).
+
+Advies van Claude (voorstel, 21 december 2026): **de documenten samen met het portaal.**
+
+| Wat | Waar | Waarom |
+|---|---|---|
+| Milestones en features | In de documenten, met een statusblok zoals bij Logidon | Ze veranderen weinig, hebben herkomst nodig en verwijzen naar de ontleding van v1 |
+| Tasks | Als projecttaken in het portaal | Daar werkt het team al, er kunnen uren op een taak worden geschreven en Dennie zegt de andere diensten juist op (Linear en Notion; hij vraagt ook naar Trello) |
+
+- **GitHub Projects** is het alternatief als de tasks dicht bij de code en de wijzigingen moeten staan.
+- **Jira** raadt Claude af: het is een nieuw abonnement terwijl Dennie abonnementen opzegt
+  ([mail van 19 december 2026](../../../intern/tools/mail/2026-12-19-notion-en-abonnementen-opzeggen-dennie.md)).
+- Eén feit op één plek: een task staat niet ook in een document. Een feature in de documenten verwijst naar zijn project of zijn taken
+  in het portaal.
+
 ## Open
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Wie bouwt en onderhoudt v2: jij zelf, met het team, met AI-agents? | Losseny | |
-| 2 | Wat bedoel je met de code templates: een leeg project in de gekozen techniek met de mappen en lagen erin, of iets anders? | Losseny | |
-| 3 | Waar staan de tasks: in de documenten van de roadmap, als projecttaken in het portaal, of ergens anders? | Losseny | |
-| 4 | Welk onderzoek bedoel je bij besluit 2: het voorstel met kosten dat Dennie voor 5 januari 2027 vraagt? | Losseny | |
-| 5 | Krijgt een milestone een "klaar als", en verwijst een feature naar de functionaliteiten en knelpunten van v1? | Losseny | |
+| 1 | Wie bouwt en onderhoudt v2: jij zelf, met het team, met AI-agents? | Losseny | Jona en Losseny aan het portaal, met AI; aan Neryx voorlopig Losseny, met AI waar het mag (besluit 6) |
+| 2 | Wat bedoel je met de code templates? | Losseny | Een leeg project waar we vanuit beginnen (besluit 7) |
+| 3 | Waar staan de tasks: in de documenten van de roadmap, als projecttaken in het portaal, of ergens anders? | Losseny | Mogelijkheden genoemd, niet besloten; zie "Waar de tasks staan" met het advies van Claude |
+| 4 | Welk onderzoek bedoel je bij besluit 2? | Losseny | Het voorstel dat Dennie voor 5 januari 2027 vraagt (besluit 8) |
+| 5 | Krijgt een milestone een zin die zegt wanneer hij af is, en noemt een feature welke functionaliteiten van v1 hij vervangt? | Losseny | Losseny begreep de vraag niet (*"wat bedoel je? Deze punt snap ik nog niet zo goed."*); Claude legde hem opnieuw uit met een voorbeeld. Nog open |
+| 6 | Waar mag AI bij Neryx niet gebruikt worden? | Losseny | |
+| 7 | Waar staat de template voor NestJS? In `~/Projects/inspirations` staan alleen de twee .NET-projecten en het Angular-project. | Losseny | |
 
 ## Logboek
 
 - **21 december 2026** (Losseny antwoordde op vier vragen en noemde milestones, features en tasks; Claude schreef): eerste versie.
 - **21 december 2026** (Losseny: *"features zijn onder milestones"* en *"milestone is een bak met gerelateerde features"*; Claude schreef): de omschrijving van milestone en feature aangepast.
+- **21 december 2026** (Losseny antwoordde op de vijf open vragen; Claude schreef): de besluiten 6, 7 en 8, de mogelijkheden voor de plek van de tasks met een advies en twee nieuwe vragen.
