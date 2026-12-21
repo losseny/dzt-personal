@@ -1,6 +1,6 @@
 # Roadmap: het portaal in drie delen
 
-> **Status:** idee van Losseny met een advies van Claude; niet besloten
+> **Status:** Losseny neigt naar drie delen en wil niet alles in één portaal; hoe ze samenhangen is niet besloten
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md). Raakt stap 3 (afbakening) en stap 5 (techniek en opbouw).
@@ -44,11 +44,12 @@ een soort development portaal?? Wat vind je daarvan??"*
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Wordt het portaal in drie delen verdeeld? | Losseny | |
-| 2 | Drie voorkanten op één kern, of drie losse systemen? | Losseny | |
-| 3 | Waar horen Command en de schermen die alleen van de eigenaar zijn (Kantoor, Strategie, HR, privé): in het algemene portaal of in een vierde deel? | Losseny | |
-| 4 | Wanneer komt het eigen onderdeel voor milestones, features en tasks: vroeg of laat in de roadmap? | Losseny | |
+| 1 | Wordt het portaal in drie delen verdeeld? | Losseny | *"dat is beter toch?"* (21 december 2026). Claude: ja, vooral omdat Mijn DZT een andere grens heeft. Geen besluit |
+| 2 | Drie voorkanten op één kern, of drie losse systemen? | Losseny | *"Dit weet ik niet zeker. Maar ik wil ook niet alles in een portaal stoppen. Dus wat denk jij?"* (21 december 2026). Advies Claude: drie portalen voor de gebruiker (eigen adres, eigen schermen, eigen menu) op één achterkant en één database, zodat een klant, project of ticket maar één keer bestaat. Geen besluit |
+| 3 | Waar horen Command en de schermen die alleen van de eigenaar zijn (Kantoor, Strategie, HR, privé): in het algemene portaal of in een vierde deel? | Losseny | In het algemene portaal, afgeschermd met inloggen en rechten: *"ik denk bij algemene portaal met authentcation en authorization kom je erbij??"* (21 december 2026). Claude is het eens en voegt toe: in v1 is de eigenaar een e-mailadres in de code (22 knelpunten in het thema "de eigenaar en één persoon als uitgangspunt"); in v2 wordt het een rol |
+| 4 | Wanneer komt het eigen onderdeel voor milestones, features en tasks: vroeg (als eerste, om v2 zelf mee te plannen) of laat (nadat v2 kan wat v1 kan; tot dan GitHub Projects)? | Losseny | Losseny vroeg wat de vraag betekent; Claude legde hem uit en raadt laat aan. Nog open |
 
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg om een mening; Claude schreef): eerste versie.
+- **21 december 2026** (Losseny antwoordde; Claude schreef): de antwoorden op de vier vragen.
