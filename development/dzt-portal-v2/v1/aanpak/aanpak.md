@@ -1,19 +1,20 @@
 # Aanpak: v1 van het DZT-portaal ontleden
 
 **Meetpunt:** repo `dzt-portal`, branch `module-1-uren`, commit `32aa05d1be32374df3f91e1d0c1ff2d22f69107c`
-(20 december 2026, 10:19). Alles in `development/dzt-portal-v2/` beschrijft de code op die commit.
+(20 december 2026, 10:19). Alles in `development/dzt-portal-v2/v1/` beschrijft de code op die commit.
 
 **Wat dit is:** een beschrijving van wat v1 van het portaal doet, per functionaliteit, als basis voor v2. Het is geen ontwerp voor
 v2 en geen oordeel over v1. Knelpunten staan per module in een eigen bestand, zonder oplossing.
 
-**Waarvoor het dient:** eerst alle functionaliteiten in kaart, daarna onderzoek tot op functie en bestand. Elk bestand van een
-functionaliteit sluit daarom af met de ingangen voor dat vervolgonderzoek.
+**Waarvoor het dient:** alle functionaliteiten van v1 in kaart, als basis voor het plan van aanpak voor v2
+([../../roadmap/roadmap.md](../../roadmap/roadmap.md)). Het onderzoek tot op functie en bestand dat daarna zou volgen is vervallen (besluit
+Losseny, 21 december 2026); elk bestand van een functionaliteit sluit nog wel af met de ingangen die daarvoor bedoeld waren.
 
 ## Waar staat wat
 
 | Ik zoek | Ga naar |
 |---|---|
-| Het plan, de besluiten en waar we staan | [../dzt-portal-v2.md](../dzt-portal-v2.md) |
+| Het plan, de besluiten en waar we staan | [../v1.md](../v1.md) |
 | De modules, per domein | [../modules/modules.md](../modules/modules.md) |
 | Alle functionaliteiten op een rij | [../index/index.md](../index/index.md) |
 | De uitkomst van de controles | [../controle/controle.md](../controle/controle.md) |
