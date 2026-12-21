@@ -1,6 +1,6 @@
 # Roadmap: de uitgangspunten
 
-> **Status:** besloten op vijf punten (Losseny, 21 december 2026); drie vragen open
+> **Status:** besloten op vijf punten (Losseny, 21 december 2026); vijf vragen open
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md). Dit is stap 1 van het plan van aanpak.
@@ -35,13 +35,19 @@ bij stap 5 (techniek en opbouw).
 
 ## Milestones, features en tasks
 
-Voorstel van Claude (21 december 2026) voor wat de drie niveaus betekenen; de indeling zelf volgt in stap 6.
+De indeling zelf volgt in stap 6. Wat de niveaus betekenen:
 
-| Niveau | Wat het is | Waar het aan hangt |
+| Niveau | Wat het is | Van wie de omschrijving is |
 |---|---|---|
-| Milestone | Een toestand die af is, met een "klaar als" | Een eis of een doel uit de roadmap |
-| Feature | Een stuk dat een gebruiker of beheerder kan gebruiken | De functionaliteiten van v1 die het vervangt (de codes uit de ontleding) en de knelpunten die het raakt |
-| Task | Een concreet stuk werk | Eén feature |
+| Milestone | Een bak met gerelateerde features | Losseny, 21 december 2026: *"milestone is een bak met gerelateerde features"* |
+| Feature | Staat onder een milestone. Een stuk dat een gebruiker of beheerder kan gebruiken | Losseny, 21 december 2026: *"features zijn onder milestones"*; de tweede zin is een voorstel van Claude |
+| Task | Een concreet stuk werk onder één feature | Voorstel van Claude, 21 december 2026 |
+
+Voorstel van Claude (21 december 2026), niet besloten: een feature verwijst naar de functionaliteiten van v1 die hij vervangt (de codes
+uit de ontleding) en naar de knelpunten die hij raakt, zodat aan het eind te controleren is dat geen functionaliteit is vergeten.
+
+~~Claude omschreef een milestone eerst als "een toestand die af is, met een klaar als".~~ Vervangen op 21 december 2026 door de
+omschrijving van Losseny. Of een milestone daarnaast een "klaar als" krijgt, is niet besloten.
 
 Dit is een aanpassing van stap 6 (de fasering krijgt deze vorm) en een toevoeging aan de mappen van de roadmap. De stappen 1 tot en met
 5 veranderen er niet door.
@@ -67,7 +73,9 @@ Dennie is vrij tot en met maandag 4 januari 2027 en terug op dinsdag 5 januari; 
 | 2 | Wat bedoel je met de code templates: een leeg project in de gekozen techniek met de mappen en lagen erin, of iets anders? | Losseny | |
 | 3 | Waar staan de tasks: in de documenten van de roadmap, als projecttaken in het portaal, of ergens anders? | Losseny | |
 | 4 | Welk onderzoek bedoel je bij besluit 2: het voorstel met kosten dat Dennie voor 5 januari 2027 vraagt? | Losseny | |
+| 5 | Krijgt een milestone een "klaar als", en verwijst een feature naar de functionaliteiten en knelpunten van v1? | Losseny | |
 
 ## Logboek
 
 - **21 december 2026** (Losseny antwoordde op vier vragen en noemde milestones, features en tasks; Claude schreef): eerste versie.
+- **21 december 2026** (Losseny: *"features zijn onder milestones"* en *"milestone is een bak met gerelateerde features"*; Claude schreef): de omschrijving van milestone en feature aangepast.

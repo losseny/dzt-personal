@@ -23,7 +23,7 @@ Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*). Per stap een voor
 
 | Stap | Onderdeel | Wat we beslissen | Stand | Bestand |
 |---|---|---|---|---|
-| 1 | Uitgangspunten | Wie beslist, wie bouwt, cloud of on-prem, wat er wanneer ligt | besloten op vijf punten; vier vragen open | [uitgangspunten.md](uitgangspunten.md) |
+| 1 | Uitgangspunten | Wie beslist, wie bouwt, cloud of on-prem, wat er wanneer ligt | besloten op vijf punten; vijf vragen open | [uitgangspunten.md](uitgangspunten.md) |
 | 2 | Overgang | In één keer vervangen of module voor module naast v1; hoe we bijhouden wat v1 na het meetpunt verandert | niet gestart | |
 | 3 | Afbakening | Per module: gaat hij mee zoals hij is, anders of niet | niet gestart | |
 | 4 | Ontwerpregels | Per thema van de knelpunten wat v2 anders moet doen, zonder al een oplossing vast te leggen | niet gestart | |
