@@ -1,11 +1,12 @@
 # Roadmap: plan van aanpak voor DZT-portaal v2
 
-> **Status:** begonnen met het doel; vijf onderwerpen vastgelegd
+> **Status:** het plan van aanpak wordt in zeven stappen gemaakt; stap 1 (de uitgangspunten) is besloten op vijf punten
 > **Bijgewerkt tot:** 21 december 2026
 
-**Stand:** er is nog geen plan van aanpak; dat stellen Losseny en Claude samen op en het wordt eerst besproken (gezegd door Losseny,
-21 december 2026: *"de raodmap bespreken we nog dus je hoeft daar nog niet aan te beginnen"*). Eén onderwerp is op zijn verzoek al
-vastgelegd: de overweging over de techniek.
+**Stand:** het doel en twaalf eisen liggen vast. Op 21 december 2026 keurde Losseny de volgorde van zeven stappen goed en nam hij vijf
+besluiten over de uitgangspunten ([uitgangspunten.md](uitgangspunten.md)). De stappen 2 tot en met 7 zijn niet gestart. Eerder zei
+Losseny: *"de raodmap bespreken we nog dus je hoeft daar nog niet aan te beginnen"*; het plan wordt daarom stap voor stap in gesprek
+gemaakt.
 
 **Waarom dit bestand bestaat:** gezegd door Losseny, 21 december 2026: *"ik wil ook een roadmap forlder hebben waar we de dan een
 plan van aanpak samenstellen voor de v2"*.
@@ -16,12 +17,27 @@ de bestanden `knelpunten.md`, `verschillen-documentatie-en-code.md` en `open-vra
 **Afbakening:** de roadmap van de eigen software en de onderbouwing voor de WBSO staan in `~/Projects/roadmap` (`CLAUDE.md` §1). Of
 het plan van aanpak voor v2 daar ook een plek krijgt, is niet besloten `[onbekend]`.
 
-## Wat hier komt
+## Plan
+
+Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*). Per stap een voorstel van Claude, een besluit van Losseny en een eigen bestand.
+
+| Stap | Onderdeel | Wat we beslissen | Stand | Bestand |
+|---|---|---|---|---|
+| 1 | Uitgangspunten | Wie beslist, wie bouwt, cloud of on-prem, wat er wanneer ligt | besloten op vijf punten; vier vragen open | [uitgangspunten.md](uitgangspunten.md) |
+| 2 | Overgang | In één keer vervangen of module voor module naast v1; hoe we bijhouden wat v1 na het meetpunt verandert | niet gestart | |
+| 3 | Afbakening | Per module: gaat hij mee zoals hij is, anders of niet | niet gestart | |
+| 4 | Ontwerpregels | Per thema van de knelpunten wat v2 anders moet doen, zonder al een oplossing vast te leggen | niet gestart | |
+| 5 | Techniek en opbouw | C# met Angular, de lagen, het inloggen, de koppeling voor agents en Neryx | niet gestart; overweging in [techniekkeuze.md](techniekkeuze.md) | |
+| 6 | Milestones, features en tasks | Welke module eerst, wat hangt waarvan af en per milestone wanneer hij klaar is | niet gestart | |
+| 7 | Risico's en open punten | Wat kan misgaan en wie beslist erover | niet gestart | |
+
+## Wat hier staat
 
 Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 
 | Onderwerp | Stand | Bestand |
 |---|---|---|
+| De uitgangspunten (stap 1) | besloten op vijf punten (21 december 2026) | [uitgangspunten.md](uitgangspunten.md) |
 | De eisen voor v2: een korte lijst van twaalf, uit wat Losseny zei of besloot | besloten (21 december 2026) | [eisen.md](eisen.md) |
 | Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
 | De knelpunten van v1: 997 uit de ontleding, met een indeling in thema's | overzicht, geen oplossingen | [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md) |
@@ -43,3 +59,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (Losseny antwoordde op de open vragen en noemde twee wensen; Claude schreef): [assistent.md](assistent.md), [chat.md](chat.md) en het overzicht [knelpunten-v1/](knelpunten-v1/knelpunten-v1.md) met `v1/scripts/knelpunten.py`.
 - **21 december 2026** (Losseny: *"maak een korte lijst eisen voor v2"*; Claude schreef): [eisen.md](eisen.md).
 - **21 december 2026** (besluit Losseny: *"dit is goed"*): de eisen in [eisen.md](eisen.md) goedgekeurd.
+- **21 december 2026** (besluiten Losseny; Claude schreef): het plan in zeven stappen en [uitgangspunten.md](uitgangspunten.md); eis 3 vervangen door on-prem, voorlopig.

@@ -17,7 +17,7 @@ Losseny de hele lijst goed (*"dit is goed"*); sindsdien geldt elke eis als beslo
 |---|---|---|---|
 | 1 | V2 kan alles wat v1 kan: de 1976 functionaliteiten uit de ontleding. | Gezegd | [doel.md](doel.md) §2; [../v1/index/index.md](../v1/index/index.md) |
 | 2 | V2 is beter dan v1 in alle gevallen: minder fouten, een duidelijke structuur en code die goed te onderhouden is. | Gezegd | [doel.md](doel.md) §1; de 997 knelpunten van v1 in [knelpunten-v1/themas.md](knelpunten-v1/themas.md) |
-| 3 | V2 kan later naar de cloud. Het moment en de aanbieder zijn nog niet bepaald. | Gezegd | [doel.md](doel.md) §1 en open vraag 4 |
+| 3 | ~~V2 kan later naar de cloud. Het moment en de aanbieder zijn nog niet bepaald.~~ Vervangen op 21 december 2026: V2 draait voorlopig on-prem, zoals Dennie wil; het echte besluit volgt na het onderzoek van Losseny. | Besluit (21 december 2026), voorlopig | [uitgangspunten.md](uitgangspunten.md), besluit 2; eerder: [doel.md](doel.md) §1 |
 | 4 | V2 is er voor drie soorten gebruikers: het team, de klant via Mijn DZT en Neryx. | Gezegd | [doel.md](doel.md) §3 |
 | 5 | Meldingen, storingen en andere berichten van Neryx komen in v2 binnen, zodat het team ziet dat een camera of systeem niet werkt. Hoe dat nu precies gaat, moet nog worden uitgezocht. | Gezegd | [doel.md](doel.md), "Meldingen van Neryx als tickets" |
 | 6 | Neryx krijgt toegang met een sleutel per box. | Voorkeur | [doel.md](doel.md), "Toegang van Neryx" |
@@ -38,3 +38,4 @@ Losseny de hele lijst goed (*"dit is goed"*); sindsdien geldt elke eis als beslo
 
 - **21 december 2026** (Losseny vroeg; Claude schreef): eerste versie, uit doel.md, assistent.md en chat.md.
 - **21 december 2026** (besluit Losseny: *"dit is goed"*): de lijst goedgekeurd.
+- **21 december 2026** (besluit Losseny: *"oke zijn doel is on prem. Dan doen we dat voorlopig en maken we echt een besluit na mijn onderzoek."*; Claude schreef): eis 3 vervangen. De oude tekst is doorgestreept blijven staan.

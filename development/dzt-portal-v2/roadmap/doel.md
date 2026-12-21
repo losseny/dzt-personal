@@ -79,7 +79,7 @@ Gezocht door Claude in de ontleding van v1 op 21 december 2026. In v1 heeft Nery
 | 1 | Wat bedoel je met *"zijn meldingen af te zetten"*: dat Neryx zijn meldingen (storingen) in het portaal kan plaatsen, of iets anders? In v1 komen meldingen van Neryx binnen als mail (SVC-35). | Losseny | Meldingen, storingen en andere dingen van Neryx komen als tickets binnen; hoe precies weet Losseny niet zeker (21 december 2026). Zie "Meldingen van Neryx als tickets". Blijft open: hoe het in v2 moet gaan |
 | 2 | Moet Neryx in v2 een eigen toegang krijgen naast de box-sleutel per project? | Losseny | Voorkeur: een sleutel per box, zoals in v1 (21 december 2026: *"ik denk sleutel per box is het best toch??"*). Geen besluit |
 | 3 | Wat zijn de belangrijkste dingen die in v1 niet goed werken, naast de algemene bugs? | Losseny | Niets specifieks; *"kan je dat niet uot de analyse halen?? In ieder geval moet alles soort van beter"* (21 december 2026). Uit de analyse gehaald: [knelpunten-v1/](knelpunten-v1/knelpunten-v1.md) |
-| 4 | Naar de cloud: is er al een voorkeur of een moment? | Losseny | Nog niet bepaald (21 december 2026) |
+| 4 | Naar de cloud: is er al een voorkeur of een moment? | Losseny | Nog niet bepaald (21 december 2026). Later die dag: voorlopig on-prem, zoals Dennie wil; het echte besluit volgt na het onderzoek van Losseny ([uitgangspunten.md](uitgangspunten.md), besluit 2) |
 
 ## Logboek
 
