@@ -28,7 +28,7 @@ Goedgekeurd door Losseny op 21 december 2026 (*"ja is goed"*); stap 4 is later d
 | 3 | Afbakening | Per module: gaat hij mee zoals hij is, anders of niet | besloten voor alle 55 modules; één vraag open | [afbakening/afbakening.md](afbakening/afbakening.md) |
 | ~~4~~ | ~~Ontwerpregels~~ | ~~Per thema van de knelpunten wat v2 anders moet doen~~ | vervallen als losse stap (Losseny, 21 december 2026: *"Ik denk dat stap 4 niet nu moet toch?? dat kan bij het plannen en oppaken van het werk zelf"*). De regels komen bij het oppakken van het werk, per feature; de paar regels die de code templates raken gaan mee in stap 5 | |
 | 5 | Techniek en opbouw | C# met Angular, de lagen, het inloggen, de koppeling voor agents en Neryx | besloten, op de achterkant na: die wordt omgewerkt naar NestJS zodra de template van Losseny er is | [opbouw/opbouw.md](opbouw/opbouw.md) |
-| 6 | Milestones, features en tasks | Welke module eerst, wat hangt waarvan af en per milestone wanneer hij klaar is | niet gestart | |
+| 6 | Milestones, features en tasks | Welke module eerst, wat hangt waarvan af en per milestone wanneer hij klaar is | voorstel: 18 milestones en 353 features; alle 1946 functionaliteiten van v1 die meegaan staan bij precies één feature; 82 twijfelgevallen; nog door te nemen | [milestones/milestones.md](milestones/milestones.md) |
 | 7 | Risico's en open punten | Wat kan misgaan en wie beslist erover | niet gestart | |
 
 ## Wat hier staat
@@ -37,6 +37,7 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 
 | Onderwerp | Stand | Bestand |
 |---|---|---|
+| De milestones en features (stap 6) | voorstel, nog door te nemen | [milestones/milestones.md](milestones/milestones.md) |
 | Techniek en opbouw (stap 5) | besloten, op de achterkant na (21 december 2026) | [opbouw/opbouw.md](opbouw/opbouw.md) |
 | De afbakening per module (stap 3) | besloten (21 december 2026) | [afbakening/afbakening.md](afbakening/afbakening.md) |
 | De overgang van v1 naar v2 (stap 2) | besloten: per module met een eigen datamodel (21 december 2026) | [overgang.md](overgang.md) |
@@ -76,3 +77,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (Claude schreef, op de werkwijze van stap 3): [opbouw/](opbouw/opbouw.md), een voorstel voor de techniek en de opbouw met twaalf vragen.
 - **21 december 2026** (besluit Losseny: *"oke nou dan zit het vast"*; Claude schreef): de techniek: NestJS met Angular en PostgreSQL.
 - **21 december 2026** (besluit Losseny: *"akkoord"*; Claude schreef): stap 5 besloten, op de uitwerking van de achterkant na.
+- **21 december 2026** (Losseny: *"akkoord"* op de aanpak; Claude schreef de indeling en het script, twaalf schrijvers met Opus schreven de features): [milestones/](milestones/milestones.md), 18 milestones en 353 features.
