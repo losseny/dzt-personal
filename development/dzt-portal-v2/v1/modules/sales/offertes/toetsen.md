@@ -12,7 +12,6 @@ In de keten betekent: genoemd in het script `toets:keten` (`package.json:18`). G
 | `offertestatus-toets.mjs` | ja | De statuswissel uit de lijst en het detail: vragen, één POST met sleutel, afbreken, weigeren |
 | `termijnen-toets.mjs` | ja | `leesSchema`, `isStandaard`, `schemaZin`, `termijnBedragen`, `schemaKort` (puur) |
 | `rekenaar-toets.mjs` | ja | De rekensom Care en NERYX en `offerteBody` |
-| `voorstel-toets.mjs` | ja | Conceptvoorstellen in Command en Gmail in het algemeen; volgens de kop staan andere bronnen in eigen toetsen. Of offertes erin zitten is niet nagegaan `[onbekend]` |
 | `sales/toets.mjs` | ja | De Sales-schil zonder database: elke helper aanwezig, geen dubbele namen, geen opslag op het toestel, elke route van de schermen bestaat op het portaal voor de eigenaar, Idempotency-Key, menu, opmaak, de pagina laadt (`sales/toets.mjs:16-116`) |
 | `kantoor/toets.mjs` (deel) | ja (`package.json:18`) | `openOffertes` (`kantoor/toets.mjs:444`) |
 | `orders/toets.mjs`, `portaal/toets.mjs` (deel) | ja | De offerteroutes in de rechtenlijsten per rol op het portaal (`orders/toets.mjs:327`, `orders/toets.mjs:909`, `portaal/toets.mjs:26`) |

@@ -24,7 +24,6 @@ Niet erbij (zie [koppelingen](koppelingen.md)): ingesproken notities (`stemnotit
 | `notitie-dossier.mjs` | De dossierronde, mailvoorstellen, push en `dossierNaarNotion` | 361 |
 | `notion-notities.mjs` | De Notion-kopie van notities en de routes voor het beheer | 136 |
 | `toets-notitiefoto.mjs` | Toets van de foto van een notitieblok | 29 |
-| `foto_verklein.py` | Verkleint een productfoto voor de offerte; hoort niet bij deze module (zie hieronder) | 36 |
 | `server.mjs` | Het inhaken van de routes, de twee achtergrondtaken, de grootte van een body, het slot op het portaal | 2411 (deel) |
 | `app.js` | De schermen Notities, Notitie, Voorbereiden, het notitievenster, de dossierkaart, de kaart Notion-kopie, de offline kopie en de wachtrij | 10624 (deel) |
 | `portaal/portaal.js` | De schermen Notities, Notitie en Voorbereiden in het portaal | 2827 (deel) |
@@ -39,7 +38,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): ingesproken notities (`stemnotit
 | `migraties/1150-meeting-per-dag.sql` | `notitie.meeting_dag` | 6 |
 | `migraties/1280-offerte-kans-koppelen.sql` | `dossier_item.taak_op` (regels 23-26) | (deel) |
 
-`foto_verklein.py` wordt alleen aangeroepen door `producten.mjs:215-218` (productfoto's en tekeningen voor de offerte, volgens de kop `foto_verklein.py:3-7`); hij hoort bij de module Offertes. De foto van een notitieblok verkleint in de browser (`app.js:2256`).
+`foto_verklein.py` wordt alleen aangeroepen door `producten.mjs:215-218` (productfoto's en tekeningen voor de offerte, volgens de kop `foto_verklein.py:3-7`); hij hoort bij de module Offertes en staat sinds 21 december 2026 ook in de indeling daar. De foto van een notitieblok verkleint in de browser (`app.js:2256`).
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:957` (`maakNotitieRoutes`), `server.mjs:974` (`maakNotionNotitieRoutes`), `server.mjs:1621` (grootte van de body), `server.mjs:1550` (alleen de eigenaar op het portaal), `server.mjs:2325-2334` (taak `notitie-dossier`), `server.mjs:2346-2350` (taak `dossier-notion`); `app.js:2015-2524` (schermen), `app.js:497-520` (venster), `app.js:2081-2093` en `app.js:3177-3180` (Notion-kopie), `app.js:5096-5329` en `app.js:6393-6408` (offline), `app.js:9036-9048` en `app.js:9157` (klantkaart); `portaal/portaal.js:2211-2422` en `portaal/portaal.js:2792-2794`; menu `app.js:246`, `dzt-schil.js:682`.
 
@@ -124,7 +123,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Weggegaan:**
 

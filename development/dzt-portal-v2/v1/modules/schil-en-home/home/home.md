@@ -9,13 +9,13 @@ de hoofdmap. Elke functionaliteit heeft één regel Zekerheid; wijkt een losse b
 
 ## Wat het is
 
-Home is de voorpagina van het portaal: op `portal.dztechnologies.dev` geeft `/` de pagina `portaal/portaal.html` (`server.mjs:1586`). De pagina toont wat de gebruiker vandaag moet doen en wat op hem wacht, met getallen uit de andere modules. Hetzelfde script is ook de router voor een reeks schermen achter een hash: Profiel, Team, Wie is waar, Feedback, Concepten, Notities, Strategie, HR, Instellingen, Werknemers, Care-klant maken, Offertes en Kansen (`portaal/portaal.js:2784-2803`). Bij de module horen verder het dashboard per groep van het menu (`#sectie/<naam>` met de leesroute `GET /api/sectie`), de knop Volgende met de leesroute `GET /api/volgende` en de pagina Kies je dashboard (`/kies`).
+Home is de voorpagina van het portaal: op `portal.dztechnologies.dev` geeft `/` de pagina `portaal/portaal.html` (`server.mjs:1586`). De pagina toont wat de gebruiker vandaag moet doen en wat op hem wacht, met getallen uit de andere modules. Hetzelfde script is ook de router voor een reeks schermen achter een hash: Profiel, Team, Wie is waar, Feedback, Concepten, Notities, Strategie, HR, Instellingen, Werknemers, Care-klant maken, Offertes en Kansen (`portaal/portaal.js:2784-2803`). Bij de module horen verder het dashboard per groep van het menu (`#sectie/<naam>` met de leesroute `GET /api/sectie`), de knop Volgende met de leesroute `GET /api/volgende` en de pagina Kies je dashboard (`/kies`) met haar routes `GET` en `POST /api/dashboardkeuze`.
 
 ## Afbakening en bestanden
 
-Erbij: de pagina van Home met haar drie vormen (oud, nieuw, persoonlijk), de router, alle schermen die in `portaal/portaal.js` staan, de servicewerker en het manifest van Home, de leesroutes `GET /api/sectie` en `GET /api/volgende`, de knop Volgende en de pagina `/kies`.
+Erbij: de pagina van Home met haar drie vormen (oud, nieuw, persoonlijk), de router, alle schermen die in `portaal/portaal.js` staan, de servicewerker en het manifest van Home, de leesroutes `GET /api/sectie` en `GET /api/volgende`, de knop Volgende, de pagina `/kies` en sinds 21 december 2026 de routes van Kies je dashboard (`kantoor/dashboardkeuze.mjs`) met hun toets.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de routes waar de schermen op lezen en schrijven. Home heeft zelf twee routes; elk ander getal en elke schrijfactie loopt via een route van een andere module. Ook niet erbij: het menu, het thema, `dztOffline`, de vensters voor ticket, zoeken, feedback en check-in (module Schil, `dzt-schil.js`), de inbox (`inbox.js`), `schilwerker.js` en de opslag achter Kies je dashboard (`kantoor/dashboardkeuze.mjs`, module kantoor-hulp).
+Niet erbij (zie [koppelingen](koppelingen.md)): de routes waar de schermen op lezen en schrijven. Home heeft zelf de twee leesroutes en de twee routes van Kies je dashboard; elk ander getal en elke andere schrijfactie loopt via een route van een andere module. Ook niet erbij: het menu, het thema, `dztOffline`, de vensters voor ticket, zoeken, feedback en check-in (module Schil, `dzt-schil.js`), de inbox (`inbox.js`) en `schilwerker.js`.
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -30,17 +30,19 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de routes waar de schermen op le
 | `volgende/toets.mjs` | Toets van `stapels` en van de kleurregel uit `dzt-schil.js` | 23 |
 | `kies/kies.html` | De pagina Kies je dashboard met eigen CSS | 72 |
 | `kies/scherm.js` | Het scherm van Kies je dashboard | 143 |
+| `kantoor/dashboardkeuze.mjs` | De routes van Kies je dashboard: `GET` en `POST /api/dashboardkeuze`, `keurBorden`, `telling` | 68 |
+| `kantoor/toets-dashboardkeuze.mjs` | Toets van de routes van Kies je dashboard | 59 |
 | `server.mjs` | Het portaaladres en zijn slot, de statische paden, de aansluiting van de twee routes, de velden `portaal_offline`, `homeDagproef`, `command`, `kansen` en `teambord` in `GET /api/ik` | 2411 (deel) |
 | `dzt-schil.js` | `dztSecties`, de link op de groepsnaam, de knop Volgende | 1428 (deel) |
 | `scripts/uren.mjs` | De opdracht `home` voor de persoonlijke Home | 79 (deel) |
 | `migraties/1194-portaal-offline.sql` | De flags `portaal.offline` en `portaal.offline.team` | 8 |
 | `toets.mjs` | Het veld `homeDagproef` | 3108 (deel) |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:81-82` (imports), `server.mjs:259-268` en `server.mjs:276` (het portaaladres en `portaalMag`), `server.mjs:284` (`GET /api/volgende` voor de eigenaar op het portaal), `server.mjs:662-672` (velden in `GET /api/ik`), `server.mjs:1055-1059` (aansluiting van de routes), `server.mjs:1194-1195` en `server.mjs:1224` (statische paden), `server.mjs:1586` (`/` wordt `/portaal`); `dzt-schil.js:660-700`, `dzt-schil.js:907-915`, `dzt-schil.js:1019-1047`. De namen `/api/sectie`, `/api/volgende`, `homeDagproef` en `dzt-home-skin` komen in `app.js` en `werk/scherm.js` niet voor (gezocht in alle `.js`- en `.mjs`-bestanden). `portaalPlek` in `app.js`, dat schermen van Command naar een plek in het portaal stuurt, is niet gelezen.
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:81-82` (imports), `server.mjs:259-268` en `server.mjs:276` (het portaaladres en `portaalMag`), `server.mjs:284` (`GET /api/volgende` voor de eigenaar op het portaal), `server.mjs:662-672` (velden in `GET /api/ik`), `server.mjs:1055-1059` (aansluiting van de routes), `server.mjs:124`, `server.mjs:645` en `server.mjs:1022` (de routes van Kies je dashboard), `server.mjs:1194-1195` en `server.mjs:1224` (statische paden), `server.mjs:1586` (`/` wordt `/portaal`); `dzt-schil.js:660-700`, `dzt-schil.js:907-915`, `dzt-schil.js:1019-1047`. De namen `/api/sectie`, `/api/volgende`, `homeDagproef` en `dzt-home-skin` komen in `app.js` en `werk/scherm.js` niet voor (gezocht in alle `.js`- en `.mjs`-bestanden). `portaalPlek` in `app.js`, dat schermen van Command naar een plek in het portaal stuurt, is niet gelezen.
 
-Gelezen, helemaal: `sectie/sectie.mjs`, `volgende/volgende.mjs`, `volgende/toets.mjs`, `kies/kies.html`, `kies/scherm.js`, `portaal/sw.js`, `portaal/portaal.webmanifest`, `migraties/1194-portaal-offline.sql`, `migraties/1326-dashboardkeuze.sql`; `portaal/portaal.js` regels 1-1300 volledig.
+Gelezen, helemaal: `sectie/sectie.mjs`, `volgende/volgende.mjs`, `volgende/toets.mjs`, `kies/kies.html`, `kies/scherm.js`, `portaal/sw.js`, `portaal/portaal.webmanifest`, `migraties/1194-portaal-offline.sql`, `migraties/1326-dashboardkeuze.sql`; `portaal/portaal.js` regels 1-1300 volledig; op 21 december 2026 `kantoor/dashboardkeuze.mjs` en `kantoor/toets-dashboardkeuze.mjs`.
 
-Gelezen, deels: `portaal/portaal.js` regels 1300-2482 en 2710-2827 tot 210 à 520 tekens per regel (lange regels zijn aan het eind afgekapt), regels 2483-2715 alleen het commentaar, de koppen van functies en de aanroepen van routes; `portaal/portaal.html` regels 1-12, 284-288 en 670-682; `portaal/toets.mjs` en `sectie/toets.mjs` (de koppen van de blokken); `server.mjs` (de regels hierboven en 300-312, 1345, 1401-1404, 1550-1552, 1575-1592); `dzt-schil.js` (de regels hierboven); `scripts/uren.mjs` (10-12, 38-71); `kantoor/dashboardkeuze.mjs` (36-60); `toets.mjs` (238-250); `CLAUDE.md` (2255-2262, 3523-3540, 3871-3880 en zoeken op de namen van de module).
+Gelezen, deels: `portaal/portaal.js` regels 1300-2482 en 2710-2827 tot 210 à 520 tekens per regel (lange regels zijn aan het eind afgekapt), regels 2483-2715 alleen het commentaar, de koppen van functies en de aanroepen van routes; `portaal/portaal.html` regels 1-12, 284-288 en 670-682; `portaal/toets.mjs` en `sectie/toets.mjs` (de koppen van de blokken); `server.mjs` (de regels hierboven en 300-312, 1345, 1401-1404, 1550-1552, 1575-1592); `dzt-schil.js` (de regels hierboven); `scripts/uren.mjs` (10-12, 38-71); `learning/stof.mjs:334-341`; `fit/routes.mjs:17`; `toets.mjs` (238-250); `CLAUDE.md` (2255-2262, 3523-3540, 3871-3880 en zoeken op de namen van de module).
 
 Niet gelezen: de CSS in `portaal/portaal.html` (regels 13-283 en 289-669); de routes van andere modules waar de schermen op leunen; `inbox.js`, `mailweergave.js`, `schilwerker.js`; `docs/command-naar-portaal-19dec.md` (alleen gezocht, niets over `sectie`, `#offertes` of `#kansen` gevonden); de plannen in `plannen/` waar het commentaar naar verwijst (die staan niet in de repo).
 
@@ -53,6 +55,7 @@ Welke rechten een rol in productie heeft, is `[onbekend]` (zie [inventaris/recht
 | Rol of recht | Wat mag hij | Vindplaats |
 |---|---|---|
 | Iedereen die op het portaaladres binnenkomt | Home, Instellingen, een sectie waarvan hij onderdelen mag openen | `portaal/portaal.js:2799-2803`, `server.mjs:276` |
+| Iedereen behalve het agent-account en de rollen partner, marketing, klant en finance | Kies je dashboard: de eigen keuze lezen, opslaan en intrekken; de eigenaar ook de telling | `kantoor/dashboardkeuze.mjs:14`, `kantoor/dashboardkeuze.mjs:35`, `kantoor/dashboardkeuze.mjs:40-47` |
 | De rollen partner, marketing en klant | Geen Home in het menu; geen tab Uren | `dzt-schil.js:662`, `dzt-schil.js:664`, `portaal/portaal.js:2771` |
 | De rollen finance, partner, marketing en klant | Geen Team, Wie is waar of Learning in het menu; geen tab Learning | `dzt-schil.js:661`, `dzt-schil.js:684`, `portaal/portaal.js:2771` |
 | `uur.eigen` | De urenkaart, Je dag, de agendakaart in Instellingen, de tegel Uren in de sectie Werk | `portaal/portaal.js:255-261`, `portaal/portaal.js:1893`, `sectie/sectie.mjs:64` |
@@ -153,8 +156,8 @@ Eén bestand per functionaliteit, in vijf groepen onder `functionaliteiten/`:
 | HOM-67 | De stapels die op de eigenaar wachten lezen | aan | [hom-67-de-stapels-lezen.md](functionaliteiten/volgende/hom-67-de-stapels-lezen.md) |
 | HOM-68 | De knop Volgende in de kop van het portaal | aan | [hom-68-de-knop-volgende.md](functionaliteiten/volgende/hom-68-de-knop-volgende.md) |
 | HOM-69 | Kies je dashboard: vijftien vormen van hetzelfde bord bekijken | aan als pagina; geen ingang in het menu gevonden | [hom-69-vijftien-borden-bekijken.md](functionaliteiten/kies/hom-69-vijftien-borden-bekijken.md) |
-| HOM-70 | De eigen keuze van borden opslaan of intrekken | aan als pagina; geen ingang in het menu gevonden | [hom-70-de-keuze-opslaan-of-intrekken.md](functionaliteiten/kies/hom-70-de-keuze-opslaan-of-intrekken.md) |
-| HOM-71 | De telling van de keuzes voor de eigenaar | aan als pagina; geen ingang in het menu gevonden | [hom-71-de-telling-voor-de-eigenaar.md](functionaliteiten/kies/hom-71-de-telling-voor-de-eigenaar.md) |
+| HOM-70 | De eigen keuze van borden opslaan of intrekken | aan als pagina; geen ingang in het menu gevonden; aangevuld met de route op 21 december 2026 | [hom-70-de-keuze-opslaan-of-intrekken.md](functionaliteiten/kies/hom-70-de-keuze-opslaan-of-intrekken.md) |
+| HOM-71 | De telling van de keuzes voor de eigenaar | aan als pagina; geen ingang in het menu gevonden; aangevuld met de route op 21 december 2026 | [hom-71-de-telling-voor-de-eigenaar.md](functionaliteiten/kies/hom-71-de-telling-voor-de-eigenaar.md) |
 
 ## De andere bestanden van deze module
 
@@ -170,3 +173,7 @@ Eén bestand per functionaliteit, in vijf groepen onder `functionaliteiten/`:
 | Verschillen tussen documentatie en code | [verschillen-documentatie-en-code.md](verschillen-documentatie-en-code.md) |
 | Knelpunten | [knelpunten.md](knelpunten.md) |
 | Open vragen | [open-vragen.md](open-vragen.md) |
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"alles klopt"* op het advies van Claude): `kantoor/dashboardkeuze.mjs` en `kantoor/toets-dashboardkeuze.mjs` gaan van de module kantoor-hulp naar deze module, omdat het scherm `kies/` al hier stond. De toewijzing in `scripts/indeling.py` is aangepast. De routes zijn op 21 december 2026 beschreven in [HOM-70](functionaliteiten/kies/hom-70-de-keuze-opslaan-of-intrekken.md) (de eigen keuze) en [HOM-71](functionaliteiten/kies/hom-71-de-telling-voor-de-eigenaar.md) (de telling); KTH-35 en KTH-36 in kantoor-hulp verwijzen nu hierheen. De tabel, de rechten, de koppelingen, de toets en het knelpunt over de stagiair zijn in de bestanden van deze module bijgewerkt.

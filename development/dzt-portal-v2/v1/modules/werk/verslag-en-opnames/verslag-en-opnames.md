@@ -26,8 +26,8 @@ ronde, de beoordeling en het opruimen van stemnotities; de route, de ronde, het 
 Niet erbij (zie [koppelingen](koppelingen.md)): de notitiemodule zelf en het klantdossier dat een notitie leest (module `notities`);
 de klantkaart en het tonen of bewerken van een verslag als webpagina (module `klanten`, `klantportaal`); DZT Mail en het concept
 (modules `mail-weging-en-concepten` en `mail-kern`); projecttaken en de projectmeetings (module `projecten`); de Google-agenda (`agenda.mjs`); Google Drive (`drive.mjs`);
-de geheimen (`geheimen.mjs`); de achtergrondtaken zelf (`achtergrond.mjs`); de beheerscripts in `scripts/` (module
-`uitrol-en-bewaking`, zie hieronder).
+de geheimen (`geheimen.mjs`); de achtergrondtaken zelf (`achtergrond.mjs`); de andere beheerscripts in `scripts/` (module
+`uitrol-en-bewaking`).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -52,8 +52,8 @@ de geheimen (`geheimen.mjs`); de achtergrondtaken zelf (`achtergrond.mjs`); de b
 | `app.js` | Het menu-item Wispr koppelen, de kaart van een ingesproken notitie | 10624 (deel) |
 | `notities.mjs` | Leest de stand van de stemnotitie en de geheimen bij een notitie | 330 (deel) |
 | `achtergrond.mjs` | De soort van de taken in `SOORT` | 509 (deel) |
-| `scripts/idee.mjs` | Sleutels, stand, opnieuw en proef van de idee-recorder (ingedeeld bij `uitrol-en-bewaking`) | 54 |
-| `scripts/stemnotitie.mjs` | Sleutels en stand van de stemnotities (ingedeeld bij `uitrol-en-bewaking`) | 35 |
+| `scripts/idee.mjs` | Sleutels, stand, opnieuw en proef van de idee-recorder | 54 |
+| `scripts/stemnotitie.mjs` | Sleutels en stand van de stemnotities | 35 |
 | `migraties/971-idee.sql` | `idee_toestel`, `idee_opname` | 25 |
 | `migraties/1040-stemnotitie.sql` | `stem_toestel`, `stem_notitie` | 39 |
 | `migraties/1050-wispr.sql` | `wispr_meeting`, vlag `wispr` | 13 |
@@ -154,7 +154,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

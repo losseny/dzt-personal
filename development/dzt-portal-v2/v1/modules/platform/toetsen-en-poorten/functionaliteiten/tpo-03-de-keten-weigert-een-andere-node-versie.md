@@ -10,7 +10,7 @@
 - **Regels:**
   - De gewenste versie komt uit `.nvmrc`, zonder een `v` vooraan (`toets-keten.mjs:19`). Op het meetpunt staat daar `24.19.0` (`.nvmrc:1`).
   - Alleen het eerste getal wordt vergeleken met dat van het draaiende Node (`toets-keten.mjs:20`).
-  - Bij een verschil: de melding `✗ keten rood: node <versie>, maar productie draait <versie> (.nvmrc). Gebruik die versie.` en exitcode 1, voordat er een stap draait of een regel in het log komt (`toets-keten.mjs:21-22`).
+  - Bij een verschil: de melding een kruisje (teken U+2717) en dan `keten rood: node <versie>, maar productie draait <versie> (.nvmrc). Gebruik die versie.` en exitcode 1, voordat er een stap draait of een regel in het log komt (`toets-keten.mjs:21-22`).
   - `package.json` noemt daarnaast `"node": ">=24.19.0 <25"` onder `engines` (`package.json:190-191`); de keten leest dat veld niet.
 - **Gegevens:** leest `.nvmrc`.
 - **Toets:** geen toets gevonden.

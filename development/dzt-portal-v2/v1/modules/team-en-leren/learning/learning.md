@@ -40,7 +40,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de urenvoorstellen en de goedkeu
 | `learning/toets.mjs` | Moduletoets | 1211 |
 | `learning/toets-aanpassen.mjs` | Toets van Aanpassen | 90 |
 | `server.mjs` | Hosts, `LEARNING_PAD`, `stagiairMag`, `AGENT_ROUTES`, de routes ingehangen, `GET /api/learningceo`, `/kennis/<id>`, statische paden, `ZONDER_BON`, grenzen per verzoek, twee achtergrondtaken | 2411 (deel) |
-| `scripts/learning.mjs` | De opdrachtregel (volgens de indeling bij Uitrol en bewaking) | 147 (deel) |
+| `scripts/learning.mjs` | De opdrachtregel | 147 |
 | Migraties van het schema `learning` en de kennisbank | Zie [gegevens](gegevens.md) | |
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:78-92` (imports), `server.mjs:229-235` (host en paden), `server.mjs:276-277` (portaal), `server.mjs:324-337` (stagiair), `server.mjs:385` (agent), `server.mjs:412-428` (identiteit), `server.mjs:640-642` (watchtower), `server.mjs:673-678` (`GET /api/ik`), `server.mjs:1012-1036` (routes en `GET /api/learningceo`), `server.mjs:1116`, `server.mjs:1137` (bon), `server.mjs:1183-1185` (CSP), `server.mjs:1210-1213`, `server.mjs:1246` (statisch), `server.mjs:1328-1333`, `server.mjs:1578-1589` (host), `server.mjs:1621` (grenzen), `server.mjs:2100-2111`, `server.mjs:2233-2240` (taken). In `app.js` alleen links en Je dag (module Command); in `dzt-schil.js` het menu en de offline-hulp (module Schil).
@@ -220,7 +220,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

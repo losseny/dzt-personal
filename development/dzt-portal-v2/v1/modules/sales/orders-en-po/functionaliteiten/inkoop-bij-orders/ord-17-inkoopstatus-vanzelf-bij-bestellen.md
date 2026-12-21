@@ -22,7 +22,7 @@
   - Een fout raakt het concept in Gmail niet (`mail/routes.mjs:871-873`).
 - **Gegevens:** leest `mail_actie_beleid`, `mail_drafts`, `po_order`, `offerte`, `project`, `projectstap`, `werkitem`, `offerte_inkoop`; schrijft `order_inkoop_actie`, `projectstap`, `project`, `audit_event`.
 - **Toets:** `orders/toets.mjs:579-778`.
-- **Zekerheid:** `[gecontroleerd]`; `orderTabel` (`klanten/inkoop.mjs`) en `LEVERANCIERS` niet gelezen.
+- **Zekerheid:** `[gecontroleerd]`; `LEVERANCIERS` niet gelezen. `orderTabel` (`klanten/inkoop.mjs:22-35`, sinds 21 december 2026 deel van deze module) is op 21 december 2026 gelezen en beschreven in [ORD-04](../overzicht/ord-04-signalen-let-op.md).
 
 ## Ingangen voor het vervolgonderzoek
 

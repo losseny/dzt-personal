@@ -15,6 +15,8 @@
 9. Hoe is een overdracht van werk in productie gemaakt, nu het scherm geen knop heeft om er een te maken (SVC-63)? Staat `werk.overdracht` in productie aan?
 10. Is de droogloop van de intake na 19 december 2026 opnieuw gedraaid? Hoe verhoudt de uitkomst zich tot de schaduwweek (SVC-65)?
 11. Leest `importKoppeling` de klanten uit `crm_pagina`, zoals de uitvoer van de droogloop zegt (`scripts/intake-droogloop.mjs:77`)? `klanten/routes.mjs` `notionData` is niet gelezen.
+12. Hoort het leiderschap van een project bij de overdracht? De code neemt het mee, `CLAUDE.md:2822` zegt van niet (zie [verschillen](verschillen-documentatie-en-code.md)). Deze vraag stond tot 21 december 2026 bij Projecten.
+13. Hoeveel overdrachten en verzoeken om een update zijn er in productie? Niet geteld. Het deel over overdrachten stond tot 21 december 2026 bij Projecten.
 
 ## Niet onderzocht
 
@@ -24,4 +26,5 @@
 - De toetsbestanden regel voor regel; de hoofdtoets `toets.mjs` op blokken over Service.
 - De plannen in `plannen/` waar de code naar verwijst; die staan buiten de repo.
 - Wat de afnemers buiten Service met `maakTicket`, de lezers en de signalen doen (alleen de imports zijn gezien).
+- `docs/overdracht/` alleen op naam gezien, niet gelezen (stond tot 21 december 2026 bij Projecten).
 - Het scherm Beveiliging en Wat we al weten in het ticketdetail (modules securitybot en Vraag DZT).

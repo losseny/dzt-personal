@@ -57,6 +57,7 @@ of ze erin moeten.
 | `scripts/indeling.py` | Stap 4: de toewijzing (in het script) en de controle erop; maakt `aanpak/indeling.md` en `modules/modules.md` |
 | `scripts/controle.py` | Stap 7: de mechanische controle |
 | `scripts/index.py` | Stap 8: de index |
+| `scripts/steekproef.py` | Stap 7: de steekproef voor de tweede lezer (13 beweringen per domein, vaste startwaarde) |
 | `scripts/gebruik.py` | Stap 9: wie gebruikt een bestand, per module |
 | `scripts/project.json` | Het meetpunt en de instellingen die de scripts lezen |
 

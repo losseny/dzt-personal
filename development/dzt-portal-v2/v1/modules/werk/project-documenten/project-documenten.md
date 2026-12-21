@@ -12,9 +12,9 @@ Project-documenten bewaart alles wat bij een project aan documentatie hoort. Er 
 
 ## Afbakening en bestanden
 
-Erbij: documenten per project en hun kopie; de documentatiemap met knop, ronde en schakelaar; de projectdocumentatie met alle routes in `werk/projectdoc.mjs`, ook die van engineering; het installatierapport (de inhoud, niet de route); de import van een sheet; Neryx; de schermen van de documentatie in `werk/scherm.js`.
+Erbij: documenten per project en hun kopie; de documentatiemap met knop, ronde en schakelaar; de projectdocumentatie met alle routes in `werk/projectdoc.mjs`, ook die van engineering; het installatierapport (de inhoud, niet de route); de rekenregels van engineering in `werk/engineering.mjs`; de import van een sheet; Neryx; de schermen van de documentatie in `werk/scherm.js`.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de route `GET /api/projectdocrapport/:id` en het opleverrapport (Project-uitvoering, `oplevering/oplevering.mjs`); de rekenregels van engineering (`werk/engineering.mjs`) en de projectpagina (Projecten); de software per apparaat (`/api/projectdocsoftware/:id`, Beveiliging); wat Mijn DZT laat zien (Klantportaal); de monitoring en storingen (Service); de wachtrij en kopie op het toestel (`werk/offline.js`, het scherm van Werk); de Drive-koppeling en de sleutelscripts (Geheimen en koppelingen); de Team-MCP zelf.
+Niet erbij (zie [koppelingen](koppelingen.md)): de route `GET /api/projectdocrapport/:id` en het opleverrapport (Project-uitvoering, `oplevering/oplevering.mjs`); de projectpagina (Projecten); de software per apparaat (`/api/projectdocsoftware/:id`, Beveiliging); wat Mijn DZT laat zien (Klantportaal); de monitoring en storingen (Service); de wachtrij en kopie op het toestel (`werk/offline.js`, het scherm van Werk); de Drive-koppeling en de sleutelscripts (Geheimen en koppelingen); de Team-MCP zelf.
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -25,6 +25,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de route `GET /api/projectdocrap
 | `werk/projectdoc.mjs` | De projectdocumentatie: 38 routes, de kluis, keuringen, `installatieVan`, de import-lezer | 846 |
 | `werk/projectdoc-import.mjs` | `npm run projectdoc:import`: een sheet inlezen | 33 |
 | `werk/projectdoc-rapport.mjs` | De documentlaag in DZT-stijl en het installatierapport | 147 |
+| `werk/engineering.mjs` | Engineering: de lijsten uit het engineeringpakket inlezen, een kabel keuren, het volgende kabelnummer en de vrije poort uitrekenen, de kabellijst als xlsx en de tekeningen per rack als PDF (PDO-33, PDO-34, PDO-37 tot en met PDO-39) | 454 |
 | `server.mjs` | Het koppelen van de routes, de twee Neryx-routes, de twee taken, `WERK_PAD`, `PARTNER_ROUTES`, verzoekgroottes | 2411 (deel) |
 | `werk/scherm.js` | De schermen van de documentatie en de vakken op de projectpagina | 5067 (deel) |
 | `werk/offline.js` | De documentatie op het toestel en de wachtrij | 448 (deel) |
@@ -53,9 +54,11 @@ Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:104
 
 Gelezen, helemaal: `documenten/routes.mjs`, `docmap/docmap.mjs`, `docmap/cli.mjs`, `neryx/doc.mjs`, `werk/projectdoc.mjs`, `werk/projectdoc-import.mjs`, `werk/projectdoc-rapport.mjs`, `scripts/neryx-box.mjs`, de vijftien migraties hierboven (van 1359 alleen de regels over deze module).
 
-Gelezen, deels: `server.mjs` (104, 142, 172, 212-215, 250, 276, 335-345, 929, 971, 1066, 1101, 1116, 1137, 1339, 1474-1481, 1621, 1944-1945, 1993-2001); `werk/scherm.js` (128-140, 267, 1440-1448, 2255-2704, 2793, 2836-3205, 4404-4412, 5003-5008); `werk/offline.js` (1-60, 280-300, 320-335); `urenmcp/mcp.mjs` (745-820, 1255-1300); `werk/engineering.mjs` (17, 128, 194-237 en de koppen van de functies); `oplevering/oplevering.mjs` (30-31, 183, 316-331); `klantportaal/routes.mjs` (23-24, 395-402); `werk/projecten.mjs` (397-398, 410-418, 518); `werk/partner.mjs` (9-10); `migraties/1189-klantportaal.sql` (28-48); `CLAUDE.md` (18-28, 3075-3095, 3226-3240, 3775-3797); `docs/handboek/storingsdraaiboek.md` (180); van de toetsbestanden de kopregels van de blokken en de genoemde regels.
+Gelezen, deels: `server.mjs` (104, 142, 172, 212-215, 250, 276, 335-345, 929, 971, 1066, 1101, 1116, 1137, 1339, 1474-1481, 1621, 1944-1945, 1993-2001); `werk/scherm.js` (128-140, 267, 1440-1448, 2255-2704, 2793, 2836-3205, 4404-4412, 5003-5008); `werk/offline.js` (1-60, 280-300, 320-335); `urenmcp/mcp.mjs` (745-820, 1255-1300); `oplevering/oplevering.mjs` (30-31, 183, 316-331); `klantportaal/routes.mjs` (23-24, 395-402); `werk/projecten.mjs` (397-398, 410-418, 518); `werk/partner.mjs` (9-10); `migraties/1189-klantportaal.sql` (28-48); `CLAUDE.md` (18-28, 3075-3095, 3226-3240, 3775-3797); `docs/handboek/storingsdraaiboek.md` (180); van de toetsbestanden de kopregels van de blokken en de genoemde regels.
 
-Niet gelezen: de rest van `werk/engineering.mjs` (hoort bij Projecten), `werk/meetingrapport.mjs`, `werk/projectnotitie.mjs`, `werk/storing.mjs`, `klantportaal/` buiten de genoemde regels, `mail/projectbijlage.mjs` buiten regel 63, `drive.mjs`, `sleutel-drive-lezen.mjs`, `sleutel-drive-docmap.mjs`, de plannen in `plannen/` (buiten de repo).
+Gelezen, helemaal op 21 december 2026: `werk/engineering.mjs` (PDO-33, PDO-34 en PDO-37 tot en met PDO-39 zijn toen aangevuld).
+
+Niet gelezen: `werk/meetingrapport.mjs`, `werk/projectnotitie.mjs`, `werk/storing.mjs`, `klantportaal/` buiten de genoemde regels, `mail/projectbijlage.mjs` buiten regel 63, `drive.mjs`, `sleutel-drive-lezen.mjs`, `sleutel-drive-docmap.mjs`, de plannen in `plannen/` (buiten de repo).
 
 ## Wie mag wat
 
@@ -148,7 +151,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

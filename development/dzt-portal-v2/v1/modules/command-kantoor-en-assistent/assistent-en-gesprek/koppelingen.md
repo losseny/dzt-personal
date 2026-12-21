@@ -29,7 +29,11 @@
 | `orders-en-po` | `/api/orders` en `/api/orders/:id/po` | `mcp-tools.mjs:349`, `mcp-tools.mjs:368` |
 | `klantportaal` | `POST /api/offertes/:id/web` (de webofferte) | `mcp-tools.mjs:402` |
 | `regels-en-ketens` | `GET /api/ketens` in de briefing en in `ketenstappen_lezen` | `assistent/briefing.mjs:208`, `mcp-tools.mjs:279` |
-| `kantoor-motor` | `leesStand` uit `kantoor/bronnen.mjs` voor de taken in de briefing; `GET /api/boardtips`; de oudere Vraag DZT (`kantoor/vraag.mjs`, `vraag_team`) staat er nog; het beheerscript `scripts/vraag.mjs` van deze module (ASS-49) zet `vraag_team` en leest de tabel `vraag` van die Vraag DZT | `server.mjs:188`, `server.mjs:1668`, `mcp-tools.mjs:412`, `app.js:4060`, `server.mjs:643-646`, `scripts/vraag.mjs:9`, `scripts/vraag.mjs:11` |
+| `kantoor-motor` | `leesStand` uit `kantoor/bronnen.mjs` voor de taken in de briefing; `GET /api/boardtips`. De oudere Vraag DZT (`kantoor/vraag.mjs`, ASS-50, sinds 21 december 2026 bij deze module) gebruikt `vraagClaudeStroom` uit `kantoor/motor.mjs` (model zonder tools en zonder MCP) en `noemtKlant` en `verbodenWoorden` uit `kantoor/zoekvraag.mjs`; het toetsbestand `kantoor/toets-vraag.mjs` hoort bij kantoor-motor | `server.mjs:188`, `server.mjs:1668`, `mcp-tools.mjs:412`, `app.js:4060`, `kantoor/vraag.mjs:24`, `kantoor/vraag.mjs:106`, `kantoor/motor.mjs:88` |
+| `profiel-en-team` | `jedag.voor` levert het dagplan, het doel en de klanten van de week voor de context van de oudere Vraag DZT (ASS-50) | `kantoor/vraag.mjs:115`, `server.mjs:640`, `server.mjs:646` |
+| `learning` (oudere Vraag DZT) | `PROFIEL`, `inLearning`, `dagplan` en `dagNL` voor de context en de transacties met rijbeveiliging van de oudere Vraag DZT (ASS-50) | `kantoor/vraag.mjs:20-23`, `kantoor/vraag.mjs:117` |
+| `prive` (Fit) | `isFitEigenaar` bepaalt wie bij de oudere Vraag DZT alle vragen leest (ASS-50) | `kantoor/vraag.mjs:19`, `kantoor/vraag.mjs:153`, `fit/routes.mjs:17` |
+| `klanten`, `projecten`, `notities`, `learning`, `geheimen-en-koppelingen` | De oudere Vraag DZT leest `klant`, `project`, `dossier_item`, `kennis_item` (de kennisbank) en de Notion-klanten in `externe_bron` voor de context en het klantslot (ASS-50) | `kantoor/vraag.mjs:118-127` |
 | `uitrol-en-bewaking` | `GET /api/achtergrond` in de briefing (rondes en Gmail) | `assistent/briefing.mjs:207` |
 | `notities` | `/api/notities` voor de notitietools | `mcp.mjs:253-266` |
 | `prive`, `hr-en-offboarding`, `chat-en-teambord` | De routes achter de tools van ASS-39 en de blokken `groei`, `leren`, `financien` | `mcp-tools.mjs:466-708`, `app.js:3941-3943` |
@@ -46,6 +50,8 @@
 | Google Agenda | Gelezen via de agendalezer van de server voor de briefing en `/agenda` | `server.mjs:1667` |
 | Gmail | Alleen via DZT Mail: concepten in Gmail zetten met `concept_maken` | `mcp-tools.mjs:166` |
 | Taalmodel | Alleen via `POST /api/learningkennisvraag` bij ASS-42, met het privacyfilter | `vraagdzt/vraag.mjs:139-146` |
+| Claude CLI | De oudere Vraag DZT (ASS-50): de prompt met de context via `vraagClaudeStroom`, tekst terug; geen tools en geen MCP | `kantoor/vraag.mjs:104-107`, `kantoor/motor.mjs:88` |
+| Linear | De oudere Vraag DZT (ASS-50) leest voor het team het open werk van team Service via de lezer van de server | `kantoor/vraag.mjs:116`, `server.mjs:646` |
 
 ## Claude (MCP)
 

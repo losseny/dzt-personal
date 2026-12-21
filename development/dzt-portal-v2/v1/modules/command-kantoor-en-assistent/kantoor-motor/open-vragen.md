@@ -16,7 +16,7 @@
 ## Buiten de code
 
 - Of het stemmodel en `sherpa-onnx-node` op de server staan (`kantoor/stem.mjs:14`, `kantoor/stem.mjs:55-56`).
-- De inhoud van `kantoor/dzt-voor-het-team.md` is strategie en niet overgenomen; of de eerste regel "goedgekeurd: ja" in productie zo staat, is niet nagegaan.
+- De inhoud van `kantoor/dzt-voor-het-team.md` is strategie en niet overgenomen; of de eerste regel "goedgekeurd: ja" in productie zo staat, is niet nagegaan. Het bestand hoort sinds 21 december 2026 bij de module Assistent en gesprek (ASS-50); op het meetpunt staat de regel er (`kantoor/dzt-voor-het-team.md:1`).
 - De instellingen `mailteam` en `leads_uitsluiten` in de productiedatabase.
 
 ## Niet onderzocht

@@ -20,7 +20,7 @@ De schakelaars worden gezet met `npm run mail -- aan|uit <naam>` (`scripts/mail.
 
 ## Beleid van de mailacties (`mail_actie_beleid`)
 
-Per sleutel `uit`, `schaduw` of `aan`. Beginwaarden uit de gelezen migraties: `todo`, `sales`, `factuur`, `team`, `afwijzing`, `agenda`, `teamticket`, `factuurlabel` schaduw; `ter-info` uit (`migraties/118-mail-acties.sql:16-17`); `aanvraag`, `prijsaanvraag` schaduw (`migraties/123-mail-offerteaanvraag.sql:7`); `potlood` aan (`migraties/599-mail-potlood-beleid.sql:6`); `planblok` schaduw (`migraties/600-mail-planblok-beleid.sql:4`); `offertewijziging`, `offertetodo` schaduw (`migraties/606-offertewijziging.sql:11`); `order`, `orderlabel` schaduw (`migraties/1041-mail-regeltabel.sql:41`). De volledige lijst sleutels staat in `SLEUTELS` (`mail/acties.mjs:86`); de beginwaarden van de andere sleutels zijn hier niet nagezocht `[onbekend]`.
+Per sleutel `uit`, `schaduw` of `aan`. Beginwaarden uit de gelezen migraties: `todo`, `sales`, `factuur`, `team`, `afwijzing`, `agenda`, `teamticket`, `factuurlabel` schaduw; `ter-info` uit (`migraties/118-mail-acties.sql:16-17`); `aanvraag`, `prijsaanvraag` schaduw (`migraties/123-mail-offerteaanvraag.sql:7`); `potlood` aan (`migraties/599-mail-potlood-beleid.sql:6`); `planblok` schaduw (`migraties/600-mail-planblok-beleid.sql:4`); `offertewijziging`, `offertetodo` schaduw (`migraties/606-offertewijziging.sql:11`); de offertewijziging doet alleen iets bij `aan` of `schaduw` (`mail/offertewijziging.mjs:61`, MLW-47 tot en met MLW-49, sinds 21 december 2026 in deze module); `order`, `orderlabel` schaduw (`migraties/1041-mail-regeltabel.sql:41`). De volledige lijst sleutels staat in `SLEUTELS` (`mail/acties.mjs:86`); de beginwaarden van de andere sleutels zijn hier niet nagezocht `[onbekend]`.
 
 ## Vaste grenzen uit de code
 
@@ -41,6 +41,7 @@ Per sleutel `uit`, `schaduw` of `aan`. Beginwaarden uit de gelezen migraties: `t
 | Afsluittekst: lengte | 600 tekens | `mail/concepten-ai.mjs:433` |
 | Modellen en tijden: conceptronde, op verzoek, herinnering, afsluiting, schaduw, Pas aan, samenvatting | Sonnet 5 min, Sonnet 90 s, Sonnet 90 s, Sonnet 3 min, Haiku 3 min, Sonnet 90 s, Haiku 3 min | `mail/concepten-ai.mjs:193`, `:373`, `:396`, `:479`, `:336`; `mail/stapel.mjs:222`; `mail/samenvatting.mjs:77` |
 | Opdracht vastgelopen na | 2 uur | `mail/concept-opdracht.mjs:23` |
+| Offertewijziging: vragen, model (MLW-48; verhuisd uit mail-naar-werk op 21 december 2026) | 8 vragen van 10 tot 300 tekens; `sonnet` drie minuten | `mail/offertewijziging.mjs:96`, `mail/offertewijziging.mjs:182` |
 | Conceptmeting (`npm run concept-meting`): dagen terug | standaard 14, 1 tot en met 90 | `scripts/concept-meting.mjs:5` |
 | Instructie bij AI-concept | 2000 tekens | `mail/routes.mjs:722` |
 | Wens bij Pas aan; tekst bij Bewaar | 500; 20.000 tekens | `mail/stapel.mjs:224`, `mail/stapel.mjs:308` |

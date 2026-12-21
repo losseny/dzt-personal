@@ -19,6 +19,7 @@
 | prive | `financien-scherm.js` zet `SCHERMEN.financien` | `index.html:1885`, `financien/scherm.js:239` |
 | hr-en-offboarding | `offboarding-scherm.js` zet `SCHERMEN.offboarding` | `index.html:1886`, `offboarding/scherm.js:181` |
 | server en identiteit | `GET /api/ik`, `GET /api/lijsten`, `POST /auth/uit`, `GET /api/schakelaars`; het serveren van `/`, `/app.js`, `/jedag.js`, `/sw.js` en `/command`; de sloten | `app.js:6474`, `app.js:224`, `app.js:316`, `app.js:3182`, `server.mjs:1187-1202`, `server.mjs:1404`, `server.mjs:1550`, `server.mjs:1587` |
+| vandaag-en-dag | `jedag.js` (sinds 21 december 2026 bij vandaag-en-dag): `globalThis.jeDag` met de voorstellen, de opening per moment, het dagplan, de autostand, naar huis, Flitsmeister, verversen en de bundel; Command laadt het vóór `app.js` en serveert het | `index.html:1877`, `jedag.js:854`, `app.js:7514`, `app.js:7564`, `app.js:7585`, `app.js:7590`, `app.js:7597`, `app.js:7611`, `app.js:7034`, `server.mjs:1196`; beschreven in VND-61 tot en met VND-65 |
 | vandaag-en-dag | `GET/POST /api/open`, `GET /api/moment`, `GET /api/dag`, `GET /api/reis`, `POST /api/meeting`, `POST /api/voorbereiding`, `POST /api/onderweg`, `POST /api/afstand`, `POST /api/naarhuis`, `GET /api/tegel`, `GET /api/lijst`, `GET /api/routesteller`; het scherm Open (`toonOpen`) in het blad | `app.js:7423`, `app.js:7583`, `app.js:6978`, `app.js:7297`, `app.js:7303`, `app.js:7057`, `app.js:7115`, `app.js:7136`, `app.js:7168`, `app.js:3515-3521`, `app.js:3153`, `app.js:7336`; routes in `dag/` en `vandaag/` ([inventaris](../../../inventaris/routes/dag.md)) |
 | kantoor-motor | `POST /api/kantoor` (een werkwoord van Chief, dan Ja); `kantoorVoorlees`, `spreek`, `kantoorHoofd` | `app.js:7487`, `app.js:7495`, `app.js:7368`, `jedag.js:70` |
 | mail-weging-en-concepten | `POST /api/v1/threads/:id/ai-draft`, `GET /api/v1/drafts/:id`, teller `GET /api/v1/concepten?teller=1` | `app.js:7453`, `app.js:7362`, `app.js:341` |
@@ -29,15 +30,13 @@
 
 **Wat andere modules van Command gebruiken.**
 
+De rijen over `jeDag` (Je dag, de microfoon, het gesprek en de toetsen in `vandaag/`) zijn op 21 december 2026 weggehaald: `jedag.js` hoort sinds het besluit van Losseny van die dag bij vandaag-en-dag (zie [koppelingen van vandaag-en-dag](../vandaag-en-dag/koppelingen.md)).
+
 | Module | Wat | Vindplaats |
 |---|---|---|
 | alle schermen in `app.js` | `api()`, `venster`, `bevestig`, `vraagTekst`, `toon`, `menu`, `mag`, `isEigenaar`, `st` | `app.js:167`, `app.js:419`, `app.js:451`, `app.js:456`, `app.js:369`, `app.js:233`, `app.js:221`, `app.js:3124`, `app.js:219` |
 | mail-kern, notities, uren, ritten, declaraties, werklijst | Haken voor offline: `WACHTBAAR`, `OVERLAY`, `KLAARZETTEN`, `NIET_LOKAAL` | `app.js:5094-5099`, `app.js:5340-5375`, `app.js:6344-6359` |
-| vandaag-en-dag | `jeDag.kortOpening` en `jeDag.dagPlan` op Je dag (`#dagbeeld`); `jeDag.wat` op het oude Vandaag | `app.js:3623`, `app.js:3684`, `app.js:7923` |
-| kantoor-motor | `jeDag.spraakCorrigeer` in de microfoon; `jeDag.blok` in de ochtendkaart | `app.js:10009`, `app.js:10120` |
-| assistent-en-gesprek | `jeDag.nietNu`, `jeDag.zaakVan` in het gesprek | `app.js:6683-6688` |
 | marketing-en-content | Delen via `sw.js` naar `/content#gedeeld` | `sw.js:29-38` |
-| vandaag (toetsen) | `vandaag/toets.mjs` en `vandaag/toets-moment.mjs` laden `jedag.js` | `vandaag/toets.mjs:499`, `vandaag/toets-moment.mjs:190` |
 
 ## Extern
 

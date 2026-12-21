@@ -15,5 +15,5 @@ Van `mail/toets.mjs` zijn alleen de koppen van de blokken gelezen en de regels d
 
 - Op `POST /api/v1/threads/:id/classification` en `POST /api/v1/mailboxes/:id/sync` gaf een zoekopdracht in `mail/toets.mjs` geen treffer.
 - Het losse venster (`mailclient/`), de teller in het menu, het scherm Mail-instellingen en de offline-wachtrij van mail in Command: geen toets gevonden.
-- `mail/cc-dagzin.js` en `mail/cc-datum.js`: geen toets in de repo; het commentaar noemt een toets in het Command Center (`mail/cc-dagzin.js:7-8`).
+- `mail/cc-datum.js`: geen toets in de repo (geen toetsbestand noemt `cc-datum`, gezocht op 21 december 2026). Voor `mail/cc-dagzin.js`, sinds 21 december 2026 bij mail-weging-en-concepten, noemt het commentaar een toets in het Command Center (`mail/cc-dagzin.js:7-8`).
 - De tweede Gmail-koppeling (`gmail.mjs`) wordt in dit bestand alleen getoetst voor Zet in Gmail en de handtekening (`mail/toets.mjs:1377`, `mail/toets.mjs:3418`); andere toetsen in de modules die hem gebruiken, zijn niet nagegaan.

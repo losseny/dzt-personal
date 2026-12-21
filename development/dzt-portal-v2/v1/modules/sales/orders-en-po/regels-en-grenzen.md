@@ -14,6 +14,14 @@
 - De automatische inkoopstatus gaat alleen omhoog en nooit naar klaar (`orders/inkoopstatus.mjs:13`, `orders/inkoopstatus.mjs:100-101`).
 - Het PDF-script schrijft geen bestanden en niets op stderr (`po/pdftekst.py:7-8`).
 
+## De inkoop in `klanten/inkoop.mjs`
+
+Verhuisd uit [regels en grenzen van Klanten](../../klanten/klanten/regels-en-grenzen.md) op 21 december 2026; het bestand hoort sinds het besluit van Losseny van die dag bij deze module. De beschrijving staat in [ORD-04](functionaliteiten/overzicht/ord-04-signalen-let-op.md).
+
+- **Linear alleen lezen.** Er gaat alleen een GraphQL-query naar Linear, geen mutation (`klanten/inkoop.mjs:2`, `klanten/inkoop.mjs:7`, `klanten/inkoop.mjs:59-63`).
+- **Een project via een id, nooit op naam.** Een inkoopregel hoort bij een project via de project-id aan het eind van de URL van het Linear-project of via `project_id` (`klanten/inkoop.mjs:3-4`, `klanten/inkoop.mjs:105-108`).
+- **Niet gelezen is niet leeg.** `leesInkoop` geeft `null` zonder sleutel, als Linear faalde of als de lezing ouder is dan 30 minuten; meer dan vijf pagina's telt als niet gelezen, nooit stil afgekapt (`klanten/inkoop.mjs:79`, `klanten/inkoop.mjs:86-87`, `klanten/inkoop.mjs:89-93`). Het klantprofiel toont dan "geen verbinding met Linear" (KLA-07).
+
 ## Sloten
 
 | Slot | Vindplaats |

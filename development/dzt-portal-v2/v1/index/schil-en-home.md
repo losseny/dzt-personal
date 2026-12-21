@@ -164,7 +164,6 @@ Module: [schil](../modules/schil-en-home/schil/schil.md).
 | [SCH-37](../modules/schil-en-home/schil/functionaliteiten/offline/sch-37-wachtrijen-vanuit-een-andere-module.md) | De wachtrijen van Uren en Service versturen vanuit een andere module | achter de flag `portaal |
 | [SCH-38](../modules/schil-en-home/schil/functionaliteiten/offline/sch-38-de-schil-offline-via-de-servicewerker.md) | De schil offline: de pagina en haar onderdelen uit een cache | alleen als op het toestel de cache `dzt-portaal-aan` bestaat |
 | [SCH-39](../modules/schil-en-home/schil/functionaliteiten/stijl-en-iconen/sch-39-de-gedeelde-stijl.md) | De gedeelde stijl van alle schermen (`dzt-app.css`) | aan |
-| [SCH-40](../modules/schil-en-home/schil/functionaliteiten/stijl-en-iconen/sch-40-manifest-van-command.md) | Het manifest van Command voor het beginscherm | aan |
 | [SCH-41](../modules/schil-en-home/schil/functionaliteiten/stijl-en-iconen/sch-41-app-iconen-en-logo.md) | App-iconen en het witte logo | aan |
 | [SCH-42](../modules/schil-en-home/schil/functionaliteiten/huisstijl/sch-42-huisstijl-lezen.md) | De huisstijl lezen | de route zelf heeft geen flag |
 | [SCH-43](../modules/schil-en-home/schil/functionaliteiten/huisstijl/sch-43-een-document-in-huisstijl-maken.md) | Een document in huisstijl maken als PDF | de route zelf heeft geen flag |

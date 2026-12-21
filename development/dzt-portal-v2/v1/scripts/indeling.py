@@ -25,6 +25,21 @@ def m(naam, code, wat, mappen=(), bestanden=(), delen=None, let_op=""):
     return dict(naam=naam, code=code, wat=wat, mappen=list(mappen), bestanden=list(bestanden), delen=delen or {}, let_op=let_op)
 
 
+GEDEELD = [  # uit controle/indeling-nagelopen/gedeelde-hulp.md (21 december 2026)
+    ("`geld.mjs`", "facturen", "facturen (2), prive (2), offertes (2), declaraties, harvest-en-overstap, payroll, vandaag-en-dag"),
+    ("`factuur_pdf.mjs` (de PDF-motor)", "facturen", "project-uitvoering (3), projecten (3), klantportaal (2), learning (2), verslag-en-opnames (2) en meer"),
+    ("`gmail.mjs`", "mail-kern", "facturen, project-uitvoering, mail-weging-en-concepten, offertes, uitrol-en-bewaking, server, service (elk 1)"),
+    ("`kantoor/leveranciers.mjs`", "kantoor-motor", "orders-en-po (3), kantoor-hulp (2), schil, klanten, mail-kern, project-uitvoering, offertes, server"),
+    ("`kantoor/linear.mjs`", "kantoor-motor", "service (2), vandaag-en-dag (2), kantoor-motor, mail-naar-werk, projecten"),
+    ("`klantportaal/smtp.mjs`", "klantportaal", "uitrol-en-bewaking (2), server, service; geen bestand van klantportaal buiten de toets"),
+    ("`klantportaal/webauthn.mjs`", "klantportaal", "identiteit (1), klantportaal (1)"),
+    ("`mail/planblok.mjs` (feestdag, `VRIJ`, `SPORT`, `WERKDAG`)", "mail-naar-werk", "vandaag-en-dag (3), hr-en-offboarding (2), mail-kern (2), bank-en-amex, beveiliging, profiel-en-team, werknemers-en-locatie en meer"),
+    ("`mail/stil.mjs` (`werkdagenTussen`)", "mail-weging-en-concepten", "hr-en-offboarding (2), klanten, mail-kern, orders-en-po, server"),
+    ("`mail/weging.mjs` (`vraagClaudeCli`, de AI-aanroep)", "mail-weging-en-concepten", "vandaag-en-dag (4), mail-weging-en-concepten (4), mail-naar-werk (3), prive (2) en meer"),
+    ("`learning/stof.mjs` (`inLearning`)", "learning", "learning (4), kantoor-hulp (2), hr-en-offboarding, kantoor-motor, samenwerking, uitrol-en-bewaking, server"),
+    ("`po/pdftekst.py`", "orders-en-po", "inkoop, project-uitvoering, orders-en-po (elk 1)"),
+]
+
 DOMEINEN = [
     ("platform", "Platform", [
         m("server", "SRV", "de server, de hosts, statische bestanden en de router",
@@ -60,7 +75,8 @@ DOMEINEN = [
         m("schil", "SCH", "de gedeelde schil: menu, thema, offline-hulp, de stijl en documenten in de huisstijl",
           mappen=["iconen", "huisstijl"], bestanden=["dzt-schil.js", "schilwerker.js", "dzt-app.css"]),
         m("home", "HOM", "Home in het portaal, het dashboard per sectie, Volgende en kies je dashboard",
-          mappen=["portaal", "sectie", "volgende", "kies"]),
+          mappen=["portaal", "sectie", "volgende", "kies"],
+          delen={"kantoor": ["dashboardkeuze.mjs", "toets-dashboardkeuze.mjs"]}),
         m("zoeken-en-inbox", "ZOE", "zoeken door alle modules, de inbox en de eigen todo's", mappen=["zoek", "inbox", "eigentodo"]),
         m("profiel-en-team", "PRF", "profiel, Team, Je dag, Wie is waar, het kantoorscherm en punten en seizoen",
           mappen=["profiel", "team", "wieiswaar", "kantoorscherm", "seizoen"]),
@@ -114,7 +130,7 @@ DOMEINEN = [
           mappen=["sales", "offertekit", "voorwaarden"],
           bestanden=["sales.mjs", "offerte-hoofdstuk.mjs", "offerte-lang.mjs", "offerte-regels.mjs", "offerte-uit-mail.mjs", "offerte_lees.py",
                      "offerte_pdf.py", "offertestatus.js", "offertestatus-toets.mjs", "producten.mjs", "producten-notion.mjs", "termijnen.mjs",
-                     "termijnen-toets.mjs", "rekenaar.js", "rekenaar-toets.mjs", "voorstel-toets.mjs", "toets-offerte-uit-mail.mjs",
+                     "termijnen-toets.mjs", "rekenaar.js", "rekenaar-toets.mjs", "toets-offerte-uit-mail.mjs",
                      "toets-offerteimport.mjs", "foto_verklein.py"], delen={"scripts": ["offerte-versie-samenvoegen.mjs"]}),
         m("orders-en-po", "ORD", "het orderoverzicht, PO binnen en inkooporders", mappen=["orders", "po", "inkooporder"],
           delen={"klanten": ["inkoop.mjs"]}),
@@ -130,31 +146,31 @@ DOMEINEN = [
           mappen=["mailclient"], bestanden=["gmail.mjs", "mailweergave.js", "werklijst-toets.mjs"], delen={"mail": REST, "scripts": ["mail.mjs", "mail-tekstherstel.mjs"]},
           let_op="`mail/toets.mjs` is de gedeelde toets van de drie mailmodules."),
         m("mail-weging-en-concepten", "MLW", "de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten",
-          bestanden=["handtekening.mjs"],
+          bestanden=["handtekening.mjs", "voorstel-toets.mjs"],
           delen={"mail": ["weging.mjs", "acties.mjs", "concepten.mjs", "concepten-ai.mjs", "concept-opdracht.mjs", "stapel.mjs", "verstuur.mjs",
                           "verwijder.mjs", "naar-gmail.mjs", "wachten.mjs", "samenvatting.mjs", "stil.mjs", "adrescheck.mjs", "toets-adrescheck.mjs",
-                          "cc-dagzin.js"], "scripts": ["concept-meting.mjs"]}),
+                          "cc-dagzin.js", "offertewijziging.mjs"], "scripts": ["concept-meting.mjs"]}),
         m("mail-naar-werk", "MLN", "van mail naar werk: de mailronde, koppelregels, projectlog en bijlagen, het planblok en todo's",
           delen={"mail": ["mailronde.mjs", "koppelregel.mjs", "koppelregel-toets.mjs", "projectbijlage.mjs", "projectlog-regel.mjs",
-                          "projectvoorstel.mjs", "planblok.mjs", "notion-todo.mjs", "todo-db.mjs", "toets-todo-db.mjs", "toets-mailronde.mjs",
-                          "offertewijziging.mjs"], "scripts": ["droogloop-offertewijziging.mjs"]}),
+                          "projectvoorstel.mjs", "planblok.mjs", "notion-todo.mjs", "todo-db.mjs", "toets-todo-db.mjs", "toets-mailronde.mjs"],
+          "scripts": ["droogloop-offertewijziging.mjs"]}),
         m("chat-en-teambord", "CHT", "de chat voor het team en het teambord", mappen=["chat", "teambord"]),
         m("gedeeld-uit-whatsapp", "DEL", "gedeeld uit WhatsApp", mappen=["deel"], delen={"scripts": ["deel.mjs"]}),
     ]),
     ("command-kantoor-en-assistent", "Command, Kantoor en assistent", [
         m("command", "CMD", "het Command-scherm van de eigenaar als geheel",
-          bestanden=["index.html", "app.js", "jedag.js", "sw.js", "manifest.json"],
+          bestanden=["index.html", "app.js", "sw.js", "manifest.json"],
           let_op="`app.js` bevat schermen van bijna elk domein; die horen bij hun module. Beschrijf hier de opbouw, de navigatie, offline en per scherm in één regel bij welke module het hoort."),
         m("kantoor-motor", "KTM", "het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor", delen={"kantoor": REST, "scripts": ["kantoor.mjs", "kantoor-bericht.mjs", "kantoor-leads.mjs"]}),
         m("kantoor-hulp", "KTH", "het dossier, feedback, kies je dashboard, offerte binnen en de prijsaanvraag",
-          delen={"kantoor": ["dossier.mjs", "feedback.mjs", "feedback-claude.mjs", "feedback-werk.mjs", "dashboardkeuze.mjs", "offerte-binnen.mjs",
-                             "prijsaanvraag.mjs", "toets-dossier.mjs", "toets-feedback.mjs", "toets-dashboardkeuze.mjs", "toets-offerte.mjs",
+          delen={"kantoor": ["dossier.mjs", "feedback.mjs", "feedback-claude.mjs", "feedback-werk.mjs", "offerte-binnen.mjs",
+                             "prijsaanvraag.mjs", "toets-dossier.mjs", "toets-feedback.mjs", "toets-offerte.mjs",
                              "toets-prijsaanvraag.mjs"]}),
         m("vandaag-en-dag", "VND", "Open, Vandaag, de dag, bundels en meldingen en de agenda",
-          mappen=["vandaag", "dag", "meldingen"], bestanden=["agenda.mjs", "voorbereiding.mjs", "klaargezet.mjs"],
+          mappen=["vandaag", "dag", "meldingen"], bestanden=["agenda.mjs", "voorbereiding.mjs", "klaargezet.mjs", "jedag.js"],
           delen={"scripts": ["meldingen.mjs"]}),
         m("assistent-en-gesprek", "ASS", "de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT",
-          mappen=["assistent", "scherm", "vraagdzt"], bestanden=["mcp.mjs", "mcp-http.mjs", "mcp-tools.mjs"], delen={"scripts": ["vraag.mjs"]}),
+          mappen=["assistent", "scherm", "vraagdzt"], bestanden=["mcp.mjs", "mcp-http.mjs", "mcp-tools.mjs"], delen={"kantoor": ["vraag.mjs", "dzt-voor-het-team.md"], "scripts": ["vraag.mjs"]}),
         m("notities", "NOT", "notities, de notitie met AI, het dossier uit notities en notities uit Notion",
           bestanden=["notities.mjs", "notitie-ai.mjs", "notitie-dossier.mjs", "notion-notities.mjs", "toets-notitiefoto.mjs"]),
         m("regels-en-ketens", "RGL", "DZT Regels en ketens en stappen", mappen=["regels", "ketens"], delen={"scripts": ["ketens.mjs"]}),
@@ -237,12 +253,19 @@ def schrijf(pad, tekst):
         h.write(tekst.rstrip() + "\n")
 
 
+def verplaatst(pad):
+    """Een functionaliteit die na een verplaatsing alleen nog een verwijzing is (besluit Losseny, 21 december 2026)."""
+    with open(pad, encoding="utf-8") as h:
+        t = h.read()
+    return "**Verplaatst" in t and "- **Wat:**" not in t
+
+
 def stand(x):
     hoofd = os.path.join(BASIS, x["map"], x["naam"] + ".md")
     if not os.path.exists(hoofd):
         return "niet gestart", 0
-    n = len([f for f in os.listdir(os.path.join(BASIS, x["map"], "functionaliteiten")) if f.endswith(".md")]) if os.path.isdir(os.path.join(BASIS, x["map"], "functionaliteiten")) else 0
-    n += sum(len([f for f in fs if f.endswith(".md")]) for r, ds, fs in os.walk(os.path.join(BASIS, x["map"], "functionaliteiten")) if r != os.path.join(BASIS, x["map"], "functionaliteiten"))
+    n = sum(1 for r, ds, fs in os.walk(os.path.join(BASIS, x["map"], "functionaliteiten")) for f in fs
+            if f.endswith(".md") and not verplaatst(os.path.join(r, f)))
     return "geschreven", n
 
 
@@ -252,7 +275,8 @@ uit = """# Indeling: van mappen en bestanden naar modules
 > **Status:** besloten (Losseny, 20 december 2026: *"ja is goed"* op de indeling in domeinen; de splitsing van `mail/`, `kantoor/` en
 > `werk/` over meer modules is daarna door Claude gemaakt op zijn regel dat megabestanden niet de bedoeling zijn). Gewijzigd op
 > 21 december 2026 (besluit Losseny: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*): `scripts/` per bestand
-> verdeeld en elf bestanden of groepen verplaatst; de onderbouwing staat in `controle/indeling-nagelopen/`.
+> verdeeld en elf bestanden of groepen verplaatst. Opnieuw gewijzigd op 21 december 2026 (besluit Losseny: *"alles klopt"* op het
+> advies van Claude): vijf twijfelgevallen verplaatst. De onderbouwing staat in `controle/indeling-nagelopen/`.
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
@@ -279,7 +303,6 @@ for d in sorted({d for x in MODULES for d in x["delen"]}):
         if d in x["delen"]:
             lijst = x.get("delen_rest") if x["delen"][d] == REST else [f"{d}/{b}" for b in x["delen"][d]]
             uit += f"| `{x['naam']}` | {kode(n.split('/', 1)[1] for n in lijst)} |\n"
-uit += "\n## Aandachtspunten per module\n\n" + "".join(f"- `{x['naam']}`: {x['let_op']}\n" for x in MODULES if x["let_op"])
 uit += """
 ## Gedeelde bestanden
 
@@ -288,8 +311,32 @@ uit += """
 - `app.js` (het Command-scherm) en `werk/scherm.js` bevatten schermen van meer modules. Elke module beschrijft zijn eigen deel;
   `command` en `werk-scherm` beschrijven het geheel.
 - `toets.mjs` en `mail/toets.mjs` zijn gedeelde toetsen.
+
+Twaalf bestanden staan bij één module maar worden door veel modules gebruikt. Ze blijven staan waar ze staan; elke andere module
+noemt ze als koppeling (besluit Losseny, 21 december 2026: *"alles klopt"* op het advies van Claude). Het gebruik komt uit
+`scripts/gebruik.py`; de onderbouwing staat in [../controle/indeling-nagelopen/gedeelde-hulp.md](../controle/indeling-nagelopen/gedeelde-hulp.md).
+
+| Bestand of functie | Staat bij | Gebruikt door |
+|---|---|---|
 """
+uit += "".join(f"| {b} | `{w}` | {g} |\n" for b, w, g in GEDEELD)
+uit += "\nWat een schrijver per module moet weten, staat in [aandachtspunten-per-module.md](aandachtspunten-per-module.md).\n"
 schrijf("aanpak/indeling.md", uit)
+
+# aanpak/aandachtspunten-per-module.md
+uit = """# Aandachtspunten per module
+
+**Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+**Waarom dit bestand bestaat:** wat de schrijver van een module vooraf moet weten, los van de toewijzing in [indeling.md](indeling.md).
+Tot 21 december 2026 stond dit als sectie in `indeling.md`; het staat nu apart omdat het een ander onderwerp is (besluit Losseny,
+21 december 2026: *"ja"* op de vraag of deze sectie naar een eigen bestand moet).
+
+**Hoe gemaakt:** met `scripts/indeling.py`, uit het veld `let_op` per module.
+
+"""
+uit += "".join(f"- `{x['naam']}`: {x['let_op']}\n" for x in MODULES if x["let_op"])
+schrijf("aanpak/aandachtspunten-per-module.md", uit)
 
 # modules/modules.md en de domeinbestanden
 uit = "# Modules van v1\n\n**Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).\n\n"

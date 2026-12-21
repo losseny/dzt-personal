@@ -3,7 +3,8 @@
 > **Status:** besloten (Losseny, 20 december 2026: *"ja is goed"* op de indeling in domeinen; de splitsing van `mail/`, `kantoor/` en
 > `werk/` over meer modules is daarna door Claude gemaakt op zijn regel dat megabestanden niet de bedoeling zijn). Gewijzigd op
 > 21 december 2026 (besluit Losseny: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*): `scripts/` per bestand
-> verdeeld en elf bestanden of groepen verplaatst; de onderbouwing staat in `controle/indeling-nagelopen/`.
+> verdeeld en elf bestanden of groepen verplaatst. Opnieuw gewijzigd op 21 december 2026 (besluit Losseny: *"alles klopt"* op het
+> advies van Claude): vijf twijfelgevallen verplaatst. De onderbouwing staat in `controle/indeling-nagelopen/`.
 
 **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
@@ -40,7 +41,7 @@ Map: `modules/schil-en-home/`
 | Module | Code | Wat | Mappen van de repo | Losse bestanden |
 |---|---|---|---|---|
 | `schil` | SCH | de gedeelde schil: menu, thema, offline-hulp, de stijl en documenten in de huisstijl | `iconen/`, `huisstijl/` | `dzt-schil.js`, `schilwerker.js`, `dzt-app.css` |
-| `home` | HOM | Home in het portaal, het dashboard per sectie, Volgende en kies je dashboard | `portaal/`, `sectie/`, `volgende/`, `kies/` |  |
+| `home` | HOM | Home in het portaal, het dashboard per sectie, Volgende en kies je dashboard | `portaal/`, `sectie/`, `volgende/`, `kies/`, `kantoor/ (deel)` |  |
 | `zoeken-en-inbox` | ZOE | zoeken door alle modules, de inbox en de eigen todo's | `zoek/`, `inbox/`, `eigentodo/` |  |
 | `profiel-en-team` | PRF | profiel, Team, Je dag, Wie is waar, het kantoorscherm en punten en seizoen | `profiel/`, `team/`, `wieiswaar/`, `kantoorscherm/`, `seizoen/` |  |
 
@@ -89,7 +90,7 @@ Map: `modules/sales/`
 | Module | Code | Wat | Mappen van de repo | Losse bestanden |
 |---|---|---|---|---|
 | `kansen` | KNS | Deals, kansen, Vandaag in Sales, opvolgen, acquisitie en aanvragen van de website | `salesapp/`, `salesdb/`, `opvolgen/`, `acquisitie/`, `webaanvraag/`, `scripts/ (deel)` |  |
-| `offertes` | OFF | offertes maken, importeren, de PDF, producten, termijnen en voorwaarden | `sales/`, `offertekit/`, `voorwaarden/`, `scripts/ (deel)` | `sales.mjs`, `offerte-hoofdstuk.mjs`, `offerte-lang.mjs`, `offerte-regels.mjs`, `offerte-uit-mail.mjs`, `offerte_lees.py`, `offerte_pdf.py`, `offertestatus.js`, `offertestatus-toets.mjs`, `producten.mjs`, `producten-notion.mjs`, `termijnen.mjs`, `termijnen-toets.mjs`, `rekenaar.js`, `rekenaar-toets.mjs`, `voorstel-toets.mjs`, `toets-offerte-uit-mail.mjs`, `toets-offerteimport.mjs`, `foto_verklein.py` |
+| `offertes` | OFF | offertes maken, importeren, de PDF, producten, termijnen en voorwaarden | `sales/`, `offertekit/`, `voorwaarden/`, `scripts/ (deel)` | `sales.mjs`, `offerte-hoofdstuk.mjs`, `offerte-lang.mjs`, `offerte-regels.mjs`, `offerte-uit-mail.mjs`, `offerte_lees.py`, `offerte_pdf.py`, `offertestatus.js`, `offertestatus-toets.mjs`, `producten.mjs`, `producten-notion.mjs`, `termijnen.mjs`, `termijnen-toets.mjs`, `rekenaar.js`, `rekenaar-toets.mjs`, `toets-offerte-uit-mail.mjs`, `toets-offerteimport.mjs`, `foto_verklein.py` |
 | `orders-en-po` | ORD | het orderoverzicht, PO binnen en inkooporders | `orders/`, `po/`, `inkooporder/`, `klanten/ (deel)` |  |
 
 ## Geld
@@ -110,7 +111,7 @@ Map: `modules/mail-en-communicatie/`
 | Module | Code | Wat | Mappen van de repo | Losse bestanden |
 |---|---|---|---|---|
 | `mail-kern` | MLK | DZT Mail: mailboxen, gesprekken, de werklijst, de koppeling met Gmail, regels en het losse mailvenster | `mailclient/`, `mail/ (deel)`, `scripts/ (deel)` | `gmail.mjs`, `mailweergave.js`, `werklijst-toets.mjs` |
-| `mail-weging-en-concepten` | MLW | de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten | `mail/ (deel)`, `scripts/ (deel)` | `handtekening.mjs` |
+| `mail-weging-en-concepten` | MLW | de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten | `mail/ (deel)`, `scripts/ (deel)` | `handtekening.mjs`, `voorstel-toets.mjs` |
 | `mail-naar-werk` | MLN | van mail naar werk: de mailronde, koppelregels, projectlog en bijlagen, het planblok en todo's | `mail/ (deel)`, `scripts/ (deel)` |  |
 | `chat-en-teambord` | CHT | de chat voor het team en het teambord | `chat/`, `teambord/` |  |
 | `gedeeld-uit-whatsapp` | DEL | gedeeld uit WhatsApp | `deel/`, `scripts/ (deel)` |  |
@@ -121,11 +122,11 @@ Map: `modules/command-kantoor-en-assistent/`
 
 | Module | Code | Wat | Mappen van de repo | Losse bestanden |
 |---|---|---|---|---|
-| `command` | CMD | het Command-scherm van de eigenaar als geheel |  | `index.html`, `app.js`, `jedag.js`, `sw.js`, `manifest.json` |
+| `command` | CMD | het Command-scherm van de eigenaar als geheel |  | `index.html`, `app.js`, `sw.js`, `manifest.json` |
 | `kantoor-motor` | KTM | het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor | `kantoor/ (deel)`, `scripts/ (deel)` |  |
 | `kantoor-hulp` | KTH | het dossier, feedback, kies je dashboard, offerte binnen en de prijsaanvraag | `kantoor/ (deel)` |  |
-| `vandaag-en-dag` | VND | Open, Vandaag, de dag, bundels en meldingen en de agenda | `vandaag/`, `dag/`, `meldingen/`, `scripts/ (deel)` | `agenda.mjs`, `voorbereiding.mjs`, `klaargezet.mjs` |
-| `assistent-en-gesprek` | ASS | de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT | `assistent/`, `scherm/`, `vraagdzt/`, `scripts/ (deel)` | `mcp.mjs`, `mcp-http.mjs`, `mcp-tools.mjs` |
+| `vandaag-en-dag` | VND | Open, Vandaag, de dag, bundels en meldingen en de agenda | `vandaag/`, `dag/`, `meldingen/`, `scripts/ (deel)` | `agenda.mjs`, `voorbereiding.mjs`, `klaargezet.mjs`, `jedag.js` |
+| `assistent-en-gesprek` | ASS | de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT | `assistent/`, `scherm/`, `vraagdzt/`, `kantoor/ (deel)`, `scripts/ (deel)` | `mcp.mjs`, `mcp-http.mjs`, `mcp-tools.mjs` |
 | `notities` | NOT | notities, de notitie met AI, het dossier uit notities en notities uit Notion |  | `notities.mjs`, `notitie-ai.mjs`, `notitie-dossier.mjs`, `notion-notities.mjs`, `toets-notitiefoto.mjs` |
 | `regels-en-ketens` | RGL | DZT Regels en ketens en stappen | `regels/`, `ketens/`, `scripts/ (deel)` |  |
 | `werknemers-en-locatie` | WNL | het bord van de AI-werknemers en aanwezigheid | `werknemers/`, `locatie/`, `scripts/ (deel)` |  |
@@ -164,8 +165,10 @@ Deze mappen van de repo zijn per bestand over modules verdeeld: `werk/`, `mail/`
 
 | Module | Bestanden |
 |---|---|
-| `kantoor-motor` | `bronnen.mjs`, `dzt-voor-het-team.md`, `kern.mjs`, `leads.mjs`, `leveranciers.mjs`, `linear.mjs`, `motor.mjs`, `routes.mjs`, `stem.mjs`, `tips.mjs`, `toets-stem.mjs`, `toets-tips.mjs`, `toets-vraag.mjs`, `toets-werkwoord.mjs`, `toets.mjs`, `vraag.mjs`, `werkwoord.mjs`, `zoekhook.mjs`, `zoekvraag.mjs` |
-| `kantoor-hulp` | `dossier.mjs`, `feedback.mjs`, `feedback-claude.mjs`, `feedback-werk.mjs`, `dashboardkeuze.mjs`, `offerte-binnen.mjs`, `prijsaanvraag.mjs`, `toets-dossier.mjs`, `toets-feedback.mjs`, `toets-dashboardkeuze.mjs`, `toets-offerte.mjs`, `toets-prijsaanvraag.mjs` |
+| `home` | `dashboardkeuze.mjs`, `toets-dashboardkeuze.mjs` |
+| `kantoor-motor` | `bronnen.mjs`, `kern.mjs`, `leads.mjs`, `leveranciers.mjs`, `linear.mjs`, `motor.mjs`, `routes.mjs`, `stem.mjs`, `tips.mjs`, `toets-stem.mjs`, `toets-tips.mjs`, `toets-vraag.mjs`, `toets-werkwoord.mjs`, `toets.mjs`, `werkwoord.mjs`, `zoekhook.mjs`, `zoekvraag.mjs` |
+| `kantoor-hulp` | `dossier.mjs`, `feedback.mjs`, `feedback-claude.mjs`, `feedback-werk.mjs`, `offerte-binnen.mjs`, `prijsaanvraag.mjs`, `toets-dossier.mjs`, `toets-feedback.mjs`, `toets-offerte.mjs`, `toets-prijsaanvraag.mjs` |
+| `assistent-en-gesprek` | `vraag.mjs`, `dzt-voor-het-team.md` |
 
 ### `klanten/`
 
@@ -179,8 +182,8 @@ Deze mappen van de repo zijn per bestand over modules verdeeld: `werk/`, `mail/`
 | Module | Bestanden |
 |---|---|
 | `mail-kern` | `bakken.mjs`, `cc-datum.js`, `domain.mjs`, `filter.mjs`, `gmail-dienst.mjs`, `gmail/client.mjs`, `gmail/crypto.mjs`, `gmail/index.mjs`, `gmail/normalize.mjs`, `gmail/toets-prullenbak.mjs`, `mail-board.mjs`, `mail-visibility.mjs`, `regels.mjs`, `regeltabel.mjs`, `routes.mjs`, `toets.mjs`, `verzonden.mjs`, `weergave-toets.mjs`, `werk.mjs`, `werklijst.mjs` |
-| `mail-weging-en-concepten` | `weging.mjs`, `acties.mjs`, `concepten.mjs`, `concepten-ai.mjs`, `concept-opdracht.mjs`, `stapel.mjs`, `verstuur.mjs`, `verwijder.mjs`, `naar-gmail.mjs`, `wachten.mjs`, `samenvatting.mjs`, `stil.mjs`, `adrescheck.mjs`, `toets-adrescheck.mjs`, `cc-dagzin.js` |
-| `mail-naar-werk` | `mailronde.mjs`, `koppelregel.mjs`, `koppelregel-toets.mjs`, `projectbijlage.mjs`, `projectlog-regel.mjs`, `projectvoorstel.mjs`, `planblok.mjs`, `notion-todo.mjs`, `todo-db.mjs`, `toets-todo-db.mjs`, `toets-mailronde.mjs`, `offertewijziging.mjs` |
+| `mail-weging-en-concepten` | `weging.mjs`, `acties.mjs`, `concepten.mjs`, `concepten-ai.mjs`, `concept-opdracht.mjs`, `stapel.mjs`, `verstuur.mjs`, `verwijder.mjs`, `naar-gmail.mjs`, `wachten.mjs`, `samenvatting.mjs`, `stil.mjs`, `adrescheck.mjs`, `toets-adrescheck.mjs`, `cc-dagzin.js`, `offertewijziging.mjs` |
+| `mail-naar-werk` | `mailronde.mjs`, `koppelregel.mjs`, `koppelregel-toets.mjs`, `projectbijlage.mjs`, `projectlog-regel.mjs`, `projectvoorstel.mjs`, `planblok.mjs`, `notion-todo.mjs`, `todo-db.mjs`, `toets-todo-db.mjs`, `toets-mailronde.mjs` |
 
 ### `scripts/`
 
@@ -225,23 +228,6 @@ Deze mappen van de repo zijn per bestand over modules verdeeld: `werk/`, `mail/`
 | `werk-scherm` | `scherm.js`, `offline.js`, `sw.js`, `werk.html`, `toets-offline.mjs`, `werk.webmanifest` |
 | `project-documenten` | `projectdoc.mjs`, `projectdoc-import.mjs`, `projectdoc-rapport.mjs`, `toets-projectdoc.mjs`, `engineering.mjs` |
 
-## Aandachtspunten per module
-
-- `server`: `server.mjs` start bijna alle achtergrondtaken en bevat routes van andere modules; beschrijf hier de server zelf en wat bij geen andere module hoort.
-- `identiteit`: De sloten per host en per rol staan in `server.mjs`.
-- `geheimen-en-koppelingen`: Alleen de naam van de plek van een geheim, nooit een waarde.
-- `toetsen-en-poorten`: `toets.mjs` is de hoofdtoets van veel modules; beschrijf hier de opzet, niet elke toets.
-- `datamodel`: 469 migraties: lees het mechanisme en een steekproef en bouw de groepen op uit inventaris/tabellen. Een functionaliteit is hier een groep tabellen met zijn regels (sloten, triggers, rechten op de database).
-- `samenwerking`: Van `docs/` en `CLAUDE.md` een overzicht: welk document of welke sectie waarover gaat en bij welke module het hoort. De inhoud van Strategie niet overnemen.
-- `uren`: De proefmodule; al geschreven.
-- `service`: Het scherm staat in `werk/scherm.js`; beschrijf daaruit het deel van Service en het Dev-bord.
-- `projecten`: Het scherm staat in `werk/scherm.js`; beschrijf daaruit het deel van Projecten.
-- `werk-scherm`: De functionaliteiten van Service en Projecten horen bij die modules; beschrijf hier het raamwerk van het scherm en wat overblijft.
-- `mail-kern`: `mail/toets.mjs` is de gedeelde toets van de drie mailmodules.
-- `command`: `app.js` bevat schermen van bijna elk domein; die horen bij hun module. Beschrijf hier de opbouw, de navigatie, offline en per scherm in één regel bij welke module het hoort.
-- `hr-en-offboarding`: Alleen wat het scherm kan en wie erbij mag; geen inhoud en geen namen.
-- `prive`: Alleen wat het scherm kan en wie erbij mag; niets van de inhoud (leerstof, doelen, bedragen, besluiten).
-
 ## Gedeelde bestanden
 
 - `server.mjs` bevat routes en achtergrondtaken van bijna elke module. Elke module beschrijft zijn eigen routes en taken daaruit;
@@ -249,3 +235,24 @@ Deze mappen van de repo zijn per bestand over modules verdeeld: `werk/`, `mail/`
 - `app.js` (het Command-scherm) en `werk/scherm.js` bevatten schermen van meer modules. Elke module beschrijft zijn eigen deel;
   `command` en `werk-scherm` beschrijven het geheel.
 - `toets.mjs` en `mail/toets.mjs` zijn gedeelde toetsen.
+
+Twaalf bestanden staan bij één module maar worden door veel modules gebruikt. Ze blijven staan waar ze staan; elke andere module
+noemt ze als koppeling (besluit Losseny, 21 december 2026: *"alles klopt"* op het advies van Claude). Het gebruik komt uit
+`scripts/gebruik.py`; de onderbouwing staat in [../controle/indeling-nagelopen/gedeelde-hulp.md](../controle/indeling-nagelopen/gedeelde-hulp.md).
+
+| Bestand of functie | Staat bij | Gebruikt door |
+|---|---|---|
+| `geld.mjs` | `facturen` | facturen (2), prive (2), offertes (2), declaraties, harvest-en-overstap, payroll, vandaag-en-dag |
+| `factuur_pdf.mjs` (de PDF-motor) | `facturen` | project-uitvoering (3), projecten (3), klantportaal (2), learning (2), verslag-en-opnames (2) en meer |
+| `gmail.mjs` | `mail-kern` | facturen, project-uitvoering, mail-weging-en-concepten, offertes, uitrol-en-bewaking, server, service (elk 1) |
+| `kantoor/leveranciers.mjs` | `kantoor-motor` | orders-en-po (3), kantoor-hulp (2), schil, klanten, mail-kern, project-uitvoering, offertes, server |
+| `kantoor/linear.mjs` | `kantoor-motor` | service (2), vandaag-en-dag (2), kantoor-motor, mail-naar-werk, projecten |
+| `klantportaal/smtp.mjs` | `klantportaal` | uitrol-en-bewaking (2), server, service; geen bestand van klantportaal buiten de toets |
+| `klantportaal/webauthn.mjs` | `klantportaal` | identiteit (1), klantportaal (1) |
+| `mail/planblok.mjs` (feestdag, `VRIJ`, `SPORT`, `WERKDAG`) | `mail-naar-werk` | vandaag-en-dag (3), hr-en-offboarding (2), mail-kern (2), bank-en-amex, beveiliging, profiel-en-team, werknemers-en-locatie en meer |
+| `mail/stil.mjs` (`werkdagenTussen`) | `mail-weging-en-concepten` | hr-en-offboarding (2), klanten, mail-kern, orders-en-po, server |
+| `mail/weging.mjs` (`vraagClaudeCli`, de AI-aanroep) | `mail-weging-en-concepten` | vandaag-en-dag (4), mail-weging-en-concepten (4), mail-naar-werk (3), prive (2) en meer |
+| `learning/stof.mjs` (`inLearning`) | `learning` | learning (4), kantoor-hulp (2), hr-en-offboarding, kantoor-motor, samenwerking, uitrol-en-bewaking, server |
+| `po/pdftekst.py` | `orders-en-po` | inkoop, project-uitvoering, orders-en-po (elk 1) |
+
+Wat een schrijver per module moet weten, staat in [aandachtspunten-per-module.md](aandachtspunten-per-module.md).

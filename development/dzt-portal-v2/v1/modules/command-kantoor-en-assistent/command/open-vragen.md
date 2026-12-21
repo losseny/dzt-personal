@@ -9,7 +9,7 @@
 2. Komt het gesprek met Chief in Command terug, of mag de code achter `GEEN_CHAT` weg (`app.js:78-84`)?
 3. Is `toonVandaag` (`app.js:7834`) nog nodig? En de Je dag-kaart in `jedag.js` (`jedag.js:12-76`)?
 4. Hoort `jedag.js` bij Command of bij vandaag-en-dag? De toetsen staan in `vandaag/` en twee functies worden door Je dag (`#dagbeeld`)
-   gebruikt (`app.js:3623`, `app.js:3684`).
+   gebruikt (`app.js:3623`, `app.js:3684`). Beantwoord: besluit Losseny, 21 december 2026 (*"alles klopt"*): `jedag.js` hoort bij vandaag-en-dag.
 5. Welke accounts hebben in productie `cc.eigenaar` (zie knelpunt 3)?
 
 ## Buiten de code

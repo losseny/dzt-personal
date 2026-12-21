@@ -9,7 +9,7 @@
 - **Routes, functie of taak:** `keurHeropen` (`mail/acties.mjs:192-198`), aangeroepen in `eenGesprek` (`mail/acties.mjs:306`).
 - **Regels:** alleen bij dezelfde offerte: een open gekoppelde offerte, een open offertenummer van minstens zes tekens in onderwerp of tekst, of een salesgesprek zonder akkoord of afwijzing (`mail/acties.mjs:231-236`); niet van een leverancier of van het eigen domein (`mail/acties.mjs:193`); niet bij privé, reclame, een automatische of onbekende afzender (`mail/acties.mjs:194-195`). Eén keer per bericht (id `mailactie:heropen:<bericht>`, `mail/acties.mjs:196`). Buiten het dagplafond (`mail/acties.mjs:313`).
 - **Gegevens:** schrijft `mail_actie`; leest `offerte`.
-- **Toets:** `scripts/droogloop-offertewijziging.mjs` gebruikt `keurHeropen` (`scripts/droogloop-offertewijziging.mjs:6`); een eigen toetsblok is niet gevonden in de gelezen kopregels.
+- **Toets:** `kantoor/toets-prijsaanvraag.mjs` laadt `keurHeropen` (`kantoor/toets-prijsaanvraag.mjs:93`) en toetst het direct: alleen bij dezelfde offerte, nooit van een leverancier of een collega, privé geeft reden `prive` (`kantoor/toets-prijsaanvraag.mjs:127-131`); tegen de database legt de ronde de actie `heropen` per bericht in de schaduw vast (`kantoor/toets-prijsaanvraag.mjs:380`). Ook `scripts/droogloop-offertewijziging.mjs` gebruikt `keurHeropen` (`scripts/droogloop-offertewijziging.mjs:6`).
 - **Zekerheid:** `[gecontroleerd]` voor de keuring.
 
 ## Ingangen voor het vervolgonderzoek

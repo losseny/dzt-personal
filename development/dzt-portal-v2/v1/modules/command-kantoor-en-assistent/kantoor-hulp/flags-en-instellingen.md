@@ -59,7 +59,6 @@ Zonder rij geldt `uit` (`kantoor/dossier.mjs:37`). Zetten gaat met `npm run mail
 | Feedbackronde | `open` 20, `uitvoeren` 30; notitie 1000; commit 7-40 hex | `kantoor/feedback-claude.mjs:97`, `kantoor/feedback-claude.mjs:103`, `kantoor/feedback-claude.mjs:51-53` |
 | Ronde zichtbaar | klaar na 30 minuten; niet gedraaid na 3 uur | `kantoor/feedback-claude.mjs:39-40` |
 | Uitrol | health tot 40 keer om de 2 seconden | `kantoor/feedback-werk.mjs:52` |
-| Dashboardkeuze | 15 borden; opmerking 500 | `kantoor/dashboardkeuze.mjs:13`, `kantoor/dashboardkeuze.mjs:57` |
 
 ## Wat op het toestel staat
 

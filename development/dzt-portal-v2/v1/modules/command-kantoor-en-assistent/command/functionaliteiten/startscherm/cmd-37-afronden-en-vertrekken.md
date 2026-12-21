@@ -9,7 +9,7 @@
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** de momentkaart (`jedag.js:483-500`).
 - **Routes, functie of taak:** `naAfronden` (`jedag.js:237-239`); `vertrek`, `plekCheck`, `plekMagNu`, `vertrekNu` (`app.js:7037-7042`,
-  `app.js:7085-7121`); `POST /api/afstand` (module vandaag-en-dag, `app.js:7115`).
+  `app.js:7085-7121`); `POST /api/afstand` (module vandaag-en-dag, `app.js:7115`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-64](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-64-vertrek-naar-huis-en-flitsmeister.md) en [VND-63](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-63-het-dagplan-en-de-regels-op-locatie.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Ik vertrek wordt per reisblok onthouden in `localStorage` `dzt-vertrek`, hooguit tien (`app.js:7085-7090`).
   - In de auto telt als Ik vertrek (`app.js:7588-7590`, `jedag.js:238-239`).

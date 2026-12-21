@@ -7,7 +7,7 @@
 - **Stand in v1:** aan.
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** de kaarten op `#vandaag` (`kaart`, `app.js:7366-7380`).
-- **Routes, functie of taak:** `jeDag.voorstellen` (`jedag.js:143-154`), `jeDag.kaart` (`jedag.js:115-138`); `vulAan` (`app.js:7512-7533`).
+- **Routes, functie of taak:** `jeDag.voorstellen` (`jedag.js:143-154`), `jeDag.kaart` (`jedag.js:115-138`); `vulAan` (`app.js:7512-7533`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-61](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-61-voorstellen-uit-open-voor-het-startscherm.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Nooit privé (`jedag.js:144`).
   - Volgorde: Ter info (alleen in Cc) achteraan, dan de punten van de server (`prio`), oud achteraan, dan echt urgent (`jedag.js:145-148`).

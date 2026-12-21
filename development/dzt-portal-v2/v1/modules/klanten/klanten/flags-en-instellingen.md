@@ -26,8 +26,6 @@
 | Koppelvoorstellen | 8 | `klanten/kern.mjs:164` |
 | Logo in het geheugen | een week, een mislukte poging een dag | `klanten/routes.mjs:220` |
 | Logo ophalen | 3 redirects, 4000 ms, 300000 bytes, 5 kandidaten | `klanten/logo.mjs:12`, `klanten/logo.mjs:100` |
-| Inkoop uit Linear | 5 minuten bewaard, na een fout een minuut, ouder dan 30 minuten niet gelezen, 5 pagina's van 100, binnen tot 60 dagen | `klanten/inkoop.mjs:14`, `klanten/inkoop.mjs:59` |
-| Signaal inkoop | rood bij 3 werkdagen geen update, oranje binnen 2 werkdagen | `klanten/inkoop.mjs:50-51` |
 | Rapport-PDF | 10 MB | `klanten/documenten.mjs:16` |
 | Verzoek met een rapport | 14500000 bytes | `server.mjs:1621` |
 | HTML van een rapport | 4000000 tekens | `klanten/team.mjs:36` |
@@ -39,10 +37,12 @@
 | Klantenoverzicht opnieuw vragen zolang er gelezen wordt | 5 keer, elke 6000 ms | `app.js:8888` |
 | Teamkoppeling klant aanmaken | 10 per dag | `urenmcp/mcp.mjs:455` |
 
+De grenzen van de inkoop uit Linear en van het signaal inkoop horen bij `klanten/inkoop.mjs`. Dat bestand hoort sinds het besluit van Losseny van 21 december 2026 bij de module orders-en-po; de grenzen staan nu in [flags en instellingen van orders-en-po](../../sales/orders-en-po/flags-en-instellingen.md) en in [ORD-04](../../sales/orders-en-po/functionaliteiten/overzicht/ord-04-signalen-let-op.md). Welke bron het profiel leest, hangt af van `werk.schrijver` (zie boven).
+
 ## Op het toestel
 
 Niets van deze module wordt op het toestel bewaard, behalve wat de schermen van Werk en Command in het algemeen in hun eigen opslag zetten (niet onderzocht). De klantkaart van het team onthoudt per klant welke blokken open of dicht staan, alleen in het geheugen van de pagina (`werk/scherm.js:734`, `werk/scherm.js:828-833`).
 
 ## In het geheugen van de server
 
-De lezing van de klantgegevens (`klanten/routes.mjs:51`), de logo's (`klanten/routes.mjs:52`) en de inkoop uit Linear (`klanten/inkoop.mjs:17`) staan in het geheugen van het proces en zijn na een herstart weg.
+De lezing van de klantgegevens (`klanten/routes.mjs:51`) en de logo's (`klanten/routes.mjs:52`) staan in het geheugen van het proces en zijn na een herstart weg. Ook de lezing van de inkoop uit Linear staat in het geheugen; die hoort bij `klanten/inkoop.mjs` van de module orders-en-po (zie [flags en instellingen van orders-en-po](../../sales/orders-en-po/flags-en-instellingen.md)).

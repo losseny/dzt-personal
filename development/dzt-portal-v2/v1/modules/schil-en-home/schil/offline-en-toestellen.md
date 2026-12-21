@@ -43,7 +43,7 @@ De schil heeft zelf geen wachtrij: de gedeelde `api` geeft bij schrijven zonder 
 
 ## Toestellen
 
-- **Beginscherm.** Command heeft `manifest.json` met `display: standalone` (`manifest.json:6`); de iconen zijn er in 180, 192 en 512 px (`iconen/maak-iconen.py:17`).
+- **Beginscherm.** Command heeft `manifest.json` met `display: standalone` (`manifest.json:6`; het manifest hoort sinds 21 december 2026 bij de module command, CMD-46); de iconen zijn er in 180, 192 en 512 px (`iconen/maak-iconen.py:17`).
 - **Geïnstalleerde app zonder herlaadknop.** De verversknop (SCH-32).
 - **Telefoon of computer.** De stijl schakelt op 1081 px van kop en tabbalk naar het venster met zijbalk (`dzt-app.css:156-160`). Het deelmenu wordt alleen gebruikt op een toestel zonder muis (`dzt-schil.js:614`). Het zoekveld krijgt alleen met muis meteen de focus (`dzt-schil.js:1265`).
 - **Zwak toestel.** De lichte stand (SCH-03).

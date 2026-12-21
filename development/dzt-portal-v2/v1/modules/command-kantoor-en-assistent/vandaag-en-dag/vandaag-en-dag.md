@@ -9,13 +9,13 @@ hoofdmap. Elke functionaliteit heeft één regel Zekerheid; wijkt een losse bewe
 
 ## Wat het is
 
-De module zegt de eigenaar wat er openstaat en hoe zijn dag eruitziet. Open is één lijst op de server met mail, taken, stappen, tickets, uren en facturen, met een rang en een reden per zaak. De dag levert het moment van de dag, het dagplan, weer, verkeer, de klantbriefing, de voorbereidingscheck, reis, de denktank en de live rit. Daaromheen staan de todo's, de takenlijst `/tekst` voor iedereen, de meetingvoorbereiding met Klaargezet, de pushbundels met urgent en de vertrekmelding. Ook de koppeling met Google Agenda hoort erbij. De schermen in Command (`#open`, `#dagbeeld`) zijn op het portaal doorgestuurd naar Home; de gegevens gaan nu vooral naar de Home van het portaal, het startscherm, Chief en Claude.
+De module zegt de eigenaar wat er openstaat en hoe zijn dag eruitziet. Open is één lijst op de server met mail, taken, stappen, tickets, uren en facturen, met een rang en een reden per zaak. De dag levert het moment van de dag, het dagplan, weer, verkeer, de klantbriefing, de voorbereidingscheck, reis, de denktank en de live rit. Daaromheen staan de todo's, de takenlijst `/tekst` voor iedereen, de meetingvoorbereiding met Klaargezet, de pushbundels met urgent en de vertrekmelding. Ook de koppeling met Google Agenda hoort erbij. Sinds 21 december 2026 hoort ook `jedag.js` erbij: de rekenregels in de browser die uit Open en de dag de voorstellen, de opening per moment, het dagplan en de autostand van het startscherm maken. De schermen in Command (`#open`, `#dagbeeld`) zijn op het portaal doorgestuurd naar Home; de gegevens gaan nu vooral naar de Home van het portaal, het startscherm, Chief en Claude.
 
 ## Afbakening en bestanden
 
-Erbij: alles in `vandaag/`, `dag/` en `meldingen/`, plus `agenda.mjs`, `voorbereiding.mjs`, `klaargezet.mjs` en `scripts/meldingen.mjs`; de routes, taken en schermdelen hieronder.
+Erbij: alles in `vandaag/`, `dag/` en `meldingen/`, plus `agenda.mjs`, `voorbereiding.mjs`, `klaargezet.mjs`, `scripts/meldingen.mjs` en sinds 21 december 2026 `jedag.js`; de routes, taken en schermdelen hieronder.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de autostand en de opening van Chief in `jedag.js` (module command); de Home van het portaal (module schil-en-home); de opener en de motor van het Kantoor (module kantoor-motor); de MCP-tools zelf (module assistent-en-gesprek); de koppelroutes voor de agenda in `uren.mjs` (module uren).
+Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de momentkaart en de autostand als schermen in `app.js` (module command; de rekenregels in `jedag.js` horen wel hier); de Home van het portaal (module schil-en-home); de opener en de motor van het Kantoor (module kantoor-motor); de MCP-tools zelf (module assistent-en-gesprek); de koppelroutes voor de agenda in `uren.mjs` (module uren).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -42,6 +42,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de a
 | `voorbereiding.mjs` | De inhoud van de meetingvoorbereiding | 168 |
 | `klaargezet.mjs` | Klaargezet op Home | 36 |
 | `scripts/meldingen.mjs` | De pushschakelaars zetten en de stand van de meldingen lezen (`npm run meldingen`) | 61 |
+| `jedag.js` | De rekenregels van Je dag en het startscherm in de browser (`globalThis.jeDag`): de Je dag-kaart, de voorstellen, de opening per moment, het dagplan, de autostand, vertrek en naar huis, de korte opening, spraak verbeteren | 855 |
 | `migraties/207-open.sql`, `208-open-rust.sql`, `1230-open-kern.sql` | `linear_stil`, `open_rust`, `open_kern` | 12, 9, 15 |
 | `migraties/501-meldingen.sql`, `511-bundels.sql`, `512-bundels-nacht.sql`, `513-push-vertrek.sql` | `push_dag`, `push_urgent`, `push_vertrek` en de pushflags | 15, 29, 7, 26 |
 | `migraties/901-denktank.sql`, `1286-meeting-klaar.sql` | `denktank`, `meeting_klaar` | 22, 11 |
@@ -49,9 +50,9 @@ Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de a
 | `app.js` | De schermen Open, Je dag, QR, Lijst en het oude Vandaag | 10624 (deel) |
 | Toetsen: `vandaag/toets.mjs`, `vandaag/toets-moment.mjs`, `dag/toets.mjs`, `dag/toets-reis.mjs`, `dag/toets-werkblok.mjs`, `dag/toets-denktank.mjs`, `dag/toets-agendapunt.mjs`, `meldingen/toets.mjs` | zie [toetsen](toetsen.md) | 1583, 1160, 552, 378, 173, 215, 16, 415 |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:267-268` en `server.mjs:283-287` (sloten op het portaal), `server.mjs:380` (agent-routes), `server.mjs:598-635` (Open, todo's en lezers), `server.mjs:938`, `server.mjs:989`, `server.mjs:1042-1046`, `server.mjs:1076` (routes), `server.mjs:1116` (`ZONDER_BON`), `server.mjs:1233` (`/tekst`), `server.mjs:1613` en `server.mjs:1637` (Open oud na een schrijfactie), `server.mjs:1678-1690` (voorladen, tips, bundel, voorbereiding), `server.mjs:2093-2099` (taak `bundel`), `server.mjs:2316-2322` (taak `meeting-voorbereiding`); `app.js:117` (doorsturen), `app.js:366-368` (`SCHERMEN`), `app.js:3500-3650`, `app.js:3855-3910`, `app.js:7636-7833`, `app.js:7834`; `dzt-schil.js:1007-1013` (het icoon naar `/tekst`).
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:267-268` en `server.mjs:283-287` (sloten op het portaal), `server.mjs:380` (agent-routes), `server.mjs:598-635` (Open, todo's en lezers), `server.mjs:938`, `server.mjs:989`, `server.mjs:1042-1046`, `server.mjs:1076` (routes), `server.mjs:1116` (`ZONDER_BON`), `server.mjs:1233` (`/tekst`), `server.mjs:1613` en `server.mjs:1637` (Open oud na een schrijfactie), `server.mjs:1678-1690` (voorladen, tips, bundel, voorbereiding), `server.mjs:2093-2099` (taak `bundel`), `server.mjs:2316-2322` (taak `meeting-voorbereiding`); `app.js:117` (doorsturen), `app.js:366-368` (`SCHERMEN`), `app.js:3500-3650`, `app.js:3855-3910`, `app.js:7636-7833`, `app.js:7834`; `dzt-schil.js:1007-1013` (het icoon naar `/tekst`). Voor `jedag.js`: `server.mjs:1196` (`GET /jedag.js`), `index.html:1877` (geladen vóór `app.js`), `sw.js:12` (in de schil van de servicewerker van Command); de aanroepen in `app.js` staan per functionaliteit (VND-60 tot en met VND-67).
 
-Gelezen, helemaal: alle niet-toetsbestanden in `vandaag/` en `meldingen/`, `dag/routes.mjs`, `agenda.mjs`, `klaargezet.mjs`, `dag/denktank-cli.mjs`, `scripts/meldingen.mjs`, de negen migraties hierboven. Gelezen, deels: `dag/kern.mjs` (kop, exports, 86-101, 130-200, 330-345), `dag/voorbereiding.mjs` (kop, exports, 140-150), `dag/reis.mjs` (1-32 en exports), `dag/lijst.mjs` (1-35 en exports), `dag/denktank.mjs` (1-30, 155-212), `dag/agendapunt.mjs` (1-25 en exports), `voorbereiding.mjs` (kop en exports); `server.mjs` (de regels hierboven); `app.js` (de regels hierboven en losse regels uit zoekopdrachten); `mcp-tools.mjs:88-125`, `mcp-tools.mjs:188-215`, `mcp-tools.mjs:300-315`; `urenmcp/mcp.mjs:1115-1140`; `package.json:82`; `db.mjs:13-26`; `geheimen.mjs:17-18`, `geheimen.mjs:58-75`; `app.js:4285-4307`; `CLAUDE.md:875-960`, `997-1003`, `1138-1142`, `1186-1192`, `1257-1275`, `1392-1400`; van de toetsen de koppen van de blokken. Niet gelezen: `jedag.js`, `kantoor/`, `mail/`, `werk/` en `docs/` (buiten de afbakening, zie [open vragen](open-vragen.md)).
+Gelezen, helemaal: alle niet-toetsbestanden in `vandaag/` en `meldingen/`, `dag/routes.mjs`, `agenda.mjs`, `klaargezet.mjs`, `dag/denktank-cli.mjs`, `scripts/meldingen.mjs`, de negen migraties hierboven. Gelezen, deels: `dag/kern.mjs` (kop, exports, 86-101, 130-200, 330-345), `dag/voorbereiding.mjs` (kop, exports, 140-150), `dag/reis.mjs` (1-32 en exports), `dag/lijst.mjs` (1-35 en exports), `dag/denktank.mjs` (1-30, 155-212), `dag/agendapunt.mjs` (1-25 en exports), `voorbereiding.mjs` (kop en exports); `server.mjs` (de regels hierboven); `app.js` (de regels hierboven en losse regels uit zoekopdrachten); `mcp-tools.mjs:88-125`, `mcp-tools.mjs:188-215`, `mcp-tools.mjs:300-315`; `urenmcp/mcp.mjs:1115-1140`; `package.json:82`; `db.mjs:13-26`; `geheimen.mjs:17-18`, `geheimen.mjs:58-75`; `app.js:4285-4307`; `CLAUDE.md:875-960`, `997-1003`, `1138-1142`, `1186-1192`, `1257-1275`, `1392-1400`; van de toetsen de koppen van de blokken. Op 21 december 2026 helemaal gelezen: `jedag.js`; daarbij de aanroepen in `app.js` (`app.js:84`, `app.js:366-367`, `app.js:3618-3623`, `app.js:3651`, `app.js:3655`, `app.js:3684`, `app.js:3785`, `app.js:4017`, `app.js:6683-6688`, `app.js:6833`, `app.js:6839`, `app.js:7009`, `app.js:7034-7040`, `app.js:7185-7187`, `app.js:7342`, `app.js:7514`, `app.js:7554-7611`, `app.js:7626`, `app.js:7923`, `app.js:9978-9990`, `app.js:10009`, `app.js:10097-10120`) en van `vandaag/toets.mjs` en `vandaag/toets-moment.mjs` de blokken die `jedag.js` laden. Niet gelezen: `kantoor/`, `mail/`, `werk/` en `docs/` (buiten de afbakening, zie [open vragen](open-vragen.md)).
 
 ## Wie mag wat
 
@@ -69,7 +70,7 @@ Welke rechten een rol in productie heeft, is `[onbekend]` (zie [inventaris/recht
 
 ## Functionaliteiten
 
-Meer dan dertig, dus in groepen: [open/](functionaliteiten/open/) (Open), [todo-en-takenlijst/](functionaliteiten/todo-en-takenlijst/), [je-dag-en-moment/](functionaliteiten/je-dag-en-moment/), [dag-logistiek/](functionaliteiten/dag-logistiek/) (de dag: weer, verkeer, briefing, check, reis, denktank), [voorbereiding/](functionaliteiten/voorbereiding/) (meetingvoorbereiding en Klaargezet), [meldingen/](functionaliteiten/meldingen/) en [agenda/](functionaliteiten/agenda/).
+Meer dan dertig, dus in groepen: [open/](functionaliteiten/open/) (Open), [todo-en-takenlijst/](functionaliteiten/todo-en-takenlijst/), [je-dag-en-moment/](functionaliteiten/je-dag-en-moment/), [dag-logistiek/](functionaliteiten/dag-logistiek/) (de dag: weer, verkeer, briefing, check, reis, denktank), [voorbereiding/](functionaliteiten/voorbereiding/) (meetingvoorbereiding en Klaargezet), [meldingen/](functionaliteiten/meldingen/), [agenda/](functionaliteiten/agenda/) en [jedag/](functionaliteiten/jedag/) (de rekenregels in `jedag.js`, VND-60 tot en met VND-67).
 
 | Code | Functionaliteit | Stand in v1 | Bestand |
 |---|---|---|---|
@@ -132,6 +133,14 @@ Meer dan dertig, dus in groepen: [open/](functionaliteiten/open/) (Open), [todo-
 | VND-57 | Vrije momenten | aan | [vnd-57](functionaliteiten/agenda/vnd-57-vrije-momenten.md) |
 | VND-58 | De Google-client instellen en de oude koppeling | aan (opdrachtregel) | [vnd-58](functionaliteiten/agenda/vnd-58-de-google-client-instellen.md) |
 | VND-59 | De stand van de meldingen lezen met een script | aan (opdrachtregel) | [vnd-59](functionaliteiten/meldingen/vnd-59-de-stand-van-de-meldingen-lezen.md) |
+| VND-60 | De Je dag-kaart: samenvatting, Let op en Misschien vergeten | niet in beeld | [vnd-60](functionaliteiten/jedag/vnd-60-de-je-dag-kaart.md) |
+| VND-61 | Voorstellen uit Open voor het startscherm | aan | [vnd-61](functionaliteiten/jedag/vnd-61-voorstellen-uit-open-voor-het-startscherm.md) |
+| VND-62 | De opening per moment | aan | [vnd-62](functionaliteiten/jedag/vnd-62-de-opening-per-moment.md) |
+| VND-63 | Het dagplan en de regels op locatie | aan | [vnd-63](functionaliteiten/jedag/vnd-63-het-dagplan-en-de-regels-op-locatie.md) |
+| VND-64 | Vertrek, naar huis, Flitsmeister en hoe vaak verversen | aan; Flitsmeister alleen op Android | [vnd-64](functionaliteiten/jedag/vnd-64-vertrek-naar-huis-en-flitsmeister.md) |
+| VND-65 | De gegevens van de autostand | aan | [vnd-65](functionaliteiten/jedag/vnd-65-de-gegevens-van-de-autostand.md) |
+| VND-66 | De korte opening op Je dag | aan (gebruikt door Je dag, `#dagbeeld`) | [vnd-66](functionaliteiten/jedag/vnd-66-de-korte-opening-op-je-dag.md) |
+| VND-67 | Spraak verbeteren | aan (gebruikt door de microfoon van het Kantoor) | [vnd-67](functionaliteiten/jedag/vnd-67-spraak-verbeteren.md) |
 
 ## Routes per functionaliteit
 
@@ -187,7 +196,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 
@@ -196,3 +205,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | `scripts/meldingen.mjs` | `uitrol-en-bewaking` | 0 | 1 |
 
 Beschreven op 21 december 2026 in VND-59 (nieuw) en in VND-50, VND-51, VND-52 en VND-53 (de schakelaars).
+
+**`jedag.js` erbij:** besluit Losseny, 21 december 2026 (*"alles klopt"* op het advies van Claude): `jedag.js` gaat van de module command naar deze module. Het bestand wordt gebruikt door Command (`app.js`, `index.html`, `sw.js`) en door de server van deze module (`vandaag/moment.mjs`, `vandaag/open.mjs`, in hun commentaar); de toetsen staan in `vandaag/`. De toewijzing in `scripts/indeling.py` is aangepast. Op 21 december 2026 is het bestand helemaal gelezen en beschreven in VND-60 tot en met VND-67 (nieuw, groep `jedag/`). CMD-42, CMD-43 en CMD-44 in command verwijzen nu naar VND-66, VND-60 en VND-67; de andere functionaliteiten van het startscherm in command blijven daar en verwijzen hierheen.

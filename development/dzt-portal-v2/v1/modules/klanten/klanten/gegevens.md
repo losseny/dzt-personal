@@ -32,6 +32,6 @@
 - Het profiel en de contactpersonen staan in de vorm van Notion: een object met velden zoals `Klant`, `Domeinen`, `Service Tier` (`klanten/crm-schrijf.mjs:13-30`, `klanten/crm-db.mjs:11`). Een pagina-id is 32 hex, met of zonder streepjes (`klanten/crm-db.mjs:22`, `klanten/crm-db.mjs:35`).
 - Bedragen in de antwoorden in centen als tekst (`bedrag_cent::text`, `netto_cent`) (`klanten/routes.mjs:291`, `klanten/routes.mjs:334`); de waarde van een deal en het bedrag van een Notion-project in euro (`app.js:8850`, `app.js:8927`, `app.js:9109`).
 - Uren in minuten (`duur_min`) (`klanten/routes.mjs:250`, `klanten/routes.mjs:315`).
-- Datums als JJJJ-MM-DD; de dag in de tijdzone Europe/Amsterdam (`klanten/routes.mjs:313`, `klanten/team.mjs:112`, `klanten/inkoop.mjs:15`).
+- Datums als JJJJ-MM-DD; de dag in de tijdzone Europe/Amsterdam (`klanten/routes.mjs:313`, `klanten/team.mjs:112`). Voor de inkoop doet `klanten/inkoop.mjs` hetzelfde; dat bestand hoort sinds 21 december 2026 bij orders-en-po (zie [gegevens van orders-en-po](../../sales/orders-en-po/gegevens.md)).
 - Een rapport: de PDF is maximaal 10485760 bytes (`migraties/1021-klant-document.sql:14`), de HTML maximaal 4194304 bytes (`migraties/1246-klant-document-html.sql:4`).
 - Een sleutel van Nieuwe klant? is `domein:<domein>`, `adres:<adres>` of `ticket:<id>`, tot 300 tekens (`migraties/1395-nieuwe-klant-signaal.sql:7`, `klanten/nieuw.mjs:124`).

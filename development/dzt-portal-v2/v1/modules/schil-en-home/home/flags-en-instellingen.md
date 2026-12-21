@@ -40,6 +40,7 @@ Velden in `GET /api/ik` waar de schermen op sturen: `portaal_offline`, `homeDagp
 | De kaart Meldingen: Later | 14 dagen | `portaal/portaal.js:1249` |
 | Teller op de knop Volgende | boven 99: `99+` | `dzt-schil.js:1044` |
 | Borden in Kies je dashboard | 15; opmerking 500 tekens | `kies/scherm.js:35-36`, `kies/scherm.js:109` |
+| Kies je dashboard op de server | `BORDEN` = 15; rollen `it` en `dev`; opmerking hooguit 500 tekens | `kantoor/dashboardkeuze.mjs:12-13`, `kantoor/dashboardkeuze.mjs:57` |
 
 ## Klokken in de browser
 

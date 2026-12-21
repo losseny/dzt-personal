@@ -31,7 +31,6 @@ Citaten staan zoals in de bron. Plannen in `plannen/` waar de code naar verwijst
 | 17 november 2026 | [onbekend] | waarneming | Een ronde zonder mens liep tussen 5 en 13 november vast op een toestemmingsvraag | `kantoor/feedback-werk.mjs:2-3` |
 | 19 november 2026 | Dennie | besluit | De check-in mag gebouwd worden, *"maar dan moet dat even onder feedback komen. En dus in één dashboard."* | `migraties/1223-checkin.sql:1-2` |
 | 19 november 2026 | [onbekend] | besluit | Feedback en de check-in alleen nog in het portaal, waar het team werkt | `app.js:1433`, `app.js:1519` |
-| 30 november 2026 | Dennie | besluit | Kies je dashboard: het IT- en het development-dashboard als een soort quiz in het portaal, met meerdere keuzes; op de vraag waar: *"In het portaal"* | `migraties/1326-dashboardkeuze.sql:1-3`, `kantoor/dashboardkeuze.mjs:2-3` |
 | 19 december 2026 | [onbekend] | besluit | De feedbackronde zichtbaar in Achtergrond (D5); de indeling legt haar uitkomst vast (P1) | `kantoor/feedback-claude.mjs:13-14`, `kantoor/feedback.mjs:98`, `CLAUDE.md:3965-3970` |
 | 20 december 2026 | [onbekend] | regel | Verbeterpunt 17: een melding van iemand buiten admin, techlead en medewerker krijgt alleen een oordeel, geen code | `kantoor/feedback-claude.mjs:18-22`, `CLAUDE.md:3995-3997` |
 | 20 december 2026 | [onbekend] | waarneming | Een toetsketen die van buitenaf werd beëindigd gaf exitcode 0 zonder te draaien; sindsdien controleert de uitrol ook het eindwoord | `kantoor/feedback-werk.mjs:46` |

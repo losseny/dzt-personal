@@ -59,6 +59,7 @@ Module: [assistent-en-gesprek](../modules/command-kantoor-en-assistent/assistent
 | [ASS-47](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-47-een-beslisboom-openen-en-aflopen.md) | Een beslisboom openen en aflopen | achter de instelling `vraagdzt` |
 | [ASS-48](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-48-wat-we-al-weten-bij-een-ticket.md) | Wat we al weten bij een ticket | achter de instelling `vraagdzt` |
 | [ASS-49](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md) | Vraag DZT van oktober zetten en de laatste vragen lijsten (beheerscript) | aan als commando: `npm run vraag` draait `node scripts/vraag |
+| [ASS-50](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-50-vraag-dzt-voor-het-team-van-oktober.md) | Vraag DZT voor het team (versie van oktober) | uit |
 
 ## command
 
@@ -107,9 +108,6 @@ Module: [command](../modules/command-kantoor-en-assistent/command/command.md).
 | [CMD-39](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-39-volg-mijn-rit.md) | Volg mijn rit | aan, na de tik op Volg mijn rit |
 | [CMD-40](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-40-naar-huis.md) | Naar huis | aan |
 | [CMD-41](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-41-flitsmeister-bij-vertrek.md) | Flitsmeister bij vertrek | aan, alleen op Android |
-| [CMD-42](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-42-de-korte-opening.md) | De korte opening op Je dag | aan in `jedag |
-| [CMD-43](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-43-je-dag-kaart.md) | Je dag-kaart: samenvatting, Let op en Misschien vergeten | niet in beeld |
-| [CMD-44](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-44-spraak-verbeteren.md) | Spraak verbeteren | aan in `jedag |
 | [CMD-45](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-45-het-gesprek-op-het-startscherm-filteren.md) | Het gesprek op het startscherm filteren | uit beeld: het vrije gesprek is weg |
 | [CMD-46](../modules/command-kantoor-en-assistent/command/functionaliteiten/opbouw-en-navigatie/cmd-46-command-op-het-beginscherm-van-het-toestel.md) | Command op het beginscherm van het toestel | aan |
 
@@ -153,8 +151,6 @@ Module: [kantoor-hulp](../modules/command-kantoor-en-assistent/kantoor-hulp/kant
 | [KTH-32](../modules/command-kantoor-en-assistent/kantoor-hulp/functionaliteiten/feedbackronde/kth-32-alleen-een-oordeel-buiten-de-coderollen.md) | Alleen een oordeel voor meldingen buiten de coderollen | aan, een regel zonder model |
 | [KTH-33](../modules/command-kantoor-en-assistent/kantoor-hulp/functionaliteiten/feedbackronde/kth-33-zelf-oplossen-en-uitrollen.md) | Zelf oplossen en uitrollen: maak en uitrol | aan als script |
 | [KTH-34](../modules/command-kantoor-en-assistent/kantoor-hulp/functionaliteiten/feedbackronde/kth-34-de-ronde-zichtbaar-in-achtergrond.md) | De feedbackronde zichtbaar in Achtergrond | aan |
-| [KTH-35](../modules/command-kantoor-en-assistent/kantoor-hulp/functionaliteiten/dashboardkeuze/kth-35-een-dashboard-kiezen.md) | Een dashboard kiezen (Kies je dashboard) | aan |
-| [KTH-36](../modules/command-kantoor-en-assistent/kantoor-hulp/functionaliteiten/dashboardkeuze/kth-36-de-telling-voor-de-eigenaar.md) | De telling van de dashboardkeuze voor de eigenaar | aan |
 
 ## kantoor-motor
 
@@ -207,7 +203,6 @@ Module: [kantoor-motor](../modules/command-kantoor-en-assistent/kantoor-motor/ka
 | [KTM-43](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/leads/ktm-43-lead-na-verbinden.md) | Lead na verbinden | aan via het script en de knoppen |
 | [KTM-44](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/tips/ktm-44-tips-van-de-strategy-board-maken.md) | Tips van de Strategy board maken | achter de flag `board |
 | [KTM-45](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/tips/ktm-45-tips-lezen-maak-todo-en-niet-nu.md) | Tips lezen, Maak todo en Niet nu | achter de flag `board |
-| [KTM-46](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/overig/ktm-46-vraag-dzt-voor-het-team-oktober.md) | Vraag DZT voor het team (versie van oktober) | uit: het beleid `vraag_team` begon op schaduw |
 | [KTM-47](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/overig/ktm-47-ticket-en-mailhulpen-voor-andere-modules.md) | Ticket- en mailhulpen voor andere modules | aan |
 | [KTM-48](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/overig/ktm-48-de-lijst-van-leveranciers.md) | De lijst van leveranciers | aan |
 | [KTM-49](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/gesprek/ktm-49-een-bericht-van-buiten-in-het-gesprek-van-een-medewerker.md) | Een bericht van buiten in het gesprek van een medewerker | aan |
@@ -373,6 +368,14 @@ Module: [vandaag-en-dag](../modules/command-kantoor-en-assistent/vandaag-en-dag/
 | [VND-57](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/agenda/vnd-57-vrije-momenten.md) | Vrije momenten | aan |
 | [VND-58](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/agenda/vnd-58-de-google-client-instellen.md) | De Google-client instellen en de oude koppeling | aan, alleen vanaf de opdrachtregel |
 | [VND-59](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-59-de-stand-van-de-meldingen-lezen.md) | De stand van de meldingen lezen met een script | aan, alleen vanaf de opdrachtregel |
+| [VND-60](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-60-de-je-dag-kaart.md) | De Je dag-kaart: samenvatting, Let op en Misschien vergeten | niet in beeld |
+| [VND-61](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-61-voorstellen-uit-open-voor-het-startscherm.md) | Voorstellen uit Open voor het startscherm | aan |
+| [VND-62](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-62-de-opening-per-moment.md) | De opening per moment | aan |
+| [VND-63](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-63-het-dagplan-en-de-regels-op-locatie.md) | Het dagplan en de regels op locatie | aan |
+| [VND-64](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-64-vertrek-naar-huis-en-flitsmeister.md) | Vertrek, naar huis, Flitsmeister en hoe vaak verversen | aan |
+| [VND-65](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-65-de-gegevens-van-de-autostand.md) | De gegevens van de autostand | aan |
+| [VND-66](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-66-de-korte-opening-op-je-dag.md) | De korte opening op Je dag | aan in `jedag |
+| [VND-67](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/jedag/vnd-67-spraak-verbeteren.md) | Spraak verbeteren | aan in `jedag |
 
 ## werknemers-en-locatie
 

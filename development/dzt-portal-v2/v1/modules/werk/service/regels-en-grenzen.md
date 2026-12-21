@@ -13,7 +13,8 @@ Wat de module altijd afdwingt of nooit doet, los van één functionaliteit. Elke
 
 ## Sloten en gelijktijdigheid
 
-- Elke wijziging van een item met `row_version`; verouderd geeft 409 (`werk/routes.mjs:133`). Labels en sjablonen ook (`werk/routes.mjs:663`, `werk/routes.mjs:760`).
+- Elke wijziging van een item met `row_version`; verouderd geeft 409 (`werk/routes.mjs:133`). Labels en sjablonen ook (`werk/routes.mjs:663`, `werk/routes.mjs:760`). Een overdracht wijzigen ook (`werk/overleg.mjs:247`; stond tot 21 december 2026 bij Projecten).
+- De regels van een overdracht worden nooit gewijzigd: de runtime mag in `werk_overdracht_regel` alleen lezen en toevoegen (`migraties/1168-service-los.sql:74`). Dit stond tot 21 december 2026 zonder vindplaats bij Projecten.
 - Het item wordt vergrendeld met `FOR UPDATE` (`werk/routes.mjs:129`); de bulk vergrendelt op volgorde van id (`werk/routes.mjs:490-491`).
 - Advisory locks: Leg uit met AI per ticket (`werk/routes.mjs:513`), Troubleshoot per persoon (`werk/troubleshoot.mjs:248`).
 - Hooguit drie mutaties tegelijk op de server; de oorzaak werd gevonden met de toets van Service (`server.mjs:1115-1119`) `[gecontroleerd]` voor het commentaar; de grens zelf staat in `muteer` (module server).
@@ -24,7 +25,7 @@ Wat de module altijd afdwingt of nooit doet, los van één functionaliteit. Elke
 - Elke supportmail één keer (`werk_mail_in`, `werk/support.mjs:209`); elke monitoringmelding één keer per herkomst (`werk/storing.mjs:149`); elke trap één keer per ticket (`werk/escalatie.mjs:152-154`); één push per inboxregel (`werk/push.mjs:35-36`); één ochtendbundel en één belletje voor de securitybot per dag (`werk/escalatie.mjs:136`, `werk/escalatie.mjs:191`).
 - Sluiten van wat al dicht is en heropenen van wat al open is doen niets (`werk/routes.mjs:551`, `werk/routes.mjs:567`).
 - Een terugkerend ticket één keer per sjabloon en periode (`werk/terugkerend.mjs:30-31`).
-- Hooguit één open verzoek om een update per stuk werk (`migraties/1168-service-los.sql:27`, `werk/overleg.mjs:167-174`); per overdracht één lopende per collega en één regel per stuk werk: een tweede ronde draagt niets opnieuw over (`migraties/1168-service-los.sql:47`, `migraties/1168-service-los.sql:66`, `werk/overleg.mjs:99-102`).
+- Hooguit één open verzoek om een update per stuk werk (`migraties/1168-service-los.sql:27`, `werk/overleg.mjs:167-174`); per overdracht één lopende per collega en één regel per stuk werk: een tweede ronde draagt niets opnieuw over (`migraties/1168-service-los.sql:47`, `migraties/1168-service-los.sql:66`, `werk/overleg.mjs:99-102`). Blijft er werk zonder ontvanger, dan krijgt wie de overdracht maakte één inboxmelding met een vaste sleutel per overdracht (`werk/overleg.mjs:123-124`; stond tot 21 december 2026 bij Projecten).
 
 ## Audit
 

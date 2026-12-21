@@ -8,7 +8,7 @@
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** de momentkaart.
 - **Routes, functie of taak:** het weekbericht in `opening` (`jedag.js:396-399`, `jedag.js:653-665`); `bundelMoment` en `BUNDEL`
-  (`jedag.js:794-798`); `st.bundel` uit het adres (`app.js:7310-7313`, `app.js:7585`).
+  (`jedag.js:794-798`); `st.bundel` uit het adres (`app.js:7310-7313`, `app.js:7585`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-62](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-62-de-opening-per-moment.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Maandagochtend: moment ochtend of na het sporten, of de gewone stand tussen 08:00 en 10:30 buiten een afspraak (`jedag.js:396-399`).
   - Een bundel (`ochtend`, `week`, `middag`, `afsluiten`) wint die dag van de gewone stand, niet van gym, privé, onderweg, werkblok,

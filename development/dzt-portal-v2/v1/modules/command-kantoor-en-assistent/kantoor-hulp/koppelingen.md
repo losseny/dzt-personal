@@ -14,8 +14,8 @@
 | mail-en-communicatie | De weging (`mail_weging`), de mailacties (`mail_actie`, `mail_actie_beleid`), de concepten en Gmail | zie [gegevens](gegevens.md) |
 | sales | `nieuweOfferte` voor een nieuw dossier; `POST /api/offerteconcept` voor het opslaan van de conceptofferte | `kantoor/prijsaanvraag.mjs:23`, `kantoor/prijsaanvraag.mjs:185`, `server.mjs:1809-1813` |
 | vandaag-en-dag | `bestandSoort` voor het keuren van het screenshot | `kantoor/feedback.mjs:15` |
-| team-en-leren (Learning) | `inLearning` voor de rijbeveiliging | `kantoor/feedback.mjs:14`, `kantoor/dashboardkeuze.mjs:10`, `learning/stof.mjs:334` |
-| fit (privé, alleen de vindplaats) | `isFitEigenaar` als toets op de eigenaar | `kantoor/feedback.mjs:13`, `kantoor/dashboardkeuze.mjs:9`, `fit/routes.mjs:17` |
+| team-en-leren (Learning) | `inLearning` voor de rijbeveiliging | `kantoor/feedback.mjs:14`, `learning/stof.mjs:334` |
+| fit (privé, alleen de vindplaats) | `isFitEigenaar` als toets op de eigenaar | `kantoor/feedback.mjs:13`, `fit/routes.mjs:17` |
 | platform | `legVast` en `SOORT` (Achtergrond); `push.mjs` (`werkStil`, `STIL_VOOR`); `hulp.mjs` (`audit`, `eis`, `mag`); `db.mjs` | `kantoor/feedback.mjs:18`, `kantoor/dossier.mjs:18`, `kantoor/dossier.mjs:21`, `kantoor/feedback-claude.mjs:89` |
 | samenwerking (releases) | `nieuweRelease` bij opgelost | `kantoor/feedback-claude.mjs:80` |
 | inbox | `inbox_meld` voor de belletjes | `kantoor/feedback.mjs:127`, `kantoor/feedback-claude.mjs:64` |
@@ -31,7 +31,7 @@
 | sales (offerte uit mail) | `eigenDeel`, `klantVoorAanvraag`, `losIn`, `dagVan`, `plusWerkdagen`, `STREEF_NA` | `offerte-uit-mail.mjs:16-18`, `offerte-uit-mail.mjs:103` |
 | notities | `losIn` | `notitie-dossier.mjs:26` |
 | schil-en-home | De knop Feedback, Mijn meldingen, de check-in en de voortgangsbalk in de schil | `dzt-schil.js:654`, `dzt-schil.js:730-800` |
-| home | Feedback in het portaal (`/portaal#feedback`), de regels op Home, de knop Volgende, de pagina `/kies` | `portaal/portaal.js:266-267`, `portaal/portaal.js:393-399`, `portaal/portaal.js:1501-1670`, `volgende/volgende.mjs:43`, `kies/scherm.js:1`, `server.mjs:1224` |
+| home | Feedback in het portaal (`/portaal#feedback`), de regels op Home, de knop Volgende. Kies je dashboard (de pagina `/kies` en sinds 21 december 2026 ook de routes in `kantoor/dashboardkeuze.mjs`) hoort bij home; deze module heeft er geen koppeling meer mee | `portaal/portaal.js:266-267`, `portaal/portaal.js:393-399`, `portaal/portaal.js:1501-1670`, `volgende/volgende.mjs:43` |
 | uren | De knop Feedback geven van de Uren-app; het urenrapport toont de meldingen alleen aan de eigenaar | `urenapp/urenapp.js:1613`, `urenapp/routes.mjs:12`, `urenapp/routes.mjs:270` |
 | command | De verwijzing naar Feedback in het portaal; `NIET_LOKAAL`; de knop Ja bij een voorstel | `app.js:1433-1434`, `app.js:1519-1523`, `app.js:5093`, `app.js:10463`, `app.js:10479` |
 | team-en-leren (seizoen) | Vijf punten per check-in | `migraties/1223-checkin.sql:61` |

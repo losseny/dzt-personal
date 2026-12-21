@@ -20,11 +20,12 @@
 | `werk/toets-klantoverzicht.mjs` | ja | De tekst voor de klant uit `werk/scherm.js` (projectpagina) (`werk/toets-klantoverzicht.mjs:1-4`) |
 | `werk/toets-partner.mjs` | ja; `npm run toets:partner` (`package.json:186`) | De rol partner bij projecten (`werk/toets-partner.mjs:1-2`) |
 | `werk/toets-template.mjs` | ja | Projecttemplates en Vul aan met AI uit mails (`werk/toets-template.mjs:1`) |
+| `werk/toets-offline.mjs` | ja (`package.json:18`) | Dat de open updatevragen (`GET /api/werkupdates`) offline bewaard mogen worden (`werk/toets-offline.mjs:24`; SVC-62). Dit stond tot 21 december 2026 bij Projecten |
 | `klus/toets.mjs` | ja | `stappenUit` en `klusTekst`, zonder database (`klus/toets.mjs:1-22`) |
 | `triage/toets.mjs` | ja; `npm run toets:triage` (`package.json:99`) | De triagezeef tegen een nagebootste Linear (`triage/toets.mjs:1-2`) |
 | Zelftoetsen | ja | `node werk/escalatie.mjs` (werkminuten, trappen) en `node werk/signalen.mjs` (per persoon, radar) (`werk/escalatie.mjs:256-280`, `werk/signalen.mjs:67-90`) |
 
-`werk/toets-klantoverzicht.mjs`, `werk/toets-partner.mjs` en `werk/toets-template.mjs` toetsen onderdelen van Projecten, niet van Service.
+`werk/toets-klantoverzicht.mjs`, `werk/toets-partner.mjs` en `werk/toets-template.mjs` toetsen onderdelen van Projecten, niet van Service. `werk/toets-klantoverzicht.mjs` en `werk/toets-partner.mjs` horen sinds 21 december 2026 bij de module projecten; `werk/toets-template.mjs` staat in de indeling nog bij Service.
 
 Wat de toetsen niet dekken, voor zover te zien in de gelezen kopregels: het scherm zelf in een browser (`werk/scherm.js`), Leg uit met AI (`werk/uitleg.mjs`), foto's bij een opmerking, Mail met mijn Claude, de vergelijking met Linear (`vergelijk`), de overstap zelf en de ochtendbundel. Dat dit niet getoetst wordt, is `[onbekend]`: alleen de kopregels zijn gelezen.
 

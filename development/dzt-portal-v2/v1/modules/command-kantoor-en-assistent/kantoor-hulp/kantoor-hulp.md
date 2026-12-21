@@ -10,13 +10,13 @@ Domein: [Command, Kantoor en assistent](../command-kantoor-en-assistent.md). Cod
 
 ## Wat het is
 
-Kantoor-hulp is een verzameling hulpen rond het Kantoor van de eigenaar. Het offertedossier volgt per offerte in concept de aanvraag van de klant en de prijsaanvragen aan leveranciers: verzending, antwoord, opvolgen, bellen, de streefdatum en het vullen door de calculator; het staat als kaart bij een offerte in Sales. Offerte binnen en de prijsaanvraag laten de secretaris en de calculator in het Kantoor een leveranciersofferte omzetten in een conceptofferte en bij een offerteaanvraag van een klant prijsaanvragen als concept klaarzetten. Feedback laat het team meldingen doen en een wekelijkse check-in invullen; de eigenaar leest alles op `/portaal#feedback` en een geplande ronde van Claude oordeelt over meldingen. Kies je dashboard (`/kies`) laat het team kiezen uit vijftien dashboardvormen.
+Kantoor-hulp is een verzameling hulpen rond het Kantoor van de eigenaar. Het offertedossier volgt per offerte in concept de aanvraag van de klant en de prijsaanvragen aan leveranciers: verzending, antwoord, opvolgen, bellen, de streefdatum en het vullen door de calculator; het staat als kaart bij een offerte in Sales. Offerte binnen en de prijsaanvraag laten de secretaris en de calculator in het Kantoor een leveranciersofferte omzetten in een conceptofferte en bij een offerteaanvraag van een klant prijsaanvragen als concept klaarzetten. Feedback laat het team meldingen doen en een wekelijkse check-in invullen; de eigenaar leest alles op `/portaal#feedback` en een geplande ronde van Claude oordeelt over meldingen.
 
 ## Afbakening en bestanden
 
-Erbij: het offertedossier met de dossierronde en het handmatig koppelen; offerte binnen; de prijsaanvraag; de routes van feedback, de indeling, de belletjes, de check-in, de feedbackronde (`feedback-claude.mjs`) en het zelf uitrollen (`feedback-werk.mjs`); de routes van Kies je dashboard.
+Erbij: het offertedossier met de dossierronde en het handmatig koppelen; offerte binnen; de prijsaanvraag; de routes van feedback, de indeling, de belletjes, de check-in, de feedbackronde (`feedback-claude.mjs`) en het zelf uitrollen (`feedback-werk.mjs`).
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de motor, de routes en de lijst van leveranciers van het Kantoor (kantoor-motor); de schermen van feedback in het portaal en de pagina `/kies` (home); de knop Feedback en de check-in in de schil (schil-en-home); de kaart van het dossier in Sales, Opvolgen en `POST /api/offerteconcept` (sales); de mailacties, de weging en de offertewijziging (mail-en-communicatie); de MCP-tools `feedback_geven` en `mijn_meldingen` (team-mcp); releases (samenwerking); het klantdossier uit notities (`notitie-dossier.mjs`, notities).
+Niet erbij (zie [koppelingen](koppelingen.md)): de motor, de routes en de lijst van leveranciers van het Kantoor (kantoor-motor); de schermen van feedback in het portaal (home); Kies je dashboard: de pagina `/kies` en sinds 21 december 2026 ook de routes in `kantoor/dashboardkeuze.mjs` met hun toets (home); de knop Feedback en de check-in in de schil (schil-en-home); de kaart van het dossier in Sales, Opvolgen en `POST /api/offerteconcept` (sales); de mailacties, de weging en de offertewijziging (mail-en-communicatie); de MCP-tools `feedback_geven` en `mijn_meldingen` (team-mcp); releases (samenwerking); het klantdossier uit notities (`notitie-dossier.mjs`, notities).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -26,21 +26,19 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de motor, de routes en de lijst 
 | `kantoor/feedback.mjs` | De routes van feedback en de check-in, de indeling en het belletje | 313 |
 | `kantoor/feedback-claude.mjs` | De opdrachtregel van de feedbackronde, het oordeel, `belMelder`, `alleenOordeel`, `rondeStand` | 116 |
 | `kantoor/feedback-werk.mjs` | Maak en uitrol van een fix uit feedback | 57 |
-| `kantoor/dashboardkeuze.mjs` | De routes van Kies je dashboard | 68 |
 | `kantoor/toets-dossier.mjs` | Toets | 195 |
 | `kantoor/toets-offerte.mjs` | Toets | 146 |
 | `kantoor/toets-prijsaanvraag.mjs` | Toets (ook delen van de module mail) | 446 |
 | `kantoor/toets-feedback.mjs` | Toets | 246 |
-| `kantoor/toets-dashboardkeuze.mjs` | Toets | 59 |
-| `server.mjs` | Imports, de routes in de router, de sloten per host en rol, de taak `feedback-kijker`, `/kies`, de start van de motor met `push: null` | 2411 (deel) |
+| `server.mjs` | Imports, de routes in de router, de sloten per host en rol, de taak `feedback-kijker`, de start van de motor met `push: null` | 2411 (deel) |
 | `kantoor/motor.mjs` | De meldingen, de dagmelding en de opdrachten van de calculator die deze module aanroepen | (deel) |
-| `migraties/507-kantoor-offerte.sql`, `migraties/510-offertedossier.sql`, `migraties/1062-feedback.sql`, `migraties/1088-feedback-claude.sql`, `migraties/1132-feedback-vraag.sql`, `migraties/1161-feedback-inbox.sql`, `migraties/1162-feedback-besluit.sql`, `migraties/1199-releases.sql` (deel), `migraties/1223-checkin.sql` (deel), `migraties/1326-dashboardkeuze.sql` | Tabellen, kolommen, flags en beleid | |
+| `migraties/507-kantoor-offerte.sql`, `migraties/510-offertedossier.sql`, `migraties/1062-feedback.sql`, `migraties/1088-feedback-claude.sql`, `migraties/1132-feedback-vraag.sql`, `migraties/1161-feedback-inbox.sql`, `migraties/1162-feedback-besluit.sql`, `migraties/1199-releases.sql` (deel), `migraties/1223-checkin.sql` (deel) | Tabellen, kolommen, flags en beleid | |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:22-26`, `server.mjs:123-124` (imports), `server.mjs:644-645`, `server.mjs:926`, `server.mjs:1021-1022` (routes in de router), `server.mjs:239`, `server.mjs:267-268`, `server.mjs:293-294`, `server.mjs:308`, `server.mjs:328`, `server.mjs:349` (sloten), `server.mjs:1224` (`/kies`), `server.mjs:1809-1816` (de calculator slaat op; motor zonder push), `server.mjs:2225-2231` (`feedback-kijker`); `kantoor/motor.mjs:567-577`, `kantoor/motor.mjs:641-645`, `kantoor/motor.mjs:835-868`, `kantoor/motor.mjs:1120-1161`; `app.js:1433-1434`, `app.js:1519-1523`, `app.js:5093`; `dzt-schil.js:654-800`; `achtergrond.mjs:48`.
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:22-26`, `server.mjs:123` (imports), `server.mjs:644`, `server.mjs:926`, `server.mjs:1021` (routes in de router), `server.mjs:239`, `server.mjs:267`, `server.mjs:293-294`, `server.mjs:308`, `server.mjs:328`, `server.mjs:349` (sloten), `server.mjs:1809-1816` (de calculator slaat op; motor zonder push), `server.mjs:2225-2231` (`feedback-kijker`); `kantoor/motor.mjs:567-577`, `kantoor/motor.mjs:641-645`, `kantoor/motor.mjs:835-868`, `kantoor/motor.mjs:1120-1161`; `app.js:1433-1434`, `app.js:1519-1523`, `app.js:5093`; `dzt-schil.js:654-800`; `achtergrond.mjs:48`.
 
-Gelezen, helemaal: de zeven niet-toetsbestanden uit de tabel; `migraties/507-kantoor-offerte.sql`, `510-offertedossier.sql`, `1062-feedback.sql`, `1088-feedback-claude.sql`, `1132-feedback-vraag.sql`, `1161-feedback-inbox.sql`, `1162-feedback-besluit.sql`, `1223-checkin.sql`, `1326-dashboardkeuze.sql`, `511-bundels.sql`.
+Gelezen, helemaal: de zes niet-toetsbestanden uit de tabel en, voor 21 december 2026, `kantoor/dashboardkeuze.mjs` (nu module home); `migraties/507-kantoor-offerte.sql`, `510-offertedossier.sql`, `1062-feedback.sql`, `1088-feedback-claude.sql`, `1132-feedback-vraag.sql`, `1161-feedback-inbox.sql`, `1162-feedback-besluit.sql`, `1223-checkin.sql`, `1326-dashboardkeuze.sql`, `511-bundels.sql`.
 
-Gelezen, deels: de vijf toetsbestanden (koppen van de blokken); `server.mjs` (239, 255-358, 524, 640-646, 920-930, 1015-1025, 1218-1226, 1805-1830, 2222-2232 en zoekresultaten); `kantoor/motor.mjs` (444-456, 562-580, 630-650, 825-880, 1110-1210); `kantoor/routes.mjs` (35-36, 130-175); `sales/schermen.js` (725-732, 961, 2195-2238); `portaal/portaal.js` (266-267, 393-399, 1499-1510, 1580-1590, 1640-1666, 2780-2789); `dzt-schil.js` (650-660, 730-800); `kies/scherm.js` (1-20, 122, 136); `urenmcp/mcp.mjs` (505-530); `migraties/1199-releases.sql` (zoekresultaten); `CLAUDE.md` (85-96, 425-432, 770-780, 846-870, 2604-2625, 3528-3536, 3960-3998); `achtergrond.mjs` (38-48); `push.mjs` (16, 107); `fit/routes.mjs:17`; `learning/stof.mjs:334-340`.
+Gelezen, deels: de vier toetsbestanden uit de tabel en `kantoor/toets-dashboardkeuze.mjs` (koppen van de blokken); `server.mjs` (239, 255-358, 524, 640-646, 920-930, 1015-1025, 1218-1226, 1805-1830, 2222-2232 en zoekresultaten); `kantoor/motor.mjs` (444-456, 562-580, 630-650, 825-880, 1110-1210); `kantoor/routes.mjs` (35-36, 130-175); `sales/schermen.js` (725-732, 961, 2195-2238); `portaal/portaal.js` (266-267, 393-399, 1499-1510, 1580-1590, 1640-1666, 2780-2789); `dzt-schil.js` (650-660, 730-800); `kies/scherm.js` (1-20, 122, 136); `urenmcp/mcp.mjs` (505-530); `migraties/1199-releases.sql` (zoekresultaten); `CLAUDE.md` (85-96, 425-432, 770-780, 846-870, 2604-2625, 3528-3536, 3960-3998); `achtergrond.mjs` (38-48); `push.mjs` (16, 107); `fit/routes.mjs:17`; `learning/stof.mjs:334-340`.
 
 Niet gelezen: `kantoor/leveranciers.mjs` (module kantoor-motor; namen van leveranciers), de rest van `kantoor/motor.mjs`, `kantoor/kern.mjs` en `kantoor/bronnen.mjs` (kantoor-motor), `mail/acties.mjs` buiten de aanroep (mail), `sales.mjs` (sales), `docs/` (alleen gezocht; geen sectie gevonden die meer zegt dan `CLAUDE.md`).
 
@@ -53,20 +51,19 @@ Welke rechten een rol in productie heeft, is `[onbekend]` (zie [inventaris/recht
 | `offerte.lezen` en `tarief.lezen` | Het dossier bij een offerte lezen. `tarief.*` houdt alleen het account van de eigenaar | `kantoor/dossier.mjs:217`, `server.mjs:322`, `server.mjs:524` |
 | `offerte.schrijven` (en editor van het postvak) | Een klantaanvraag of verstuurde prijsaanvraag met de hand koppelen | `kantoor/dossier.mjs:222`, `kantoor/dossier.mjs:211-213` |
 | `offerte.lezen` | De dossiers met de volgende stap in Opvolgen (module sales) | `opvolgen/routes.mjs:62` |
-| De eigenaar (`cc.eigenaar` en het e-mailadres van de eigenaar) | Ja of Nee op offerte binnen en offerteaanvraag in het Kantoor; alle feedback lezen; de stand en het besluit zetten; het screenshot van iedereen; de telling van de dashboardkeuze | `kantoor/routes.mjs:130-170`, `fit/routes.mjs:17`, `kantoor/feedback.mjs:163`, `kantoor/feedback.mjs:261`, `kantoor/feedback.mjs:306`, `kantoor/dashboardkeuze.mjs:44` |
+| De eigenaar (`cc.eigenaar` en het e-mailadres van de eigenaar) | Ja of Nee op offerte binnen en offerteaanvraag in het Kantoor; alle feedback lezen; de stand en het besluit zetten; het screenshot van iedereen | `kantoor/routes.mjs:130-170`, `fit/routes.mjs:17`, `kantoor/feedback.mjs:163`, `kantoor/feedback.mjs:261`, `kantoor/feedback.mjs:306` |
 | Iedereen behalve de agent | Een melding doen, de eigen meldingen en check-in lezen, een check-in invullen, op een vraag antwoorden, het eigen screenshot openen | `kantoor/feedback.mjs:93` |
 | Teamlid (niet finance, partner, marketing, klant, agent of de eigenaar) | De check-in wordt aangeboden | `kantoor/feedback.mjs:48`, `kantoor/feedback.mjs:182` |
-| Iedereen behalve de agent, partner, marketing, klant en finance | Kies je dashboard | `kantoor/dashboardkeuze.mjs:14`, `kantoor/dashboardkeuze.mjs:35` |
-| Host `portal.dztechnologies.dev` | `feedback`, `feedbackbeeld`, `feedbackantwoord`, `dashboardkeuze` en `/kies` voor iedereen; `feedbackstand` en het dossier alleen voor de eigenaar | `server.mjs:267-268`, `server.mjs:293-294`, `server.mjs:308` |
+| Host `portal.dztechnologies.dev` | `feedback`, `feedbackbeeld`, `feedbackantwoord` voor iedereen; `feedbackstand` en het dossier alleen voor de eigenaar | `server.mjs:267-268`, `server.mjs:293-294`, `server.mjs:308` |
 | Host `uren.dztechnologies.dev` | Alleen `/api/feedback` van deze module | `server.mjs:239` |
 | Rol stagiair op `app.` | `GET`/`POST /api/feedback`, `GET /api/feedbackbeeld` | `server.mjs:328` |
 | Rol marketing | `GET`/`POST /api/feedback` | `server.mjs:349` |
-| Rijbeveiliging | `feedback` en `dashboard_keuze`: eigen rijen; de eigenaar leest alles | `migraties/1062-feedback.sql:36-41`, `migraties/1326-dashboardkeuze.sql:13-17` |
+| Rijbeveiliging | `feedback`: eigen rijen; de eigenaar leest alles | `migraties/1062-feedback.sql:36-41` |
 | Lokaal met de databaserol `eigenaar` | De feedbackronde en het uitrollen | `kantoor/feedback-claude.mjs:90`, `kantoor/feedback-werk.mjs:22` |
 
 ## Functionaliteiten
 
-Groepen in `functionaliteiten/`: `offertedossier/` (KTH-01 tot en met KTH-12), `offerte-binnen/` (KTH-13 tot en met KTH-15), `prijsaanvraag/` (KTH-16 tot en met KTH-18), `feedback/` (KTH-19 tot en met KTH-29), `feedbackronde/` (KTH-30 tot en met KTH-34), `dashboardkeuze/` (KTH-35 en KTH-36).
+Groepen in `functionaliteiten/`: `offertedossier/` (KTH-01 tot en met KTH-12), `offerte-binnen/` (KTH-13 tot en met KTH-15), `prijsaanvraag/` (KTH-16 tot en met KTH-18), `feedback/` (KTH-19 tot en met KTH-29), `feedbackronde/` (KTH-30 tot en met KTH-34), `dashboardkeuze/` (KTH-35 en KTH-36, verplaatst naar home).
 
 | Code | Functionaliteit | Stand in v1 | Bestand |
 |---|---|---|---|
@@ -104,8 +101,8 @@ Groepen in `functionaliteiten/`: `offertedossier/` (KTH-01 tot en met KTH-12), `
 | KTH-32 | Alleen een oordeel voor meldingen buiten de coderollen | aan | [kth-32](functionaliteiten/feedbackronde/kth-32-alleen-een-oordeel-buiten-de-coderollen.md) |
 | KTH-33 | Zelf oplossen en uitrollen: maak en uitrol | aan als script, alleen Windows | [kth-33](functionaliteiten/feedbackronde/kth-33-zelf-oplossen-en-uitrollen.md) |
 | KTH-34 | De feedbackronde zichtbaar in Achtergrond | aan | [kth-34](functionaliteiten/feedbackronde/kth-34-de-ronde-zichtbaar-in-achtergrond.md) |
-| KTH-35 | Een dashboard kiezen (Kies je dashboard) | aan | [kth-35](functionaliteiten/dashboardkeuze/kth-35-een-dashboard-kiezen.md) |
-| KTH-36 | De telling van de dashboardkeuze voor de eigenaar | aan | [kth-36](functionaliteiten/dashboardkeuze/kth-36-de-telling-voor-de-eigenaar.md) |
+| KTH-35 | Een dashboard kiezen (Kies je dashboard) | verplaatst naar HOM-70 | [kth-35](functionaliteiten/dashboardkeuze/kth-35-een-dashboard-kiezen.md) |
+| KTH-36 | De telling van de dashboardkeuze voor de eigenaar | verplaatst naar HOM-71 | [kth-36](functionaliteiten/dashboardkeuze/kth-36-de-telling-voor-de-eigenaar.md) |
 
 Routes van de bronbestanden en waar ze staan:
 
@@ -118,8 +115,6 @@ Routes van de bronbestanden en waar ze staan:
 | `POST /api/feedbackstand` (`kantoor/feedback.mjs:259`) | KTH-26 |
 | `POST /api/feedbackantwoord` (`kantoor/feedback.mjs:291`) | KTH-27 |
 | `GET /api/feedbackbeeld` (`kantoor/feedback.mjs:302`) | KTH-28 |
-| `GET /api/dashboardkeuze` (`kantoor/dashboardkeuze.mjs:38`) | KTH-35, KTH-36 |
-| `POST /api/dashboardkeuze` (`kantoor/dashboardkeuze.mjs:51`) | KTH-35 |
 
 ## De andere bestanden van deze module
 
@@ -138,3 +133,7 @@ Routes van de bronbestanden en waar ze staan:
 | Open vragen en niet onderzocht | [open-vragen.md](open-vragen.md) |
 
 De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functionaliteit.
+
+## Wijziging in de indeling (21 december 2026)
+
+Besluit Losseny, 21 december 2026 (*"alles klopt"* op het advies van Claude): `kantoor/dashboardkeuze.mjs` en `kantoor/toets-dashboardkeuze.mjs` gaan van deze module naar de module home, waar het scherm `/kies` al stond. De toewijzing in `scripts/indeling.py` is aangepast. De routes van Kies je dashboard staan nu beschreven in [HOM-70](../../schil-en-home/home/functionaliteiten/kies/hom-70-de-keuze-opslaan-of-intrekken.md) en [HOM-71](../../schil-en-home/home/functionaliteiten/kies/hom-71-de-telling-voor-de-eigenaar.md). KTH-35 en KTH-36 zijn verplaatst: hun oude beschrijving is weggehaald en er staat alleen een verwijzing (besluit Losseny, 21 december 2026). De rijen over de dashboardkeuze in de andere bestanden van deze module zijn weggehaald of verwijzen naar home.

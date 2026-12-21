@@ -4,7 +4,7 @@
 
 - **Wat:** de eigenaar zet de schakelaars van Fit, Verbouwing en Groei aan of uit, of leest de stand, met een npm-script op de server.
   Het groei-script draait ook de weekbatch of het rapport meteen en leest boeken in.
-- **Stand in v1:** aan (script, geen scherm). De scripts staan in `scripts/`, dat bij de module Uitrol en bewaking hoort.
+- **Stand in v1:** aan (script, geen scherm). De scripts staan in `scripts/` en horen sinds 21 december 2026 in de indeling bij deze module.
 - **Wie:** wie op de server een npm-script kan draaien; het verbouwing-script opent de database als `eigenaar` (`scripts/verbouwing.mjs:7`).
 - **Schermen:** geen scherm. De schakelaars zijn ook te zien onder Command, Schakelaars (`app.js:570`, module Command).
 - **Routes, functie of taak:** `npm run fit` (`package.json:84`, `scripts/fit.mjs:1-3`); `npm run verbouwing` (`package.json:85`,

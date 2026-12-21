@@ -12,7 +12,7 @@
   scherm (`deelnemersEl`, `app.js:3526`).
 - **Routes, functie of taak:** `dagPlan` (`jedag.js:280-321`), `locatieRegels` (`jedag.js:257-279`), `qrKnoppen` (`jedag.js:212-218`),
   `deelnemersRegel` (`jedag.js:220-221`), `afgelopen` (`jedag.js:227-236`); `POST /api/voorbereiding` op de knop (`app.js:7299-7306`);
-  `GET /api/lijst` (`app.js:3514-3521`).
+  `GET /api/lijst` (`app.js:3514-3521`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-63](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-63-het-dagplan-en-de-regels-op-locatie.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Alleen in de ochtend, of in de gewone stand voor 12:00 zonder afspraak die al begon (`jedag.js:400-403`).
   - Privé, sport en een eigen afspraak nooit met titel; na het laatste werk alleen "daarna privé" (`jedag.js:200`, `jedag.js:295-306`).

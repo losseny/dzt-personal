@@ -16,7 +16,7 @@
 | `kantoor_recht` | Per medewerker per actie de stand (uit, voorstellen; de database staat ook `zelf` toe) | `migraties/301-ketens.sql:4-10` | `kantoor/routes.mjs`, `kantoor/motor.mjs` |
 | `kantoor_lead` | LinkedIn-leads: profiel (uniek), naam, functie, bedrijf, markt, bron, notitie, status, bericht en de tijden per stap | `migraties/203-kantoor-lead.sql:5-23`; vervolg in `migraties/205-kantoor-lead-vervolg.sql:6-13` | `kantoor/leads.mjs`, `kantoor/bronnen.mjs`; ook `acquisitie/` (eigen tabel met verwijzing, `migraties/1065-acquisitie.sql:38`), `salesapp/`, `financien/`, `scripts/kantoor-leads.mjs` |
 | `board_tip` | De tips van de Strategy board: dag, nr 1 tot 3, titel, wat, waarom, waar, bron (jsonb), domein, pijler, onderwerp, status, markering, todo | `migraties/616-board-tips.sql:4-28` | `kantoor/tips.mjs`; ook `groei/` en `scripts/kantoor.mjs` |
-| `vraag` | Vragen en antwoorden van Vraag DZT van oktober, met rol, stand en code; RLS per vrager | `migraties/1016-vraag.sql:4-26` | `kantoor/vraag.mjs`, `scripts/` |
+| `vraag` | Vragen en antwoorden van Vraag DZT van oktober, met rol, stand en code; RLS per vrager (sinds 21 december 2026 bij de module Assistent en gesprek, ASS-50) | `migraties/1016-vraag.sql:4-26` | `kantoor/vraag.mjs`, `scripts/` |
 
 ## Tabellen van andere modules die deze module leest of schrijft
 
@@ -29,13 +29,13 @@
 | `offerte_versie`, `offerte`, `care_contract`, `klant` | Lezen voor de trechter, de tips, Zoek uit en de uitsluitlijst; `offerte.calculator_code` schrijven bij Nee | `kantoor/bronnen.mjs:132-133`, `kantoor/tips.mjs:54-59`, `kantoor/motor.mjs:905`, `kantoor/leads.mjs:59`, `kantoor/routes.mjs:141` |
 | `offerte_inkoop` | `opvolg_code` op nee bij Nee op een opvolgconcept | `kantoor/routes.mjs:140` |
 | `uur`, `gebruiker` | De uren van deze week en de norm; voornamen voor adressen en alleen-Cc | `kantoor/bronnen.mjs:209-211`, `kantoor/bronnen.mjs:474-475`, `kantoor/motor.mjs:504` |
-| `instelling` | Sleutels `mailteam`, `leads_uitsluiten`, `board_tips`, `vraag_team` | `kantoor/motor.mjs:502`, `kantoor/leads.mjs:60`, `kantoor/tips.mjs:397-402`, `kantoor/vraag.mjs:109` |
+| `instelling` | Sleutels `mailteam`, `leads_uitsluiten`, `board_tips`, `vraag_team` (Vraag DZT van oktober hoort sinds 21 december 2026 bij Assistent en gesprek, ASS-50) | `kantoor/motor.mjs:502`, `kantoor/leads.mjs:60`, `kantoor/tips.mjs:397-402`, `kantoor/vraag.mjs:109` |
 | `notitie` | Lezen van de meetingnotitie voor actiepunten | `kantoor/routes.mjs:297` |
 | `werkitem`, `werk_alias` | Lezen van een ticket in DZT Service | `kantoor/linear.mjs:210-219` |
 | `push_toestel` | Lezen en bijwerken bij een push (die nu niet gaat, zie KTM-38) | `kantoor/motor.mjs:1174-1179` |
 | `leverancier`, `leverancier_contact` | Lezen voor de lijst van leveranciers | `kantoor/leveranciers.mjs:22-25` |
 | `personal_groei.leer_boek` | Alleen titel, auteur, pijler, via en één hoofdstuk, met de RLS-sleutel van de eigenaar | `kantoor/tips.mjs:61-64`, `kantoor/tips.mjs:306-315` |
-| `kennis_item`, `learning.profiel`, `externe_bron`, `project`, `dossier_item` | Lezen voor de context van Vraag DZT van oktober | `kantoor/vraag.mjs:118-127` |
+| `kennis_item`, `learning.profiel`, `externe_bron`, `project`, `dossier_item` | Lezen voor de context van Vraag DZT van oktober (sinds 21 december 2026 bij de module Assistent en gesprek, ASS-50) | `kantoor/vraag.mjs:118-127` |
 
 ## Eenheden en vaste afspraken
 

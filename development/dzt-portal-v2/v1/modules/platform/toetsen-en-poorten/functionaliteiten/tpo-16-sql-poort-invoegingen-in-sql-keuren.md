@@ -13,7 +13,7 @@
   - Van elke `${…}` daarin wordt de uitdrukking genomen, met witruimte teruggebracht tot één spatie; ook het regelnummer wordt bewaard (`sql-poort.mjs:29`). Geneste haakjes, tekst tussen aanhalingstekens en geneste template literals worden overgeslagen bij het zoeken naar het einde (`sql-poort.mjs:36-46`).
   - Een uitdrukking die een constante is, mag altijd (zie [TPO-17](tpo-17-sql-poort-wat-een-constante-is.md)) (`sql-poort.mjs:91`).
   - De rest wordt geteld per bestand en per uitdrukking (`sql-poort.mjs:92`).
-  - Is een aantal hoger dan in `sql-poort.json` (of staat de uitdrukking er niet in), dan volgt `✗ sql-poort: nieuwe invoeging in de SQL-tekst die geen constante is:` met bestand, regels, uitdrukking, aantal en nulmeting, de aanwijzing een parameter of een constante te gebruiken. De exitcode is 1 (`sql-poort.mjs:120-128`). Anders `✓ sql-poort groen` (`sql-poort.mjs:129`).
+  - Is een aantal hoger dan in `sql-poort.json` (of staat de uitdrukking er niet in), dan volgt een kruisje (teken U+2717) en dan `sql-poort: nieuwe invoeging in de SQL-tekst die geen constante is:` met bestand, regels, uitdrukking, aantal en nulmeting, de aanwijzing een parameter of een constante te gebruiken. De exitcode is 1 (`sql-poort.mjs:120-128`). Anders een vinkje (teken U+2713) en dan `sql-poort groen` (`sql-poort.mjs:129`).
   - Een lager aantal dan de nulmeting is geen fout; de nulmeting wordt daarbij niet aangepast (`sql-poort.mjs:122`).
   - Het commentaar noemt wat buiten de poort valt: SQL die met `+=` in stukken wordt opgebouwd of uit een pijlfunctie komt (`sql-poort.mjs:9`).
   - De nulmeting op het meetpunt: 67 bestanden met samen 204 invoegingen (eigen telling van `sql-poort.json`).

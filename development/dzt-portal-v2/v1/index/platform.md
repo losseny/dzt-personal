@@ -360,4 +360,3 @@ Module: [uitrol-en-bewaking](../modules/platform/uitrol-en-bewaking/uitrol-en-be
 | [UIT-35](../modules/platform/uitrol-en-bewaking/functionaliteiten/scripts/uit-35-de-proefserver.md) | De proefserver | aan |
 | [UIT-36](../modules/platform/uitrol-en-bewaking/functionaliteiten/scripts/uit-36-opruimen-als-proefrun.md) | Opruimen als proefrun | aan |
 | [UIT-37](../modules/platform/uitrol-en-bewaking/functionaliteiten/scripts/uit-37-ai-meting-uit-het-serverlog.md) | AI-meting uit het serverlog | aan |
-| [UIT-38](../modules/platform/uitrol-en-bewaking/functionaliteiten/scripts/uit-38-beheerscripts-van-andere-modules.md) | Beheerscripts van andere modules | aan |

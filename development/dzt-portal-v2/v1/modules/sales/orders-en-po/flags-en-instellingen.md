@@ -38,6 +38,11 @@ Het orderoverzicht en de inkooptaken bij akkoord hebben geen schakelaar.
 | Inkooporder: velden | leverancier 200, offertenummer 100, opmerking 2000, afleveradres 500 | `inkooporder/inkooporder.mjs:154-164` |
 | Inkooporder: nummer | `PO-<jaar>-<NNN>`, drie tot zes cijfers in de database | `inkooporder/inkooporder.mjs:173`, `migraties/1410-inkooporder.sql:7` |
 | Inkooporder: Drive-map | submap die eindigt op `Intern DZT (nooit delen)` | `inkooporder/inkooporder.mjs:25`, `inkooporder/inkooporder.mjs:103` |
+| Inkoop uit Linear (`klanten/inkoop.mjs`, alleen voor het klantprofiel, KLA-07) | 5 minuten bewaard, na een fout pas na een minuut opnieuw, ouder dan 30 minuten niet gelezen, hooguit 5 pagina's van 100, 6 seconden per vraag, wat binnen is alleen van de laatste 60 dagen | `klanten/inkoop.mjs:14`, `klanten/inkoop.mjs:59-61`, `klanten/inkoop.mjs:72` |
+| Inkoop uit `werkitem` en `projectstap` | wat klaar is, alleen als het in de laatste 60 dagen bewoog | `klanten/inkoop.mjs:14`, `klanten/inkoop.mjs:128` |
+| Signaal van een inkoopregel | rood bij nodig-op verstreken, of bij status 3 (besteld) en 3 werkdagen of meer geen update; oranje bij nodig-op binnen 2 werkdagen; geen signaal als de regel binnen is | `klanten/inkoop.mjs:46-52` |
+
+De drie regels hierboven over de inkoop zijn op 21 december 2026 verhuisd uit [flags en instellingen van Klanten](../../klanten/klanten/flags-en-instellingen.md), omdat `klanten/inkoop.mjs` sindsdien bij deze module hoort (zie [ORD-04](functionaliteiten/overzicht/ord-04-signalen-let-op.md)). Welke bron het klantprofiel leest, hangt af van de flag `werk.schrijver`; die staat bij Klanten.
 
 ## Andere instellingen
 
@@ -49,6 +54,10 @@ Het orderoverzicht en de inkooptaken bij akkoord hebben geen schakelaar.
 | Geheimen `harvest-token`, `harvest-account` | Harvest voor de PO-ronde; zonder geen estimates | `server.mjs:1957-1958` |
 | Drive-toestemming voor de documentatiemap | Zonder geen inkooporder | `inkooporder/inkooporder.mjs:167-168` |
 | `instelling` `bedrijf` | Kantooradres en bedrijfsgegevens op de inkooporder | `inkooporder/inkooporder.mjs:125`, `inkooporder/inkooporder.mjs:94-95` |
+
+## In het geheugen van de server
+
+De lezing van de inkoop uit Linear (`leesInkoop`, alleen voor het klantprofiel, KLA-07) staat in het geheugen van het proces en is na een herstart weg (`klanten/inkoop.mjs:16-17`). Verhuisd uit [flags en instellingen van Klanten](../../klanten/klanten/flags-en-instellingen.md) op 21 december 2026.
 
 ## Op het toestel
 

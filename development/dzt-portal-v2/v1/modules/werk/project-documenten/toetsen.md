@@ -12,6 +12,8 @@
 | `werk/toets-klantoverzicht.mjs` | ja | `rustdeskLink` (`:23-24`) |
 | `urenmcp/toets.mjs` | ja | `document_koppelen`, `project_documenten` (`:530-539`), `documentatie_bijwerken` (`:567-572`) |
 
+De toets van Voortgang laadt `leesXlsx` en `maakXlsx` uit `werk/engineering.mjs` (`voortgang/toets.mjs:8`); `maakXlsx` kan daarvoor een sheet met meer tabbladen maken (`werk/engineering.mjs:248`). Tot 21 december 2026 stonden de toetsen van `werk/engineering.mjs` bij Projecten.
+
 Van de toetsbestanden zijn alleen de kopregels van de blokken en de genoemde regels gelezen.
 
 ## Wat de toetsen niet dekken, voor zover te zien

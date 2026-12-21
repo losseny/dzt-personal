@@ -9,7 +9,7 @@
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** `section.auto` op `#vandaag` (`app.js:7339`, `autoEl`, `app.js:7164-7229`; opmaak `index.html:1246` en verder).
 - **Routes, functie of taak:** `jeDag.autostand` (`jedag.js:721-773`), `autoEenvoudig` (`jedag.js:711-720`); `autoTeken`
-  (`app.js:7609-7623`); `GET /api/tegel` voor het kaartje (`app.js:7168`); `GET /api/lijst` voor de deelnemers (`app.js:7618`).
+  (`app.js:7609-7623`); `GET /api/tegel` voor het kaartje (`app.js:7168`); `GET /api/lijst` voor de deelnemers (`app.js:7618`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-65](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-65-de-gegevens-van-de-autostand.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Aankomst: de live rit voor dit doel wint, anders vertrek plus reistijd, maar niet als die al voorbij is (`jedag.js:742-746`).
   - Let-op: eerst de receptiezin uit de toegangsmail (hooguit 34 tekens) en "ID mee", dan wat niet geregeld is; hooguit twee delen

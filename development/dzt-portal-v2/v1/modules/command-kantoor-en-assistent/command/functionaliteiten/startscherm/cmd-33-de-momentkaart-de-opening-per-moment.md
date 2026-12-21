@@ -9,7 +9,7 @@
 - **Wie:** de gebruiker van het startscherm.
 - **Schermen:** de groet op `#vandaag` (`openingEl`, `app.js:7233-7308`).
 - **Routes, functie of taak:** `jeDag.opening` (`jedag.js:363-680`); het moment uit `GET /api/moment` (module vandaag-en-dag); de bronnen
-  `GET /api/dag`, `/api/reis`, `/api/denktank`, `/api/fit` per moment met een eigen houdbaarheid (`app.js:6978-6996`).
+  `GET /api/dag`, `/api/reis`, `/api/denktank`, `/api/fit` per moment met een eigen houdbaarheid (`app.js:6978-6996`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-62](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-62-de-opening-per-moment.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Code, geen model; een bron die ontbreekt laat zijn regel weg (`jedag.js:176-183`).
   - Privé (Fit, reis) blijft op dit scherm; voorlezen dan alleen met de stem van het toestel (`jedag.js:181`, `app.js:6970-6973`).

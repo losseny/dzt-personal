@@ -9,13 +9,13 @@ hoofdmap. Elke functionaliteit heeft één regel Zekerheid; wijkt een losse bewe
 
 ## Wat het is
 
-De module verbindt het portaal met assistenten. Ze bestaat uit vier delen: de assistent-API voor de app van DZT OS (`/api/assistant/v1`: sessies met demo-antwoorden, voorstellen en een briefing met echte gegevens); het scherm-kanaal, waarmee een gesprek met Claude een vast bouwblok in de open Command-app van de eigenaar zet en notities van het gesprek vastlegt; de twee MCP-koppelingen voor Claude (lokaal via stdio en op afstand via HTTP met een eigen agent-account) met hun tools; en Vraag DZT, de vraagfunctie voor het team in het zoekvenster en op het ticketscherm, eerst met regels en de eigen index en pas op een tik met AI.
+De module verbindt het portaal met assistenten. Ze bestaat uit vier delen: de assistent-API voor de app van DZT OS (`/api/assistant/v1`: sessies met demo-antwoorden, voorstellen en een briefing met echte gegevens); het scherm-kanaal, waarmee een gesprek met Claude een vast bouwblok in de open Command-app van de eigenaar zet en notities van het gesprek vastlegt; de twee MCP-koppelingen voor Claude (lokaal via stdio en op afstand via HTTP met een eigen agent-account) met hun tools; en Vraag DZT, de vraagfunctie voor het team in het zoekvenster en op het ticketscherm, eerst met regels en de eigen index en pas op een tik met AI. Daarbij hoort ook de oudere Vraag DZT van oktober op Je dag (`kantoor/vraag.mjs`), die sinds migratie 1344 uit staat.
 
 ## Afbakening en bestanden
 
-Erbij: alles in `assistent/`, `scherm/` en `vraagdzt/`, de koppelingen `mcp.mjs`, `mcp-http.mjs` en `mcp-tools.mjs`, het beheerscript `scripts/vraag.mjs` (sinds de indeling van 21 december 2026; het bedient de oudere Vraag DZT); daarbij de delen van gedeelde bestanden die deze onderdelen aansluiten of tonen.
+Erbij: alles in `assistent/`, `scherm/` en `vraagdzt/`, de koppelingen `mcp.mjs`, `mcp-http.mjs` en `mcp-tools.mjs`, het beheerscript `scripts/vraag.mjs` (sinds de indeling van 21 december 2026; het bedient de oudere Vraag DZT); de oudere Vraag DZT zelf in `kantoor/vraag.mjs` met het tekstbestand `kantoor/dzt-voor-het-team.md` (sinds het besluit van 21 december 2026, zie onder); daarbij de delen van gedeelde bestanden die deze onderdelen aansluiten of tonen.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de routes die de tools aanroepen (uren, offertes, klanten, mail, todo's, orders, notities, privé, HR, chat), de team-MCP (`urenmcp/`, module uren-mcp), de oudere Vraag DZT in `kantoor/vraag.mjs` (module kantoor-motor), het privacyfilter, de zoekfunctie, de JWT-keuring in `access.mjs` en Vraag de kennisbank in Learning.
+Niet erbij (zie [koppelingen](koppelingen.md)): de routes die de tools aanroepen (uren, offertes, klanten, mail, todo's, orders, notities, privé, HR, chat), de team-MCP (`urenmcp/`, module uren-mcp), het toetsbestand `kantoor/toets-vraag.mjs` van de oudere Vraag DZT, de woordtoets `kantoor/zoekvraag.mjs` en de modelaanroep `vraagClaudeStroom` in `kantoor/motor.mjs` (module kantoor-motor), het privacyfilter, de zoekfunctie, de JWT-keuring in `access.mjs` en Vraag de kennisbank in Learning.
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -32,21 +32,24 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de routes die de tools aanroepen
 | `vraagdzt/boom.mjs` | De keuring van een beslisboom | 60 |
 | `vraagdzt/toets.mjs` | Toets van Vraag DZT | 164 |
 | `scripts/vraag.mjs` | Beheerscript van de oudere Vraag DZT: `vraag_team` zetten en de laatste vragen lijsten | 15 |
+| `kantoor/vraag.mjs` | De oudere Vraag DZT van oktober: `GET` en `POST /api/vraag`, de context per rol, de sloten en het schaduwantwoord | 190 |
+| `kantoor/dzt-voor-het-team.md` | Tekstbestand dat de oudere Vraag DZT in de context meeneemt als de eerste regel `goedgekeurd: ja` zegt; inhoud niet overgenomen | 37 |
+| `migraties/1016-vraag.sql` | De tabel `vraag` en de beginstand van `vraag_team` | 26 |
 | `mcp.mjs` | De lokale koppeling (stdio) met eigen tools | 276 |
 | `mcp-http.mjs` | De koppeling op afstand (Streamable HTTP) | 83 |
 | `mcp-tools.mjs` | De gesprekstools en de tools die alleen lokaal bestaan | 708 |
 | `migraties/951-scherm.sql` | `gespreknotitie`, het agent-account en de rol `agent` | 25 |
 | `migraties/1344-vraagdzt.sql` | `vraagdzt_vraag`, `kennis_item.regel_aan`, de duim, de schakelaar, de zaairegels | 202 |
-| `server.mjs` | Imports, `AGENT_ROUTES` en het agent-account, `PORTAAL_PAD`, het aanmaken en doorsturen van de assistent-API, de stroom, het aansluiten van de briefing, `/api/ik` | 2411 (deel) |
-| `app.js` | Het scherm-kanaal in Command: stroom, pil, `#scherm` en `BLOK_TEKEN` | 10624 (deel) |
+| `server.mjs` | Imports, `AGENT_ROUTES` en het agent-account, `PORTAAL_PAD`, het aanmaken en doorsturen van de assistent-API, de stroom, het aansluiten van de briefing, `/api/ik`; de oudere Vraag DZT aanmaken en aanbieden (`:122`, `:643-646`, `:1020`) en zonder bon (`:1116`) | 2411 (deel) |
+| `app.js` | Het scherm-kanaal in Command: stroom, pil, `#scherm` en `BLOK_TEKEN`; de oudere Vraag DZT op Je dag en Team (`:1315`, `:1418-1430`, `:1518`, `:1577-1583`) en niet op het toestel (`:5092`) | 10624 (deel) |
 | `dzt-schil.js` | Vraag DZT in het zoekvenster | 1428 (deel) |
 | `werk/scherm.js` | Wat we al weten, de speler en de duim op het ticketscherm | 5067 (deel) |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:16-17`, `server.mjs:83`, `server.mjs:151`, `server.mjs:267`, `server.mjs:328`, `server.mjs:367-393`, `server.mjs:410-424`, `server.mjs:488-495`, `server.mjs:638`, `server.mjs:655`, `server.mjs:1054`, `server.mjs:1316`, `server.mjs:1541-1542`, `server.mjs:1590-1591`, `server.mjs:1665-1670`, `server.mjs:1751-1752`, `server.mjs:1768`; `app.js:368`, `app.js:3124`, `app.js:3915-4077`, `app.js:6492`; `dzt-schil.js:714-717`, `dzt-schil.js:1133-1251`; `werk/scherm.js:1046`, `werk/scherm.js:1266-1305`.
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:16-17`, `server.mjs:83`, `server.mjs:151`, `server.mjs:267`, `server.mjs:328`, `server.mjs:367-393`, `server.mjs:410-424`, `server.mjs:488-495`, `server.mjs:638`, `server.mjs:655`, `server.mjs:1054`, `server.mjs:1316`, `server.mjs:1541-1542`, `server.mjs:1590-1591`, `server.mjs:1665-1670`, `server.mjs:1751-1752`, `server.mjs:1768`, `server.mjs:122`, `server.mjs:643-646`, `server.mjs:1020`, `server.mjs:1116`; `app.js:368`, `app.js:1315`, `app.js:1418-1430`, `app.js:1518`, `app.js:1577-1583`, `app.js:5092`, `app.js:3124`, `app.js:3915-4077`, `app.js:6492`; `dzt-schil.js:714-717`, `dzt-schil.js:1133-1251`; `werk/scherm.js:1046`, `werk/scherm.js:1266-1305`.
 
-Gelezen, helemaal: `assistent/api.mjs`, `assistent/briefing.mjs`, `scherm/kern.mjs`, `scherm/routes.mjs`, `vraagdzt/vraag.mjs`, `vraagdzt/boom.mjs`, `mcp.mjs`, `mcp-http.mjs`, `mcp-tools.mjs`, `migraties/951-scherm.sql`, `migraties/1344-vraagdzt.sql`, `docs/dzt-os-api-status.md`, `scripts/vraag.mjs`, `migraties/1016-vraag.sql`.
+Gelezen, helemaal: `assistent/api.mjs`, `assistent/briefing.mjs`, `scherm/kern.mjs`, `scherm/routes.mjs`, `vraagdzt/vraag.mjs`, `vraagdzt/boom.mjs`, `mcp.mjs`, `mcp-http.mjs`, `mcp-tools.mjs`, `migraties/951-scherm.sql`, `migraties/1344-vraagdzt.sql`, `docs/dzt-os-api-status.md`, `scripts/vraag.mjs`, `migraties/1016-vraag.sql`; `kantoor/vraag.mjs` en `kantoor/dzt-voor-het-team.md` (21 december 2026, voor ASS-50).
 
-Gelezen, deels: `server.mjs` (16-17, 267, 328, 365-395, 488-500, 636-660, 1050-1056, 1310-1318, 1538-1545, 1586-1593, 1655-1672, 1751-1768 en wat zoeken op de namen van deze module opleverde); `app.js` (3910-4100, 6488-6493, 3124, 368); `dzt-schil.js` (714-717, 1130-1251); `werk/scherm.js` (1262-1320); `assistent/demo-fixtures.json` (rollen, trefwoorden en klassen); de toetsbestanden (koppen van de blokken, `scherm/toets.mjs:301-353`, `vraagdzt/toets.mjs:95-160`); `voorstel-toets.mjs` (130-160); `CLAUDE.md` (189-192, 1700-1720, 1937-1966, 3895-3900); `zoek/zoek.mjs` (170-179); `hulp.mjs` (10-15); `learning/kennis.mjs` (16, 169, 209, 233); `package.json` (scripts); `kantoor/vraag.mjs` (1-40, 100-175, voor ASS-49); `kantoor/toets-vraag.mjs` (61-65); `db.mjs` (1-40).
+Gelezen, deels: `server.mjs` (16-17, 267, 328, 365-395, 488-500, 636-660, 1050-1056, 1310-1318, 1538-1545, 1586-1593, 1655-1672, 1751-1768 en wat zoeken op de namen van deze module opleverde); `app.js` (3910-4100, 6488-6493, 3124, 368); `dzt-schil.js` (714-717, 1130-1251); `werk/scherm.js` (1262-1320); `assistent/demo-fixtures.json` (rollen, trefwoorden en klassen); de toetsbestanden (koppen van de blokken, `scherm/toets.mjs:301-353`, `vraagdzt/toets.mjs:95-160`); `voorstel-toets.mjs` (130-160); `CLAUDE.md` (189-192, 1700-1720, 1937-1966, 3895-3900); `zoek/zoek.mjs` (170-179); `hulp.mjs` (10-15); `learning/kennis.mjs` (16, 169, 209, 233); `package.json` (scripts); `kantoor/toets-vraag.mjs` (1-15, 55-70); `kantoor/motor.mjs` (81-106); `fit/routes.mjs` (17); `learning/route.mjs` (24); `app.js` (1305-1318, 1410-1430, 1499-1520, 1577-1583, 5088-5094) en `server.mjs` (640-646, 1020, 1116) voor ASS-50; `db.mjs` (1-40).
 
 Niet gelezen: zie [open vragen](open-vragen.md), onderdeel Niet onderzocht.
 
@@ -70,11 +73,13 @@ De rol per recht komt uit de migraties en de code. Welke rechten een rol in prod
 | Alleen de eigenaar | De open vragen van collega's lezen; de schakelaar `vraagdzt` zetten (commando met de databaserol van de eigenaar) | `vraagdzt/vraag.mjs:172-173`, `vraagdzt/vraag.mjs:235-242` |
 | Wie de vraag stelde | De vraag naar de assistent sturen; een duim geven | `vraagdzt/vraag.mjs:133`, `vraagdzt/vraag.mjs:156-157` |
 | Wie `npm run vraag` op de pc draait (databaserol van de eigenaar, geen eigen controle op de persoon) | `vraag_team` van de oudere Vraag DZT zetten en de laatste vragen lijsten (ASS-49) | `scripts/vraag.mjs:7`, `db.mjs:20` |
+| Iedere gebruiker behalve het agent-account | De oudere Vraag DZT: `GET` en `POST /api/vraag`, alleen als `vraag_team` op `schaduw` of `aan` staat (staat sinds 1344 op `uit`) (ASS-50) | `kantoor/vraag.mjs:110`, `migraties/1344-vraagdzt.sql:35` |
+| `cc.eigenaar` en het e-mailadres van de eigenaar | De oudere Vraag DZT: met `?alle=1` de laatste vijftig vragen van iedereen (ASS-50) | `kantoor/vraag.mjs:153-157`, `fit/routes.mjs:17` |
 | De rol stagiair op `app.` | Vragen, de vraag aan de assistent, de duim en een boom openen; een ticketkaart en Wat we al weten alleen voor het eigen ticket | `server.mjs:328`, `vraagdzt/vraag.mjs:80`, `vraagdzt/vraag.mjs:206` |
 
 ## Functionaliteiten
 
-49 functionaliteiten, in vijf groepen. Eén bestand per functionaliteit.
+50 functionaliteiten, in vijf groepen. Eén bestand per functionaliteit.
 
 ### DZT OS: de assistent-API (`functionaliteiten/dzt-os/`)
 
@@ -149,6 +154,7 @@ De rol per recht komt uit de migraties en de code. Welke rechten een rol in prod
 | ASS-47 | Een beslisboom openen en aflopen | instelling `vraagdzt` | [ass-47-een-beslisboom-openen-en-aflopen.md](functionaliteiten/vraag-dzt/ass-47-een-beslisboom-openen-en-aflopen.md) |
 | ASS-48 | Wat we al weten bij een ticket | instelling `vraagdzt` | [ass-48-wat-we-al-weten-bij-een-ticket.md](functionaliteiten/vraag-dzt/ass-48-wat-we-al-weten-bij-een-ticket.md) |
 | ASS-49 | Vraag DZT van oktober zetten en de laatste vragen lijsten (beheerscript `scripts/vraag.mjs`) | commando `npm run vraag`; `vraag_team` op `uit` na migratie 1344 | [ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md](functionaliteiten/vraag-dzt/ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md) |
+| ASS-50 | Vraag DZT voor het team (versie van oktober) | uit: `vraag_team` op `uit` sinds migratie 1344 | [ass-50-vraag-dzt-voor-het-team-van-oktober.md](functionaliteiten/vraag-dzt/ass-50-vraag-dzt-voor-het-team-van-oktober.md) |
 
 ## Routes van deze module
 
@@ -175,6 +181,7 @@ De rol per recht komt uit de migraties en de code. Welke rechten een rol in prod
 | `GET /api/vraagdztboom` | ASS-47 |
 | `GET /api/werk/:id/weten` | ASS-48 |
 | geen route: het commando `npm run vraag` | ASS-49 |
+| `GET /api/vraag`, `POST /api/vraag` | ASS-50 |
 
 ## De andere bestanden van deze module
 
@@ -194,7 +201,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 
@@ -203,3 +210,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | `scripts/vraag.mjs` | `uitrol-en-bewaking` | 0 | 1 |
 
 Beschreven op 21 december 2026 in ASS-49.
+
+**Later erbij gekomen (21 december 2026):** besluit Losseny, 21 december 2026 (*"alles klopt"* op het advies van Claude). `kantoor/vraag.mjs` en `kantoor/dzt-voor-het-team.md` kwamen van de module kantoor-motor. Het is de oudere Vraag DZT van oktober; de nieuwe in `vraagdzt/` vervangt hem sinds migratie 1344 (`migraties/1344-vraagdzt.sql:8`, `migraties/1344-vraagdzt.sql:35`) en het beheerscript `scripts/vraag.mjs` (ASS-49) bedient hem. Zo staan de oude en de nieuwe Vraag DZT bij elkaar. Beide bestanden zijn op 21 december 2026 helemaal gelezen en beschreven in [ASS-50](functionaliteiten/vraag-dzt/ass-50-vraag-dzt-voor-het-team-van-oktober.md). De oude beschrijving in kantoor-motor (KTM-46) is weggehaald; daar staat alleen nog een verwijzing (besluit Losseny, 21 december 2026). De tabel onder Afbakening en bestanden, Wie mag wat, de lijst van functionaliteiten, de routes en de onderwerpbestanden zijn hierop aangepast. Het toetsbestand `kantoor/toets-vraag.mjs` blijft bij kantoor-motor.

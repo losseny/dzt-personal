@@ -9,7 +9,7 @@
 - **Wie:** de eigenaar.
 - **Schermen:** het gesprek op `#vandaag` (`praatBlok`, module assistent-en-gesprek).
 - **Routes, functie of taak:** `zaakVan`, `nietNu` (`jedag.js:165-169`); gebruikt in `praatBlok` (`app.js:6683-6688`); `urgent` op het
-  startscherm (`app.js:7601-7605`).
+  startscherm (`app.js:7601-7605`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-61](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-61-voorstellen-uit-open-voor-het-startscherm.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:** de zaak is `over`, anders het gesprek van een conceptvoorstel, anders de rij (`jedag.js:168`); bij een strikt moment alleen
   wat echt urgent is (`app.js:7600-7604`).
 - **Gegevens:** geen.

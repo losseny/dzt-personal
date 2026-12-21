@@ -46,6 +46,16 @@ De migratie 511 zet bij de oude losse pushflags (`cc.push.dagbriefing`, `cc.push
 | Deelnemers | hooguit 40 | `dag/lijst.mjs:19` |
 | Denktank | open 7, rust 28, klaar 365, week 6 dagen, verzoek vanaf 20 uur, 1500 tekens | `dag/denktank.mjs:22` |
 | Meeting-voorbereiding | 06:00-17:00 | `server.mjs:2318-2319` |
+| Voorstellen per moment (`jedag.js`) | `MAX` per moment, anders 3 | `jedag.js:185`, `jedag.js:666` |
+| Misschien vergeten (`jedag.js`) | 3 in beeld, de rest onder "en N meer" | `jedag.js:52-53` |
+| Verversen onderweg (`jedag.js`) | rit 1 of 2 minuten; afstand 1 minuut; naar huis 1 of 5 minuten; 5 s speling | `jedag.js:787-792` |
+| Marge voor parkeren en aanmelden (`jedag.js`) | 15 minuten als de server geen marge geeft | `jedag.js:261` |
+| Krap of botst (`jedag.js`) | minder dan 15 minuten | `jedag.js:262-263` |
+| Meeting vooraf en na afloop (`jedag.js`) | 10 minuten vooraf; tot 2 uur na afloop | `jedag.js:332`, `jedag.js:338` |
+| File tonen (`jedag.js`) | vanaf 5 minuten (vertrek, onderweg), vanaf 3 minuten (naar huis) | `jedag.js:208`, `jedag.js:244`, `jedag.js:467` |
+| Let-op in de autostand (`jedag.js`) | receptiezin hooguit 34 tekens; hooguit twee delen | `jedag.js:755`, `jedag.js:770` |
+| Vaste balk (`jedag.js`) | hooguit vier knoppen | `jedag.js:673-676` |
+| Herkennen van spraak (`jedag.js`) | exact vanaf 3 tekens; afstand 1 vanaf 8 (één woord) of 6 (twee tot vier woorden) | `jedag.js:827`, `jedag.js:834` |
 
 ## Instellingen en omgeving
 

@@ -11,7 +11,7 @@
 - **Schermen:** `#vandaag` (`toonHome`, `app.js:7309-7633`); het blad opent de lijst van Open (`toonOpen`, module vandaag-en-dag,
   `app.js:7336`).
 - **Routes, functie of taak:** `GET /api/open` en `GET /api/moment` (`app.js:7583`); per moment `GET /api/dag`, `/api/reis`,
-  `/api/denktank`, `/api/fit` (`HOME_BRON`, `app.js:6978-6996`).
+  `/api/denktank`, `/api/fit` (`HOME_BRON`, `app.js:6978-6996`). De functies in `jedag.js` horen sinds het besluit van Losseny van 21 december 2026 bij de module vandaag-en-dag; daar staan ze beschreven in [VND-61](../../../vandaag-en-dag/functionaliteiten/jedag/vnd-61-voorstellen-uit-open-voor-het-startscherm.md). Deze functionaliteit beschrijft wat Command ermee doet.
 - **Regels:**
   - Eerst uit de lokale kopie van `/api/open`, alleen groet en chips, alleen als die van vandaag is en alles gelezen; de kaarten pas na de
     verse lezing (`app.js:7628-7632`).

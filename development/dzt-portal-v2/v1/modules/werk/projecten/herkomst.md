@@ -25,7 +25,6 @@ Citaten alleen zoals ze in de bron staan. Plannen in `plannen/` waar de code naa
 | 10 november 2026 | Dennie | besluit | Fase A: de projectstap is de enige projecttaak; "Ja, start fase A" | `migraties/1151-projectstap-enige-taak.sql:1-4` |
 | 13 november 2026 | Dennie | besluit | Feedback op projecttaken (wacht-tekst, tags, eigen nummer): "alle volgens advies" | `migraties/1164-projectstap-nummer-wacht-tags.sql:1-3` |
 | 13 november 2026 | Edwin, Dennie | gevraagd, besluit | "Lijst van afspraken" (melding 16); Dennie: "klantennotities is prima. Mijn privé-notities niet" | `werk/projecten.mjs:423-424` |
-| 15 november 2026 | Dennie | besluit | Service zonder Linear afmaken, met Vraag update en de overdracht: "Rond de uitfasering van Linear voor DZT Service zelfstandig af"; de schakelaar van de overdracht aan op zijn opdracht | `migraties/1168-service-los.sql:1-2`, `migraties/1168-service-los.sql:68`; `werk/overleg.mjs:2` |
 | 16 november 2026 | Dennie | besluit | Projecttaken van buiten inlezen met bron en `extern_id` en een eigenaar zonder account ("Taken per project wil ik voortaan in de Command Center hebben ...") | `migraties/1175-projecttaak-extern.sql:1-3` |
 | 17 november 2026 | Edwin, Dennie | gezegd, besluit | Wacht op taken: Edwin "Het is geen 'blokkade' maar een stap in een workflow"; Dennie "Ja alleen voor projectleiders en mij"; vanzelf verder op Edwins vraag | `werk/projecten.mjs:185-186`, `werk/projecten.mjs:201-202` |
 | 17 november 2026 | Dennie | besluit | Verwijderen alleen de eigenaar: "alles verwijderen ... kan niemand anders dan ik" | `werk/projecten.mjs:933`; `werk/projecten.mjs:636` |
@@ -45,3 +44,5 @@ Citaten alleen zoals ze in de bron staan. Plannen in `plannen/` waar de code naa
 | 15 december 2026 | Dennie | besluit | De vorm van vijf weken: "ok doe maar, maar subtiel" | `werk/projectauto.mjs:207` |
 | 18 december 2026 | `[onbekend]` | waarneming | Uren op een taak (melding 36) | `werk/projecten.mjs:969` |
 | 20 december 2026 | `[onbekend]` | regel | De notitieronde wordt door de route gewekt; de tik ging van 15 s naar 2 minuten | `werk/projectnotitie.mjs:145`; `server.mjs:2298-2299` |
+
+**Verplaatst (21 december 2026):** de regel van 15 november 2026 over Vraag update en de overdracht (Dennie, besluit: *"Rond de uitfasering van Linear voor DZT Service zelfstandig af"*; de schakelaar van de overdracht aan op zijn opdracht; `migraties/1168-service-los.sql:1-2`, `migraties/1168-service-los.sql:68`, `werk/overleg.mjs:2`) hoort met `werk/overleg.mjs` sinds het besluit van Losseny van 21 december 2026 bij Service; zie [herkomst van Service](../service/herkomst.md).

@@ -13,7 +13,7 @@ De module heeft twee delen. **Marketing** (`/marketing`) is de contentagenda voo
 
 ## Afbakening en bestanden
 
-Erbij: alles in `marketing/` en `content/`; de rol `marketing` en het tweede slot daarvan; de achtergrondtaak `content`; het commando `scripts/marketing.mjs` dat alleen de import start (het bestand hoort volgens [indeling.md](../../../aanpak/indeling.md) bij `uitrol-en-bewaking`).
+Erbij: alles in `marketing/` en `content/`; de rol `marketing` en het tweede slot daarvan; de achtergrondtaak `content`; het commando `scripts/marketing.mjs` dat alleen de import start.
 
 Niet erbij (zie [koppelingen](koppelingen.md)): de inbox, het sectiedashboard (`sectie/`), Feedback (`kantoor/feedback.mjs`), de Drive-koppeling (`drive.mjs`), de Notion-client (`mail/notion-todo.mjs`), de servicewerker en de lijst van modules van Command (`sw.js`, `app.js`, module `command`), het menu van de schil (`dzt-schil.js`), het beheer van accounts en de sales- en outboundkant in `CLAUDE.md:806` (Sales en marketing: outbound).
 
@@ -122,7 +122,7 @@ De ingangen voor het vervolgonderzoek staan onderaan elk bestand van een functio
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Erbij gekomen:**
 

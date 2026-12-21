@@ -27,7 +27,7 @@
 | Module | Wat | Vindplaats |
 |---|---|---|
 | `chat-en-teambord` | `leesTeamVandaag`, `standVan`, `buitenWerktijd`, `maandagVan`, `zakelijkeAfspraken` | `teambord/routes.mjs:18-20` |
-| `kantoor-motor` (Vraag DZT) | `jedag.voor` voor de context van een vraag | `kantoor/vraag.mjs:115`, `server.mjs:646` |
+| `assistent-en-gesprek` (Vraag DZT van oktober, `kantoor/vraag.mjs`; tot 21 december 2026 bij kantoor-motor) | `jedag.voor` voor de context van een vraag | `kantoor/vraag.mjs:115`, `server.mjs:646` |
 | `hr-en-offboarding` | `seizoenStand`, `kwartaalVan` | `hr/cijfers.mjs:9`, `hr/cijfers.mjs:60` |
 | `marketing-en-content` | `fotoSoort` | `marketing/routes.mjs:15`, `marketing/routes.mjs:143` |
 | `uren` | `seizoenPushStand` in `GET /api/urenpush` | `urenapp/routes.mjs:20`, `urenapp/routes.mjs:434` |

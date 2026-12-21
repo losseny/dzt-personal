@@ -115,7 +115,7 @@ Module: [mail-kern](../modules/mail-en-communicatie/mail-kern/mail-kern.md).
 | [MLK-51](../modules/mail-en-communicatie/mail-kern/functionaliteiten/doorgegeven/mlk-51-werk-project-bij-projectvoorstel-in-de-facade.md) | Werk project bij (projectvoorstel) in de facade | aan voor de routes |
 | [MLK-52](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-52-de-tweede-gmail-koppeling-concepten-per-persoon.md) | De tweede Gmail-koppeling: concepten per persoon | aan zodra iemand zijn Gmail koppelde via de agendakoppeling |
 | [MLK-53](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-53-de-handtekening-uit-gmail.md) | De handtekening uit Gmail | aan, niet als `UREN_PG` gezet is |
-| [MLK-54](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-54-een-dag-uit-een-zin-lezen-gedeelde-hulp.md) | Een dag uit een zin lezen (gedeelde hulp) | aan als bibliotheek |
+| [MLK-54](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-54-een-dag-uit-een-zin-lezen-gedeelde-hulp.md) | Datumhulp uit het Command Center (gedeelde hulp) | aan als bibliotheek |
 | [MLK-55](../modules/mail-en-communicatie/mail-kern/functionaliteiten/mailboxen-en-gmail/mlk-55-oude-berichten-eenmalig-tekst-en-bijlagen-herstellen.md) | Oude berichten eenmalig tekst en bijlagen herstellen | aan, alleen als iemand het script draait |
 
 ## mail-naar-werk
@@ -157,9 +157,6 @@ Module: [mail-naar-werk](../modules/mail-en-communicatie/mail-naar-werk/mail-naa
 | [MLN-31](../modules/mail-en-communicatie/mail-naar-werk/functionaliteiten/mailacties-en-todos/mln-31-een-todo-maken-of-heropenen.md) | Een losse todo, een todo uit het gesprek of heropenen | aan |
 | [MLN-32](../modules/mail-en-communicatie/mail-naar-werk/functionaliteiten/mailacties-en-todos/mln-32-kleine-to-dos-in-postgresql-of-notion.md) | Kleine to-do's in PostgreSQL of Notion | achter de flag `todo |
 | [MLN-33](../modules/mail-en-communicatie/mail-naar-werk/functionaliteiten/mailacties-en-todos/mln-33-de-import-en-de-overstap-van-to-dos.md) | De import en de overstap van to-do's | aan als opdrachtregel |
-| [MLN-34](../modules/mail-en-communicatie/mail-naar-werk/functionaliteiten/offertewijziging/mln-34-een-offertewijziging-herkennen.md) | Een offertewijziging herkennen | achter het beleid `offertewijziging`, beginwaarde `schaduw` |
-| [MLN-35](../modules/mail-en-communicatie/mail-naar-werk/functionaliteiten/offertewijziging/mln-35-de-twee-concepten-voorstellen-met-de-woordtoets.md) | De twee concepten voorstellen, met de woordtoets op de eindklant | onderdeel van de uitvoering |
-| [MLN-36](../modules/mail-en-communicatie/mail-naar-werk/functionaliteiten/offertewijziging/mln-36-de-offertewijziging-uitvoeren-en-melden.md) | De offertewijziging uitvoeren en melden | achter het beleid van de actie in de uitvoerder |
 
 ## mail-weging-en-concepten
 
@@ -213,3 +210,6 @@ Module: [mail-weging-en-concepten](../modules/mail-en-communicatie/mail-weging-e
 | [MLW-44](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/schermen/mlw-44-concepten-en-opstellen-in-command.md) | Concepten en het opstelscherm in Command | doorgestuurd |
 | [MLW-45](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/schermen/mlw-45-concepten-in-het-portaal.md) | Concepten in het portaal | aan voor wie `ik |
 | [MLW-46](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/acties/mlw-46-de-dag-uit-een-zin-lezen.md) | De dag uit een zin lezen (agenda-item van een collega) | aan als bibliotheek |
+| [MLW-47](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/offertewijziging/mlw-47-een-offertewijziging-herkennen.md) | Een offertewijziging herkennen | achter het beleid `offertewijziging`, beginwaarde `schaduw` |
+| [MLW-48](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/offertewijziging/mlw-48-de-twee-concepten-voorstellen-met-de-woordtoets.md) | De twee concepten voorstellen, met de woordtoets op de eindklant | onderdeel van de uitvoering |
+| [MLW-49](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/offertewijziging/mlw-49-de-offertewijziging-uitvoeren-en-melden.md) | De offertewijziging uitvoeren en melden | alleen als het beleid `offertewijziging` op `aan` staat |

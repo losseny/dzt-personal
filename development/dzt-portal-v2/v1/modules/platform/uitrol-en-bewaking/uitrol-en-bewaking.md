@@ -15,7 +15,7 @@ De module Uitrol en bewaking is alles wat het portaal laat draaien en in de gate
 
 Erbij: het slot op productie; eenmalig inrichten (`setup.mjs`); stoppen en starten (`herstart.mjs`); het serverlog per dag; de laatste goede commit; de uitrol-controle, uitrollen, bijwerken, terugrollen en een migratie terugdraaien (`uitrol.mjs`); de back-up op vaste momenten en op verzoek, de eigen dumps van de privéschema's, de kopie naar Drive, het codepakket, de lichte factuurback-up, ontsleutelen en de bewaking van de GitHub-push (`backup.mjs`); de herstelproef; de wachter met al zijn onderdelen; de externe controle vanaf GitHub; de map `voordeur/` en de tweede luisteraar in `server.mjs`; uit `scripts/` de geplande taken, de proefserver, opruimen en de AI-meting.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de server zelf, zijn hosts en zijn nette afsluiting (module server); `db.mjs` en de migraties (module datamodel); `geheimen.mjs`, `drive.mjs` en `sleutel-backup.mjs` (module geheimen-en-koppelingen); het register van achtergrondtaken (module achtergrond-en-ai); de toetsketen en de toetsdatabase (module toetsen-en-poorten); de 43 scripts in `scripts/` die bij andere modules horen (alleen als groep beschreven in [UIT-38](functionaliteiten/scripts/uit-38-beheerscripts-van-andere-modules.md)).
+Niet erbij (zie [koppelingen](koppelingen.md)): de server zelf, zijn hosts en zijn nette afsluiting (module server); `db.mjs` en de migraties (module datamodel); `geheimen.mjs`, `drive.mjs` en `sleutel-backup.mjs` (module geheimen-en-koppelingen); het register van achtergrondtaken (module achtergrond-en-ai); de toetsketen en de toetsdatabase (module toetsen-en-poorten); de 43 scripts in `scripts/` die sinds het besluit van Losseny van 21 december 2026 elk bij hun eigen module horen (welke module en welke functionaliteit: [UIT-38](functionaliteiten/scripts/uit-38-beheerscripts-van-andere-modules.md)).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -30,7 +30,6 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de server zelf, zijn hosts en zi
 | `scripts/proef.mjs` | De proefserver op een wegwerpdatabase | 973 |
 | `scripts/opruimen.mjs` | Opruimen als proefrun (toont alleen) | 79 |
 | `scripts/ai-meting.mjs` | AI-meting uit het serverlog | 42 |
-| `scripts/` (de overige 43 bestanden) | Beheerscripts van andere modules | zie UIT-38 |
 | `voordeur/inrichten.sh` | Een Linux-server inrichten als voordeur | 51 |
 | `voordeur/Caddyfile` | De configuratie van Caddy | 29 |
 | `voordeur/wg-voordeur.conf.voorbeeld`, `voordeur/wg-dzt-uren.conf.voorbeeld` | Voorbeelden voor WireGuard | 10 en 11 |
@@ -54,7 +53,7 @@ Gelezen, helemaal: `productieslot.mjs`, `setup.mjs`, `herstart.mjs`, `uitrol.mjs
 
 Gelezen, deels: `backup.mjs` (1-300 in de tweede poging; de zelftoets 301-375 in de eerste); `wachter.mjs` (1-160 en 300-476 in de tweede poging; de mailtekst 161-299 in de eerste); `server.mjs` (686-696, 1261-1264, 1303-1308, 1694-1707, 1742-1743, 1765-1771, 1777-1779, 1793-1805, 2261-2262, 2399-2409 en de regels die zoeken op `backup`, `health`, `voordeur`, `herstart` en `productieslot` oplevert); `app.js` (3132, 3193-3201, 3308-3309); `db.mjs` (64-83 en in de eerste poging 17-26, 43, 56-61, 85-95); `package.json` (7-19, 26-28, 38-42); `scripts/proef.mjs` (1-175 en 288-357 in de eerste poging; 28-41 opnieuw in de tweede); `CLAUDE.md` (74, 78-88, 98-130, 171-186, 217, 3371-3405); `docs/handboek/uitrollen.md` (11, 116, 146, 195, 200); `voordeur/LEESMIJ.md` (20-26 opnieuw in de tweede poging); de toetsbestanden op de koppen van hun blokken.
 
-Niet gelezen: `drive.mjs`, `geheimen.mjs`, `klantportaal/smtp.mjs`, `mail/gmail/crypto.mjs`, `toetsdb.mjs`, `kantoor/feedback-werk.mjs`, `codex/publicatie.mjs` (buiten de afbakening, alleen als koppeling genoemd); 41 van de 43 scripts van andere modules in `scripts/` (alleen de kopregel); `scripts/proef.mjs` 176-287 en vanaf 358 (alleen doorzocht); `docs/handboek/storingsdraaiboek.md` (alleen op trefwoorden); de plannen in `plannen/` waar de code naar verwijst (die staan niet in de repo). Zie ook [open vragen](open-vragen.md).
+Niet gelezen: `drive.mjs`, `geheimen.mjs`, `klantportaal/smtp.mjs`, `mail/gmail/crypto.mjs`, `toetsdb.mjs`, `kantoor/feedback-werk.mjs`, `codex/publicatie.mjs` (buiten de afbakening, alleen als koppeling genoemd); 41 van de 43 scripts van andere modules in `scripts/` (alleen de kopregel; ze horen sinds 21 december 2026 bij hun eigen module en zijn daar beschreven, zie UIT-38); `scripts/proef.mjs` 176-287 en vanaf 358 (alleen doorzocht); `docs/handboek/storingsdraaiboek.md` (alleen op trefwoorden); de plannen in `plannen/` waar de code naar verwijst (die staan niet in de repo). Zie ook [open vragen](open-vragen.md).
 
 `offline-en-toestellen.md` ontbreekt: de module heeft geen scherm op een toestel, geen wachtrij en geen kopie op het toestel.
 
@@ -76,7 +75,8 @@ De module kent geen rechten uit `rol_permissie`. Wie iets mag, hangt af van de p
 | De geplande taak `DZT Uren Wachter` | `node wachter.mjs` draaien elke 5 minuten; mag de taak `DZT Uren` en de taak `Ketting Tunnel` starten en stoppen, `herstart.mjs` los starten en programma's uit de lijst `SLUITEN` sluiten | `scripts/taak-uren.ps1:49-54`, `wachter.mjs:369-381`, `wachter.mjs:402` |
 | De voordeur (het adres `config.voordeur.van`) | Verzoeken voor de host van het klantportaal doorgeven aan de tweede luisteraar; elk ander adres of elke andere host krijgt 404 | `server.mjs:1796-1800` |
 | De ontvanger van de wachtermail | Een vast adres in de code (namen niet overgenomen) | `wachter.mjs:41`, `wachter.mjs:358` |
-| De scripts in `scripts/` van andere modules | 32 openen de database met de eigenaar-rol; geen ervan roept het slot aan | UIT-38; `scripts/kantoor.mjs:37` |
+
+De 43 scripts in `scripts/` die sinds 21 december 2026 bij andere modules horen, staan niet meer in deze tabel (zie [UIT-38](functionaliteiten/scripts/uit-38-beheerscripts-van-andere-modules.md)). Wat over hun toegang tot de database is gezien, staat bij knelpunt 25 in [knelpunten](knelpunten.md).
 
 ## Functionaliteiten
 
@@ -132,7 +132,7 @@ De stand in productie van alles wat van een geplande taak, een bestand op de ser
 | UIT-35 | De proefserver | aan | [uit-35](functionaliteiten/scripts/uit-35-de-proefserver.md) |
 | UIT-36 | Opruimen als proefrun | aan (toont alleen) | [uit-36](functionaliteiten/scripts/uit-36-opruimen-als-proefrun.md) |
 | UIT-37 | AI-meting uit het serverlog | aan | [uit-37](functionaliteiten/scripts/uit-37-ai-meting-uit-het-serverlog.md) |
-| UIT-38 | Beheerscripts van andere modules | aan; alleen als groep beschreven | [uit-38](functionaliteiten/scripts/uit-38-beheerscripts-van-andere-modules.md) |
+| UIT-38 | Beheerscripts van andere modules | verplaatst naar functionaliteiten in 28 modules (tabel in UIT-38) | [uit-38](functionaliteiten/scripts/uit-38-beheerscripts-van-andere-modules.md) |
 
 ## De andere bestanden van deze module
 
@@ -151,7 +151,7 @@ De stand in productie van alles wat van een geplande taak, een bestand op de ser
 
 ## Wijziging in de indeling (21 december 2026)
 
-Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast; de beschrijvingen in deze module zijn daarbij niet herschreven. De tabel onder Afbakening en bestanden hierboven toont nog de toewijzing van het moment van schrijven. De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
+Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 verplaatsingen door"*). De toewijzing in `scripts/indeling.py` is aangepast. De tabel onder Afbakening en bestanden hierboven is op 21 december 2026 bijgewerkt naar de nieuwe toewijzing. De oude groepsbeschrijving in UIT-38 is weggehaald; UIT-38 is nu een verwijzing met per script de module en de functionaliteit (besluit Losseny, 21 december 2026: *"alles klopt"*). De kolom met aantallen telt de bestanden in `functionaliteiten/` die het bestand noemen.
 
 **Weggegaan:**
 

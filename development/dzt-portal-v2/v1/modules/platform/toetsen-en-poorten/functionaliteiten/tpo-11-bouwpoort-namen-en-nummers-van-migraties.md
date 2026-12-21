@@ -12,7 +12,7 @@
   - Het nummer is het getal aan het begin van de naam. Komt een nummer twee keer voor, dan is dat een fout met beide namen (`bouwpoort.mjs:23-25`).
   - Een bestand in `migraties/terug/` zonder migratie met precies dezelfde naam is een fout (`bouwpoort.mjs:27`).
   - Het script leest alleen bestanden in `migraties/`, geen mappen (`bouwpoort.mjs:62`). Daarnaast leest het alle namen in `migraties/terug/` (`bouwpoort.mjs:63`).
-  - Bij een of meer fouten: `✗ bouwpoort:` met de lijst en exitcode 1; anders `✓ bouwpoort groen` (`bouwpoort.mjs:85-86`).
+  - Bij een of meer fouten: een kruisje (teken U+2717) en dan `bouwpoort:` met de lijst en exitcode 1; anders een vinkje (teken U+2713) en dan `bouwpoort groen` (`bouwpoort.mjs:85-86`).
 - **Gegevens:** leest de map `migraties/` en `migraties/terug/`.
 - **Toets:** de zelftoets in het bestand (`bouwpoort.mjs:49-54`), zie [TPO-19](tpo-19-zelftoets-van-de-poorten.md).
 - **Zekerheid:** `[gecontroleerd]`.
