@@ -42,8 +42,8 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 | Het doel van v2: waarom, wat en voor wie | eerste antwoorden van Losseny, nog niet uitgewerkt | [doel.md](doel.md) |
 | De knelpunten van v1: 997 uit de ontleding, met een indeling in thema's | overzicht, geen oplossingen | [knelpunten-v1/knelpunten-v1.md](knelpunten-v1/knelpunten-v1.md) |
 | Een assistent in het portaal (mail, tickets, meelezen, alles beantwoorden) | opzet met drie agents; twee besluiten (21 december 2026) | [assistent.md](assistent.md) |
-| Inloggen in v2 (Auth0 of zelf hosten) | overweging met een advies; niet besloten | [inloggen.md](inloggen.md) |
-| Het portaal in drie delen (algemeen, Mijn DZT, ontwikkeling) | Losseny neigt naar drie delen; samenhang niet besloten | [drie-portalen.md](drie-portalen.md) |
+| Inloggen in v2 (Auth0 of zelf hosten) | uitgesteld tot na het voorstel over on-prem | [inloggen.md](inloggen.md) |
+| Het portaal in drie delen (algemeen, Mijn DZT, ontwikkeling) | besloten: drie portalen op één systeem (21 december 2026) | [drie-portalen.md](drie-portalen.md) |
 | De chat op het niveau van Discord | wens van Losseny, niet besproken | [chat.md](chat.md) |
 | De keuze van de techniek (C# met Angular) | overweging, niet besloten | [techniekkeuze.md](techniekkeuze.md) |
 
@@ -64,3 +64,4 @@ Een bestand per onderwerp, met dit bestand als lijst van wat er in de map staat.
 - **21 december 2026** (besluiten Losseny; Claude schreef): het plan in zeven stappen en [uitgangspunten.md](uitgangspunten.md); eis 3 vervangen door on-prem, voorlopig.
 - **21 december 2026** (Losseny antwoordde en vroeg om een mening; Claude schreef): de besluiten 9 tot en met 11 in [uitgangspunten.md](uitgangspunten.md) en [drie-portalen.md](drie-portalen.md).
 - **21 december 2026** (Losseny antwoordde en vroeg om een mening over Auth0; Claude schreef): [inloggen.md](inloggen.md) en de antwoorden in [drie-portalen.md](drie-portalen.md).
+- **21 december 2026** (besluiten Losseny; Claude schreef): drie portalen op één systeem, het eigen onderdeel voor tasks later, inloggen uitgesteld.

@@ -1,6 +1,6 @@
 # Roadmap: inloggen in v2
 
-> **Status:** overweging van Losseny (Auth0) met een advies van Claude; niet besloten
+> **Status:** uitgesteld (Losseny, 21 december 2026): voor nu on-prem; na zijn voorstel voor Dennie komt de keuze terug
 > **Bijgewerkt tot:** 21 december 2026
 
 **Hoort bij:** [roadmap.md](roadmap.md). Raakt stap 5 (techniek en opbouw) en het besluit over on-prem
@@ -44,10 +44,11 @@ uit algemene kennis en is niet gecontroleerd.
 
 | # | Vraag | Aan wie | Antwoord |
 |---|---|---|---|
-| 1 | Een clouddienst (Auth0) of een dienst die DZT zelf host? | Losseny | Hangt af van het besluit over on-prem |
+| 1 | Een clouddienst (Auth0) of een dienst die DZT zelf host? | Losseny | *"voor nu houden we on prem en na mijn voorstel komen we hier op terug"* (21 december 2026) |
 | 2 | Loggen medewerkers in met hun Google-account? | Losseny | |
 | 3 | Houdt de klant in Mijn DZT de keuze uit wachtwoord, code-app en passkey? | Losseny | |
 
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg om een mening over Auth0; Claude schreef): eerste versie.
+- **21 december 2026** (besluit Losseny; Claude schreef): de keuze uitgesteld tot na het voorstel over on-prem.
