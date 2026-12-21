@@ -11,11 +11,14 @@
 5. Zijn de waarden voor afspraakmomenten (een uur, een half uur marge, drie momenten) gekozen? Het commentaar noemt ze een aanname (`mail/concepten-ai.mjs:27`).
 6. Weegt het oude Command Center (buiten deze repo) nog mail of maakt het nog concepten? `docs/mail/IMPLEMENTATIESTATUS.md:151-153` en `:177-178` noemen dat als voorwaarde.
 7. Gaat het afzendergeheugen live na de meting van twee weken (`CLAUDE.md:3934-3935`)?
+8. Wordt `mail/cc-dagzin.js` nog bijgewerkt vanuit het CC? De kopie is van 13 oktober 2026, versie 9 (`mail/cc-dagzin.js:1-2`, `mail/cc-dagzin.js:15`).
+9. Wordt de Date-kop van de afzender bewaard voordat het agenda-item aan gaat? Het commentaar noemt dat als voorwaarde (`mail/acties.mjs:171`); nu krijgt `ankerVan` alleen het moment van ontvangst (`mail/acties.mjs:172`).
 
 ## Buiten de code
 
 - De plannen waar de code naar verwijst, staan buiten de repo: `plannen/concepten-onderzoek-23okt.md` (`mail/stapel.mjs:3`), `plannen/ai-onafhankelijk-19dec.md` (`mail/weging.mjs:316`, `mail/samenvatting.mjs:8`), de root-`CLAUDE.md` met de regels over versturen, verwijderen en voorstellen (`mail/verstuur.mjs:2`, `mail/verwijder.mjs:2`, `mail/stapel.mjs:255`).
 - De echte uitkomsten van de weging, de keuring en de schaduwmetingen (`mail_afzender_schaduw`, `mail_concept_schaduw`, `mail_concept_poging`) in productie.
+- Wat `npm run concept-meting` in productie laat zien (`scripts/concept-meting.mjs`).
 - De tellingen in de commentaren (bijvoorbeeld `mail/weging.mjs:319`, `mail/samenvatting.mjs:12-16`) zijn niet nagerekend.
 
 ## Niet onderzocht
@@ -25,5 +28,6 @@
 - `mail/regeltabel.mjs`, `mail/regels.mjs`, `mail/werklijst.mjs`, `mailweergave.js` (module mail-kern).
 - `ai-route.mjs`, `privacyfilter.mjs`, `telModel` in `achtergrond.mjs`: de route, het filter en de kostenmeting van de AI-aanroep.
 - `agenda.mjs` (`vrijeMomenten`, de toestemming `verstuur`), `drive.mjs` (`toegang`), `geheimen.mjs`, `push.mjs`, `dag/reis.mjs`, `vandaag/wie.mjs`, `kantoor/prijsaanvraag.mjs`, `inkoop/inkoop.mjs`, `orders/inkoopstatus.mjs`, `ontvangst/ontvangst.mjs`, `payroll/payroll.mjs`.
+- De bron van de lezing van de dag in het CC (`src/core/dagzin.ts`, `src/core/postvakmeta.ts` en de toets die de versie pint) staat buiten deze repo (`mail/cc-dagzin.js:1`, `mail/cc-dagzin.js:7-12`, `mail/cc-dagzin.js:37`).
 - De schermen `app.js` en `portaal/portaal.js` zijn alleen op de genoemde regels gelezen.
 - De toetsblokken zijn alleen op hun kopregels gelezen.

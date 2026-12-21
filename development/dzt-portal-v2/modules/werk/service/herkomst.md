@@ -26,6 +26,10 @@ Namen van medewerkers staan hier alleen als degene die iets besloot, zei of voor
 | 9 november 2026 | Dennie | besluit | *"Ik wil niks met de hand doen"*: het apparaat leert klant en project van zijn ticket; *"Ja"* op hardware vanzelf in de documentatie | `werk/storing.mjs:108`, `werk/storing.mjs:216` |
 | 10 november 2026 | Dennie | gezegd | *"Ik heb nog steeds het overzicht niet"*: Wie doet wat | `werk/routes.mjs:681`; `werk/signalen.mjs:1` |
 | 15 november 2026 | Dennie | besluit | *"Rond de uitfasering van Linear voor DZT Service zelfstandig af"*: sluiten, Wie doet wat, de snelle acties, klantcontact | `migraties/1168-service-los.sql:1-2`; `CLAUDE.md` (Service zonder Linear) |
+| 15 november 2026 | Dennie | besluit | Dezelfde opdracht noemt ook de overdracht van het open werk van een collega: Vraag update en de overdracht (SVC-61 tot en met SVC-64); de schakelaar `werk.overdracht` aan *"op Dennies opdracht van 15 nov 2026"* | `migraties/1168-service-los.sql:1-2`, `migraties/1168-service-los.sql:68`; `werk/overleg.mjs:1-2` (naam van de collega niet overgenomen) |
+| 15 november 2026 | `[onbekend]` | regel | Antwoorden op een verzoek mag wie het werk nu heeft, niet wie het ooit had (review van 15 november) | `werk/overleg.mjs:206` |
+| 16 november 2026 | `[onbekend]` | regel | Twee keer tegelijk een overdracht maken geeft 409 in plaats van 500 (review van 16 november) | `werk/overleg.mjs:237` |
+| 17 november 2026 | Dennie | besluit | *"Alle 4 volgens advies"* op de review van 16 november: de overdracht neemt ook de projectleider mee | `migraties/1186-overdracht-leider-heropen.sql:1-6` |
 | 16 november 2026 | Dennie | gevraagd | Bij SER-783: probleem, plek, apparaat, beoogde oplossing, inlogmethode, wie en waar binnen: In het kort | `migraties/1169-ticket-in-het-kort.sql:1-2` |
 | 16 november 2026 | Dennie | besluit | *"Ja, bouw de knop"*: Leg uit met AI | `migraties/1170-ticket-uitleg.sql:1` |
 | 17 november 2026 | Dennie | besluit | *"Alle 4 volgens advies"*: heropenen bij een klantmail achter een eigen schakelaar | `migraties/1186-overdracht-leider-heropen.sql:1`, `migraties/1186-overdracht-leider-heropen.sql:7` |
@@ -53,5 +57,7 @@ Namen van medewerkers staan hier alleen als degene die iets besloot, zei of voor
 | 19 december 2026 | Dennie | besluit | *"Bouw alles volgens advies"* (keuze 15): ook de techlead zet het rooster | `werk/escalatie.mjs:204-205` |
 | 19 december 2026 | `[onbekend]` | waarneming | Een droogloop over 60 dagen: de systeemafzender van Neryx telt als binnenkomende mail; meer reclame wordt systeemmail; een ticket uit de mailbox telt in de escalatie | `werk/support.mjs:49-51`, `werk/support.mjs:82`; `werk/escalatie.mjs:32-33` |
 | 19 december 2026 | `[onbekend]` | besluit | De intake in de schaduw is zichtbaar voor het team, zodat het team de schaduwweek kan vergelijken | `werk/support.mjs:356-357` |
+| 19 december 2026 | `[onbekend]` | regel | De droogloop van de intake: alleen lezen uit Linear, voor de schaduwweek na 5 januari (SVC-65) | `scripts/intake-droogloop.mjs:1-4`; `CLAUDE.md:2555` |
+| `[onbekend]` | `[onbekend]` | regel | Het beheerscript van de triagezeef hoort bij "CC v4.0 fase 6" | `scripts/triage.mjs:1` |
 
 Waar een plan in `plannen/` wordt genoemd (bijvoorbeeld `plannen/dzt-werk-plan-29okt.md`, `plannen/escalatie-support-6dec.md`), staat het buiten de repo en is het niet gelezen.

@@ -6,7 +6,7 @@
 - **Stand in v1:** achter de flag `cc.push.urgent` (beginwaarde zoals de bundels, `migraties/511-bundels.sql:26`).
 - **Wie:** de toestellen van de eigenaar.
 - **Schermen:** de pushmelding; de tik opent het gesprek in Command, een eigen link van Service, of Open (`meldingen/bundel.mjs:90-97`).
-- **Routes, functie of taak:** in `bundelKern` (`meldingen/bundel.mjs:237-280`); `urgentVan` (`meldingen/bundel.mjs:50`), `urgentTekst` (`meldingen/bundel.mjs:83`), `urgentLink` (`meldingen/bundel.mjs:92`).
+- **Routes, functie of taak:** in `bundelKern` (`meldingen/bundel.mjs:237-280`); `urgentVan` (`meldingen/bundel.mjs:50`), `urgentTekst` (`meldingen/bundel.mjs:83`), `urgentLink` (`meldingen/bundel.mjs:92`). De schakelaar zet de eigenaar op de server met `npm run meldingen -- aan|uit urgent` (`scripts/meldingen.mjs:7`, `scripts/meldingen.mjs:16-17`, `scripts/meldingen.mjs:29`); het aantal urgente meldingen van vandaag toont `npm run meldingen -- stand` (VND-59, `scripts/meldingen.mjs:40-41`).
 - **Regels:**
   - Per zaak en versie één keer; een nieuw bericht in het gesprek is nieuw (`meldingen/bundel.mjs:49-51`).
   - Eén melding per ronde, hooguit `URGENT_PER_DAG` = 5 per dag (`meldingen/bundel.mjs:29`, `meldingen/bundel.mjs:265-267`).
@@ -25,3 +25,4 @@
 |---|---|
 | `urgentVan`, `urgentTekst`, `urgentLink`, `URGENT_PER_DAG` | `meldingen/bundel.mjs:29-97` |
 | Urgent in `bundelKern` | `meldingen/bundel.mjs:237-280` |
+| De schakelaar zetten (script) | `scripts/meldingen.mjs:16-31` |

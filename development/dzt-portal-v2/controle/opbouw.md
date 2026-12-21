@@ -16,4 +16,6 @@ Niets.
 | 229 | `modules/team-en-leren/learning/learning.md` |
 | 228 | `modules/uren-en-reizen/uren-mcp/uren-mcp.md` |
 | 212 | `modules/werk/projecten/projecten.md` |
+| 205 | `modules/command-kantoor-en-assistent/assistent-en-gesprek/assistent-en-gesprek.md` |
+| 204 | `modules/command-kantoor-en-assistent/command/command.md` |
 | 202 | `modules/platform/uitrol-en-bewaking/uitrol-en-bewaking.md` |

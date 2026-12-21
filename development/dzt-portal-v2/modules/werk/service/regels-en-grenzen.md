@@ -8,7 +8,7 @@ Wat de module altijd afdwingt of nooit doet, los van één functionaliteit. Elke
 
 - Tot de overstap schrijft Linear en leest Service; de schrijfroutes bestaan dan niet (404) (`werk/routes.mjs:120-125`, `werk/OVERSTAP.md:10-11`).
 - Na de overstap schrijft alleen het portaal: de spiegel schrijft geen items meer (`werk/spiegel.mjs:340-344`) en het slot weigert elke mutation naar Linear, uit welke module ook (`werk/spiegel.mjs:30-36`, `server.mjs:1715-1716`).
-- Eén schrijfpad voor een ticket: `wijzig()` voor het detail, de bulk, oppakken, sluiten en heropenen (`werk/routes.mjs:163-169`, `werk/routes.mjs:453`, `werk/routes.mjs:494`, `werk/routes.mjs:561`, `werk/routes.mjs:570`). Uitzonderingen die rechtstreeks schrijven: de stagepool (`werk/routes.mjs:467-468`, `werk/stagepool.mjs:47`), heropenen door de intake (`werk/support.mjs:245`), stil is dicht (`werk/storing.mjs:268-272`), het hernoemen van een label (`werk/routes.mjs:670`) en de koppelingen van de spiegel (`werk/spiegel.mjs:213-217`).
+- Eén schrijfpad voor een ticket: `wijzig()` voor het detail, de bulk, oppakken, sluiten en heropenen (`werk/routes.mjs:163-169`, `werk/routes.mjs:453`, `werk/routes.mjs:494`, `werk/routes.mjs:561`, `werk/routes.mjs:570`). Uitzonderingen die rechtstreeks schrijven: de stagepool (`werk/routes.mjs:467-468`, `werk/stagepool.mjs:47`), heropenen door de intake (`werk/support.mjs:245`), stil is dicht (`werk/storing.mjs:268-272`), het hernoemen van een label (`werk/routes.mjs:670`), de koppelingen van de spiegel (`werk/spiegel.mjs:213-217`), de ronde van de overdracht (`werk/overleg.mjs:104-110`) en het antwoord op een gevraagde update (`werk/overleg.mjs:213-214`).
 - Een taak uit Linear (soort `taak`) is archief: nooit wijzigen, geen uren, geen timer (`werk/routes.mjs:132`, `werk/routes.mjs:772`, `werk/routes.mjs:786`).
 
 ## Sloten en gelijktijdigheid
@@ -24,12 +24,15 @@ Wat de module altijd afdwingt of nooit doet, los van één functionaliteit. Elke
 - Elke supportmail één keer (`werk_mail_in`, `werk/support.mjs:209`); elke monitoringmelding één keer per herkomst (`werk/storing.mjs:149`); elke trap één keer per ticket (`werk/escalatie.mjs:152-154`); één push per inboxregel (`werk/push.mjs:35-36`); één ochtendbundel en één belletje voor de securitybot per dag (`werk/escalatie.mjs:136`, `werk/escalatie.mjs:191`).
 - Sluiten van wat al dicht is en heropenen van wat al open is doen niets (`werk/routes.mjs:551`, `werk/routes.mjs:567`).
 - Een terugkerend ticket één keer per sjabloon en periode (`werk/terugkerend.mjs:30-31`).
+- Hooguit één open verzoek om een update per stuk werk (`migraties/1168-service-los.sql:27`, `werk/overleg.mjs:167-174`); per overdracht één lopende per collega en één regel per stuk werk: een tweede ronde draagt niets opnieuw over (`migraties/1168-service-los.sql:47`, `migraties/1168-service-los.sql:66`, `werk/overleg.mjs:99-102`).
 
 ## Audit
 
 Acties die de module in `audit_event` schrijft: `werkitem.nieuw`, `werkitem.gewijzigd`, `werkitem.pool_erin`, `werkitem.pool_opgepakt`, `werkitem.uitleg`, `werkitem.opmerking`, `werkitem.portaalbericht`, `werkitem.contact`, `werkitem.label`, `werkitem.heropend`, `werkitem.antwoordconcept`, `werkitem.troubleshoot`, `werkitem.troubleshootartikel`, `werklabel.nieuw`, `werklabel.gewijzigd`, `werkterugkerend.nieuw`, `werkterugkerend.gewijzigd`, `uur.aangemaakt` (bron `werk`), `klus.ticket` (`werk/routes.mjs:243`, `werk/routes.mjs:471`, `werk/routes.mjs:534`, `werk/routes.mjs:559`, `werk/routes.mjs:586`, `werk/routes.mjs:612`, `werk/routes.mjs:635`, `werk/routes.mjs:656`, `werk/routes.mjs:671`, `werk/routes.mjs:676`, `werk/routes.mjs:753`, `werk/routes.mjs:765`, `werk/routes.mjs:779`, `werk/stagepool.mjs:50`, `werk/support.mjs:138`, `werk/support.mjs:247`, `werk/support.mjs:324`, `werk/terugkerend.mjs:41`, `werk/troubleshoot.mjs:258`, `werk/troubleshoot.mjs:282`, `klus/templates.mjs:101`). In de audit en het log alleen ids en codes, nooit een titel of tekst (`werk/spiegel.mjs:6`, `werk/support.mjs:16`, `werk/escalatie.mjs:16`).
 
-Zonder audit: stil is dicht (`werk/storing.mjs:268-276`), een ticket uit een storing of de brug (`werk/storing.mjs:247`, `werk/spiegel.mjs:316`) en de spiegel.
+Sinds 21 december 2026 horen daar ook bij: `werk.updatevraag`, `werk.updateantwoord`, `werkoverdracht.nieuw`, `werkoverdracht.gewijzigd`, `werkoverdracht.keuze` en `werk.overgedragen` (de laatste zonder actor) (`werk/overleg.mjs:176`, `werk/overleg.mjs:217`, `werk/overleg.mjs:240`, `werk/overleg.mjs:256`, `werk/overleg.mjs:270`, `werk/overleg.mjs:117`).
+
+Zonder audit: stil is dicht (`werk/storing.mjs:268-276`), een ticket uit een storing of de brug (`werk/storing.mjs:247`, `werk/spiegel.mjs:316`), de spiegel en het zetten van de schakelaars van de triagezeef met `scripts/triage.mjs` (`scripts/triage.mjs:16`).
 
 ## Nooit naar de klant
 

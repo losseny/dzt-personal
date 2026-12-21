@@ -19,8 +19,9 @@
 | regels-en-ketens | `GET /api/ketens`, `pagina` uit `ketens/schrijf.mjs`, `leesRegelRijen` voor de Signalen | `vandaag/open.mjs:524`, `vandaag/doorzet.mjs:22`, `server.mjs:631` |
 | notities | `POST /api/notities`, `meetingUuid`, `voorbereidingUuid` | `vandaag/doorzet.mjs:24`, `dag/routes.mjs:31`, `dag/routes.mjs:628` |
 | werknemers-en-locatie | `huidigeStand` voor naar huis | `dag/routes.mjs:30`, `dag/routes.mjs:1058` |
-| prive (fit) | `isFitEigenaar` voor Klaargezet en facturen; `GET /api/fit` op het startscherm | `klaargezet.mjs:9`, `server.mjs:626`, `app.js:6978` |
-| platform | `audit`, `eis`, `mag`, `vlag` uit `hulp.mjs`; `stuurPush`, `werkStil`, `commandLink` uit `push.mjs`; `telModel`; de router en de sloten in `server.mjs` | `vandaag/open.mjs:9`, `meldingen/bundel.mjs:23-24`, `dag/lijst.mjs:17` |
+| prive (fit) | `isFitEigenaar` voor Klaargezet en facturen; `GET /api/fit` op het startscherm; `scripts/meldingen.mjs` zet ook de schakelaars `cc.push.fit-ochtend` en `cc.push.fit-avond` van de Fit-coach (beschreven in PRV-02) | `klaargezet.mjs:9`, `server.mjs:626`, `app.js:6978`, `scripts/meldingen.mjs:8`, `scripts/meldingen.mjs:17` |
+| mail (DZT Mail), de push | De VAPID-sleutel maakt `npm run mail -- push`; het script `scripts/meldingen.mjs` verwijst ernaar als de sleutel ontbreekt en verwijst voor het aanmelden van een toestel naar Mail, Instellingen | `scripts/meldingen.mjs:10`, `scripts/meldingen.mjs:43`, `scripts/mail.mjs:51` |
+| platform | `openDb` met de rol `eigenaar` uit `db.mjs` en `leesGeheim` uit `geheimen.mjs` voor `scripts/meldingen.mjs`; `audit`, `eis`, `mag`, `vlag` uit `hulp.mjs`; `stuurPush`, `werkStil`, `commandLink` uit `push.mjs`; `telModel`; de router en de sloten in `server.mjs` | `scripts/meldingen.mjs:13-14`, `vandaag/open.mjs:9`, `meldingen/bundel.mjs:23-24`, `dag/lijst.mjs:17` |
 | Andere modules die `agenda.mjs` gebruiken | ketens (Plan dit), groei, fit, kantoorscherm, locatie, amex, de uren-automaat | `server.mjs:2023-2024`, `server.mjs:2054`, `server.mjs:2250`, `server.mjs:2340`, `server.mjs:2388` |
 
 ## Extern

@@ -2,6 +2,8 @@
 
 **Module:** [Projecten](../../projecten.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
+**Verplaatst (21 december 2026):** het bestand `werk/overleg.mjs` hoort sinds het besluit van Losseny van 21 december 2026 bij de module service; de beschrijving staat nu in [svc-63-een-overdracht-van-werk-plannen-en-bijstellen.md](../../../service/functionaliteiten/overleg/svc-63-een-overdracht-van-werk-plannen-en-bijstellen.md). De tekst hieronder is de beschrijving van voor de verplaatsing.
+
 - **Wat:** al het open werk van één collega op een ingangstijd naar een of meer ontvangers overdragen: open tickets en dev-items, open projecttaken, terugkerende tickets en de projecten die hij leidt. Het voorstel per stuk werk wordt bij elke lezing opnieuw berekend; een eigen keuze per regel gaat voor. Ontvangers wijzigen, namen zonder account noteren en stoppen kan tot de uitvoering.
 - **Stand in v1:** lezen met de vlag `werk`; maken en wijzigen ook met `werk.schrijver` (`werk/overleg.mjs:137`, `werk/routes.mjs:121-125`). De uitvoering is PRJ-54.
 - **Wie:** `werk.beheren` (`werk/overleg.mjs:137`, `werk/overleg.mjs:226`).

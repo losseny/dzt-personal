@@ -2,6 +2,8 @@
 
 **Module:** [Mail-kern](../../mail-kern.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
+**Verplaatst (21 december 2026):** het bestand `mail/cc-dagzin.js` hoort sinds het besluit van Losseny van 21 december 2026 bij de module mail-weging-en-concepten; de beschrijving staat nu in [MLW-46](../../../mail-weging-en-concepten/functionaliteiten/acties/mlw-46-de-dag-uit-een-zin-lezen.md). De tekst hieronder is de beschrijving van voor de verplaatsing.
+
 - **Wat:** twee gekopieerde bestanden uit het Command Center: een lezer die uit een Nederlandse of Engelse zin een kalenderdag haalt ("morgen", "dinsdag", "23-10") ten opzichte van het moment van een bericht en datumhulp in Amsterdamse tijd.
 - **Stand in v1:** aan als bibliotheek. `mail/cc-dagzin.js` wordt alleen gebruikt door `mail/acties.mjs` (`mail/acties.mjs:14`); `mail/cc-datum.js` door `mail/acties.mjs`, `mail/werklijst.mjs` en `mail/cc-dagzin.js` (`mail/acties.mjs:15`, `mail/werklijst.mjs:17`, `mail/cc-dagzin.js:3`). `[gecontroleerd]` (zoekopdracht).
 - **Wie:** geen gebruiker.

@@ -45,12 +45,13 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de weging, mailacties, concepten
 | `mail/toets.mjs` | De gedeelde toets van de drie mailmodules | 3921 |
 | `mail/weergave-toets.mjs` | Toets van `mailweergave.js` | 157 |
 | `mail/gmail/toets-prullenbak.mjs` | Toets: concept in de prullenbak | 14 |
+| `scripts/mail-tekstherstel.mjs` | Beheerscript: oude berichten eenmalig tekst en bijlagen herstellen (MLK-55) | 89 |
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:267-268` (portaal), `server.mjs:377-384` (agent), `server.mjs:461-466` (`naKlaar`, `maakMail`), `server.mjs:925` (regeltabel), `server.mjs:1188-1191` (`/mailweergave.js`, `/mail`, `/mail.js`, `/mail.webmanifest`), `server.mjs:1595` (Access voor Verstuur), `server.mjs:1607-1614` (de ingang), `server.mjs:1713-1714` (de twee Gmail-koppelingen), `server.mjs:1840-1856` (`mail-sync`), `server.mjs:1885` (`mail-filter`), `server.mjs:2262-2271` (`handtekening`); `app.js:368` en `app.js:533` (schermen en menu), `app.js:3060-3100` (Regels), `app.js:3319-3502` (lijst, bakken, Je wacht op), `app.js:4079-4416` (gesprek, bord, instellingen), `app.js:5334-5375` (offline), `app.js:5377-6370` (werklijst en relaties); `dzt-schil.js:678-718`, `dzt-schil.js:917` (menu en teller); `mcp-tools.mjs:283-302` (MCP).
 
-Gelezen, helemaal: `mail/routes.mjs`, `mail/domain.mjs`, `mail/mail-board.mjs`, `mail/mail-visibility.mjs`, `mail/bakken.mjs`, `mail/filter.mjs`, `mail/regels.mjs`, `mail/regeltabel.mjs`, `mail/werk.mjs`, `mail/werklijst.mjs`, `mail/verzonden.mjs`, `mail/gmail-dienst.mjs`, `mail/gmail/index.mjs`, `mail/gmail/client.mjs`, `mail/gmail/normalize.mjs`, `mail/gmail/crypto.mjs`, `mail/gmail/toets-prullenbak.mjs`, `mail/cc-datum.js`, `mailclient/mail.html`, `mailclient/scherm.js`, `mailclient/mail.webmanifest`, `gmail.mjs`.
+Gelezen, helemaal: `mail/routes.mjs`, `mail/domain.mjs`, `mail/mail-board.mjs`, `mail/mail-visibility.mjs`, `mail/bakken.mjs`, `mail/filter.mjs`, `mail/regels.mjs`, `mail/regeltabel.mjs`, `mail/werk.mjs`, `mail/werklijst.mjs`, `mail/verzonden.mjs`, `mail/gmail-dienst.mjs`, `mail/gmail/index.mjs`, `mail/gmail/client.mjs`, `mail/gmail/normalize.mjs`, `mail/gmail/crypto.mjs`, `mail/gmail/toets-prullenbak.mjs`, `mail/cc-datum.js`, `mailclient/mail.html`, `mailclient/scherm.js`, `mailclient/mail.webmanifest`, `gmail.mjs`, `scripts/mail-tekstherstel.mjs` (21 december 2026).
 
-Gelezen, deels: `mailweergave.js` (1-205, 420-597 en de functiekoppen); `mail/cc-dagzin.js` (1-217 koppen, 895-1000); `mail/toets.mjs` (1-30 en de koppen van de blokken); `mail/weergave-toets.mjs` (koppen); `server.mjs` (262-275, 370-390, 455-470, 600-615, 995-1002, 1188-1191, 1590-1620, 1664-1670, 1705-1730, 1835-1890, 2255-2275 en zoektreffers); `app.js` (528-536, 3060-3100, 3319-3525, 4079-4418, 5334-5423, 6164-6370 en zoektreffers); `dzt-schil.js` (674-718); `mcp-tools.mjs` (275-302); `hulp.mjs` (18-19, 45); `scripts/mail.mjs` (1-95, 165-207); `CLAUDE.md` (418-445); de migraties 018, 105, 1041, 1125, 1126 en de regels met de vlaggen en tabellen van deze module.
+Gelezen, deels: `mailweergave.js` (1-205, 420-597 en de functiekoppen); `mail/cc-dagzin.js` (1-217 koppen, 895-1000); `mail/toets.mjs` (1-30 en de koppen van de blokken); `mail/weergave-toets.mjs` (koppen); `server.mjs` (262-275, 370-390, 455-470, 600-615, 995-1002, 1188-1191, 1590-1620, 1664-1670, 1705-1730, 1835-1890, 2255-2275 en zoektreffers); `app.js` (528-536, 3060-3100, 3319-3525, 4079-4418, 5334-5423, 6164-6370 en zoektreffers); `dzt-schil.js` (674-718); `mcp-tools.mjs` (275-302); `hulp.mjs` (18-19, 45); `scripts/mail.mjs` (1-95, 165-207); `CLAUDE.md` (418-445, 1172-1182); `mail/toets.mjs` (3038-3082, voor MLK-55); `dag/routes.mjs` (145-153); de migraties 018, 105, 132, 1041, 1125, 1126 en de regels met de vlaggen en tabellen van deze module.
 
 Niet gelezen: de bestanden van de andere mailmodules (zie [open-vragen](open-vragen.md)), `docs/mail/`, `werklijst-toets.mjs`, de gedeelde wachtrij van Command.
 
@@ -133,6 +134,7 @@ Meer dan dertig functionaliteiten: in `functionaliteiten/` per onderdeel in een 
 | MLK-52 | De tweede Gmail-koppeling: concepten per persoon | aan na koppelen per persoon | [mlk-52](functionaliteiten/gmail-concepten/mlk-52-de-tweede-gmail-koppeling-concepten-per-persoon.md) |
 | MLK-53 | De handtekening uit Gmail | aan, dagelijks | [mlk-53](functionaliteiten/gmail-concepten/mlk-53-de-handtekening-uit-gmail.md) |
 | MLK-54 | Een dag uit een zin lezen (gedeelde hulp) | aan als bibliotheek | [mlk-54](functionaliteiten/gmail-concepten/mlk-54-een-dag-uit-een-zin-lezen-gedeelde-hulp.md) |
+| MLK-55 | Oude berichten eenmalig tekst en bijlagen herstellen | aan, op verzoek met het script; stopt als `mail.gmail` uit staat | [mlk-55](functionaliteiten/mailboxen-en-gmail/mlk-55-oude-berichten-eenmalig-tekst-en-bijlagen-herstellen.md) |
 
 ## De andere bestanden van deze module
 
@@ -163,6 +165,8 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | `scripts/mail-tekstherstel.mjs` | `uitrol-en-bewaking` | 0 | 1 |
 | `scripts/mail.mjs` | `uitrol-en-bewaking` | 2 | 1 |
 | `werklijst-toets.mjs` | `command` | 1 | 0 |
+
+`scripts/mail-tekstherstel.mjs`: Beschreven op 21 december 2026 in MLK-55.
 
 **Weggegaan:**
 

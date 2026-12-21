@@ -20,3 +20,4 @@ Van de toetsbestanden zijn de koppen van de blokken gelezen en enkele blokken he
 - De app-kant van het scherm-kanaal (`schermToon`, de pil, `BLOK_TEKEN`) en de schermen van Vraag DZT in `dzt-schil.js` en `werk/scherm.js`.
 - `GET /api/vraagdztboom` als losse route.
 - Het commando `node vraagdzt/vraag.mjs`.
+- Het beheerscript `scripts/vraag.mjs` (ASS-49): geen toets gevonden die het aanroept. `kantoor/toets-vraag.mjs` zet `vraag_team` met een eigen query (`kantoor/toets-vraag.mjs:61`); `vraagdzt/toets.mjs:46` toetst alleen dat migratie 1344 de stand op `uit` zet.

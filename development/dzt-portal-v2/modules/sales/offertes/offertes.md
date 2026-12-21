@@ -49,6 +49,7 @@ Care-contracten (module `care`), projectfases bij akkoord (module `projecten`), 
 | `offertekit/kit/build.py`, `rail.py`, `common.py`, `verify.py` | De offertekit: HTML bouwen, rail, controle | 414, 148, 43, 140 |
 | `offertekit/HERKOMST.md` | Herkomst en wijzigingen van de kit | 32 |
 | `offertekit/assets/` | Logo's en lettertypen | (binair) |
+| `scripts/offerte-versie-samenvoegen.mjs` | Beheerscript: twee imports samenvoegen tot versies (OFF-40) | 45 |
 | `voorwaarden/maak.py` | De voorwaarden als PDF maken | 79 |
 | `voorwaarden/algemene-voorwaarden-v1.txt`, `-v1-1.txt` en de twee PDF's | Tekst en PDF van de voorwaarden | 78, 78 |
 | `server.mjs` | Aansluiten van de routes, sloten per host, `STATISCH`, twee achtergrondtaken | 2411 (deel) |
@@ -65,10 +66,11 @@ Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:923
 
 Gelezen, helemaal: `sales.mjs`, `offerte-hoofdstuk.mjs`, `offerte-lang.mjs`, `offerte-regels.mjs`, `offerte-uit-mail.mjs`,
 `offerte_lees.py`, `offerte_pdf.py`, `offertestatus.js`, `producten.mjs`, `producten-notion.mjs`, `termijnen.mjs`, `rekenaar.js`,
-`sales/sales.html`, `sales/sales.js`, `offertekit/HERKOMST.md`, `offertekit/kit/common.py`, `voorwaarden/maak.py`, de migraties `005`,
+`sales/sales.html`, `sales/sales.js`, `offertekit/HERKOMST.md`, `offertekit/kit/common.py`, `voorwaarden/maak.py`,
+`scripts/offerte-versie-samenvoegen.mjs` (21 december 2026), de migraties `005`,
 `012`, `013`, `014`, `603`, `604`, `981`, `983`, `985`, `986`, `1000`, `1012`, `1013`, `1158`, `1280`, `1288`, `1294`, `1299`, `1300`, `1586`.
 
-Gelezen, deels: `sales/schermen.js` (1-988, 2038-2238); `offertekit/kit/build.py` (1-14, 85-110, 273-300); `offertekit/kit/verify.py`
+Gelezen, deels: `db.mjs` (14-27), `hulp.mjs` (17-20) en `sql-poort.json` (209-212) voor OFF-40; `sales/schermen.js` (1-988, 2038-2238); `offertekit/kit/build.py` (1-14, 85-110, 273-300); `offertekit/kit/verify.py`
 (1-100); `server.mjs` (252-320, 360-400, 915-945, 1114-1116, 1187-1245, 1404, 1549-1552, 1585, 1940-1955, 2262-2270, 2345-2360 en wat zoeken
 op offerte, sales en producten gaf); `app.js` (110-130, 366-395, 530-545, 2624-2850, 3120-3135); `index.html` (1875-1880); migraties
 `001` (88-140), `510` (1-36), `1587` (1-40); `CLAUDE.md` (221-400); `docs/ontwerp-offerte-import.md` (1-40); de toetsbestanden op de
@@ -135,6 +137,7 @@ Eén bestand per functionaliteit, in submappen van `functionaliteiten/` per onde
 | OFF-27 | Importeren uit een Harvest-estimate | aan | [off-27](functionaliteiten/importeren/off-27-importeren-uit-een-harvest-estimate.md) |
 | OFF-28 | De koppeling van een import wijzigen | aan | [off-28](functionaliteiten/importeren/off-28-de-koppeling-van-een-import-wijzigen.md) |
 | OFF-29 | Een import bewerkbaar maken | aan | [off-29](functionaliteiten/importeren/off-29-een-import-bewerkbaar-maken.md) |
+| OFF-40 | Twee imports samenvoegen tot versies (beheerscript) | aan als los script; geen route of taak | [off-40](functionaliteiten/importeren/off-40-twee-imports-samenvoegen-tot-versies.md) |
 | OFF-30 | De productcatalogus lezen | aan | [off-30](functionaliteiten/producten/off-30-de-productcatalogus-lezen.md) |
 | OFF-31 | Producten en prijzen beheren | aan | [off-31](functionaliteiten/producten/off-31-producten-en-prijzen-beheren.md) |
 | OFF-32 | Productfoto en specs | aan | [off-32](functionaliteiten/producten/off-32-productfoto-en-specs.md) |
@@ -176,3 +179,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 |---|---|---|---|
 | `foto_verklein.py` | `notities` | 2 | 0 |
 | `scripts/offerte-versie-samenvoegen.mjs` | `uitrol-en-bewaking` | 0 | 1 |
+
+Beschreven op 21 december 2026 in OFF-40.

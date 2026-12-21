@@ -9,7 +9,7 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Platform](platform/platform.md) | [server](platform/server/server.md) | SRV | de server, de hosts, statische bestanden en de router | geschreven | 47 |
 | [Platform](platform/platform.md) | [identiteit](platform/identiteit/identiteit.md) | IDT | inloggen, rollen, rechten en het tweede slot van de eigenaar | geschreven | 40 |
 | [Platform](platform/platform.md) | [achtergrond-en-ai](platform/achtergrond-en-ai/achtergrond-en-ai.md) | ACH | het raamwerk voor achtergrondtaken, de AI-route, het privacyfilter en push | geschreven | 33 |
-| [Platform](platform/platform.md) | [geheimen-en-koppelingen](platform/geheimen-en-koppelingen/geheimen-en-koppelingen.md) | GEH | de geheimenstore, de sleutelscripts, de Notion-koppeling en Drive | geschreven | 28 |
+| [Platform](platform/platform.md) | [geheimen-en-koppelingen](platform/geheimen-en-koppelingen/geheimen-en-koppelingen.md) | GEH | de geheimenstore, de sleutelscripts, de Notion-koppeling en Drive | geschreven | 29 |
 | [Platform](platform/platform.md) | [uitrol-en-bewaking](platform/uitrol-en-bewaking/uitrol-en-bewaking.md) | UIT | starten, uitrollen, terugrollen, back-up, de wachter en de voordeur | geschreven | 38 |
 | [Platform](platform/platform.md) | [toetsen-en-poorten](platform/toetsen-en-poorten/toetsen-en-poorten.md) | TPO | de toetsketen, de toetsdatabase, de bouwpoort en de SQL-poort | geschreven | 23 |
 | [Platform](platform/platform.md) | [datamodel](platform/datamodel/datamodel.md) | DAT | het mechanisme van de migraties en het datamodel als geheel, per groep tabellen | geschreven | 45 |
@@ -26,7 +26,7 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [verlof](uren-en-reizen/verlof/verlof.md) | VRL | verlof, vrije uren en overwerk | geschreven | 16 |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [payroll](uren-en-reizen/payroll/payroll.md) | PAY | uren naar payroll | geschreven | 14 |
 | [Uren en reizen](uren-en-reizen/uren-en-reizen.md) | [harvest-en-overstap](uren-en-reizen/harvest-en-overstap/harvest-en-overstap.md) | HAR | de import uit Harvest en de overstap | geschreven | 19 |
-| [Werk (Service, Projecten, Dev)](werk/werk.md) | [service](werk/service/service.md) | SVC | tickets en support: Mijn werk, storingen, escalatie, troubleshoot, taaktemplates en de triage | geschreven | 60 |
+| [Werk (Service, Projecten, Dev)](werk/werk.md) | [service](werk/service/service.md) | SVC | tickets en support: Mijn werk, storingen, escalatie, troubleshoot, taaktemplates en de triage | geschreven | 65 |
 | [Werk (Service, Projecten, Dev)](werk/werk.md) | [projecten](werk/projecten/projecten.md) | PRJ | projecten, projecttaken, uitvoering uit de agenda, projectlog, projectnotities en overleg | geschreven | 56 |
 | [Werk (Service, Projecten, Dev)](werk/werk.md) | [werk-scherm](werk/werk-scherm/werk-scherm.md) | WSC | de pagina van Werk als geheel: opbouw, navigatie, offline en de servicewerker | geschreven | 30 |
 | [Werk (Service, Projecten, Dev)](werk/werk.md) | [project-documenten](werk/project-documenten/project-documenten.md) | PDO | documenten per project, projectdocumentatie, de documentatiemap in Drive en Neryx-documentatie | geschreven | 48 |
@@ -37,22 +37,22 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Klanten](klanten/klanten.md) | [klantportaal](klanten/klantportaal/klantportaal.md) | KPO | Mijn DZT: het klantportaal, de klantlogin en de offerte als webpagina | geschreven | 60 |
 | [Klanten](klanten/klanten.md) | [rinkel](klanten/rinkel/rinkel.md) | RNK | wie belt er | geschreven | 9 |
 | [Sales](sales/sales.md) | [kansen](sales/kansen/kansen.md) | KNS | Deals, kansen, Vandaag in Sales, opvolgen, acquisitie en aanvragen van de website | geschreven | 38 |
-| [Sales](sales/sales.md) | [offertes](sales/offertes/offertes.md) | OFF | offertes maken, importeren, de PDF, producten, termijnen en voorwaarden | geschreven | 39 |
+| [Sales](sales/sales.md) | [offertes](sales/offertes/offertes.md) | OFF | offertes maken, importeren, de PDF, producten, termijnen en voorwaarden | geschreven | 40 |
 | [Sales](sales/sales.md) | [orders-en-po](sales/orders-en-po/orders-en-po.md) | ORD | het orderoverzicht, PO binnen en inkooporders | geschreven | 32 |
 | [Geld](geld/geld.md) | [facturen](geld/facturen/facturen.md) | FAC | facturen, de factuur-PDF en geld als eenheid | geschreven | 29 |
 | [Geld](geld/geld.md) | [bank-en-amex](geld/bank-en-amex/bank-en-amex.md) | BNK | de bankimport en AMEX per periode | geschreven | 30 |
 | [Geld](geld/geld.md) | [inkoop](geld/inkoop/inkoop.md) | INK | inkoopfacturen uit de mail | geschreven | 22 |
 | [Geld](geld/geld.md) | [bedrijf](geld/bedrijf/bedrijf.md) | BDR | het bedrijfsoverzicht | geschreven | 11 |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-kern](mail-en-communicatie/mail-kern/mail-kern.md) | MLK | DZT Mail: mailboxen, gesprekken, de werklijst, de koppeling met Gmail, regels en het losse mailvenster | geschreven | 54 |
-| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-weging-en-concepten](mail-en-communicatie/mail-weging-en-concepten/mail-weging-en-concepten.md) | MLW | de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten | geschreven | 45 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-kern](mail-en-communicatie/mail-kern/mail-kern.md) | MLK | DZT Mail: mailboxen, gesprekken, de werklijst, de koppeling met Gmail, regels en het losse mailvenster | geschreven | 55 |
+| [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-weging-en-concepten](mail-en-communicatie/mail-weging-en-concepten/mail-weging-en-concepten.md) | MLW | de weging van mail, acties, concepten, versturen en verwijderen op klik, wachten en samenvatten | geschreven | 46 |
 | [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [mail-naar-werk](mail-en-communicatie/mail-naar-werk/mail-naar-werk.md) | MLN | van mail naar werk: de mailronde, koppelregels, projectlog en bijlagen, het planblok en todo's | geschreven | 36 |
 | [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [chat-en-teambord](mail-en-communicatie/chat-en-teambord/chat-en-teambord.md) | CHT | de chat voor het team en het teambord | geschreven | 27 |
 | [Mail en communicatie](mail-en-communicatie/mail-en-communicatie.md) | [gedeeld-uit-whatsapp](mail-en-communicatie/gedeeld-uit-whatsapp/gedeeld-uit-whatsapp.md) | DEL | gedeeld uit WhatsApp | geschreven | 11 |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [command](command-kantoor-en-assistent/command/command.md) | CMD | het Command-scherm van de eigenaar als geheel | geschreven | 45 |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [kantoor-motor](command-kantoor-en-assistent/kantoor-motor/kantoor-motor.md) | KTM | het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor | geschreven | 48 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [command](command-kantoor-en-assistent/command/command.md) | CMD | het Command-scherm van de eigenaar als geheel | geschreven | 46 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [kantoor-motor](command-kantoor-en-assistent/kantoor-motor/kantoor-motor.md) | KTM | het Kantoor: de motor, de bronnen, de routes, tips, leads en de vraag aan het Kantoor | geschreven | 49 |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [kantoor-hulp](command-kantoor-en-assistent/kantoor-hulp/kantoor-hulp.md) | KTH | het dossier, feedback, kies je dashboard, offerte binnen en de prijsaanvraag | geschreven | 36 |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [vandaag-en-dag](command-kantoor-en-assistent/vandaag-en-dag/vandaag-en-dag.md) | VND | Open, Vandaag, de dag, bundels en meldingen en de agenda | geschreven | 58 |
-| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [assistent-en-gesprek](command-kantoor-en-assistent/assistent-en-gesprek/assistent-en-gesprek.md) | ASS | de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT | geschreven | 48 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [vandaag-en-dag](command-kantoor-en-assistent/vandaag-en-dag/vandaag-en-dag.md) | VND | Open, Vandaag, de dag, bundels en meldingen en de agenda | geschreven | 59 |
+| [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [assistent-en-gesprek](command-kantoor-en-assistent/assistent-en-gesprek/assistent-en-gesprek.md) | ASS | de briefing, het scherm-kanaal, de gesprekstools voor Claude en Vraag DZT | geschreven | 49 |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [notities](command-kantoor-en-assistent/notities/notities.md) | NOT | notities, de notitie met AI, het dossier uit notities en notities uit Notion | geschreven | 30 |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [regels-en-ketens](command-kantoor-en-assistent/regels-en-ketens/regels-en-ketens.md) | RGL | DZT Regels en ketens en stappen | geschreven | 34 |
 | [Command, Kantoor en assistent](command-kantoor-en-assistent/command-kantoor-en-assistent.md) | [werknemers-en-locatie](command-kantoor-en-assistent/werknemers-en-locatie/werknemers-en-locatie.md) | WNL | het bord van de AI-werknemers en aanwezigheid | geschreven | 21 |
@@ -62,4 +62,4 @@ Een map per domein, daarin een map per module. De opbouw van een module staat in
 | [Marketing](marketing/marketing.md) | [marketing-en-content](marketing/marketing-en-content/marketing-en-content.md) | MKT | de contentagenda en de Content Hub | geschreven | 33 |
 | [Alleen de eigenaar (privé)](prive/prive.md) | [prive](prive/prive/prive.md) | PRV | Groei, Fit, Verbouwing, Financiën en Strategie | geschreven | 43 |
 
-Functionaliteiten in geschreven modules: 1967.
+Functionaliteiten in geschreven modules: 1980.

@@ -22,6 +22,7 @@
 | Agenda en Google | `agenda` (lezen), `potlood` (Plan in agenda, werkblok), de toestemming via `/api/agendakoppeling`, `toegang` en `SOORTEN` uit `drive.mjs` en `agenda.mjs` | `server.mjs:466`, `mail/werklijst.mjs:259-262`, `mail/werklijst.mjs:293`, `app.js:4323-4363`, `gmail.mjs:15-16` |
 | Huisstijl en Care | `HANDTEKENING_HTML`, `HANDTEKENING_TEKST`, `HANDTEKENING_PLEK` | `gmail.mjs:18-19` |
 | Projecten | `/api/werkprojecten` in het losse venster | `mailclient/scherm.js:113` |
+| Reis en Voorbereiding | `REIS_ONDERWERP` en `REIS_AFZENDER` voor het tekstherstel met `--bijlagen` (MLK-55) | `scripts/mail-tekstherstel.mjs:34-35`, `dag/routes.mjs:151-153` |
 
 ### Wat andere modules van Mail-kern gebruiken
 
@@ -40,6 +41,7 @@
 | Project en klantkaart | `GET /api/v1/projectmail/:id`, `GET /api/v1/klantmail/:id` | `mail/routes.mjs:475` |
 | Mail-weging-en-concepten | `cc-dagzin.js` en `cc-datum.js` | `mail/acties.mjs:14-15` |
 | Beheerscript | `vraagVerzonden`, `synchroniseerHandtekening`, de vlaggen | `scripts/mail.mjs:61-95`, `scripts/mail.mjs:170-177` |
+| Beheerscript tekstherstel (MLK-55) | `normalizeGmailMessage`, `GmailError`, `maakGmail` met `metLezer` en daarmee `lezer` | `scripts/mail-tekstherstel.mjs:14-15`, `scripts/mail-tekstherstel.mjs:75`, `scripts/mail-tekstherstel.mjs:79`, `mail/gmail/index.mjs:536-539` |
 
 ### Gedeelde tabellen
 

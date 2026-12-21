@@ -10,7 +10,8 @@
 | `sales.eigen_pipeline` | Volgens het commentaar de eigen deal-tabel; de routes daarvoor zijn sinds 15 november 2026 weg uit `sales.mjs`. In deze module geen gebruik meer | `false` | `sales.mjs:2`, `sales.mjs:1237`; flag in `006-koppelingen-en-flags.sql` (volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md)) |
 | `mcp.offerte` | Of de Claude-koppeling offertes kent; in deze module niet gelezen | `false` | `migraties/1112-mcp-groepen.sql:7` |
 | `UREN_PYTHON` (omgeving) | Welke Python de kit, de lezer en het verkleinen gebruikt; zonder deze variabele een vast pad op de machine | (vast pad) | `sales.mjs:35`, `producten.mjs:13` |
-| `UREN_PG` (omgeving) | Is hij gezet, dan draait de taak `offertemail` niet | niet gezet | `server.mjs:2262` |
+| `UREN_PG` (omgeving) | Is hij gezet, dan draait de taak `offertemail` niet; het beheerscript van OFF-40 verbindt er dan mee, anders als `dzt_uren` met het wachtwoord uit de store | niet gezet | `server.mjs:2262`, `scripts/offerte-versie-samenvoegen.mjs:10`, `db.mjs:17-21` |
+| `--doe` (argument van het beheerscript) | Alleen met `--doe` wordt het samenvoegen van OFF-40 doorgevoerd; zonder is het een dry run die wordt teruggedraaid | zonder | `scripts/offerte-versie-samenvoegen.mjs:8`, `scripts/offerte-versie-samenvoegen.mjs:44` |
 
 `vlag` wordt in `sales.mjs` geïmporteerd maar niet aangeroepen (`sales.mjs:19`; zoeken op `vlag(` gaf niets).
 

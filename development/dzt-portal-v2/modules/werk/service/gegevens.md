@@ -28,7 +28,11 @@
 | `werk_troubleshoot` | Vragen en antwoorden van Troubleshoot; `duim` voor Vraag DZT | `migraties/1336-troubleshoot.sql:6`; `duim` in `migraties/1344-vraagdzt.sql:31` | `werk/troubleshoot.mjs`; `vraagdzt/vraag.mjs` |
 | `support_dienst` | Het rooster per week | `migraties/1390-support-escalatie.sql:7` | `werk/escalatie.mjs`; ook `beveiliging/bot.mjs` via `dienstNu` |
 | `support_escalatie` | Elke trap per ticket, ook in de schaduw | `migraties/1390-support-escalatie.sql:15` | `werk/escalatie.mjs` |
-| `triage_actie` | Wat de triagezeef besloot en deed | `migraties/505-triage.sql:4` | `triage/ronde.mjs`, `triage/routes.mjs` |
+| `triage_actie` | Wat de triagezeef besloot en deed | `migraties/505-triage.sql:4` | `triage/ronde.mjs`, `triage/routes.mjs`; gelezen door `scripts/triage.mjs` (`scripts/triage.mjs:34`) |
+| `werk_updatevraag` | Een verzoek om een update: soort (`werkitem` of `projectstap`), doel, van, aan, vraag (hooguit 300 tekens), gevraagd, antwoord (1 tot 4000 tekens), beantwoord en door wie; hooguit één open verzoek per stuk werk | `migraties/1168-service-los.sql:14-28` | `werk/overleg.mjs` (SVC-61, SVC-62); gelezen door `werk/routes.mjs:403`, `werk/routes.mjs:688` |
+| `werk_overdracht` | Een geplande overdracht: van wie, ontvangers (1 tot 10), namen zonder account, ingang, maker, gestopt, uitgevoerd, `row_version`; hooguit één lopende per collega | `migraties/1168-service-los.sql:35-47` | `werk/overleg.mjs` (SVC-63, SVC-64); gelezen door `werk/routes.mjs:102` |
+| `werk_overdracht_keuze` | Een eigen keuze per stuk werk in een overdracht | `migraties/1168-service-los.sql:48-56`; soort `projectleider` in `migraties/1186-overdracht-leider-heropen.sql:3-4` | `werk/overleg.mjs` (SVC-63) |
+| `werk_overdracht_regel` | Per stuk werk één regel van de uitvoering: van, naar, resultaat, reden, op | `migraties/1168-service-los.sql:57-67`; soort `projectleider` in `migraties/1186-overdracht-leider-heropen.sql:5-6` | `werk/overleg.mjs` (SVC-63, SVC-64) |
 
 De regelnummers van `CREATE TABLE` en `ADD COLUMN` zijn nageteld in de migraties `[gecontroleerd]`; die voor 1086, 1168, 1169, 1222, 1319, 1344 en 1435 komen uit `grep` op die bestanden.
 
@@ -43,13 +47,13 @@ De regelnummers van `CREATE TABLE` en `ADD COLUMN` zijn nageteld in de migraties
 | `kennis_item` | lezen | `werk/support.mjs:383`, `klus/templates.mjs:67` |
 | `mail_threads`, `mail_messages`, `mail_thread_linear`, `mailbox_grants`, `app_users`, `mail_weging`, `mailboxes` | lezen | `werk/routes.mjs:52-61`, `werk/support.mjs:126` |
 | `klant_toegang` | lezen (Mijn DZT) | `werk/routes.mjs:394`, `werk/routes.mjs:605` |
-| `inbox`, `push_toestel` | schrijven en lezen | `werk/push.mjs:27-30`, `werk/escalatie.mjs:91`, `werk/stagepool.mjs:59` |
+| `inbox`, `push_toestel` | schrijven en lezen; Vraag update en de overdracht melden met soort `update` (`migraties/1168-service-los.sql:29-30`) | `werk/push.mjs:27-30`, `werk/escalatie.mjs:91`, `werk/stagepool.mjs:59`, `werk/overleg.mjs:124`, `werk/overleg.mjs:175`, `werk/overleg.mjs:216` |
 | `teambord_modus` | lezen (afwezig) | `werk/escalatie.mjs:77` |
-| `werk_overdracht`, `werk_updatevraag` | lezen (module projecten) | `werk/routes.mjs:102`, `werk/routes.mjs:688` |
+| `projectstap`, `project`, `projectstap_opmerking` | schrijven door de overdracht (eigenaar, `nog_naar_notion`, `leider_id`, `row_version`) en door een gevraagde update (opmerking) | `werk/overleg.mjs:107-109`, `werk/overleg.mjs:121`, `werk/overleg.mjs:215` |
 | `gebruiker`, `rol_permissie` | lezen (`TEAM`) | `werk/kern.mjs:459-460` |
 | `audit_event` | schrijven (via `audit`), lezen (daglimiet van Leg uit, vergelijk) | `werk/routes.mjs:516`, `werk/spiegel.mjs:466` |
 | `instelling` | lezen en schrijven (`troubleshoot`) | `werk/troubleshoot.mjs:145`, `werk/troubleshoot.mjs:296` |
-| `feature_flag` | lezen; schrijven door de overstap en de scripts | `werk/spiegel.mjs:412`, `werk/escalatie-schakelaar.mjs:12` |
+| `feature_flag` | lezen; schrijven door de overstap en de scripts | `werk/spiegel.mjs:412`, `werk/escalatie-schakelaar.mjs:12`, `scripts/triage.mjs:16` |
 | `externe_ref` | lezen (koppeling via Notion) | `werk/spiegel.mjs:226` |
 
 ## Sequences en triggers
@@ -70,4 +74,4 @@ De regelnummers van `CREATE TABLE` en `ADD COLUMN` zijn nageteld in de migraties
 - Datums als `YYYY-MM-DD`; dagen in de tijdzone `Europe/Amsterdam` (`werk/kern.mjs:45`).
 - Minuten voor uren en werktijd; dagen stil als kalenderdagen (`werk/kern.mjs:370-372`).
 - `orderstatus`: 1 offerte, 2 akkoord, 3 besteld, 4 bevestigd, 5 binnen (`migraties/1099-werk-brug-inkoop.sql:10-13`).
-- Rechten van de runtime op de database: geen DELETE op `werkitem`, `werkbericht`, `werklabel`, `werkbijlage`, `opmerking_foto`; wel op `werkrelatie`, `werk_uur`, `werkbijlage_item`, `werk_ruis`, `support_dienst` (`migraties/1020-werk.sql:139-147`, `migraties/1045-werk-bijlagen.sql:33-37`, `migraties/1120-werk-labels.sql:22-26`, `migraties/1298-opmerking-foto.sql:19-22`, `migraties/1357-support-overig.sql:9-11`, `migraties/1390-support-escalatie.sql:48-51`).
+- Rechten van de runtime op de database: geen DELETE op `werk_updatevraag`, `werk_overdracht` en `werk_overdracht_regel`, wel op `werk_overdracht_keuze` (`migraties/1168-service-los.sql:71-76`). Geen DELETE op `werkitem`, `werkbericht`, `werklabel`, `werkbijlage`, `opmerking_foto`; wel op `werkrelatie`, `werk_uur`, `werkbijlage_item`, `werk_ruis`, `support_dienst` (`migraties/1020-werk.sql:139-147`, `migraties/1045-werk-bijlagen.sql:33-37`, `migraties/1120-werk-labels.sql:22-26`, `migraties/1298-opmerking-foto.sql:19-22`, `migraties/1357-support-overig.sql:9-11`, `migraties/1390-support-escalatie.sql:48-51`).

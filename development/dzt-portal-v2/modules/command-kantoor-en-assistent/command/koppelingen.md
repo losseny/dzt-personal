@@ -8,7 +8,7 @@
 
 | Module | Wat | Vindplaats |
 |---|---|---|
-| schil | `h`, `vul`, `toast` en het menu van het portaal uit `dzt-schil.js`; `/dzt-app.css`; `manifest.json`; `window.dztOffline` | `app.js:207`, `index.html:5`, `index.html:1874`, `app.js:197` |
+| schil | `h`, `vul`, `toast` en het menu van het portaal uit `dzt-schil.js`; `/dzt-app.css`; `window.dztOffline` | `app.js:207`, `index.html:5`, `index.html:1874`, `app.js:197` |
 | zoeken-en-inbox | `inbox.js` (het belletje), `zoek-scherm.js` (de zoekknop en het zoekvenster) | `index.html:1875`, `index.html:1887`, `zoek/scherm.js:58` |
 | mail-kern | `mailweergave.js` (`globalThis.werklijst`) | `index.html:1876`, `app.js:5384` |
 | offertes, facturen, inkoop | `sales-schermen.js`, `offertestatus.js`, `rekenaar.js`: de schermen Offertes, Facturen, Inkoop en Geld | `index.html:1875`, `index.html:1878`, `index.html:1880` |

@@ -28,6 +28,9 @@ De beginwaarde komt uit de migratie die de flag maakt; een latere migratie die h
 | `support.escalatie.mail` | Mail bij trap 3 | true | `migraties/1431-escalatie-mail.sql:5-7` |
 | `cc.triage` | De triagezeef leest | false | `migraties/505-triage.sql:14-16`, `triage/ronde.mjs:57` |
 | `cc.triage.live` | De triagezeef zet echt dicht; uit = schaduw | false | idem, `triage/ronde.mjs:60` |
+| `werk.overdracht` | De ronde van de overdracht voert uit; uit = de ronde doet niets, plannen en de voorvertoning blijven werken | true | `migraties/1168-service-los.sql:68-69`, `werk/overleg.mjs:18`, `werk/overleg.mjs:90` |
+
+`cc.triage` en `cc.triage.live` worden gezet met `npm run triage -- aan | uit | live | schaduw` (`scripts/triage.mjs:12`, `scripts/triage.mjs:16`; zie SVC-60). De ronde van de overdracht vraagt ook `werk.schrijver` (`werk/overleg.mjs:90`).
 | `klantportaal` (module Mijn DZT) | Bericht aan de klant; `mijn_dzt` in het detail | false | `werk/routes.mjs:393`, `werk/routes.mjs:604` |
 | `learning`, `learning.kennis` (module Learning) | Kennissuggesties | false, true | `werk/support.mjs:291` |
 
@@ -38,7 +41,7 @@ De beginwaarde komt uit de migratie die de flag maakt; een latere migratie die h
 | `instelling` `troubleshoot` | Stand van Troubleshoot: uit, eigenaar of team | `{"stand": "eigenaar"}` | `migraties/1336-troubleshoot.sql:24`, `werk/troubleshoot.mjs:145` |
 | `config.support_mailbox` | Het adres van de supportmailbox (waarde niet overgenomen) | in `config.json` `[onbekend]` | `werk/support.mjs:3-4` (commentaar) |
 | De eigenaar (`EIGENAAR`) | De e-mail van de eigenaar, voor klus, triage, Troubleshoot, de escalatie en privémail | uit de configuratie van de server `[onbekend]` | `server.mjs:1040`, `server.mjs:1047`, `server.mjs:1049`, `server.mjs:2148` |
-| Geheim `linear-lezen` | De sleutel voor Linear (lezen; schrijven mag maar het slot weigert na de overstap) | geheimenstore | `server.mjs:1716` |
+| Geheim `linear-lezen` | De sleutel voor Linear (lezen; schrijven mag maar het slot weigert na de overstap); ook gelezen door de twee droogloopscripts | geheimenstore | `server.mjs:1716`, `scripts/intake-droogloop.mjs:16`, `scripts/triage.mjs:18` |
 | Geheim `smtp-relay` | De relay voor de mail bij trap 3 | geheimenstore | `werk/escalatie.mjs:105` |
 
 ## Vaste grenzen in de code
@@ -69,6 +72,10 @@ De beginwaarde komt uit de migratie die de flag maakt; een latere migratie die h
 | Linear | 25 issues per vraag met 50 opmerkingen; volle ronde na 24 uur; 5 minuten overlap; 80 pagina's per ronde (1000 bij de overstap); bijlagen 20 MB en 5 minuten per ronde | `werk/spiegel.mjs:37`, `werk/spiegel.mjs:348-350`, `werk/spiegel.mjs:334`, `werk/spiegel.mjs:402`, `werk/spiegel.mjs:125-126` |
 | Triagezeef | 60 lezen, 24 dichtzetten per ronde; hartslag rood na 2 werkdagen | `triage/ronde.mjs:19`, `triage/triagezeef.mjs:128` |
 | Nieuwe klus | notitie 400 tekens; omschrijving 1900 tekens | `klus/templates.mjs:85`, `klus/templates.mjs:21` |
+| Vraag update | vraag hooguit 300 tekens; antwoord 1 tot 4000 tekens; lezen de laatste 3 verzoeken; één open verzoek per stuk werk | `werk/overleg.mjs:161`, `werk/overleg.mjs:208`, `werk/overleg.mjs:26`, `migraties/1168-service-los.sql:27` |
+| Overdracht | 1 tot 10 ontvangers; hooguit 10 namen zonder account van hooguit 80 tekens; de laatste 10 overdrachten op het scherm; ronde elke 5 minuten; zwaar = prioriteit 1 of 2 of over de datum; een project dat de ontvanger leidt telt 100 | `werk/overleg.mjs:146`, `werk/overleg.mjs:150`, `werk/overleg.mjs:227`, `server.mjs:2155`, `werk/overleg.mjs:71`, `werk/overleg.mjs:75` |
+| Droogloop van de intake | standaard 60 dagen; 100 issues per pagina, hooguit 30 pagina's; 30 seconden per vraag; onderwerp 120 tekens in de uitvoer | `scripts/intake-droogloop.mjs:15`, `scripts/intake-droogloop.mjs:17`, `scripts/intake-droogloop.mjs:31`, `scripts/intake-droogloop.mjs:22`, `scripts/intake-droogloop.mjs:64` |
+| Droogloop van de triagezeef | 60 issues; 30 seconden | `scripts/triage.mjs:20-21` |
 
 ## Op het toestel
 

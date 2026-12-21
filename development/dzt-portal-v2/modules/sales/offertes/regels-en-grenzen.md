@@ -51,7 +51,9 @@
 `offerte.import_verwijderd`, `offerte.schema`, `offerte.les`, `offerte.les_weg`, `offerte.ter_review`, `offerte.review_af`,
 `offerte.mailconcept`, `project.hergebruikt`, `project.aangemaakt`, `factuur.concept` (`termijnen.mjs:92`), `product.aangemaakt`,
 `product.gewijzigd`, `product.prijs`, `product.media`, `productrol.aangemaakt`, `productrol.gewijzigd`, `prijsregel.aangemaakt`,
-`prijsregel.gewijzigd`, `leverancier.aangemaakt`, `leverancier.gewijzigd`, `leverancier.contact`, `leverancier.contact_gewijzigd`. De vindplaats
+`prijsregel.gewijzigd`, `leverancier.aangemaakt`, `leverancier.gewijzigd`, `leverancier.contact`, `leverancier.contact_gewijzigd`,
+`offerte.versies_samengevoegd` (beheerscript, `scripts/offerte-versie-samenvoegen.mjs:42`; als actor de eerste actieve admin,
+`scripts/offerte-versie-samenvoegen.mjs:30`). De vindplaats
 staat bij de functionaliteit. Bij een verwijderde offerte blijven alleen klant en versie in de audit (`sales.mjs:865`).
 
 ## Privacy

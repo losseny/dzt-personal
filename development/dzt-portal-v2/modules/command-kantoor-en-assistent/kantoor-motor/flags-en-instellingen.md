@@ -58,6 +58,7 @@ De flags zet de eigenaar met `npm run kantoor -- aan|uit motor|meldingen|tips` (
 | Leads per import, notitie, bericht | 15, 200, 600 tekens | `kantoor/leads.mjs:10` |
 | Van het bureau gehaald | 12 regels, 14 dagen | `kantoor/kern.mjs:880`, `kantoor/bronnen.mjs:458` |
 | Tips | ma, wo, vr; 07:00 tot 12:00; 3 per ronde; 14 dagen zichtbaar | `kantoor/tips.mjs:29-31`, `kantoor/tips.mjs:416` |
+| Bericht via `npm run kantoor:bericht` (KTM-49) | 1 tot 6000 tekens, na bijknippen | `scripts/kantoor-bericht.mjs:11-12`, `migraties/201-kantoor.sql:14` |
 | Vraag DZT van oktober | 20 per dag, 4 tot 1000 tekens, context 60000 tekens | `kantoor/vraag.mjs:30-31`, `kantoor/vraag.mjs:163` |
 | Stemdeel | 220 tekens | `kantoor/stem.mjs:37` |
 

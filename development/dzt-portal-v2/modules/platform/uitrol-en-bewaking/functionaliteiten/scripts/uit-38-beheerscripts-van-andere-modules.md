@@ -2,6 +2,8 @@
 
 **Module:** [Uitrol en bewaking](../../uitrol-en-bewaking.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
+**Gewijzigd (21 december 2026):** de scripts in deze lijst horen sinds het besluit van Losseny van 21 december 2026 in de indeling bij hun eigen module en zijn daar beschreven. Welke module en welke functionaliteit: [controle/indeling-nagelopen/doorgevoerd.md](../../../../../controle/indeling-nagelopen/doorgevoerd.md). De tekst hieronder is de lijst van voor de verplaatsing.
+
 - **Wat:** de map `scripts/` bevat naast de scripts van deze module (UIT-01, UIT-35, UIT-36, UIT-37) een script per onderdeel van het portaal: schakelaars zetten en lezen, sleutels maken, een eenmalige import, een droogloop of een meting. Ze horen inhoudelijk bij de module van dat onderdeel en zijn hier alleen als groep beschreven.
 - **Stand in v1:** aan; elk script is een losse opdracht.
 - **Wie:** wie een terminal heeft op de server. 32 van de scripts openen de database met de eigenaar-rol (`openDb({ rol: 'eigenaar' })`), bijvoorbeeld `scripts/kantoor.mjs:37` en `scripts/eigenaar-slot.mjs:14`; het commentaar geeft als reden dat de app zelf schakelaars en sleutels niet kan zetten (`scripts/kantoor.mjs:4`, `scripts/eigenaar-slot.mjs:1`).

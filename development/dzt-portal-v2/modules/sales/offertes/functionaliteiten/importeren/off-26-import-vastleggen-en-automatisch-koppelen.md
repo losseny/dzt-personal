@@ -44,3 +44,4 @@
 | `'POST /api/offerteimport'`, `importVelden`, `importRegels` | `sales.mjs:757`, `sales.mjs:497`, `sales.mjs:517` |
 | `klantVoorstel`, `labelNieuwer`, `kansBezet` | `sales.mjs:554`, `sales.mjs:572`, `sales.mjs:410` |
 | `geimporteerd`, `bevestig` (scherm) | `sales/schermen.js:424`, `sales/schermen.js:523` |
+| Achteraf twee imports samenvoegen tot versies (beheerscript, OFF-40) | `scripts/offerte-versie-samenvoegen.mjs:1-4` |

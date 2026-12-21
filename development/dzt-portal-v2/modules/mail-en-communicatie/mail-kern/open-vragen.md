@@ -12,6 +12,7 @@
 6. Geldt na de overstap de weg via tickets uit Service (`portaalLeest`) of nog de Linear-weg (MLK-30)?
 7. Wie krijgt `command` in de schil en daarmee de teller bij Mail (`dzt-schil.js:707`)?
 8. Geldt migratie 018 nog: `mail.gebruiken` voor elke rol (`migraties/018-toegang-per-persoon.sql:12`)? De inventaris van rechten toont het alleen bij techlead.
+9. Is het tekstherstel (MLK-55) in productie gedraaid met `--echt` of met `--bijlagen`? Is het akkoord voor `--bijlagen` gegeven (`scripts/mail-tekstherstel.mjs:8-9`)?
 
 ## Buiten de code
 

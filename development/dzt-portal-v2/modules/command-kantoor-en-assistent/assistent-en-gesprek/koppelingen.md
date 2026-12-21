@@ -6,6 +6,7 @@
 
 | Module | Wat deze module ervan gebruikt of wat die van deze gebruikt | Vindplaats |
 |---|---|---|
+| `server` (`db.mjs`) | `openDb` met de rol `eigenaar` in het beheerscript | `scripts/vraag.mjs:4`, `scripts/vraag.mjs:7`, `db.mjs:16-27` |
 | `server` | Routes, sloten (`AGENT_ROUTES`, `PORTAAL_PAD`, stagiair), het agent-account in `maakWie` en `gebruiker`, het aansluiten van de briefing en de stroom; `hulp.mjs` (`audit`, `eis`, `mag`, `inKring`, `vlag`) | `server.mjs:16-17`, `server.mjs:83`, `server.mjs:151`, `server.mjs:638`, `server.mjs:1054`, `server.mjs:1316`, `server.mjs:1591`, `server.mjs:1665-1670`, `scherm/routes.mjs:19`, `vraagdzt/vraag.mjs:15` |
 | `identiteit` | `maakAccessCheck` uit `access.mjs` voor de assistent-API en de koppeling op afstand | `server.mjs:1768`, `mcp-http.mjs:22`, `mcp-http.mjs:78` |
 | `geheimen-en-koppelingen` | `leesGeheim('mcp-agent')` | `mcp-http.mjs:23`, `mcp-http.mjs:76` |
@@ -28,7 +29,7 @@
 | `orders-en-po` | `/api/orders` en `/api/orders/:id/po` | `mcp-tools.mjs:349`, `mcp-tools.mjs:368` |
 | `klantportaal` | `POST /api/offertes/:id/web` (de webofferte) | `mcp-tools.mjs:402` |
 | `regels-en-ketens` | `GET /api/ketens` in de briefing en in `ketenstappen_lezen` | `assistent/briefing.mjs:208`, `mcp-tools.mjs:279` |
-| `kantoor-motor` | `leesStand` uit `kantoor/bronnen.mjs` voor de taken in de briefing; `GET /api/boardtips`; de oudere Vraag DZT (`kantoor/vraag.mjs`, `vraag_team`) staat er nog | `server.mjs:188`, `server.mjs:1668`, `mcp-tools.mjs:412`, `app.js:4060`, `server.mjs:643-646` |
+| `kantoor-motor` | `leesStand` uit `kantoor/bronnen.mjs` voor de taken in de briefing; `GET /api/boardtips`; de oudere Vraag DZT (`kantoor/vraag.mjs`, `vraag_team`) staat er nog; het beheerscript `scripts/vraag.mjs` van deze module (ASS-49) zet `vraag_team` en leest de tabel `vraag` van die Vraag DZT | `server.mjs:188`, `server.mjs:1668`, `mcp-tools.mjs:412`, `app.js:4060`, `server.mjs:643-646`, `scripts/vraag.mjs:9`, `scripts/vraag.mjs:11` |
 | `uitrol-en-bewaking` | `GET /api/achtergrond` in de briefing (rondes en Gmail) | `assistent/briefing.mjs:207` |
 | `notities` | `/api/notities` voor de notitietools | `mcp.mjs:253-266` |
 | `prive`, `hr-en-offboarding`, `chat-en-teambord` | De routes achter de tools van ASS-39 en de blokken `groei`, `leren`, `financien` | `mcp-tools.mjs:466-708`, `app.js:3941-3943` |

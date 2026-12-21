@@ -17,6 +17,8 @@
 - Of `UREN_PYTHON` in productie gezet is en welke Chrome de kit vindt `[onbekend]`.
 - Welke rechten de rollen in productie hebben (zie [inventaris/rechten.md](../../../inventaris/rechten.md)) `[onbekend]`.
 - Of de kit in Drive gelijk is aan de kopie in de repo (`offertekit/HERKOMST.md:31`) `[onbekend]`.
+- Of en wanneer het beheerscript `scripts/offerte-versie-samenvoegen.mjs` (OFF-40) in productie met `--doe` is gedraaid en voor welke
+  offertes `[onbekend]`; de audit `offerte.versies_samengevoegd` zou het tonen (`scripts/offerte-versie-samenvoegen.mjs:42`).
 - Het recept `RECEPT.md` in Drive, waar de code en `CLAUDE.md` naar verwijzen (`CLAUDE.md:344-346`), staat niet in de repo.
 
 ## Niet onderzocht

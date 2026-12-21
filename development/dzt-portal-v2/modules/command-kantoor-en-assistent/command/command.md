@@ -22,10 +22,10 @@ andere module; deze module beschrijft het geraamte.
 Erbij: de pagina en haar opbouw, het menu en de tellers, de router en de standaardschermen, Alles, Hulp, de vensters, het thema,
 Instellingen als raamwerk met de tabbladen Persoonlijk en Schakelaars, uitloggen, het doorsturen naar het portaal, de verzoeklaag `api()`,
 de lokale kopie, de wachtrij, synchroniseren, klaarzetten, de netbalk, de start, de servicewerker (schil, push, delen) en het startscherm
-van de eigenaar met alles uit `jedag.js`.
+van de eigenaar met alles uit `jedag.js`. Sinds 21 december 2026 ook het manifest voor het beginscherm (`manifest.json`).
 
 Niet erbij: de inhoud van de schermen in `app.js` (zie de tabel hieronder en [koppelingen](koppelingen.md)), het gedeelde menu en de
-helpers `h`, `vul` en `toast` (`dzt-schil.js`, module schil), het manifest (`manifest.json`, module schil), de routes op de server
+helpers `h`, `vul` en `toast` (`dzt-schil.js`, module schil), de routes op de server
 (andere modules), het gesprek met Chief en het scherm-kanaal (module assistent-en-gesprek), Open als lijst (module vandaag-en-dag).
 
 | Bestand | Rol | Aantal regels |
@@ -34,18 +34,19 @@ helpers `h`, `vul` en `toast` (`dzt-schil.js`, module schil), het manifest (`man
 | `app.js` | Geraamte van Command plus de schermen van bijna elke module | 10624 (deel) |
 | `jedag.js` | Pure logica van het startscherm: voorstellen, opening per moment, autostand, Flitsmeister, spraak | 855 |
 | `sw.js` | Servicewerker: schil zonder verbinding, push, delen naar Content | 132 |
+| `manifest.json` | Manifest voor het beginscherm: naam, startadres, kleuren en iconen | 31 |
 | `werklijst-toets.mjs` | Toets van de werklijst-logica in `mailweergave.js`; hoort bij module mail-kern (zie onder) | 345 |
-| `server.mjs` | `STATISCH` voor `/`, `/app.js`, `/jedag.js`, `/sw.js`; `/command` op het portaal; de sloten | 2411 (deel) |
-| `toets.mjs` | De toetsen van `sw.js`, `api()` en de scriptvolgorde | 3108 (deel) |
+| `server.mjs` | `STATISCH` voor `/`, `/app.js`, `/jedag.js`, `/sw.js`, `/manifest.json` en de iconen; `/command` op het portaal; de sloten | 2411 (deel) |
+| `toets.mjs` | De toetsen van `sw.js`, `api()`, het manifest en de scriptvolgorde | 3108 (deel) |
 
 Routes, taken en schermen van deze module in gedeelde bestanden: geen eigen route. `server.mjs:1187-1202` (de paden van de schil),
 `server.mjs:1257-1258`, `server.mjs:1404`, `server.mjs:1550`, `server.mjs:1587` (Command op het portaal), `server.mjs:1589` (stagiair).
 Geen achtergrondtaak.
 
-Gelezen, helemaal: `jedag.js`, `sw.js`, `app.js:1-660`, `app.js:3120-3200`, `app.js:5080-5390`, `app.js:6370-6520`, `app.js:6955-7660`;
+Gelezen, helemaal: `jedag.js`, `sw.js`, `manifest.json`, `app.js:1-660`, `app.js:3120-3200`, `app.js:5080-5390`, `app.js:6370-6520`, `app.js:6955-7660`;
 de koppen van `index.html` (regels 1-5, de commentaarregels van de opmaak, 1849-1888); van `werklijst-toets.mjs` de kop en de
 blokkoppen. Gelezen, deels: `app.js:3918-4002` (scherm-kanaal), de definities van alle schermfuncties in `app.js` (alleen de regel waar
-ze beginnen); `server.mjs:1185-1215`, `1250-1300`, `1330-1360`, `1393-1420`, `1584-1606`; `toets.mjs:2560-2675`, `2988-3040`;
+ze beginnen); `server.mjs:268`, `1185-1215`, `1250-1300`, `1330-1360`, `1393-1420`, `1528-1534`, `1550`, `1584-1606`; `toets.mjs:2560-2675`, `2988-3040`;
 `vandaag/toets.mjs` (de blokkoppen 497, 1000, 1300, 1450, 1503, 1583); `portaal/toets.mjs:36-42`; `CLAUDE.md:577-608`, `997-1004`,
 `1577-1600`, `3871-3885`; `docs/command-naar-portaal-19dec.md`.
 
@@ -162,6 +163,7 @@ Meer dan dertig: daarom in vijf groepen in `functionaliteiten/`: `opbouw-en-navi
 | CMD-43 | Je dag-kaart: samenvatting, Let op en Misschien vergeten | niet in beeld | [cmd-43](functionaliteiten/startscherm/cmd-43-je-dag-kaart.md) |
 | CMD-44 | Spraak verbeteren | aan (gebruikt door de microfoon van het Kantoor) | [cmd-44](functionaliteiten/startscherm/cmd-44-spraak-verbeteren.md) |
 | CMD-45 | Het gesprek op het startscherm filteren | uit beeld (`GEEN_CHAT`) | [cmd-45](functionaliteiten/startscherm/cmd-45-het-gesprek-op-het-startscherm-filteren.md) |
+| CMD-46 | Command op het beginscherm van het toestel | aan | [cmd-46](functionaliteiten/opbouw-en-navigatie/cmd-46-command-op-het-beginscherm-van-het-toestel.md) |
 
 ## De andere bestanden van deze module
 
@@ -192,6 +194,8 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
 |---|---|---|---|
 | `manifest.json` | `schil` | 0 | 1 |
+
+Beschreven op 21 december 2026 in CMD-46.
 
 **Weggegaan:**
 

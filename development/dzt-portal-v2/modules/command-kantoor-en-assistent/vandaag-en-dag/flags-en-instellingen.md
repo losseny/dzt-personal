@@ -18,6 +18,8 @@
 | `werk.schrijver` | Doorzetten maakt een ticket in DZT Service in plaats van Linear (module werk) | `false` volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 141 | `werk/spiegel.mjs:22`, `vandaag/doorzet.mjs:99` |
 | `cc.opvolgen` | Deals op Open (module kansen) | `false` volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md), regel 27 | `opvolgen/routes.mjs:17`, `server.mjs:625` |
 
+De zeven pushsleutels hierboven zet de eigenaar op de server met `npm run meldingen` (`scripts/meldingen.mjs:16-18`, `scripts/meldingen.mjs:29`, `scripts/meldingen.mjs:58-59`; VND-50 tot en met VND-53). Hetzelfde script zet ook `cc.push.fit-ochtend` en `cc.push.fit-avond` van de Fit-coach (module prive; beginwaarde `false`, `migraties/503-fit-coach.sql:8-9`, `scripts/meldingen.mjs:17`). `cc.push.opvolging` staat niet in het script (`scripts/meldingen.mjs:16-17`).
+
 De migratie 511 zet bij de oude losse pushflags (`cc.push.dagbriefing`, `cc.push.vraag`, `cc.push.stil`, `cc.push.opvolging`, `kantoor.push.offerte`) een toelichting dat de server ze niet meer stuurt (`migraties/511-bundels.sql:28-29`).
 
 ## Vaste grenzen in de code
@@ -51,6 +53,8 @@ De migratie 511 zet bij de oude losse pushflags (`cc.push.dagbriefing`, `cc.push
 - De instelling `bedrijf` (adres): het kantoor als bestemming (`dag/routes.mjs:387`, `dag/routes.mjs:488`, `dag/routes.mjs:1062`).
 - Het vertrekadres via `GET /api/mijnvertrekadres` (module ritten) (`dag/routes.mjs:386`, `dag/routes.mjs:1088`).
 - De Routes-sleutel `uren-routes-api` (alleen de naam; `dag/routes.mjs:12`).
+- De VAPID-sleutel `uren-vapid` (alleen de naam): `npm run meldingen -- stand` toont alleen of hij er is (`scripts/meldingen.mjs:43`, `geheimen.mjs:17-18`).
+- `UREN_PG_EIGENAAR`: de verbinding van het script `scripts/meldingen.mjs` met de rol `eigenaar`; zonder deze variabele `dzt_uren` op `127.0.0.1:5432` (`scripts/meldingen.mjs:25`, `db.mjs:17-26`).
 
 ## Op het toestel
 

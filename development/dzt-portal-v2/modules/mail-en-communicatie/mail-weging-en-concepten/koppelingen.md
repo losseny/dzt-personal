@@ -8,7 +8,7 @@
 |---|---|---|
 | mail-kern | De facade: alle routes van deze module staan in `mail/routes.mjs` (MLK-48, MLK-49, MLK-50, MLK-21); `AppError`, `once`, `uuid` | `mail/routes.mjs:18-43`, `mail/concepten.mjs:11` |
 | mail-kern | De regeltabel en de vaste regels: `leesRegels`, `eersteRegel`, `wegingVanRegel`, `vanLeverancier`, `lijktUitnodiging`; de poort `mail_regel_stand` | `mail/weging.mjs:26-27`, `mail/acties.mjs:260`, `mail/concepten-ai.mjs:16` |
-| mail-kern | De datumhulp uit het CC: `dagUitZin`, `ankerVan`, `volgendeMaandag`, `dagenTussen` | `mail/acties.mjs:14-15` |
+| mail-kern | De datumhulp uit het CC in `mail/cc-datum.js`: `volgendeMaandag` en `dagenTussen` voor de mailacties; `vandaagInAmsterdam` en `dagenTussen` voor de lezing van de dag (`mail/cc-dagzin.js`, MLW-46). `mail/cc-datum.js` hoort bij mail-kern (MLK-54) | `mail/acties.mjs:15`, `mail/cc-dagzin.js:3` |
 | mail-kern | De Gmail-koppeling per persoon (`gmail.mjs`): `handtekeningVan`, `conceptGesprekken`, `conceptLees`, `conceptBijwerken`, `concept`, `pdfDelen`, `berichtLabels`; de normalisatie `htmlToText`, `parseAddressList`, `herstelMojibake`; de kluis `createVault`; `metTransactie` | `mail/stapel.mjs:19-20`, `mail/naar-gmail.mjs:10`, `mail/verwijder.mjs:31`, `mail/concepten-ai.mjs:17` |
 | mail-kern | `relatieVan` (organisatie op de kaart), `workInboxMessageSql` | `mail/stapel.mjs:21`, `mail/stil.mjs:23` |
 | mail-kern | `mailweergave.js` voor `mailSegmenten` en `conceptStapel.aantalVakken` | `mail/weging.mjs:53`, `mail/stapel.mjs:18`, `mail/samenvatting.mjs:17`, `mail/verstuur.mjs:79` |
@@ -23,7 +23,7 @@
 | Drive en geheimen | `toegang` (token), `heeftGeheim` | `mail/verstuur.mjs:29`, `mail/verstuur.mjs:31` |
 | push | `commandLink`, `stuurPush`, `werkStil`, `DAG_MAX` | `mail/stil.mjs:20` |
 | AI-infrastructuur | `metRoute`, `modelVoor`, `foutSoort` (`ai-route.mjs`); `filterStap` (`privacyfilter.mjs`); `telModel` (`achtergrond.mjs`) | `mail/weging.mjs:22-24` |
-| algemeen | `vlag`, `Fout` (`hulp.mjs`) | `mail/weging.mjs:21`, `mail/adrescheck.mjs:13` |
+| algemeen | `vlag`, `Fout` (`hulp.mjs`); `openDb` (`db.mjs`) voor het script `concept-meting` | `mail/weging.mjs:21`, `mail/adrescheck.mjs:13`, `scripts/concept-meting.mjs:3` |
 
 ## Andere modules: wat zij van deze module gebruiken
 
@@ -45,6 +45,7 @@
 | home, sectie, volgende | De stapel en de teller via `/api/v1/concepten` | `portaal/portaal.js:166`, `sectie/sectie.mjs:163`, `volgende/volgende.mjs:39` |
 | offertes (Sales) | Verstuur vanuit het offertescherm | `sales/schermen.js:2104-2116` |
 | scripts | `SLEUTELS` en de schakelaars | `scripts/mail.mjs:99` |
+| kantoor (plan) | Een opdracht noemt `dagUitZin` uit `mail/cc-dagzin.js` voor de dag van een collega; in de code wordt de lezing alleen door `mail/acties.mjs` aangeroepen `[alleen documentatie]` | `docs/module-kantoor-opdracht.md:144`, `mail/acties.mjs:14` |
 
 ## Schermen van andere modules die deze functionaliteiten tonen
 
@@ -54,6 +55,8 @@
 - De handtekening staat in de mailinstellingen van Command (`app.js:4399`, MLK-11).
 
 ## Extern
+
+Het script `scripts/concept-meting.mjs` schrijft alleen tellingen naar de console, nooit een onderwerp of tekst (`scripts/concept-meting.mjs:2`, `scripts/concept-meting.mjs:10-17`). De lezing van de dag (MLW-46) roept niets extern aan.
 
 | Dienst | Wat erheen gaat en terugkomt | Vindplaats |
 |---|---|---|

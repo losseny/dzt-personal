@@ -21,6 +21,9 @@ De bron is een commentaar in de code, een migratie of `CLAUDE.md`. Een citaat st
 | 15 oktober 2026 | Dennie | besluit | Het laatste werkitem afronden telt als Klaar, ook voor de todo: *"Ja, ook bij afronden"* | `mail/routes.mjs:674-675` |
 | 15 oktober 2026 | Dennie | gezegd | Nog niet beoordeeld in tweeën: *"Ingeklapt tonen"* | `mailweergave.js:530` |
 | 16 oktober 2026 | Dennie | gezegd | Verzonden: *"Eenmalig 60 dagen maar doe die sync dan dinsdag even"* | `mail/verzonden.mjs:2`, `mail/gmail/index.mjs:309` |
+| 21 oktober 2026 | `[onbekend]` | regel | Eenmalig tekstherstel van berichten van vóór de HTML-fix; nooit iets in Gmail wijzigen; in het log alleen tellingen en codes | `scripts/mail-tekstherstel.mjs:1-4`, `scripts/mail-tekstherstel.mjs:13`; `CLAUDE.md:1175-1179` |
+| 22 oktober 2026 | `[onbekend]` (review) | regel | Tekstherstel: afgekapte berichten niet opnieuw ophalen; een vaste fout bij één bericht tellen en doorgaan; de lezer zonder actor niet op het object van de server | `scripts/mail-tekstherstel.mjs:17`, `scripts/mail-tekstherstel.mjs:44-45`, `mail/gmail/index.mjs:533-534` |
+| 22 oktober 2026 | `[onbekend]` (review) | regel | Tekstherstel met `--bijlagen` pas na een ja van Dennie | `scripts/mail-tekstherstel.mjs:8-9`; `CLAUDE.md:1180` |
 | 23 oktober 2026 | Dennie | gezegd | De handtekening uit Gmail onder al zijn concepten, *"de klassieke"* | `gmail.mjs:43-44` |
 | 23 oktober 2026 | Dennie | gezegd | Het Gmail-concept bij een gesprek: *"ja zeker naar gmail"* | `mail/routes.mjs:802` |
 | 23 oktober 2026 | `[onbekend]` (root-`CLAUDE.md`) | regel | Versturen alleen op de klik van de eigenaar, met de knop Verstuur | `mail/routes.mjs:8-9`, `gmail.mjs:6` |

@@ -8,7 +8,8 @@
 |---|---|---|
 | Uren | `uurInvoer` voor een uur op een ticket; de timer (`POST /api/timer`) | `werk/routes.mjs:10`, `werk/routes.mjs:774`, `werk/routes.mjs:787` |
 | Care | `periodes` en `verdeling` voor het verbruik van een Care-contract in het detail | `werk/routes.mjs:11`, `werk/routes.mjs:345-346` |
-| Projecten | `maakOverlegRoutes` en `openVraag` (Vraag update, de overdracht) hangen in `maakWerkRoutes`; `werk_overdracht` stopt automatische tickets voor een collega | `werk/routes.mjs:20`, `werk/routes.mjs:248`, `werk/routes.mjs:403`, `werk/routes.mjs:102` |
+| Projecten | Vraag update en de overdracht van werk (`werk/overleg.mjs`, sinds 21 december 2026 in Service: SVC-61 tot en met SVC-64) lezen en schrijven projecttaken en projecten: `projectstap` (eigenaar, `nog_naar_notion`), `project` (`leider_id`, `row_version`), `projectstap_opmerking`; de inboxmelding over een projecttaak of dev-item linkt naar Projecten | `werk/overleg.mjs:35-37`, `werk/overleg.mjs:107-109`, `werk/overleg.mjs:121`, `werk/overleg.mjs:215`, `werk/overleg.mjs:33` |
+| Inbox | `inbox_meld` en `inbox_naam` voor Vraag update en de overdracht (soort `update`) | `werk/overleg.mjs:124`, `werk/overleg.mjs:175`, `werk/overleg.mjs:216` |
 | Projecten | Vul aan met AI (`werk/aanvulling.mjs`): Service gebruikt alleen `verbodenVan` en `maskeer` | `werk/routes.mjs:18`, `werk/uitleg.mjs:7`, `werk/troubleshoot.mjs:26` |
 | Projecten | `isPartnerRol` (geen melding geen contract voor een partner) | `werk/routes.mjs:19`, `werk/routes.mjs:313` |
 | Werk-scherm | De Werk-schil: router, menu, offline, servicewerker; de Service-schermen staan erin | `werk/scherm.js:4947-5067` |
@@ -16,7 +17,7 @@
 | Mail-kern | De Gmail-sync vult `support_bericht`; `supportConcept` en `supportConceptBestaat` voor het antwoordconcept; `AUTOMATISCH` voor automatische antwoorden; `bouwBericht` en `handtekeningVan` | `werk/support.mjs:21`, `werk/support.mjs:23`, `werk/support.mjs:310`, `werk/support.mjs:318` |
 | Mail-kern | `vraagClaudeCli` als model voor Leg uit en Troubleshoot | `werk/routes.mjs:114`, `werk/troubleshoot.mjs:139` |
 | Kantoor | `vraagClaudeOnderzoek` (de onderzoeker van Troubleshoot); `neutraalMag`, `zoekvraagMag`, `zonderLinks`, `noemtKlant`; `COLLEGAS`, `leesService`, `maakIssue` | `werk/troubleshoot.mjs:24`, `werk/troubleshoot.mjs:140`, `werk/lezers.mjs:12`, `klus/templates.mjs:15` |
-| Klanten | `ALGEMEEN` (freemail) en `importKoppeling` (de klant bij een afzender); `naarProject` | `werk/support.mjs:22`, `server.mjs:1049`, `werk/spiegel.mjs:11` |
+| Klanten | `ALGEMEEN` (freemail) en `importKoppeling` (de klant bij een afzender, ook in de droogloop van de intake); `naarProject` | `werk/support.mjs:22`, `server.mjs:1049`, `werk/spiegel.mjs:11`, `scripts/intake-droogloop.mjs:9`, `scripts/intake-droogloop.mjs:40-41` |
 | Licentie | `careMeldingUit` en `careMeldingVastleggen`: een Care-melding gaat naar de licentielijst | `werk/support.mjs:29`, `werk/spiegel.mjs:16` |
 | Learning | `kennis_item`, `KENNIS_VLAG`, `KENNIS_LINK`, `recordTekst`, `kennisLink`; `POST /api/learningkennisschrijf` voor het kennisartikel | `werk/support.mjs:25`, `werk/support.mjs:33`, `werk/troubleshoot.mjs:21-22`, `werk/troubleshoot.mjs:281` |
 | Zoeken | `DOC.kennis_item` (de full-text-index); `GET /api/zoek` vanuit het scherm Zoeken | `werk/support.mjs:24`, `werk/scherm.js:650` |
@@ -49,7 +50,8 @@
 | Seizoen, Sectie, Zoeken, Reis | `DICHT`, `DICHT_SQL`, `amsterdam`, `WERK_VLAG` | `seizoen/routes.mjs`, `sectie/sectie.mjs`, `zoek/zoek.mjs`, `klanten/reis.mjs` |
 | Pakbon, inkooporder, ontvangst, oplevering, documenten, eigen todo | `WERK_VLAG` | `pakbon/pakbon.mjs`, `inkooporder/inkooporder.mjs`, `ontvangst/ontvangst.mjs`, `oplevering/oplevering.mjs`, `documenten/routes.mjs`, `eigentodo/routes.mjs` |
 | Sales, nieuwe klant | `zelfdeProject`, `geenDubbel` uit `werk/dubbel.mjs` | `sales.mjs`, `klanten/nieuw.mjs`, `server.mjs:880` |
-| Uitrol-en-bewaking | `scripts/werk.mjs` (overstap, vergelijk, schakelaars); `scripts/intake-droogloop.mjs` (`nieuwBericht`, `richtingVan`, `titelVan`) | `scripts/werk.mjs:42-47` |
+| Uitrol-en-bewaking | `scripts/werk.mjs` (overstap, vergelijk, schakelaars) | `scripts/werk.mjs:42-47` |
+| Portaal (Home) | De knop Vraag update bij de radar roept `POST /api/werkupdate` aan (SVC-61) | `portaal/portaal.js:143` |
 | Command | Linear-triage in Instellingen; Nieuwe klus op de klantpagina | `app.js:3135`, `app.js:8972-8990` |
 
 De lijst van imports komt uit `grep` op `from '../werk/` in de repo; wat elke afnemer ermee doet, is niet gelezen `[onbekend]`.
@@ -58,7 +60,7 @@ De lijst van imports komt uit `grep` op `from '../werk/` in de repo; wat elke af
 
 | Dienst | Wat gaat erheen en terug | Vindplaats |
 |---|---|---|
-| Linear (`api.linear.app`) | Lezen: issues, projecten, mijlpalen, de intake van team Service; bijlagen via GET op `uploads.linear.app`. Schrijven: alleen de triagezeef (`issueUpdate` naar de geannuleerde status) en Nieuwe klus voor de overstap; na de overstap weigert het slot elke mutation | `werk/spiegel.mjs:50-56`, `werk/spiegel.mjs:129-131`, `triage/ronde.mjs:22-28`, `triage/ronde.mjs:95`, `klus/templates.mjs:106`, `werk/spiegel.mjs:30-36` |
+| Linear (`api.linear.app`) | Lezen: issues, projecten, mijlpalen, de intake van team Service; bijlagen via GET op `uploads.linear.app`; de twee droogloopscripts lezen alleen (`scripts/intake-droogloop.mjs:17-27`, `scripts/triage.mjs:19-22`). Schrijven: alleen de triagezeef (`issueUpdate` naar de geannuleerde status) en Nieuwe klus voor de overstap; na de overstap weigert het slot elke mutation | `werk/spiegel.mjs:50-56`, `werk/spiegel.mjs:129-131`, `triage/ronde.mjs:22-28`, `triage/ronde.mjs:95`, `klus/templates.mjs:106`, `werk/spiegel.mjs:30-36` |
 | Gmail (via mail-kern) | Een concept in de supportmailbox; nooit versturen | `werk/support.mjs:318` |
 | Workspace-relay (SMTP) | De mail bij trap 3 | `werk/escalatie.mjs:102-108` |
 | Web Push (via `push.mjs`) | Push bij een ticket op je naam en bij een escalatie | `werk/push.mjs:46`, `werk/escalatie.mjs:94` |

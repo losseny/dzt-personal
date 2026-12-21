@@ -34,12 +34,14 @@ Per sleutel `uit`, `schaduw` of `aan`. Beginwaarden uit de gelezen migraties: `t
 | Tijdslimiet en model van de CLI (standaard) | 4 minuten, haiku | `mail/weging.mjs:86` |
 | Mailacties zonder klik per dag; wegingen per ronde | 10; 50 | `mail/acties.mjs:87`, `mail/acties.mjs:249` |
 | Potlood: dagen vooruit | 365 | `mail/acties.mjs:74` |
+| Dag uit een zin (agenda-item): dagen vooruit; vroegste uur voor een zeker anker | 60; 6 uur | `mail/cc-dagzin.js:113`, `mail/cc-dagzin.js:59` |
 | AI-concepten per dag, dagen terug | 50, 7 | `mail/concepten-ai.mjs:22` |
 | Afspraakmomenten: duur, marge, aantal | 60 min, 30 min, 3 | `mail/concepten-ai.mjs:28` |
 | AI-concept: lengte | 20 tot 3000 tekens | `mail/concepten-ai.mjs:159` |
 | Afsluittekst: lengte | 600 tekens | `mail/concepten-ai.mjs:433` |
 | Modellen en tijden: conceptronde, op verzoek, herinnering, afsluiting, schaduw, Pas aan, samenvatting | Sonnet 5 min, Sonnet 90 s, Sonnet 90 s, Sonnet 3 min, Haiku 3 min, Sonnet 90 s, Haiku 3 min | `mail/concepten-ai.mjs:193`, `:373`, `:396`, `:479`, `:336`; `mail/stapel.mjs:222`; `mail/samenvatting.mjs:77` |
 | Opdracht vastgelopen na | 2 uur | `mail/concept-opdracht.mjs:23` |
+| Conceptmeting (`npm run concept-meting`): dagen terug | standaard 14, 1 tot en met 90 | `scripts/concept-meting.mjs:5` |
 | Instructie bij AI-concept | 2000 tekens | `mail/routes.mjs:722` |
 | Wens bij Pas aan; tekst bij Bewaar | 500; 20.000 tekens | `mail/stapel.mjs:224`, `mail/stapel.mjs:308` |
 | Stapel: Gmail-concepten gelezen, per groepje, cache | 60, 6, 300 | `mail/stapel.mjs:136`, `mail/stapel.mjs:88` |

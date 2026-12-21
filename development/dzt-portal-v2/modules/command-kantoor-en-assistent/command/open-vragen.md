@@ -18,6 +18,8 @@
    server alleen de paden van de Uren-app door (`server.mjs:1334-1336`).
 7. Hoeveel toestellen hebben nog een lokale kopie of een wachtrij op app.? Die blijven daar staan zolang de eigenaar niet doorgestuurd wordt
    (`app.js:138`).
+8. Staat Command in productie als app op het beginscherm van toestellen? Vanaf welk adres? Wat een toestel doet met het manifest als
+   Command op `/command` op het portaal draait, is niet nagegaan (zie knelpunt 15; `manifest.json:4-5`, `server.mjs:1587`).
 
 ## Niet onderzocht
 

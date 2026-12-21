@@ -247,6 +247,11 @@ Module: [service](../modules/werk/service/service.md).
 | [SVC-58](../modules/werk/service/functionaliteiten/linear/svc-58-vergelijken-met-linear.md) | Vergelijken met Linear | handmatig, met `npm run werk -- vergelijk` |
 | [SVC-59](../modules/werk/service/functionaliteiten/linear/svc-59-lezers-na-de-overstap.md) | Lezers na de overstap | volgt `werk |
 | [SVC-60](../modules/werk/service/functionaliteiten/linear/svc-60-de-triagezeef-van-linear.md) | De triagezeef van Linear | achter `cc |
+| [SVC-61](../modules/werk/service/functionaliteiten/overleg/svc-61-een-update-vragen.md) | Een update vragen (Vraag update) | achter de flags `werk` en `werk |
+| [SVC-62](../modules/werk/service/functionaliteiten/overleg/svc-62-een-gevraagde-update-geven.md) | Een gevraagde update geven | lezen achter `werk` |
+| [SVC-63](../modules/werk/service/functionaliteiten/overleg/svc-63-een-overdracht-van-werk-plannen-en-bijstellen.md) | Een overdracht van werk plannen en bijstellen | lezen achter `werk` |
+| [SVC-64](../modules/werk/service/functionaliteiten/overleg/svc-64-een-overdracht-uitvoeren.md) | Een overdracht uitvoeren (de ronde) | achter de flags `werk |
+| [SVC-65](../modules/werk/service/functionaliteiten/supportmail/svc-65-droogloop-van-de-intake.md) | Droogloop van de intake | handmatig |
 
 ## verslag-en-opnames
 

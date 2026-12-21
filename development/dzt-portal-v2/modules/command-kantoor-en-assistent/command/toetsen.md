@@ -4,7 +4,7 @@
 
 | Toetsbestand | In de keten | Wat het dekt |
 |---|---|---|
-| `toets.mjs:2569-2617` | ja | `sw.js`: iconen, manifest, de drie push-luisteraars, `/api/` en `sw.js` nooit via de cache, netwerk eerst, de klok van 3 s, één bron per pagina, elke navigatie buiten `/` één keer |
+| `toets.mjs:2569-2617` | ja | `sw.js`: iconen, manifest (alleen de naam en een `maskable` icoon, `toets.mjs:2573-2574`), de drie push-luisteraars, `/api/` en `sw.js` nooit via de cache, netwerk eerst, de klok van 3 s, één bron per pagina, elke navigatie buiten `/` één keer |
 | `toets.mjs:2618-2653` | ja | `api()` en `zonderServer()` uit `app.js` in een nagebootste pagina: gateway-fouten, eigen fouten, `/api/ik` op een eigen en een gedeeld toestel, 401 en omleiding; de start naar de inlogpagina |
 | `toets.mjs:2654-2655` | ja | `NIET_LOKAAL`, `OVERLAY` en `KLAARZETTEN` bestaan (letterlijk `const NIET_LOKAAL = [];`) |
 | `toets.mjs:2656-2674` | ja | ETag en 304 op `/app.js`; `/jedag.js` geserveerd, in de schil van `sw.js` en vóór `app.js` in `index.html`; segmentknoppen 44 px |

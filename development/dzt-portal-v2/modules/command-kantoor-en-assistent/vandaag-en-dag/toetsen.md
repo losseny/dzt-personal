@@ -23,3 +23,4 @@
 - `GET /api/overzicht`, `GET /api/qr`, `GET /api/lijst`, `GET /api/tegel`, `POST /api/afstand`, `POST /api/voorbereiding`, `GET/POST /api/meeting`, `GET /api/klantbriefing/:id`, `GET/POST /api/meetingvoorbereiding`, `GET /api/routesteller`: geen blokkop gevonden.
 - `klaargezet.mjs`, `agenda.mjs` en `voorbereiding.mjs` (de hoofdmap): geen toets in de bestanden van deze module gevonden.
 - De vertrekmelding: `[onbekend]` welk blok van `meldingen/toets.mjs` hem dekt.
+- `scripts/meldingen.mjs` (VND-59 en de schakelaars in VND-50 tot en met VND-53): geen toets gevonden die het script noemt.

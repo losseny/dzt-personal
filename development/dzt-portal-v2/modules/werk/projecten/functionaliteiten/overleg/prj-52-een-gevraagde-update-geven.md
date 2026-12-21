@@ -2,6 +2,8 @@
 
 **Module:** [Projecten](../../projecten.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
+**Verplaatst (21 december 2026):** het bestand `werk/overleg.mjs` hoort sinds het besluit van Losseny van 21 december 2026 bij de module service; de beschrijving staat nu in [svc-62-een-gevraagde-update-geven.md](../../../service/functionaliteiten/overleg/svc-62-een-gevraagde-update-geven.md). De tekst hieronder is de beschrijving van voor de verplaatsing.
+
 - **Wat:** de open verzoeken aan jou staan bovenaan Mijn werk met een antwoordveld. Het antwoord sluit het verzoek en komt als opmerking bij het werk; de vrager krijgt een inboxmelding.
 - **Stand in v1:** lezen met de vlag `werk`; antwoorden ook met `werk.schrijver` (`werk/overleg.mjs:182`, `werk/overleg.mjs:203`).
 - **Wie:** lezen: `werk.gebruiken` of `werk.eigen`, alleen de verzoeken over werk dat nu op je naam staat (`werk/routes.mjs:116-119`, `werk/overleg.mjs:183-185`). Antwoorden: wie het werk nu heeft, of het team (`werk/overleg.mjs:206`). Een stagiair mag beide (`server.mjs:337`).

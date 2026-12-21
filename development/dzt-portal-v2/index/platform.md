@@ -156,6 +156,7 @@ Module: [geheimen-en-koppelingen](../modules/platform/geheimen-en-koppelingen/ge
 | [GEH-26](../modules/platform/geheimen-en-koppelingen/functionaliteiten/geh-26-sleutel-notion-notities.md) | De schrijfsleutel van Notion voor notities vastleggen | aan |
 | [GEH-27](../modules/platform/geheimen-en-koppelingen/functionaliteiten/geh-27-sleutel-openai.md) | De sleutel van OpenAI vastleggen | aan |
 | [GEH-28](../modules/platform/geheimen-en-koppelingen/functionaliteiten/geh-28-sleutel-routes.md) | De sleutel van Google Routes vastleggen | aan |
+| [GEH-29](../modules/platform/geheimen-en-koppelingen/functionaliteiten/geh-29-sleutel-mcp.md) | Het geheim van de koppeling op afstand voor Claude maken | aan |
 
 ## identiteit
 

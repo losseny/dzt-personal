@@ -6,14 +6,14 @@ Per domein een lijst met elke functionaliteit. De beschrijving staat in het best
 
 | Domein | Module | Functionaliteiten | Lijst |
 |---|---|---|---|
-| Command, Kantoor en assistent | [assistent-en-gesprek](../modules/command-kantoor-en-assistent/assistent-en-gesprek/assistent-en-gesprek.md) | 48 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
-| Command, Kantoor en assistent | [command](../modules/command-kantoor-en-assistent/command/command.md) | 45 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
+| Command, Kantoor en assistent | [assistent-en-gesprek](../modules/command-kantoor-en-assistent/assistent-en-gesprek/assistent-en-gesprek.md) | 49 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
+| Command, Kantoor en assistent | [command](../modules/command-kantoor-en-assistent/command/command.md) | 46 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
 | Command, Kantoor en assistent | [kantoor-hulp](../modules/command-kantoor-en-assistent/kantoor-hulp/kantoor-hulp.md) | 36 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
-| Command, Kantoor en assistent | [kantoor-motor](../modules/command-kantoor-en-assistent/kantoor-motor/kantoor-motor.md) | 48 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
+| Command, Kantoor en assistent | [kantoor-motor](../modules/command-kantoor-en-assistent/kantoor-motor/kantoor-motor.md) | 49 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
 | Command, Kantoor en assistent | [notion-archief](../modules/command-kantoor-en-assistent/notion-archief/notion-archief.md) | 11 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
 | Command, Kantoor en assistent | [notities](../modules/command-kantoor-en-assistent/notities/notities.md) | 30 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
 | Command, Kantoor en assistent | [regels-en-ketens](../modules/command-kantoor-en-assistent/regels-en-ketens/regels-en-ketens.md) | 34 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
-| Command, Kantoor en assistent | [vandaag-en-dag](../modules/command-kantoor-en-assistent/vandaag-en-dag/vandaag-en-dag.md) | 58 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
+| Command, Kantoor en assistent | [vandaag-en-dag](../modules/command-kantoor-en-assistent/vandaag-en-dag/vandaag-en-dag.md) | 59 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
 | Command, Kantoor en assistent | [werknemers-en-locatie](../modules/command-kantoor-en-assistent/werknemers-en-locatie/werknemers-en-locatie.md) | 21 | [command-kantoor-en-assistent.md](command-kantoor-en-assistent.md) |
 | Geld | [bank-en-amex](../modules/geld/bank-en-amex/bank-en-amex.md) | 30 | [geld.md](geld.md) |
 | Geld | [bedrijf](../modules/geld/bedrijf/bedrijf.md) | 11 | [geld.md](geld.md) |
@@ -25,14 +25,14 @@ Per domein een lijst met elke functionaliteit. De beschrijving staat in het best
 | Klanten | [rinkel](../modules/klanten/rinkel/rinkel.md) | 9 | [klanten.md](klanten.md) |
 | Mail en communicatie | [chat-en-teambord](../modules/mail-en-communicatie/chat-en-teambord/chat-en-teambord.md) | 27 | [mail-en-communicatie.md](mail-en-communicatie.md) |
 | Mail en communicatie | [gedeeld-uit-whatsapp](../modules/mail-en-communicatie/gedeeld-uit-whatsapp/gedeeld-uit-whatsapp.md) | 11 | [mail-en-communicatie.md](mail-en-communicatie.md) |
-| Mail en communicatie | [mail-kern](../modules/mail-en-communicatie/mail-kern/mail-kern.md) | 54 | [mail-en-communicatie.md](mail-en-communicatie.md) |
+| Mail en communicatie | [mail-kern](../modules/mail-en-communicatie/mail-kern/mail-kern.md) | 55 | [mail-en-communicatie.md](mail-en-communicatie.md) |
 | Mail en communicatie | [mail-naar-werk](../modules/mail-en-communicatie/mail-naar-werk/mail-naar-werk.md) | 36 | [mail-en-communicatie.md](mail-en-communicatie.md) |
-| Mail en communicatie | [mail-weging-en-concepten](../modules/mail-en-communicatie/mail-weging-en-concepten/mail-weging-en-concepten.md) | 45 | [mail-en-communicatie.md](mail-en-communicatie.md) |
+| Mail en communicatie | [mail-weging-en-concepten](../modules/mail-en-communicatie/mail-weging-en-concepten/mail-weging-en-concepten.md) | 46 | [mail-en-communicatie.md](mail-en-communicatie.md) |
 | Marketing | [marketing-en-content](../modules/marketing/marketing-en-content/marketing-en-content.md) | 33 | [marketing.md](marketing.md) |
 | Platform | [achtergrond-en-ai](../modules/platform/achtergrond-en-ai/achtergrond-en-ai.md) | 33 | [platform.md](platform.md) |
 | Platform | [beveiliging](../modules/platform/beveiliging/beveiliging.md) | 19 | [platform.md](platform.md) |
 | Platform | [datamodel](../modules/platform/datamodel/datamodel.md) | 45 | [platform.md](platform.md) |
-| Platform | [geheimen-en-koppelingen](../modules/platform/geheimen-en-koppelingen/geheimen-en-koppelingen.md) | 28 | [platform.md](platform.md) |
+| Platform | [geheimen-en-koppelingen](../modules/platform/geheimen-en-koppelingen/geheimen-en-koppelingen.md) | 29 | [platform.md](platform.md) |
 | Platform | [identiteit](../modules/platform/identiteit/identiteit.md) | 40 | [platform.md](platform.md) |
 | Platform | [samenwerking](../modules/platform/samenwerking/samenwerking.md) | 21 | [platform.md](platform.md) |
 | Platform | [server](../modules/platform/server/server.md) | 47 | [platform.md](platform.md) |
@@ -40,7 +40,7 @@ Per domein een lijst met elke functionaliteit. De beschrijving staat in het best
 | Platform | [uitrol-en-bewaking](../modules/platform/uitrol-en-bewaking/uitrol-en-bewaking.md) | 38 | [platform.md](platform.md) |
 | Alleen de eigenaar (privé) | [prive](../modules/prive/prive/prive.md) | 43 | [prive.md](prive.md) |
 | Sales | [kansen](../modules/sales/kansen/kansen.md) | 38 | [sales.md](sales.md) |
-| Sales | [offertes](../modules/sales/offertes/offertes.md) | 39 | [sales.md](sales.md) |
+| Sales | [offertes](../modules/sales/offertes/offertes.md) | 40 | [sales.md](sales.md) |
 | Sales | [orders-en-po](../modules/sales/orders-en-po/orders-en-po.md) | 32 | [sales.md](sales.md) |
 | Schil en Home | [home](../modules/schil-en-home/home/home.md) | 71 | [schil-en-home.md](schil-en-home.md) |
 | Schil en Home | [profiel-en-team](../modules/schil-en-home/profiel-en-team/profiel-en-team.md) | 30 | [schil-en-home.md](schil-en-home.md) |
@@ -58,8 +58,8 @@ Per domein een lijst met elke functionaliteit. De beschrijving staat in het best
 | Werk (Service, Projecten, Dev) | [project-documenten](../modules/werk/project-documenten/project-documenten.md) | 48 | [werk.md](werk.md) |
 | Werk (Service, Projecten, Dev) | [project-uitvoering](../modules/werk/project-uitvoering/project-uitvoering.md) | 52 | [werk.md](werk.md) |
 | Werk (Service, Projecten, Dev) | [projecten](../modules/werk/projecten/projecten.md) | 56 | [werk.md](werk.md) |
-| Werk (Service, Projecten, Dev) | [service](../modules/werk/service/service.md) | 60 | [werk.md](werk.md) |
+| Werk (Service, Projecten, Dev) | [service](../modules/werk/service/service.md) | 65 | [werk.md](werk.md) |
 | Werk (Service, Projecten, Dev) | [verslag-en-opnames](../modules/werk/verslag-en-opnames/verslag-en-opnames.md) | 26 | [werk.md](werk.md) |
 | Werk (Service, Projecten, Dev) | [werk-scherm](../modules/werk/werk-scherm/werk-scherm.md) | 30 | [werk.md](werk.md) |
 
-Totaal: **1967** functionaliteiten in 55 modules.
+Totaal: **1980** functionaliteiten in 55 modules.

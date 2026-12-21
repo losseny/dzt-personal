@@ -46,6 +46,7 @@ Klantnamen uit de bronnen zijn weggelaten.
 | 24 november 2026 | Dennie | gevraagd | Offertes als HTML bekijken, PDF alleen als download; "door offertes heen klikken zonder PDF's te openen" | `migraties/1288-offerte-html.sql:1`, `sales/schermen.js:852` |
 | 24 november 2026 | Dennie | gevraagd | Een kolom Aantal, hoofdstukken vóór de prijzen en de optietabel met een Aanbevolen-kolom; een import bewerkbaar maken | `migraties/1294-offerte-hoofdstukken.sql:1-2`, `offerte-hoofdstuk.mjs:1`, `sales.mjs:1066` |
 | 24 november 2026 | Dennie | gezegd | "een nieuwe versie hoort in dezelfde regel" | `sales.mjs:734` |
+| 24 november 2026 | Dennie | gevraagd | Een losse import wordt versie 2 van een bestaande import, "pas na een dry run" (ids en nummers niet overgenomen); daarvoor het beheerscript van OFF-40 | `scripts/offerte-versie-samenvoegen.mjs:2-4` |
 | 24 november 2026 | Dennie | gevraagd | "maak er maar meer een dashboard van" (kerncijfers in het detail) | `sales/schermen.js:874` |
 | 25 november 2026 | Dennie | gevraagd | Een raming bewerkbaar maken | `migraties/1299-offerte-raming.sql:1-2` |
 | 25 november 2026 | `[onbekend]` | besluit | Geldslot: inkoop, leverancier, opslag en prijsregels alleen met `tarief.lezen` | `producten.mjs:266`, `sales.mjs:956` |

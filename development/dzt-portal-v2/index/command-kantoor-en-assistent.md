@@ -58,6 +58,7 @@ Module: [assistent-en-gesprek](../modules/command-kantoor-en-assistent/assistent
 | [ASS-46](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-46-een-beslisboom-keuren.md) | Een beslisboom keuren | aan |
 | [ASS-47](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-47-een-beslisboom-openen-en-aflopen.md) | Een beslisboom openen en aflopen | achter de instelling `vraagdzt` |
 | [ASS-48](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-48-wat-we-al-weten-bij-een-ticket.md) | Wat we al weten bij een ticket | achter de instelling `vraagdzt` |
+| [ASS-49](../modules/command-kantoor-en-assistent/assistent-en-gesprek/functionaliteiten/vraag-dzt/ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md) | Vraag DZT van oktober zetten en de laatste vragen lijsten (beheerscript) | aan als commando: `npm run vraag` draait `node scripts/vraag |
 
 ## command
 
@@ -110,6 +111,7 @@ Module: [command](../modules/command-kantoor-en-assistent/command/command.md).
 | [CMD-43](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-43-je-dag-kaart.md) | Je dag-kaart: samenvatting, Let op en Misschien vergeten | niet in beeld |
 | [CMD-44](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-44-spraak-verbeteren.md) | Spraak verbeteren | aan in `jedag |
 | [CMD-45](../modules/command-kantoor-en-assistent/command/functionaliteiten/startscherm/cmd-45-het-gesprek-op-het-startscherm-filteren.md) | Het gesprek op het startscherm filteren | uit beeld: het vrije gesprek is weg |
+| [CMD-46](../modules/command-kantoor-en-assistent/command/functionaliteiten/opbouw-en-navigatie/cmd-46-command-op-het-beginscherm-van-het-toestel.md) | Command op het beginscherm van het toestel | aan |
 
 ## kantoor-hulp
 
@@ -208,6 +210,7 @@ Module: [kantoor-motor](../modules/command-kantoor-en-assistent/kantoor-motor/ka
 | [KTM-46](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/overig/ktm-46-vraag-dzt-voor-het-team-oktober.md) | Vraag DZT voor het team (versie van oktober) | uit: het beleid `vraag_team` begon op schaduw |
 | [KTM-47](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/overig/ktm-47-ticket-en-mailhulpen-voor-andere-modules.md) | Ticket- en mailhulpen voor andere modules | aan |
 | [KTM-48](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/overig/ktm-48-de-lijst-van-leveranciers.md) | De lijst van leveranciers | aan |
+| [KTM-49](../modules/command-kantoor-en-assistent/kantoor-motor/functionaliteiten/gesprek/ktm-49-een-bericht-van-buiten-in-het-gesprek-van-een-medewerker.md) | Een bericht van buiten in het gesprek van een medewerker | aan |
 
 ## notion-archief
 
@@ -369,6 +372,7 @@ Module: [vandaag-en-dag](../modules/command-kantoor-en-assistent/vandaag-en-dag/
 | [VND-56](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/agenda/vnd-56-potlood-en-plan-in-agenda.md) | Potlood en Plan in agenda | aan, als de potlood-koppeling er is |
 | [VND-57](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/agenda/vnd-57-vrije-momenten.md) | Vrije momenten | aan |
 | [VND-58](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/agenda/vnd-58-de-google-client-instellen.md) | De Google-client instellen en de oude koppeling | aan, alleen vanaf de opdrachtregel |
+| [VND-59](../modules/command-kantoor-en-assistent/vandaag-en-dag/functionaliteiten/meldingen/vnd-59-de-stand-van-de-meldingen-lezen.md) | De stand van de meldingen lezen met een script | aan, alleen vanaf de opdrachtregel |
 
 ## werknemers-en-locatie
 

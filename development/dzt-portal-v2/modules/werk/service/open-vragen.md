@@ -12,14 +12,16 @@
 6. Hoe vaak geeft de herkenning van klant of apparaat op woorden een lege of verkeerde koppeling (knelpunt 4)?
 7. Welke versie van de escalatie geldt als bedoeld: de documentatie of de code van 18 december 2026 (zie [verschillen](verschillen-documentatie-en-code.md))?
 8. Hoeveel tickets, apparaten, ruisregels en sjablonen staan er in productie? Niet geteld; geen getal in de code.
+9. Hoe is een overdracht van werk in productie gemaakt, nu het scherm geen knop heeft om er een te maken (SVC-63)? Staat `werk.overdracht` in productie aan?
+10. Is de droogloop van de intake na 19 december 2026 opnieuw gedraaid? Hoe verhoudt de uitkomst zich tot de schaduwweek (SVC-65)?
+11. Leest `importKoppeling` de klanten uit `crm_pagina`, zoals de uitvoer van de droogloop zegt (`scripts/intake-droogloop.mjs:77`)? `klanten/routes.mjs` `notionData` is niet gelezen.
 
 ## Niet onderzocht
 
 - De Gmail-sync die `support_bericht` vult en `supportConcept` (`mail/gmail/index.mjs`); `bouwBericht` en `handtekeningVan` (`gmail.mjs`).
 - `push.mjs` (`stuurPush`, `stilUur`), `privacyfilter.mjs`, `kantoor/zoekvraag.mjs`, `kantoor/motor.mjs` (de onderzoeker), `kantoor/linear.mjs` (`COLLEGAS`, `maakIssue`), `licentie/licentie.mjs` (`careMeldingUit`), `mail/planblok.mjs` (`feestdag`), `klantportaal/smtp.mjs`.
-- `scripts/werk.mjs` buiten de lijst van opdrachten; het script `npm run triage`; `scripts/intake-droogloop.mjs`.
+- `scripts/werk.mjs` buiten de lijst van opdrachten.
 - De toetsbestanden regel voor regel; de hoofdtoets `toets.mjs` op blokken over Service.
-- `werk/overleg.mjs` (Vraag update en de overdracht), die in `maakWerkRoutes` hangen maar bij Projecten horen.
 - De plannen in `plannen/` waar de code naar verwijst; die staan buiten de repo.
 - Wat de afnemers buiten Service met `maakTicket`, de lezers en de signalen doen (alleen de imports zijn gezien).
 - Het scherm Beveiliging en Wat we al weten in het ticketdetail (modules securitybot en Vraag DZT).

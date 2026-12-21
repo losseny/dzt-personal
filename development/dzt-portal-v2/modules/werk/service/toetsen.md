@@ -27,3 +27,5 @@
 `werk/toets-klantoverzicht.mjs`, `werk/toets-partner.mjs` en `werk/toets-template.mjs` toetsen onderdelen van Projecten, niet van Service.
 
 Wat de toetsen niet dekken, voor zover te zien in de gelezen kopregels: het scherm zelf in een browser (`werk/scherm.js`), Leg uit met AI (`werk/uitleg.mjs`), foto's bij een opmerking, Mail met mijn Claude, de vergelijking met Linear (`vergelijk`), de overstap zelf en de ochtendbundel. Dat dit niet getoetst wordt, is `[onbekend]`: alleen de kopregels zijn gelezen.
+
+De scripts `scripts/intake-droogloop.mjs` (SVC-65) en `scripts/triage.mjs` (het beheerscript van SVC-60) hebben geen toets: hun naam komt in geen toetsbestand voor (gezocht op 21 december 2026). `werk/toets-service.mjs` dekt Vraag update en de overdracht (SVC-61 tot en met SVC-64): de blokken op `werk/toets-service.mjs:216` en `werk/toets-service.mjs:264`.

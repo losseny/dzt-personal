@@ -12,6 +12,7 @@
 6. Wie besloot op 27 oktober 2026 dat de agenda in de briefing ook privé-afspraken toont voor de eigenaar (`assistent/briefing.mjs:4`)?
 7. Is er een scherm gepland voor `GET /api/vraagdztregels` en voor terug in de schaduw zetten?
 8. Mag de oudere Vraag DZT (`kantoor/vraag.mjs`) weg, of is hij nog ergens in gebruik?
+9. Wordt het beheerscript `npm run vraag` (`scripts/vraag.mjs`, ASS-49) nog gebruikt nu `vraag_team` sinds migratie 1344 uit staat? En wat is de stand van `vraag_team` in productie?
 
 ## Buiten de code
 
@@ -24,4 +25,5 @@
 - De routes die de tools aanroepen (uren, offertes, klanten, mail, todo, orders, notities, privé, HR, chat): die horen bij hun eigen modules.
 - De plannen in `plannen/` waar de code naar verwijst; ze staan buiten de repo.
 - `docs/mega-prompt-vm.md` en `docs/FRONTEND_BACKEND_CONTRACT.md` noemen deze module; alleen op de naam gezocht, niet gelezen.
+- Of de databaserol van de eigenaar (`dzt_uren_eigenaar`) de rijbeveiliging van de tabel `vraag` omzeilt (`migraties/1016-vraag.sql:15-16`); van belang voor wat `npm run vraag -- lijst` toont.
 - `assistent/demo-fixtures.json` is alleen op de rollen, trefwoorden en klassen van de voorstellen gelezen.

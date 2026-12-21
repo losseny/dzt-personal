@@ -11,6 +11,7 @@
 5. Mag de kopie van `GET /api/kantoor` op het toestel staan (knelpunt 8)?
 6. Wat staat er in `kantoor-kennis/<id>.md` op de server en wie houdt het bij (`kantoor/motor.mjs:50`)?
 7. Draait de geplande taak die leads zoekt nog en waar staat hij (`kantoor/leads.mjs:2-3`)?
+8. Roept een geplande taak `npm run kantoor:bericht` nog aan voor de LinkedIn-lijst van marketing, of is dat vervangen (`scripts/kantoor-bericht.mjs:2-3`, `docs/module-kantoor-opdracht.md:49`)?
 
 ## Buiten de code
 

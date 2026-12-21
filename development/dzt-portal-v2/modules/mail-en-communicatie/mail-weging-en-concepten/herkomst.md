@@ -9,6 +9,7 @@
 | 13 oktober 2026 | Dennie | besluit | DZT Mail is de enige schrijver van AI-concepten; nooit verzonden | `mail/concepten-ai.mjs:2-4`; `migraties/114-mail-ai-concepten.sql:1` |
 | 13 oktober 2026 | Dennie | besluit | Geen verzendstatussen: versturen bestaat niet (later vervangen, zie 23 oktober) | `migraties/106-mail-concepten.sql:2` |
 | 13 oktober 2026 | Dennie | besluit | "Gevraagd aan jou" en "Je wacht op"; het wachtoordeel kan alleen verbergen | `migraties/116-mail-gevraagd-wachten.sql:1-2` |
+| 13 oktober 2026 | niet genoemd | regel | De lezing van de dag (`dagzin.js`, versie 9) gekopieerd uit het CC; niet hier wijzigen maar in het CC en opnieuw kopiëren, tot het CC uitgefaseerd is (CC v4.0 fase 7) | `mail/cc-dagzin.js:1-2`, `mail/cc-dagzin.js:15` |
 | 14 oktober 2026 | Dennie | besluit | Ontwerp A van de handtekening: icoon, accentlijn, gegevens in navy | `mail/concepten.mjs:109`; `handtekening.mjs:2` |
 | 14 oktober 2026 | Dennie | gezegd | Na een veeg naar concept een bakje "Concept wordt gemaakt" en na ongeveer twee minuten "Concept klaar", zichtbaar ook na een herstart | `mail/concept-opdracht.mjs:2-3`; `migraties/121-mail-concept-opdracht.sql:1-3` |
 | 14 oktober 2026 | niet genoemd | waarneming | Met veertien dagen terug at de achterstand het dagbudget op; daarna drie dagen | `mail/weging.mjs:55` |
@@ -29,6 +30,7 @@
 | 23 oktober 2026 | Dennie | gezegd | "alleen open als het dezelfde offerte betreft, en ja dan is het niet done meer"; "alles van het domein" | `mail/acties.mjs:188-189`, `mail/acties.mjs:223` |
 | 23 oktober 2026 | niet genoemd | waarneming | 35 van de 48 "geen concept" hadden een vraag aan hem; daarna open vakken in vierkante haken | `mail/concepten-ai.mjs:100-101` |
 | 28 en 30 oktober 2026 | Dennie | gezegd en besluit | "iets maakt telkens concepten voor mij, ik wil vanaf nu concepten kunnen klaarzetten vanuit mijn app en niet automatisch"; voorstellen alleen in Command, pas op zijn klik naar Gmail | `migraties/1044-concept-voorstel.sql:1-3`; `CLAUDE.md` (Conceptvoorstellen) |
+| 23 oktober 2026 | niet genoemd | regel | De conceptmeting (`npm run concept-meting`): alleen lezen, alleen tellingen, nooit een onderwerp of tekst | `scripts/concept-meting.mjs:1-2` |
 | 29 oktober 2026 | Dennie | besluit | Order: "allebei" (klant een todo met High, leverancier controleren) | `mail/acties.mjs:157` |
 | 30 november 2026 | Dennie | gezegd | Home-verbeterpunt 1: "klant wacht" stond bij bedrijven die geen klant zijn; daarna alleen een echte klant | `mail/stil.mjs:41` |
 | 4 december 2026 | Dennie | besluit | Adrescontrole: "Ja, allebei"; zijn idee: "dubbele check" | `mail/adrescheck.mjs:2`; `CLAUDE.md` (DZT Mail, Adrescontrole) |

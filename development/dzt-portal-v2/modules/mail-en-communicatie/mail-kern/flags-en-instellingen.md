@@ -16,7 +16,7 @@
 | `cc.push.vraag` | Teruggegeven als `enabled` bij de pushinstellingen; het versturen hoort bij een andere module | false | `migraties/117-push-vraag.sql:24`, `mail/routes.mjs:636` |
 | `mail.afzender`, `mail.afzender.live` | Alleen getoond in de regeltabel (meting afzendergeheugen) | true, false (inventaris) | `mail/regeltabel.mjs:99-100` |
 
-Een vlag wordt bij elk gebruik vers gelezen (`mail/routes.mjs:455`, `scripts/mail.mjs:12`). Zetten gaat met `npm run mail -- aan|uit <schakelaar>` (`scripts/mail.mjs:170-177`).
+Een vlag wordt bij elk gebruik vers gelezen (`mail/routes.mjs:455`, `scripts/mail.mjs:12`). Zetten gaat met `npm run mail -- aan|uit <schakelaar>` (`scripts/mail.mjs:170-177`). Het beheerscript van MLK-55 leest `mail.gmail` ook zelf en stopt als hij uit staat (`scripts/mail-tekstherstel.mjs:80-81`).
 
 ## Vaste grenzen in de code
 
@@ -37,6 +37,8 @@ Een vlag wordt bij elk gebruik vers gelezen (`mail/routes.mjs:455`, `scripts/mai
 | Gekozen folders | hooguit 50 | `mail/gmail/index.mjs:414` |
 | Tekst per bericht bij de sync; HTML | 100 000 tekens; 524 288 tekens | `mail/gmail/normalize.mjs:123-135`, `mail/gmail/normalize.mjs:117` |
 | Bijlagen als metadata | hooguit 20 | `mail/gmail/normalize.mjs:80` |
+| Tekstherstel (MLK-55): welke berichten | `body_plain` korter dan 200 tekens; met `--bijlagen` reismails van de laatste 180 dagen | `scripts/mail-tekstherstel.mjs:20`, `scripts/mail-tekstherstel.mjs:27` |
+| Tekstherstel (MLK-55): tempo en wachten | 1000 ms tussen berichten; bij een tijdelijke fout minstens 60 000 ms, hooguit drie keer; tussenstand elke 25 berichten | `scripts/mail-tekstherstel.mjs:33`, `scripts/mail-tekstherstel.mjs:47-49`, `scripts/mail-tekstherstel.mjs:64` |
 | Vaste regels en mailfilter per aanroep | 500 gesprekken | `server.mjs:1853`, `mail/filter.mjs:30` |
 | Werklijst terugkijken | 14 dagen (`NOG_DAGEN`) | `mail/werklijst.mjs:34` |
 | Achter op Gmail vanaf | 3 minuten (`ACHTER_NA_MIN`) | `mail/werklijst.mjs:32` |

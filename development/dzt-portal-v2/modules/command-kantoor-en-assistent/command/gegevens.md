@@ -13,7 +13,7 @@ database. Alles gaat via routes van andere modules (zie [koppelingen](koppelinge
 | IndexedDB | `dzt-uren-<id>`, store `notities` | Volledige kopie van de notities | `app.js:5106`, `app.js:6399` |
 | IndexedDB | `dzt-uren-<id>`, store `wachtrij` | Wachtende wijzigingen: pad, methode, inhoud, sleutel, gemaakt, pogingen | `app.js:5107`, `app.js:5184`, `app.js:6385` |
 | IndexedDB | `dzt-uren-<id>`, store `mislukt` | Wat de server weigerde, met fout en tijd | `app.js:5107`, `app.js:6387` |
-| Cache Storage | `dzt-schil-18` | De pagina en haar scripts, iconen en stijl | `sw.js:11-17`, `sw.js:61` |
+| Cache Storage | `dzt-schil-18` | De pagina en haar scripts, het manifest, iconen en stijl | `sw.js:11-17`, `sw.js:61` |
 | Cache Storage | `dzt-gedeeld` | Een gedeelde video voor DZT Content | `sw.js:34` |
 | `localStorage` | `dzt-laatste-ik` | Id van de laatste gebruiker op dit toestel | `app.js:5113`, `app.js:5129` |
 | `localStorage` | `dzt-klaargezet-<id>` | Tijd van het laatste klaarzetten | `app.js:5297` |

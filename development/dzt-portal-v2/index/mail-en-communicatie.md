@@ -116,6 +116,7 @@ Module: [mail-kern](../modules/mail-en-communicatie/mail-kern/mail-kern.md).
 | [MLK-52](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-52-de-tweede-gmail-koppeling-concepten-per-persoon.md) | De tweede Gmail-koppeling: concepten per persoon | aan zodra iemand zijn Gmail koppelde via de agendakoppeling |
 | [MLK-53](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-53-de-handtekening-uit-gmail.md) | De handtekening uit Gmail | aan, niet als `UREN_PG` gezet is |
 | [MLK-54](../modules/mail-en-communicatie/mail-kern/functionaliteiten/gmail-concepten/mlk-54-een-dag-uit-een-zin-lezen-gedeelde-hulp.md) | Een dag uit een zin lezen (gedeelde hulp) | aan als bibliotheek |
+| [MLK-55](../modules/mail-en-communicatie/mail-kern/functionaliteiten/mailboxen-en-gmail/mlk-55-oude-berichten-eenmalig-tekst-en-bijlagen-herstellen.md) | Oude berichten eenmalig tekst en bijlagen herstellen | aan, alleen als iemand het script draait |
 
 ## mail-naar-werk
 
@@ -211,3 +212,4 @@ Module: [mail-weging-en-concepten](../modules/mail-en-communicatie/mail-weging-e
 | [MLW-43](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/wachten-samenvatting-stil/mlw-43-de-stille-klantzaak.md) | De stille klantzaak | het werkitem: aan, geen flag |
 | [MLW-44](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/schermen/mlw-44-concepten-en-opstellen-in-command.md) | Concepten en het opstelscherm in Command | doorgestuurd |
 | [MLW-45](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/schermen/mlw-45-concepten-in-het-portaal.md) | Concepten in het portaal | aan voor wie `ik |
+| [MLW-46](../modules/mail-en-communicatie/mail-weging-en-concepten/functionaliteiten/acties/mlw-46-de-dag-uit-een-zin-lezen.md) | De dag uit een zin lezen (agenda-item van een collega) | aan als bibliotheek |

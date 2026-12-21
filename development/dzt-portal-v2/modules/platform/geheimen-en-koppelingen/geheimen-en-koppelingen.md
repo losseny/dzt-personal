@@ -9,13 +9,13 @@ de hoofdmap. Elke functionaliteit heeft één regel Zekerheid; wijkt een losse b
 
 ## Wat het is
 
-Deze module is gereedschap van het platform, geen dagelijks scherm. Zij bestaat uit vier delen: de geheimenstore (`geheimen.mjs`), die geheimen versleuteld als bestand op de server bewaart en teruggeeft; tien sleutelscripts (`sleutel-*.mjs`), waarmee iemand op de server een sleutel of toestemming vastlegt; de koppeling van klanten en projecten aan pagina's uit Notion (`koppeling.mjs`), met het tabblad Koppelingen onder Instellingen in Command (`#instellingen/koppelingen`); en de functies voor Google Drive (`drive.mjs`), die andere modules gebruiken voor de back-up, kopieën en uploads. Van een geheim staat in dit document alleen de naam van de plek, nooit een waarde.
+Deze module is gereedschap van het platform, geen dagelijks scherm. Zij bestaat uit vier delen: de geheimenstore (`geheimen.mjs`), die geheimen versleuteld als bestand op de server bewaart en teruggeeft; tien sleutelscripts in de hoofdmap (`sleutel-*.mjs`) en `scripts/sleutel-mcp.mjs`, waarmee iemand op de server een sleutel of toestemming vastlegt; de koppeling van klanten en projecten aan pagina's uit Notion (`koppeling.mjs`), met het tabblad Koppelingen onder Instellingen in Command (`#instellingen/koppelingen`); en de functies voor Google Drive (`drive.mjs`), die andere modules gebruiken voor de back-up, kopieën en uploads. Van een geheim staat in dit document alleen de naam van de plek, nooit een waarde.
 
 ## Afbakening en bestanden
 
-Erbij: geheimen bewaren, lezen, nagaan en verwijderen; de sleutelscripts; Notion lezen en klanten en projecten koppelen (automatisch en met de hand); de lijst van kansen onder de route `/api/notiondeals`; de functie die een bron van Notion leest; namen normaliseren; aanmelden bij Google, toegangstokens, mappen, uploads, lijsten en opruimen in Drive.
+Erbij: geheimen bewaren, lezen, nagaan en verwijderen; de sleutelscripts, ook `scripts/sleutel-mcp.mjs` (`sleutel:mcp`, `package.json:147`); Notion lezen en klanten en projecten koppelen (automatisch en met de hand); de lijst van kansen onder de route `/api/notiondeals`; de functie die een bron van Notion leest; namen normaliseren; aanmelden bij Google, toegangstokens, mappen, uploads, lijsten en opruimen in Drive.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): de back-up en de herstelproef zelf (uitrol-en-bewaking), de agenda en de koppeling per persoon (vandaag-en-dag), de klantkaart en het lezen uit PostgreSQL met `crm.postgres` (klanten), de kopie van notities naar Notion (notities), de Harvest-import (harvest-en-overstap), de routeberekening (ritten-en-reiskosten), het AMEX-overzicht (bank-en-amex), de documentatiemap en de kopie van projectdocumenten (project-documenten), de Content Hub (marketing-en-content), de schermen van Sales die de kansenlijst gebruiken (offertes) en de sleutelscripts in `scripts/` en `agenda.mjs` (`sleutel:mail`, `sleutel:mcp`, `sleutel:agenda`, `sleutel:agenda-web`; `package.json:39-40`, `package.json:77`, `package.json:147`).
+Niet erbij (zie [koppelingen](koppelingen.md)): de back-up en de herstelproef zelf (uitrol-en-bewaking), de agenda en de koppeling per persoon (vandaag-en-dag), de klantkaart en het lezen uit PostgreSQL met `crm.postgres` (klanten), de kopie van notities naar Notion (notities), de Harvest-import (harvest-en-overstap), de routeberekening (ritten-en-reiskosten), het AMEX-overzicht (bank-en-amex), de documentatiemap en de kopie van projectdocumenten (project-documenten), de Content Hub (marketing-en-content), de schermen van Sales die de kansenlijst gebruiken (offertes), het gebruik van het geheim van `sleutel:mcp` door de herkenning van het agent-account in `server.mjs` en door `mcp-http.mjs` (assistent-en-gesprek) en de overige sleutelscripts in `scripts/` en `agenda.mjs` (`sleutel:mail`, `sleutel:agenda`, `sleutel:agenda-web`; `package.json:39-40`, `package.json:77`).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -32,6 +32,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de back-up en de herstelproef ze
 | `sleutel-notion-schrijven.mjs` | De schrijfsleutel van Notion voor notities | 24 |
 | `sleutel-openai.mjs` | De sleutel van OpenAI | 17 |
 | `sleutel-routes.mjs` | De sleutel van Google Routes | 24 |
+| `scripts/sleutel-mcp.mjs` | Het geheim van de MCP op afstand (`mcp-agent`) | 14 |
 | `server.mjs` | Import van de store en de routes, de aansluiting van `maakKoppelRoutes`, de lijst voor de eigenaar op het portaal, de foutvertaling bij een dubbele sleutel | 2411 (deel) |
 | `app.js` | Het tabblad Koppelingen en het oude adres | 10624 (deel) |
 | `package.json` | De npm-commando's van de sleutelscripts en de toetsketen | (deel) |
@@ -40,9 +41,9 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de back-up en de herstelproef ze
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:19` (import van `heeftGeheim` en `leesGeheim`), `server.mjs:35` en `server.mjs:975` (`maakKoppelRoutes`), `server.mjs:214-215` (import van `drive.mjs`), `server.mjs:296` (`GET /api/notiondeals` in `PORTAAL_EIGENAAR_ROUTES`), `server.mjs:1648` (409 bij een dubbele sleutel); `app.js:386-388`, `app.js:3030-3058`, `app.js:3130`, `app.js:3177-3180`. De module heeft geen eigen achtergrondtaak, geen vlag van zichzelf, geen MCP-tool en geen plek in het menu van `dzt-schil.js` (zoeken op `koppelingen` in `dzt-schil.js` gaf niets).
 
-Gelezen, helemaal: de dertien bronbestanden hierboven (van `geheimen.mjs` tot en met `sleutel-routes.mjs`) en `migraties/006-koppelingen-en-flags.sql`.
+Gelezen, helemaal: de dertien bronbestanden hierboven (van `geheimen.mjs` tot en met `sleutel-routes.mjs`), `migraties/006-koppelingen-en-flags.sql` en (21 december 2026) `scripts/sleutel-mcp.mjs`.
 
-Gelezen, deels: `server.mjs` (19, 35, 210-216, 276-309, 459, 965-978, 1640-1650, 1716-1738, 1880-1893, 1945, 2210-2216 en de regels die zoeken op `Geheim(`, `drive.` en `koppel` oplevert); `app.js` (384-388, 3020-3062, 3120-3135, 3170-3180, 8890-8906 en de regels 8940 en 9082); `toets.mjs` (358-359, 1490-1545); `package.json` (de regels met `sleutel`, `toets` en `backup`); `CLAUDE.md` (60-68, 106-113, 150-156, 172-181, 338-343, 1020-1026, 1988-1994); `docs/oplevering-0b.md` (1-10 en de regels met `koppeling`, `drive` en `sleutel`); `docs/fase-0b-opdracht.md` (39, 70-76); `agenda.mjs` (128-137); `hulp.mjs` (5-20); `migraties/003-identiteit-en-rechten.sql` (17-22), `migraties/1560-techlead-rechten.sql` (14), `migraties/1216-crm.sql` (5, 21).
+Gelezen, deels: `server.mjs` (19, 35, 210-216, 276-309, 368-374, 410-424, 459, 965-978, 1640-1650, 1716-1738, 1880-1893, 1945, 2210-2216 en de regels die zoeken op `Geheim(`, `drive.` en `koppel` oplevert); `app.js` (384-388, 3020-3062, 3120-3135, 3170-3180, 8890-8906 en de regels 8940 en 9082); `toets.mjs` (358-359, 1490-1545); `package.json` (de regels met `sleutel`, `toets` en `backup`); `CLAUDE.md` (60-68, 106-113, 150-156, 172-181, 338-343, 1020-1026, 1988-1994); `docs/oplevering-0b.md` (1-10 en de regels met `koppeling`, `drive` en `sleutel`); `docs/fase-0b-opdracht.md` (39, 70-76); `agenda.mjs` (128-137); `hulp.mjs` (5-20); `mcp-http.mjs` (10, 70-80); `geheimen.mjs` opnieuw op 39-50 en 77 (21 december 2026); `migraties/003-identiteit-en-rechten.sql` (17-22), `migraties/1560-techlead-rechten.sql` (14), `migraties/1216-crm.sql` (5, 21).
 
 Niet gelezen: `klanten/crm-db.mjs` (`crmAan`, `isCrmBron`, `leesCrm`), `backup.mjs`, `herstelproef.mjs`, `agenda.mjs` buiten de genoemde regels, `notion-notities.mjs`, `vertrekadres.mjs`, `amex/amex.mjs`, `docmap/docmap.mjs`, `documenten/routes.mjs`, `sales/schermen.js`, `setup.mjs` en de andere bestanden die de store of Drive gebruiken; zij horen bij andere modules en zijn alleen op hun importregel bekeken.
 
@@ -60,11 +61,11 @@ De rij rol per recht komt uit de migraties. Welke rechten een rol in productie h
 | `offerte.lezen` | de lijst van kansen opvragen (`GET /api/notiondeals`) | `koppeling.mjs:161` |
 | rollen manager, finance en admin | krijgen `offerte.lezen` | `migraties/003-identiteit-en-rechten.sql:17-21` |
 | de eigenaar op het portaal | `GET /api/notiondeals` staat in de lijst van routes die op het portaal alleen voor de eigenaar open zijn | `server.mjs:281`, `server.mjs:296`, `server.mjs:309` |
-| wie op de server een script draait | een sleutelscript uitvoeren; de store kent zelf geen rechten en hangt aan het Windows-account | `geheimen.mjs:5`, `package.json:30-38` |
+| wie op de server een script draait | een sleutelscript uitvoeren; de store kent zelf geen rechten en hangt aan het Windows-account | `geheimen.mjs:5`, `package.json:30-38`, `package.json:147` |
 
 ## Functionaliteiten
 
-De functionaliteiten staan in één map; de groepen zijn: de store (GEH-01 tot en met GEH-04), de koppeling met Notion (GEH-05 tot en met GEH-10), Drive (GEH-11 tot en met GEH-18) en de sleutelscripts (GEH-19 tot en met GEH-28).
+De functionaliteiten staan in één map; de groepen zijn: de store (GEH-01 tot en met GEH-04), de koppeling met Notion (GEH-05 tot en met GEH-10), Drive (GEH-11 tot en met GEH-18) en de sleutelscripts (GEH-19 tot en met GEH-29).
 
 | Code | Functionaliteit | Stand in v1 | Bestand |
 |---|---|---|---|
@@ -96,6 +97,7 @@ De functionaliteiten staan in één map; de groepen zijn: de store (GEH-01 tot e
 | GEH-26 | De schrijfsleutel van Notion voor notities vastleggen | aan | [geh-26-sleutel-notion-notities.md](functionaliteiten/geh-26-sleutel-notion-notities.md) |
 | GEH-27 | De sleutel van OpenAI vastleggen | aan | [geh-27-sleutel-openai.md](functionaliteiten/geh-27-sleutel-openai.md) |
 | GEH-28 | De sleutel van Google Routes vastleggen | aan | [geh-28-sleutel-routes.md](functionaliteiten/geh-28-sleutel-routes.md) |
+| GEH-29 | Het geheim van de koppeling op afstand voor Claude maken | aan | [geh-29-sleutel-mcp.md](functionaliteiten/geh-29-sleutel-mcp.md) |
 
 ## De andere bestanden van deze module
 
@@ -120,3 +122,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
 |---|---|---|---|
 | `scripts/sleutel-mcp.mjs` | `uitrol-en-bewaking` | 0 | 1 |
+
+Beschreven op 21 december 2026 in GEH-29.

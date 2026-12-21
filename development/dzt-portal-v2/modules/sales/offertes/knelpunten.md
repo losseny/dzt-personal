@@ -11,7 +11,8 @@
    telefoon in `offertekit/kit/common.py:10-13`; een standaard "onze referentie" met naam en e-mail in `migraties/001-basis.sql:125-126`;
    een Windows-pad met een gebruikersnaam als standaard voor Python (`sales.mjs:35`, `producten.mjs:13`); klantnamen of klantcodes in
    commentaar (`offerte_pdf.py:89`, `offerte-regels.mjs:70`, `offertekit/kit/build.py:4`, `sales.mjs:1066`,
-   `migraties/1280-offerte-kans-koppelen.sql:28`, `migraties/1294-offerte-hoofdstukken.sql:1`); leveranciers met contactpersonen en adressen
+   `migraties/1280-offerte-kans-koppelen.sql:28`, `migraties/1294-offerte-hoofdstukken.sql:1`, offertenummers in
+   `scripts/offerte-versie-samenvoegen.mjs:3`); leveranciers met contactpersonen en adressen
    in `migraties/1587-leveranciers.sql:37` en verder; voorbeeldnamen in placeholders (`app.js:2754`, `app.js:2759`); taaknamen bij akkoord
    (`sales.mjs:308`). Een andere naam of een ander adres verandert het gedrag of de PDF.
 3. **Verwijderen kan vastlopen op andere modules.** `offerte_wissen` wist `offerte_versie`, `offerte_mail`, `offerte_inkoop` en `offerte`
@@ -54,3 +55,12 @@
 15. **De HTML van een import komt van de gebruiker.** Een meegestuurde HTML wordt bewaard en getoond in een kader zonder scripts en zonder
     netwerk (`sales.mjs:765`, `sales.mjs:1112-1113`, `sales/schermen.js:869`). Of de inhoud overeenkomt met de PDF wordt niet gecontroleerd
     `[onbekend]`.
+16. **Het samenvoegscript werkt buiten de route en de rechten om.** `scripts/offerte-versie-samenvoegen.mjs` schrijft rechtstreeks in
+    `offerte` en `offerte_versie` met de databaseverbinding van de app (`scripts/offerte-versie-samenvoegen.mjs:10`,
+    `scripts/offerte-versie-samenvoegen.mjs:34-41`), niet via `statusWissel` of `POST /api/offerteimport`. Het herhaalt de stappen van de
+    import met "nieuwe versie van" (`sales.mjs:281-284`, `sales.mjs:815-823`) in eigen SQL; de eisen staan op twee plekken
+    (`scripts/offerte-versie-samenvoegen.mjs:24-29`, `sales.mjs:768-777`). Als actor in de audit staat de eerste actieve admin, niet wie het
+    script draaide; is er geen actieve admin, dan stopt het script met een fout (`scripts/offerte-versie-samenvoegen.mjs:30`,
+    `scripts/offerte-versie-samenvoegen.mjs:42`, `scripts/offerte-versie-samenvoegen.mjs:45`). Kolommen die niet in de lijst van
+    `scripts/offerte-versie-samenvoegen.mjs:37-39` staan, houden de waarde van de oude offerte; of dat bij een import iets uitmaakt is
+    `[onbekend]`. Of `<naar>` een project heeft, wordt niet gecontroleerd (`scripts/offerte-versie-samenvoegen.mjs:24-29`).

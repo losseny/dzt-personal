@@ -6,8 +6,9 @@
 - **Stand in v1:** achter de flags `cc.push.bundel-ochtend`, `cc.push.bundel-middag` en `cc.push.bundel-afsluiten`; beginwaarde aan als één van vijf oude meldingen aan stond (`migraties/511-bundels.sql:18-27`). Zonder VAPID-sleutel uit (`meldingen/bundel.mjs:175`).
 - **Wie:** alleen naar de toestellen van de eigenaar (`meldingen/bundel.mjs:6`, `meldingen/bundel.mjs:100`).
 - **Schermen:** de pushmelding; de tik opent `#vandaag?bundel=…&dag=…` (`meldingen/bundel.mjs:228`).
-- **Routes, functie of taak:** de taak `bundel`, soort regel, elke `5 * 60e3` ms (`server.mjs:2093-2099`); `bundelRonde` (`meldingen/bundel.mjs:174`), `bundelKern` (`meldingen/bundel.mjs:186`), `bundelVan` (`meldingen/bundel.mjs:39`), `bundelTekst` (`meldingen/bundel.mjs:58`).
+- **Routes, functie of taak:** de taak `bundel`, soort regel, elke `5 * 60e3` ms (`server.mjs:2093-2099`); `bundelRonde` (`meldingen/bundel.mjs:174`), `bundelKern` (`meldingen/bundel.mjs:186`), `bundelVan` (`meldingen/bundel.mjs:39`), `bundelTekst` (`meldingen/bundel.mjs:58`). De schakelaars zet de eigenaar op de server met `npm run meldingen -- aan|uit bundel-ochtend|bundel-middag|bundel-afsluiten` (`package.json:82`, `scripts/meldingen.mjs:3-5`, `scripts/meldingen.mjs:16`, `scripts/meldingen.mjs:29`); de stand lezen: VND-59.
 - **Regels:**
+  - Het script werkt de rij in `feature_flag` bij met de rol `eigenaar` en meldt daarna dat de sleutel aan of uit staat; of er een rij is bijgewerkt, controleert het niet (`scripts/meldingen.mjs:25`, `scripts/meldingen.mjs:29-30`). Uit is pauze: de bundelronde leest de schakelaar vlak vóór elke verzending, een herstart is niet nodig (`scripts/meldingen.mjs:10`).
   - Alleen op een kantoor- of klantdag en als de agenda gelezen is (`meldingen/bundel.mjs:40`).
   - Ochtend: moment nasport, of de gewone stand buiten een afspraak tussen 08:00 en 10:30; middag: 13:00-15:30 zonder afspraak, lunch-item of blok; afsluiten: moment afsluiten (`meldingen/bundel.mjs:39-47`).
   - Eén per soort per dag (`push_dag`); een gemiste bundel komt niet later (`meldingen/bundel.mjs:11`, `meldingen/bundel.mjs:203-204`).
@@ -27,3 +28,4 @@
 | `VLAG`, `bundelVan`, `bundelTekst` | `meldingen/bundel.mjs:27-80` |
 | `bundelRonde`, `bundelKern`, `verstuurNaar` | `meldingen/bundel.mjs:101-235` |
 | De taak `bundel` | `server.mjs:2093` |
+| De schakelaars zetten (script) | `scripts/meldingen.mjs:16-31` |

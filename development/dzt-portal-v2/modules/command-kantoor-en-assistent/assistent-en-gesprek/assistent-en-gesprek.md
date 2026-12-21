@@ -13,7 +13,7 @@ De module verbindt het portaal met assistenten. Ze bestaat uit vier delen: de as
 
 ## Afbakening en bestanden
 
-Erbij: alles in `assistent/`, `scherm/` en `vraagdzt/`, de koppelingen `mcp.mjs`, `mcp-http.mjs` en `mcp-tools.mjs`; daarbij de delen van gedeelde bestanden die deze onderdelen aansluiten of tonen.
+Erbij: alles in `assistent/`, `scherm/` en `vraagdzt/`, de koppelingen `mcp.mjs`, `mcp-http.mjs` en `mcp-tools.mjs`, het beheerscript `scripts/vraag.mjs` (sinds de indeling van 21 december 2026; het bedient de oudere Vraag DZT); daarbij de delen van gedeelde bestanden die deze onderdelen aansluiten of tonen.
 
 Niet erbij (zie [koppelingen](koppelingen.md)): de routes die de tools aanroepen (uren, offertes, klanten, mail, todo's, orders, notities, privé, HR, chat), de team-MCP (`urenmcp/`, module uren-mcp), de oudere Vraag DZT in `kantoor/vraag.mjs` (module kantoor-motor), het privacyfilter, de zoekfunctie, de JWT-keuring in `access.mjs` en Vraag de kennisbank in Learning.
 
@@ -31,6 +31,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de routes die de tools aanroepen
 | `vraagdzt/vraag.mjs` | De routes van Vraag DZT en het commando voor de schakelaar en de meting | 249 |
 | `vraagdzt/boom.mjs` | De keuring van een beslisboom | 60 |
 | `vraagdzt/toets.mjs` | Toets van Vraag DZT | 164 |
+| `scripts/vraag.mjs` | Beheerscript van de oudere Vraag DZT: `vraag_team` zetten en de laatste vragen lijsten | 15 |
 | `mcp.mjs` | De lokale koppeling (stdio) met eigen tools | 276 |
 | `mcp-http.mjs` | De koppeling op afstand (Streamable HTTP) | 83 |
 | `mcp-tools.mjs` | De gesprekstools en de tools die alleen lokaal bestaan | 708 |
@@ -43,9 +44,9 @@ Niet erbij (zie [koppelingen](koppelingen.md)): de routes die de tools aanroepen
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:16-17`, `server.mjs:83`, `server.mjs:151`, `server.mjs:267`, `server.mjs:328`, `server.mjs:367-393`, `server.mjs:410-424`, `server.mjs:488-495`, `server.mjs:638`, `server.mjs:655`, `server.mjs:1054`, `server.mjs:1316`, `server.mjs:1541-1542`, `server.mjs:1590-1591`, `server.mjs:1665-1670`, `server.mjs:1751-1752`, `server.mjs:1768`; `app.js:368`, `app.js:3124`, `app.js:3915-4077`, `app.js:6492`; `dzt-schil.js:714-717`, `dzt-schil.js:1133-1251`; `werk/scherm.js:1046`, `werk/scherm.js:1266-1305`.
 
-Gelezen, helemaal: `assistent/api.mjs`, `assistent/briefing.mjs`, `scherm/kern.mjs`, `scherm/routes.mjs`, `vraagdzt/vraag.mjs`, `vraagdzt/boom.mjs`, `mcp.mjs`, `mcp-http.mjs`, `mcp-tools.mjs`, `migraties/951-scherm.sql`, `migraties/1344-vraagdzt.sql`, `docs/dzt-os-api-status.md`.
+Gelezen, helemaal: `assistent/api.mjs`, `assistent/briefing.mjs`, `scherm/kern.mjs`, `scherm/routes.mjs`, `vraagdzt/vraag.mjs`, `vraagdzt/boom.mjs`, `mcp.mjs`, `mcp-http.mjs`, `mcp-tools.mjs`, `migraties/951-scherm.sql`, `migraties/1344-vraagdzt.sql`, `docs/dzt-os-api-status.md`, `scripts/vraag.mjs`, `migraties/1016-vraag.sql`.
 
-Gelezen, deels: `server.mjs` (16-17, 267, 328, 365-395, 488-500, 636-660, 1050-1056, 1310-1318, 1538-1545, 1586-1593, 1655-1672, 1751-1768 en wat zoeken op de namen van deze module opleverde); `app.js` (3910-4100, 6488-6493, 3124, 368); `dzt-schil.js` (714-717, 1130-1251); `werk/scherm.js` (1262-1320); `assistent/demo-fixtures.json` (rollen, trefwoorden en klassen); de toetsbestanden (koppen van de blokken, `scherm/toets.mjs:301-353`, `vraagdzt/toets.mjs:95-160`); `voorstel-toets.mjs` (130-160); `CLAUDE.md` (189-192, 1700-1720, 1937-1966, 3895-3900); `zoek/zoek.mjs` (170-179); `hulp.mjs` (10-15); `learning/kennis.mjs` (16, 169, 209, 233); `package.json` (scripts).
+Gelezen, deels: `server.mjs` (16-17, 267, 328, 365-395, 488-500, 636-660, 1050-1056, 1310-1318, 1538-1545, 1586-1593, 1655-1672, 1751-1768 en wat zoeken op de namen van deze module opleverde); `app.js` (3910-4100, 6488-6493, 3124, 368); `dzt-schil.js` (714-717, 1130-1251); `werk/scherm.js` (1262-1320); `assistent/demo-fixtures.json` (rollen, trefwoorden en klassen); de toetsbestanden (koppen van de blokken, `scherm/toets.mjs:301-353`, `vraagdzt/toets.mjs:95-160`); `voorstel-toets.mjs` (130-160); `CLAUDE.md` (189-192, 1700-1720, 1937-1966, 3895-3900); `zoek/zoek.mjs` (170-179); `hulp.mjs` (10-15); `learning/kennis.mjs` (16, 169, 209, 233); `package.json` (scripts); `kantoor/vraag.mjs` (1-40, 100-175, voor ASS-49); `kantoor/toets-vraag.mjs` (61-65); `db.mjs` (1-40).
 
 Niet gelezen: zie [open vragen](open-vragen.md), onderdeel Niet onderzocht.
 
@@ -68,11 +69,12 @@ De rol per recht komt uit de migraties en de code. Welke rechten een rol in prod
 | De eigenaar of de rol `techlead` (niet het agent-account) | Regels in de schaduw zien, een regel aanzetten of terugzetten, regels en meting lezen | `vraagdzt/vraag.mjs:61`, `vraagdzt/vraag.mjs:120-121`, `vraagdzt/vraag.mjs:163`, `vraagdzt/vraag.mjs:179` |
 | Alleen de eigenaar | De open vragen van collega's lezen; de schakelaar `vraagdzt` zetten (commando met de databaserol van de eigenaar) | `vraagdzt/vraag.mjs:172-173`, `vraagdzt/vraag.mjs:235-242` |
 | Wie de vraag stelde | De vraag naar de assistent sturen; een duim geven | `vraagdzt/vraag.mjs:133`, `vraagdzt/vraag.mjs:156-157` |
+| Wie `npm run vraag` op de pc draait (databaserol van de eigenaar, geen eigen controle op de persoon) | `vraag_team` van de oudere Vraag DZT zetten en de laatste vragen lijsten (ASS-49) | `scripts/vraag.mjs:7`, `db.mjs:20` |
 | De rol stagiair op `app.` | Vragen, de vraag aan de assistent, de duim en een boom openen; een ticketkaart en Wat we al weten alleen voor het eigen ticket | `server.mjs:328`, `vraagdzt/vraag.mjs:80`, `vraagdzt/vraag.mjs:206` |
 
 ## Functionaliteiten
 
-48 functionaliteiten, in vijf groepen. Eén bestand per functionaliteit.
+49 functionaliteiten, in vijf groepen. Eén bestand per functionaliteit.
 
 ### DZT OS: de assistent-API (`functionaliteiten/dzt-os/`)
 
@@ -146,6 +148,7 @@ De rol per recht komt uit de migraties en de code. Welke rechten een rol in prod
 | ASS-46 | Een beslisboom keuren | aan | [ass-46-een-beslisboom-keuren.md](functionaliteiten/vraag-dzt/ass-46-een-beslisboom-keuren.md) |
 | ASS-47 | Een beslisboom openen en aflopen | instelling `vraagdzt` | [ass-47-een-beslisboom-openen-en-aflopen.md](functionaliteiten/vraag-dzt/ass-47-een-beslisboom-openen-en-aflopen.md) |
 | ASS-48 | Wat we al weten bij een ticket | instelling `vraagdzt` | [ass-48-wat-we-al-weten-bij-een-ticket.md](functionaliteiten/vraag-dzt/ass-48-wat-we-al-weten-bij-een-ticket.md) |
+| ASS-49 | Vraag DZT van oktober zetten en de laatste vragen lijsten (beheerscript `scripts/vraag.mjs`) | commando `npm run vraag`; `vraag_team` op `uit` na migratie 1344 | [ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md](functionaliteiten/vraag-dzt/ass-49-vraag-dzt-van-oktober-zetten-en-de-vragen-lijsten.md) |
 
 ## Routes van deze module
 
@@ -171,6 +174,7 @@ De rol per recht komt uit de migraties en de code. Welke rechten een rol in prod
 | `POST /api/vraagdztregel` | ASS-45 |
 | `GET /api/vraagdztboom` | ASS-47 |
 | `GET /api/werk/:id/weten` | ASS-48 |
+| geen route: het commando `npm run vraag` | ASS-49 |
 
 ## De andere bestanden van deze module
 
@@ -197,3 +201,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
 |---|---|---|---|
 | `scripts/vraag.mjs` | `uitrol-en-bewaking` | 0 | 1 |
+
+Beschreven op 21 december 2026 in ASS-49.

@@ -2,6 +2,8 @@
 
 **Module:** [Projecten](../../projecten.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
+**Verplaatst (21 december 2026):** het bestand `werk/overleg.mjs` hoort sinds het besluit van Losseny van 21 december 2026 bij de module service; de beschrijving staat nu in [svc-61-een-update-vragen.md](../../../service/functionaliteiten/overleg/svc-61-een-update-vragen.md). De tekst hieronder is de beschrijving van voor de verplaatsing.
+
 - **Wat:** het team vraagt de eigenaar van een stuk werk (ticket, dev-item of projecttaak) om een update, met hooguit één korte vraag. Het verzoek is geen regel in de tijdlijn en telt niet als voortgang. De eigenaar krijgt een inboxmelding.
 - **Stand in v1:** alleen met de vlaggen `werk` en `werk.schrijver` (`schrijven`, `werk/routes.mjs:121-125`, `werk/overleg.mjs:159`); `werk.schrijver` begint uit (`migraties/1091-werk-schrijver.sql:6`).
 - **Wie:** vragen: `werk.gebruiken` (de functie `schrijven` geeft `werk.gebruiken` terug, `werk/routes.mjs:116-124`, `werk/overleg.mjs:159`). Lezen per projecttaak: `werk.gebruiken` (`werk/overleg.mjs:192`).

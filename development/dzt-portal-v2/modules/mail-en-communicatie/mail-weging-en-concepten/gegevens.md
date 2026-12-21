@@ -10,11 +10,11 @@
 | `mail_weging_dag` | Per Amsterdamse dag: aanroepen, gewogen gesprekken, fouten, concepten, wachten, vergeten | `migraties/113-mail-weging.sql:13`; `114:14`, `116:10`, `128:6` | `mail/weging.mjs`, `mail/concepten-ai.mjs`, `mail/stapel.mjs`, `mail/wachten.mjs` |
 | `mail_actie_beleid` | Per sleutel de stand uit, schaduw of aan | `migraties/118-mail-acties.sql:12`; sleutels in `123:4-7`, `599:5-9`, `600:3-7`, `606:11`, `1041:40-44` en later | gelezen door `mail/acties.mjs:206`; geschreven door `scripts/mail.mjs:127` |
 | `mail_actie` | Eén rij per sleutel per gesprek (id `mailactie:<sleutel>:<gesprek>`): doen, reden, stand, domein, deadline, datum, titel, code, prioriteit | `migraties/118-mail-acties.sql:19`; `119:3-12`, `123:8-11`, `125:7-8`, `129:3-4`, `606`, `983` | geschreven door `mail/acties.mjs:315`, `mail/acties.mjs:327`; gelezen door `mail/acties.mjs:218`, `mail/concepten-ai.mjs:301` |
-| `mail_drafts` | Een concept: eigenaar, mailbox, modus, gesprek, bron, ontvangers, onderwerp, tekst, citaat, koppen, handtekening als momentopname, stand, Gmail-spiegel, revisie, bron `mens` of `ai`, voorstel, bijlage | `migraties/106-mail-concepten.sql:22`; `114:3-5`, `120:4-9`, `1044:7`, `1391:4`, `1445:33-38` | `mail/concepten.mjs`, `mail/concepten-ai.mjs`, `mail/concept-opdracht.mjs`, `mail/naar-gmail.mjs`, `mail/stapel.mjs` |
+| `mail_drafts` | Een concept: eigenaar, mailbox, modus, gesprek, bron, ontvangers, onderwerp, tekst, citaat, koppen, handtekening als momentopname, stand, Gmail-spiegel, revisie, bron `mens` of `ai`, voorstel, bijlage | `migraties/106-mail-concepten.sql:22`; `114:3-5`, `120:4-9`, `1044:7`, `1391:4`, `1445:33-38` | `mail/concepten.mjs`, `mail/concepten-ai.mjs`, `mail/concept-opdracht.mjs`, `mail/naar-gmail.mjs`, `mail/stapel.mjs`; gelezen door `scripts/concept-meting.mjs:13-14` |
 | `mail_draft_revisions` | Elke revisie van een concept als momentopname; alleen toevoegen | `migraties/106-mail-concepten.sql:54` | `mail/concepten.mjs:154-158` |
 | `mail_signatures` | Handtekening per eigenaar en mailbox: velden, platte tekst, HTML, standaard, revisie | `migraties/106-mail-concepten.sql:6` | `mail/concepten.mjs` |
-| `mail_concept_poging` | Eén poging per gesprek en versie met uitkomst en reden | `migraties/114-mail-ai-concepten.sql:7`; `124:8-10`, `135:12` | `mail/concepten-ai.mjs:215`, `mail/concepten-ai.mjs:244`, `mail/concepten-ai.mjs:327` |
-| `mail_concept_opdracht` | AI-concept als opdracht: gesprek, actor, versie, soort, stand, concept, code, Gmail | `migraties/121-mail-concept-opdracht.sql:4`; `124:11-14` | `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs:216` |
+| `mail_concept_poging` | Eén poging per gesprek en versie met uitkomst en reden | `migraties/114-mail-ai-concepten.sql:7`; `124:8-10`, `135:12` | `mail/concepten-ai.mjs:215`, `mail/concepten-ai.mjs:244`, `mail/concepten-ai.mjs:327`; gelezen door `scripts/concept-meting.mjs:8` |
+| `mail_concept_opdracht` | AI-concept als opdracht: gesprek, actor, versie, soort, stand, concept, code, Gmail | `migraties/121-mail-concept-opdracht.sql:4`; `124:11-14` | `mail/concept-opdracht.mjs`, `mail/concepten-ai.mjs:216`; gelezen door `scripts/concept-meting.mjs:14` |
 | `mail_concept_schaduw` | De schaduwmeting met Haiku per gesprek, versie en model | `migraties/135-mail-concepten-stapel.sql:15` | `mail/concepten-ai.mjs:341` |
 | `mail_concept_verborgen` | Welke Gmail-concepten de gebruiker uit de stapel haalde | `migraties/135-mail-concepten-stapel.sql:4` | `mail/stapel.mjs:128-132`, `mail/stapel.mjs:176`, `mail/stapel.mjs:181` |
 | `mail_verstuurd` | Eén rij per klik op Verstuur: sleutel, concept, stand, code, Gmail-bericht, dag | `migraties/136-mail-verstuur.sql:5` | `mail/verstuur.mjs` |
@@ -50,6 +50,7 @@
 ## Eenheden en vaste afspraken
 
 - Datums per Amsterdamse dag als `YYYY-MM-DD` (`mail/weging.mjs:346`, `mail/verstuur.mjs:56`, `mail/stil.mjs:28`).
+- Een dag uit een zin (MLW-46) is een kalenderdag `YYYY-MM-DD` ten opzichte van de Amsterdamse dag van het bericht; de week begint op maandag (`mail/cc-dagzin.js:51`, `mail/cc-dagzin.js:115-116`, `mail/cc-dagzin.js:896-901`).
 - Werkdagen: maandag tot vrijdag zonder Nederlandse feestdagen (`mail/stil.mjs:30-38`).
 - Minuten van een werkitem: alleen 15, 30, 60, 120 of 240 (`mail/weging.mjs:288`, `migraties/129-mail-planblok.sql:14`).
 - Ontvangers als JSON-lijst van `{ name, email }`, e-mail in kleine letters (`mail/concepten.mjs:19-30`).

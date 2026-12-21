@@ -26,7 +26,7 @@
 
 ## Scripts
 
-`npm run kantoor` (flags, mailteam, tipsronde; `scripts/kantoor.mjs`), `npm run kantoor:bericht` (een bericht van een medewerker in zijn gesprek zetten, hooguit 6000 tekens; `scripts/kantoor-bericht.mjs:1-12`) en `npm run kantoor:leads` (import, lijst, verbonden, mislukt, opnieuw, terug, geaccepteerd, gestuurd, uitsluiten; `scripts/kantoor-leads.mjs:1-3`) staan in `scripts/` en zijn alleen op de kop gelezen.
+`npm run kantoor` (flags, mailteam, tipsronde; `scripts/kantoor.mjs`), `npm run kantoor:bericht` (een bericht van een medewerker in zijn gesprek zetten, hooguit 6000 tekens; `scripts/kantoor-bericht.mjs:1-12`) en `npm run kantoor:leads` (import, lijst, verbonden, mislukt, opnieuw, terug, geaccepteerd, gestuurd, uitsluiten; `scripts/kantoor-leads.mjs:1-3`) staan in `scripts/`. `scripts/kantoor-bericht.mjs` is helemaal gelezen en beschreven in KTM-49; het gebruikt `isMedewerker` uit `kantoor/kern.mjs` en `openDb` uit `db.mjs` (`scripts/kantoor-bericht.mjs:6-7`). Het commentaar noemt als gebruiker een geplande Claude-taak buiten de repo voor de LinkedIn-lijst van marketing (`scripts/kantoor-bericht.mjs:2-3`). De andere twee scripts zijn alleen op de kop gelezen.
 
 ## Extern
 

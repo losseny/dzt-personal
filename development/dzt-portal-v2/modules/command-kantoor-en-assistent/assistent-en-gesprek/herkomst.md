@@ -15,6 +15,7 @@ Datums staan in de bron vaak zonder jaar ("23 okt"); het jaar 2026 volgt uit de 
 | 26 oktober 2026 | `[onbekend]` | regel | Financiën en Leren alleen lokaal; het blok `learning` zonder reflectie-antwoorden | `mcp.mjs:10`, `mcp-tools.mjs:49`, `scherm/kern.mjs:31-36` |
 | 27 oktober 2026 | `[onbekend]` | regel | De agenda in de briefing alleen voor de eigenaar, ook privé, zonder het privéfilter van Chief; `GET /agenda` erbij | `assistent/briefing.mjs:4-5`, `server.mjs:1666-1667` |
 | 29 en 30 oktober 2026 | `[onbekend]` | besluit | `GET /api/project` met de inkoop per project (29 oktober) en de fase en blokkades per project (30 oktober) | `scherm/routes.mjs:10-13`, `scherm/routes.mjs:136-138` |
+| 29 oktober 2026 | `[onbekend]` (het akkoord: Dennie) | regel | Het beleid `vraag_team` van de oudere Vraag DZT begint in de schaduw; `aan` pas na het Ja van Dennie. Het beheerscript (ASS-49) noemt dit; de code controleert het niet | `scripts/vraag.mjs:1-2`, `migraties/1016-vraag.sql:1-3`, `migraties/1016-vraag.sql:21` |
 | 30 oktober 2026 | `[onbekend]` | regel | Voorstellen van concepten zijn ook zonder Gmail te lezen; alleen de eigenaar zet ze in Gmail | `mcp-tools.mjs:129`, `mcp-tools.mjs:178` |
 | 11 november 2026 | `[onbekend]` | regel | Een offerte alleen op akkoord via de koppeling, op het woord van de eigenaar | `mcp-tools.mjs:11-12` |
 | 12 november 2026 | `[onbekend]` | regel | Een rapport als bijlage bij `concept_maken` alleen lokaal; het agent-account leest geen rapporten | `mcp-tools.mjs:67-68` |

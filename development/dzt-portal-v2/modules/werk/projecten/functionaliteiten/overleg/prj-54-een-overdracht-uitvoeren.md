@@ -2,6 +2,8 @@
 
 **Module:** [Projecten](../../projecten.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
 
+**Verplaatst (21 december 2026):** het bestand `werk/overleg.mjs` hoort sinds het besluit van Losseny van 21 december 2026 bij de module service; de beschrijving staat nu in [svc-64-een-overdracht-uitvoeren.md](../../../service/functionaliteiten/overleg/svc-64-een-overdracht-uitvoeren.md). De tekst hieronder is de beschrijving van voor de verplaatsing.
+
 - **Wat:** elke vijf minuten voert een ronde elke overdracht uit waarvan de ingangstijd voorbij is en die niet uitgevoerd of gestopt is, ook als de server toen uit stond. Per stuk werk één regel; een tweede ronde draagt niets opnieuw over.
 - **Stand in v1:** achter de vlaggen `werk.schrijver` (beginwaarde false, `migraties/1091-werk-schrijver.sql:6`) en `werk.overdracht` (beginwaarde true, `migraties/1168-service-los.sql:69`) (`werk/overleg.mjs:18`, `werk/overleg.mjs:90`).
 - **Wie:** geen gebruiker; audit met actor `null` (`werk/overleg.mjs:117`).

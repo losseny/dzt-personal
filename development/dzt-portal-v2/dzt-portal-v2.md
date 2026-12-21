@@ -3,7 +3,7 @@
 > **Status:** fase 1 (in kaart brengen van v1) geschreven; wacht op de beoordeling van Losseny
 > **Bijgewerkt tot:** 21 december 2026
 
-**Stand:** alle 55 modules van v1 zijn geschreven: 1967 functionaliteiten in 2623 bestanden, verdeeld over 12 domeinen. De
+**Stand:** alle 55 modules van v1 zijn geschreven: 1980 functionaliteiten, verdeeld over 12 domeinen. De
 mechanische controle vindt alle 749 routes, alle 349 tabellen en alle 86 achtergrondtaken in een module terug en alle 67.390
 vindplaatsen wijzen naar een bestaande regel
 ([controle/controle.md](controle/controle.md)). Niet gedaan: een tweede lezer die de beweringen zelf naloopt (alleen steekproeven bij
@@ -84,3 +84,4 @@ Gevonden door Claude op 20 december 2026, in [modules/uren-en-reizen/uren/](modu
 - **21 december 2026** (Losseny: *"herstel de 110 vindplaatsen die niet kloppen"*; Claude deed het): geen van de 110 was een verkeerde verwijzing naar code. 96 waren een migratie zonder map ervoor, waarvan de naam niet uniek is omdat `migraties/terug/` een bestand met dezelfde naam heeft; 14 verwezen naar een bestand van deze documentatie (`inventaris/`, `aanpak/`). Hersteld met een script: alle 785 vindplaatsen van een migratie zonder map hebben nu `migraties/` ervoor (ook de 689 die de controle al wel kon herleiden) en 19 verwijzingen naar de eigen documentatie zijn een link met de regel erachter. Bij elk is eerst gecontroleerd dat het bestand en de regel bestaan. De controle geeft nu 67.390 goed en 0 niet gevonden. Of de bewering bij een vindplaats klopt, is hiermee niet nagelopen.
 - **21 december 2026** (Losseny: *"loop de 157 meldingen over de indeling na"*; Claude deed het): de meldingen ingedeeld in vijf soorten en nagelopen met `scripts/gebruik.py`; voorstellen in `controle/indeling-nagelopen/`. Aan de indeling en de modules is niets veranderd.
 - **21 december 2026** (besluit Losseny, 21 december 2026: *"verdeel scripts per bestand en voer de 11 verplaatsingen door"*; Claude deed het): 55 bestanden verplaatst in de indeling (43 scripts en 12 andere bestanden). De beschrijvingen zijn niet herschreven; 12 verplaatste bestanden worden in hun nieuwe module nog niet genoemd.
+- **21 december 2026** (Losseny: *"beschrijf de 12 bestanden in hun nieuwe module"*; Claude liet het doen door negen schrijvers met Opus): de 12 verplaatste bestanden zijn beschreven in hun nieuwe module (13 nieuwe functionaliteiten, 1980 in totaal). De oude beschrijving van `mail/cc-dagzin.js` (MLK-54) bleek niet te kloppen met de code; zie `controle/indeling-nagelopen/doorgevoerd.md`.

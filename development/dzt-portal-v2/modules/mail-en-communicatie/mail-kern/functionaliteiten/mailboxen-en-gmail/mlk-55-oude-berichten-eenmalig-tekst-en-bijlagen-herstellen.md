@@ -1,0 +1,35 @@
+# MLK-55 Oude berichten eenmalig tekst en bijlagen herstellen
+
+**Module:** [Mail-kern](../../mail-kern.md) · **Meetpunt:** `dzt-portal`, branch `module-1-uren`, commit `32aa05d1` (20 december 2026).
+
+- **Wat:** een beheerscript haalt inkomende berichten die al in DZT staan opnieuw uit Gmail en normaliseert ze opnieuw. Berichten die vóór de HTML-fix binnenkwamen met een bijna leeg tekstdeel krijgen zo alsnog de tekst uit de HTML; de bijlagen als metadata (migratie 132) worden ingevuld waar ze nog leeg zijn (`scripts/mail-tekstherstel.mjs:1-4`). Met `--bijlagen` vult het alleen de bijlagen van reismails en laat het de tekst staan (`scripts/mail-tekstherstel.mjs:8-9`, `scripts/mail-tekstherstel.mjs:58`). In Gmail wijzigt het niets (`scripts/mail-tekstherstel.mjs:4`).
+- **Stand in v1:** aan, alleen als iemand het script draait; het commentaar noemt het eenmalig (`scripts/mail-tekstherstel.mjs:1`). Het stopt als de flag `mail.gmail` uit staat of Gmail niet is ingericht, met de code `gmail_uit_of_niet_ingericht` (`scripts/mail-tekstherstel.mjs:80-81`). Bedoeld na de uitrol van migratie 132 (`scripts/mail-tekstherstel.mjs:11`); ontbreekt de kolom, dan stopt het met "migratie 132 ontbreekt (eerst uitrollen)" (`scripts/mail-tekstherstel.mjs:86`). Of het in productie is gedraaid: `[onbekend]`.
+- **Wie:** wie `node scripts\mail-tekstherstel.mjs --droog | --echt [--bijlagen]` draait (`scripts/mail-tekstherstel.mjs:6-8`, `scripts/mail-tekstherstel.mjs:72`); geen recht in de app en geen actor (`mail/gmail/index.mjs:533-534`). Er is geen `npm run`-ingang: zoeken op de naam in de repo gaf alleen `CLAUDE.md:1178` en `mail/toets.mjs:3042-3076`.
+- **Schermen:** geen scherm.
+- **Routes, functie of taak:** `herstelTekst` (`scripts/mail-tekstherstel.mjs:33-68`); de selecties `HERSTEL_SQL` en `BIJLAGEN_SQL` (`scripts/mail-tekstherstel.mjs:18-29`); de ingang op de opdrachtregel (`scripts/mail-tekstherstel.mjs:70-89`). Het lezen gaat via `lezer` van de sync-integratie, die alleen bestaat met `metLezer: true` (`mail/gmail/index.mjs:536-539`, `mail/gmail/index.mjs:602`, `mail/gmail-dienst.mjs:27-28`, `mail/gmail-dienst.mjs:38`); het normaliseren via `normalizeGmailMessage` (`scripts/mail-tekstherstel.mjs:14`, `scripts/mail-tekstherstel.mjs:56`).
+- **Regels:**
+  - Precies één van `--droog` en `--echt`; anders de gebruiksregel en afsluiten met 1 (`scripts/mail-tekstherstel.mjs:71-72`). Bij `--droog` wordt alleen geteld en niets geschreven (`scripts/mail-tekstherstel.mjs:6`, `scripts/mail-tekstherstel.mjs:61`).
+  - Zonder `--bijlagen` (`HERSTEL_SQL`): inkomende berichten met `body_plain` korter dan 200 tekens, niet weg in Gmail, niet `provider_body_truncated`, in een mailbox met een verbinding op `connected`, met een bericht-id van 1 tot 200 tekens uit `[A-Za-z0-9_-]`; per mailbox nieuwste eerst (`scripts/mail-tekstherstel.mjs:18-22`). Afgekapte berichten vallen af omdat opnieuw ophalen niet helpt (`scripts/mail-tekstherstel.mjs:17`).
+  - Met `--bijlagen` (`BIJLAGEN_SQL`): inkomende berichten zonder `bijlagen` van de laatste 180 dagen waarvan het onderwerp past op `REIS_ONDERWERP` of het afzenderadres op `REIS_AFZENDER`, met dezelfde voorwaarden voor verbinding, weg, afgekapt en id (`scripts/mail-tekstherstel.mjs:23-29`, `scripts/mail-tekstherstel.mjs:34-35`, `dag/routes.mjs:151-153`).
+  - De SQL heeft geen `LIMIT` (`scripts/mail-tekstherstel.mjs:18-29`).
+  - Eén bericht tegelijk met daarna een pauze van 1000 ms (`scripts/mail-tekstherstel.mjs:33`, `scripts/mail-tekstherstel.mjs:65`), omdat de live sync dezelfde limiet van Google per gebruiker per minuut deelt (`scripts/mail-tekstherstel.mjs:11-12`).
+  - Eén token per mailbox voor de hele reeks: `lezer` wordt alleen opnieuw gemaakt bij een andere mailbox (`scripts/mail-tekstherstel.mjs:39`); `lezer` ververst het token van de verbinding en haalt het bericht met `format=full` (`mail/gmail/index.mjs:398-402`, `mail/gmail/index.mjs:536-538`, `mail/gmail/client.mjs:166-167`).
+  - Fouten per bericht: 404 telt als weg in Gmail (`scripts/mail-tekstherstel.mjs:43`). Een `definite_failure` die geen 401 of 403 is, telt als onleesbaar en het script gaat door (`scripts/mail-tekstherstel.mjs:44-46`). Bij een `retryable` fout wacht het script `Retry-After`, minstens 60 000 ms; zo hooguit drie keer. Bij een vierde fout en bij elke andere fout (ook 401, 403 en `needs_review`) stopt het script (`scripts/mail-tekstherstel.mjs:12`, `scripts/mail-tekstherstel.mjs:47-49`). Een fout bij het normaliseren telt als onleesbaar (`scripts/mail-tekstherstel.mjs:56`).
+  - De tekst wordt alleen vervangen als de normalisatie de vlag `html_as_text` zet en `--bijlagen` niet is gegeven (`scripts/mail-tekstherstel.mjs:58`). Wanneer `normalizeGmailMessage` die vlag zet: `mail/gmail/normalize.mjs:139`.
+  - Het schrijven: `body_plain` alleen als er een nieuwe tekst is en de huidige `body_plain` nog korter is dan 200 tekens; `bijlagen` alleen als die nog leeg is (`COALESCE(bijlagen, ...)`) (`scripts/mail-tekstherstel.mjs:61-62`). Een tweede keer draaien telt een hersteld bericht daarom niet meer als tekst (`mail/toets.mjs:3073`).
+  - Het log bevat alleen tellingen en codes, nooit onderwerp, tekst, afzender of bericht-id (`scripts/mail-tekstherstel.mjs:13`, `scripts/mail-tekstherstel.mjs:48`, `scripts/mail-tekstherstel.mjs:64`). Elke 25 berichten een tussenstand (`scripts/mail-tekstherstel.mjs:64`). Aan het eind de telling: bekeken, totaal, HTML-tekst, met bijlagen, weg in Gmail, onleesbaar en de duur in seconden (`scripts/mail-tekstherstel.mjs:83-84`).
+- **Gegevens:** leest `mail_messages` en `gmail_connections` (`scripts/mail-tekstherstel.mjs:18-29`, `mail/gmail/index.mjs:399`); schrijft `mail_messages` (`body_plain`, `bijlagen`) (`scripts/mail-tekstherstel.mjs:61-62`); leest `feature_flag` voor `mail.gmail` (`scripts/mail-tekstherstel.mjs:80`, `hulp.mjs:33`).
+- **Toets:** `mail/toets.mjs:3042-3082`: droog schrijft niets, echt zet de HTML-tekst en de bijlagen, een echt kort bericht en een bericht dat weg is blijven gelijk, een afgekapt bericht wordt niet opgehaald, een 429 volgt `Retry-After`, `--bijlagen` laat de tekst staan, nooit een schrijfverzoek naar Gmail, het log alleen tellingen en codes; ook dat `lezer` niet op het object van de server staat (`mail/toets.mjs:3053`).
+- **Zekerheid:** `[gecontroleerd]`. Of en wanneer het script in productie gedraaid is, ook met `--bijlagen`: `[onbekend]`.
+
+## Ingangen voor het vervolgonderzoek
+
+| Functie of onderdeel | Bestand en regel |
+|---|---|
+| `herstelTekst` | `scripts/mail-tekstherstel.mjs:33` |
+| `HERSTEL_SQL`, `BIJLAGEN_SQL` | `scripts/mail-tekstherstel.mjs:18`, `scripts/mail-tekstherstel.mjs:24` |
+| Het schrijven naar `mail_messages` | `scripts/mail-tekstherstel.mjs:61-62` |
+| De ingang op de opdrachtregel | `scripts/mail-tekstherstel.mjs:70-89` |
+| `lezer` (alleen met `metLezer`) | `mail/gmail/index.mjs:536`, `mail/gmail-dienst.mjs:28` |
+| `REIS_ONDERWERP`, `REIS_AFZENDER` | `dag/routes.mjs:151`, `dag/routes.mjs:153` |
+| De vlag `html_as_text` | `mail/gmail/normalize.mjs:139` |

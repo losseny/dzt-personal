@@ -24,6 +24,8 @@
 
 **Achtergrondtaken van andere modules die deze module raken.** `mail-projectbijlage` geeft `toegang`, `zorgVoorMap` en `upload` door (`server.mjs:1889-1893`); `document-kopie` vraagt een token met het leesgeheim (`server.mjs:1945`); `webaanvraag` gebruikt `heeftGeheim` en `leesGeheim` (`server.mjs:2215`); `content` leest het geheim `openai` (`server.mjs:2312`). Bij de start leest de server een reeks geheimen (`server.mjs:1716-1761`).
 
+**Wie het geheim van `scripts/sleutel-mcp.mjs` gebruikt.** De server leest `mcp-agent` bij de start en geeft het aan `maakWie` voor de herkenning van het agent-account (`server.mjs:1752`, `server.mjs:1767`, `server.mjs:418-424`); `mcp-http.mjs` (assistent-en-gesprek) leest het bij de start en stuurt het mee in de kop `x-dzt-agent` (`mcp-http.mjs:76-80`). De melding van het script verwijst naar de schakelaar Actief van "Claude (agent)" in Beheer (`scripts/sleutel-mcp.mjs:13`); dat scherm is niet gelezen.
+
 **Wat de sleutelscripts van andere modules gebruiken.** `LEES_GEHEIM` uit `documenten/routes.mjs:18`, `DRIVE_GEHEIM` uit `amex/amex.mjs:331`, `GEHEIM` uit `docmap/docmap.mjs:18`, `SLEUTEL` uit `notion-notities.mjs:18`, `ROUTES_GEHEIM` en `echteRoute` uit `vertrekadres.mjs:16`.
 
 **Schermen.**

@@ -27,4 +27,6 @@ In de keten betekent: genoemd in het script `toets:keten` (`package.json:18`). G
 - De algemene voorwaarden achter de PDF: geen toets gevonden die erop controleert.
 - De taak `offerte-uit-mail` met een echt model: de toets gebruikt een nagebootst model (`toets-offerte-uit-mail.mjs:3`).
 - De taak `offertemail` op tijd: de toets roept de controle direct aan `[onbekend]` (niet nagegaan op regel).
+- Het beheerscript `scripts/offerte-versie-samenvoegen.mjs` (OFF-40): geen toets gevonden (zoeken op de bestandsnaam en op
+  `versies_samengevoegd` gaf alleen het script zelf en `sql-poort.json:209`).
 - `offertekit/kit/` zelf heeft geen eigen toets in de repo; de echte kit draait één keer in `toets.mjs:1476` en in `toets-offerteimport.mjs`.

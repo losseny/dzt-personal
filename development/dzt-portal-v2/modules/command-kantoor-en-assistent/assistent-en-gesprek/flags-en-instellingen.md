@@ -7,7 +7,7 @@
 | Sleutel | Wat hij aan of uit zet | Beginwaarde | Vindplaats |
 |---|---|---|---|
 | `instelling` `vraagdzt` (`{ stand }`: `uit`, `eigenaar`, `team`) | Wie Vraag DZT ziet; zonder rij `uit` | `eigenaar` | `migraties/1344-vraagdzt.sql:34`, `vraagdzt/vraag.mjs:21`, `vraagdzt/vraag.mjs:54-56` |
-| `instelling` `vraag_team` | De oudere Vraag DZT van oktober (`kantoor/vraag.mjs`, module kantoor-motor); door 1344 op `uit` gezet | `uit` na 1344 | `migraties/1344-vraagdzt.sql:35` |
+| `instelling` `vraag_team` (`{ stand }`: `uit`, `schaduw`, `aan`) | De oudere Vraag DZT van oktober (`kantoor/vraag.mjs`, module kantoor-motor); door 1344 op `uit` gezet; zonder rij `uit`. Te zetten en te lezen met `npm run vraag -- stand\|uit\|schaduw\|aan` (ASS-49) | `schaduw` (1016), `uit` na 1344 | `migraties/1016-vraag.sql:21`, `migraties/1344-vraagdzt.sql:35`, `scripts/vraag.mjs:9`, `scripts/vraag.mjs:14`, `package.json:91` |
 | vlag `learning` en vlag `learning.kennis` | Of de kennisbank meedoet in Vraag DZT (`r.kennis`) | `learning.kennis`: true volgens [inventaris/vlaggen.md](../../../inventaris/vlaggen.md) | `zoek/zoek.mjs:171`, `zoek/zoek.mjs:179`, `vraagdzt/vraag.mjs:122`, `vraagdzt/vraag.mjs:247` |
 | vlag van Werk (`WERK_VLAG`) | Of tickets meedoen in de sleutelkaarten (`r.werk`) | zie de module Service | `zoek/zoek.mjs:171`, `zoek/zoek.mjs:177`, `vraagdzt/vraag.mjs:76` |
 | `gebruiker.actief` van het agent-account | De koppeling op afstand aan of uit (de noodknop) | `false` | `migraties/951-scherm.sql:21`, `server.mjs:494` |
@@ -50,6 +50,7 @@
 | Vraag DZT: artikelen naar de AI | 8 | `vraagdzt/vraag.mjs:138` |
 | Vraag DZT: meting | laatste 30 dagen | `vraagdzt/vraag.mjs:166-171` |
 | Beslisboom: knopen, knoppen per vraag, tekst per knoop | 60, 2 tot 6, 1500 tekens | `vraagdzt/boom.mjs:12`, `vraagdzt/boom.mjs:40-41` |
+| Beheerscript `scripts/vraag.mjs`: lijst | laatste 50 vragen, zonder tekst | `scripts/vraag.mjs:11` |
 | Wat we al weten: eerdere tickets | klaar binnen 365 dagen, hooguit 5 | `vraagdzt/vraag.mjs:221`, `vraagdzt/vraag.mjs:225` |
 
 ## Op het toestel

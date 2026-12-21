@@ -39,3 +39,7 @@
     ontbreekt (`jedag.js:179`).
 14. **`werklijst-toets.mjs` staat in de hoofdmap bij Command, maar toetst `mailweergave.js`** (`werklijst-toets.mjs:1-5`), dat bij
     mail-kern hoort.
+15. **Het manifest start op `/`, ook voor Command op het portaal.** `start_url`, `scope` en `id` zijn `/` (`manifest.json:4-5`,
+    `manifest.json:30`) en de server past ze niet per adres aan, anders dan bij `/werk.webmanifest` (`server.mjs:1597-1601`). Op het
+    portaal draait Command op `/command` (`server.mjs:1587`) en is `/` de portaalpagina (`server.mjs:1586`). Wat een toestel daar
+    installeert of opent, is niet nagegaan `[onbekend]`.

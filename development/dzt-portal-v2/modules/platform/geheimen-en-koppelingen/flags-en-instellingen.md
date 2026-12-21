@@ -36,6 +36,8 @@ De module heeft geen vlag van zichzelf.
 | Wachtwoordzin van de back-up | minstens 16 tekens | `sleutel-backup.mjs:19` |
 | Vorm van de sleutel van OpenAI | `^sk-[A-Za-z0-9_-]{20,}$` | `sleutel-openai.mjs:11` |
 | Vorm van de sleutel van Google Routes | `^AIza[0-9A-Za-z_-]{35}$` | `sleutel-routes.mjs:18` |
+| Lengte van het geheim van de MCP op afstand | 32 willekeurige bytes, als `base64url` | `scripts/sleutel-mcp.mjs:11` |
+| Vervangen van het geheim van de MCP op afstand | alleen met `--nieuw` | `scripts/sleutel-mcp.mjs:7-8` |
 | Vorm van het Client-ID | eindigt op `.apps.googleusercontent.com` | `sleutel-drive.mjs:17` |
 
 ## Vaste namen en adressen

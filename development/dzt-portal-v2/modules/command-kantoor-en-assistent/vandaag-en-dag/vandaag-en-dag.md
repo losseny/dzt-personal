@@ -13,7 +13,7 @@ De module zegt de eigenaar wat er openstaat en hoe zijn dag eruitziet. Open is Ã
 
 ## Afbakening en bestanden
 
-Erbij: alles in `vandaag/`, `dag/` en `meldingen/`, plus `agenda.mjs`, `voorbereiding.mjs` en `klaargezet.mjs`; de routes, taken en schermdelen hieronder.
+Erbij: alles in `vandaag/`, `dag/` en `meldingen/`, plus `agenda.mjs`, `voorbereiding.mjs`, `klaargezet.mjs` en `scripts/meldingen.mjs`; de routes, taken en schermdelen hieronder.
 
 Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de autostand en de opening van Chief in `jedag.js` (module command); de Home van het portaal (module schil-en-home); de opener en de motor van het Kantoor (module kantoor-motor); de MCP-tools zelf (module assistent-en-gesprek); de koppelroutes voor de agenda in `uren.mjs` (module uren).
 
@@ -41,6 +41,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de a
 | `agenda.mjs` | Google Agenda lezen, koppelen, potlood, vrije momenten | 343 |
 | `voorbereiding.mjs` | De inhoud van de meetingvoorbereiding | 168 |
 | `klaargezet.mjs` | Klaargezet op Home | 36 |
+| `scripts/meldingen.mjs` | De pushschakelaars zetten en de stand van de meldingen lezen (`npm run meldingen`) | 61 |
 | `migraties/207-open.sql`, `208-open-rust.sql`, `1230-open-kern.sql` | `linear_stil`, `open_rust`, `open_kern` | 12, 9, 15 |
 | `migraties/501-meldingen.sql`, `511-bundels.sql`, `512-bundels-nacht.sql`, `513-push-vertrek.sql` | `push_dag`, `push_urgent`, `push_vertrek` en de pushflags | 15, 29, 7, 26 |
 | `migraties/901-denktank.sql`, `1286-meeting-klaar.sql` | `denktank`, `meeting_klaar` | 22, 11 |
@@ -50,7 +51,7 @@ Niet erbij (zie [koppelingen](koppelingen.md)): het startscherm `#vandaag`, de a
 
 Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:267-268` en `server.mjs:283-287` (sloten op het portaal), `server.mjs:380` (agent-routes), `server.mjs:598-635` (Open, todo's en lezers), `server.mjs:938`, `server.mjs:989`, `server.mjs:1042-1046`, `server.mjs:1076` (routes), `server.mjs:1116` (`ZONDER_BON`), `server.mjs:1233` (`/tekst`), `server.mjs:1613` en `server.mjs:1637` (Open oud na een schrijfactie), `server.mjs:1678-1690` (voorladen, tips, bundel, voorbereiding), `server.mjs:2093-2099` (taak `bundel`), `server.mjs:2316-2322` (taak `meeting-voorbereiding`); `app.js:117` (doorsturen), `app.js:366-368` (`SCHERMEN`), `app.js:3500-3650`, `app.js:3855-3910`, `app.js:7636-7833`, `app.js:7834`; `dzt-schil.js:1007-1013` (het icoon naar `/tekst`).
 
-Gelezen, helemaal: alle niet-toetsbestanden in `vandaag/` en `meldingen/`, `dag/routes.mjs`, `agenda.mjs`, `klaargezet.mjs`, `dag/denktank-cli.mjs`, de negen migraties hierboven. Gelezen, deels: `dag/kern.mjs` (kop, exports, 86-101, 130-200, 330-345), `dag/voorbereiding.mjs` (kop, exports, 140-150), `dag/reis.mjs` (1-32 en exports), `dag/lijst.mjs` (1-35 en exports), `dag/denktank.mjs` (1-30, 155-212), `dag/agendapunt.mjs` (1-25 en exports), `voorbereiding.mjs` (kop en exports); `server.mjs` (de regels hierboven); `app.js` (de regels hierboven en losse regels uit zoekopdrachten); `mcp-tools.mjs:88-125`, `mcp-tools.mjs:188-215`, `mcp-tools.mjs:300-315`; `urenmcp/mcp.mjs:1115-1140`; `CLAUDE.md:875-960`, `997-1003`, `1138-1142`, `1186-1192`, `1257-1275`, `1392-1400`; van de toetsen de koppen van de blokken. Niet gelezen: `jedag.js`, `kantoor/`, `mail/`, `werk/` en `docs/` (buiten de afbakening, zie [open vragen](open-vragen.md)).
+Gelezen, helemaal: alle niet-toetsbestanden in `vandaag/` en `meldingen/`, `dag/routes.mjs`, `agenda.mjs`, `klaargezet.mjs`, `dag/denktank-cli.mjs`, `scripts/meldingen.mjs`, de negen migraties hierboven. Gelezen, deels: `dag/kern.mjs` (kop, exports, 86-101, 130-200, 330-345), `dag/voorbereiding.mjs` (kop, exports, 140-150), `dag/reis.mjs` (1-32 en exports), `dag/lijst.mjs` (1-35 en exports), `dag/denktank.mjs` (1-30, 155-212), `dag/agendapunt.mjs` (1-25 en exports), `voorbereiding.mjs` (kop en exports); `server.mjs` (de regels hierboven); `app.js` (de regels hierboven en losse regels uit zoekopdrachten); `mcp-tools.mjs:88-125`, `mcp-tools.mjs:188-215`, `mcp-tools.mjs:300-315`; `urenmcp/mcp.mjs:1115-1140`; `package.json:82`; `db.mjs:13-26`; `geheimen.mjs:17-18`, `geheimen.mjs:58-75`; `app.js:4285-4307`; `CLAUDE.md:875-960`, `997-1003`, `1138-1142`, `1186-1192`, `1257-1275`, `1392-1400`; van de toetsen de koppen van de blokken. Niet gelezen: `jedag.js`, `kantoor/`, `mail/`, `werk/` en `docs/` (buiten de afbakening, zie [open vragen](open-vragen.md)).
 
 ## Wie mag wat
 
@@ -130,6 +131,7 @@ Meer dan dertig, dus in groepen: [open/](functionaliteiten/open/) (Open), [todo-
 | VND-56 | Potlood en Plan in agenda | aan | [vnd-56](functionaliteiten/agenda/vnd-56-potlood-en-plan-in-agenda.md) |
 | VND-57 | Vrije momenten | aan | [vnd-57](functionaliteiten/agenda/vnd-57-vrije-momenten.md) |
 | VND-58 | De Google-client instellen en de oude koppeling | aan (opdrachtregel) | [vnd-58](functionaliteiten/agenda/vnd-58-de-google-client-instellen.md) |
+| VND-59 | De stand van de meldingen lezen met een script | aan (opdrachtregel) | [vnd-59](functionaliteiten/meldingen/vnd-59-de-stand-van-de-meldingen-lezen.md) |
 
 ## Routes per functionaliteit
 
@@ -163,6 +165,7 @@ Meer dan dertig, dus in groepen: [open/](functionaliteiten/open/) (Open), [todo-
 | `GET /api/meetingvoorbereiding` | `dag/routes.mjs:662` | VND-48 |
 | `GET /api/klaargezet`, `GET /api/klaargezet/:id` | `klaargezet.mjs:28`, `klaargezet.mjs:29` | VND-49 |
 | `/tekst`, `/tekst.js` (pagina) | `server.mjs:1233` | VND-21 |
+| `npm run meldingen` (opdracht op de server) | `package.json:82`, `scripts/meldingen.mjs:19-33` | VND-50, VND-51, VND-52, VND-53 (schakelaars), VND-59 (stand) |
 
 ## De andere bestanden van deze module
 
@@ -191,3 +194,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | Bestand | Kwam van | Genoemd in deze module | Genoemd in de oude module |
 |---|---|---|---|
 | `scripts/meldingen.mjs` | `uitrol-en-bewaking` | 0 | 1 |
+
+Beschreven op 21 december 2026 in VND-59 (nieuw) en in VND-50, VND-51, VND-52 en VND-53 (de schakelaars).

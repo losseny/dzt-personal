@@ -45,7 +45,7 @@ Alleen de naam van de plek; elke naam krijgt in de store `uren-` ervoor (`geheim
 | `linear-lezen` | `scripts/mail.mjs:165` | `server.mjs:1716` |
 | `mail-sleutel` | `scripts/mail.mjs:36`, `scripts/mail.mjs:45` | `server.mjs:479` |
 | `vapid` | `scripts/mail.mjs:55` | `server.mjs:1728` |
-| `mcp-agent` | `scripts/sleutel-mcp.mjs:11` | `server.mjs:1752` |
+| `mcp-agent` | `scripts/sleutel-mcp.mjs:11` | `server.mjs:1752`, `mcp-http.mjs:76` |
 | `smtp-relay` | niet gevonden met een letterlijke naam `[onbekend]` | `server.mjs:1761` |
 | `anthropic`, `bedrock` | `ai-route.mjs:199`, `ai-route.mjs:209` | `ai-route.mjs` (niet gelezen) |
 | `cloudflare-kv` | `scripts/webaanvraag.mjs:33` | `server.mjs:2215` |
@@ -55,4 +55,5 @@ Alleen de naam van de plek; elke naam krijgt in de store `uren-` ervoor (`geheim
 - Een extern id is 32 hexadecimale tekens in kleine letters zonder streepjes (`koppeling.mjs:31-32`, `koppeling.mjs:145`).
 - De `scope` van een rij is het id van de bron uit `NOTION_BRONNEN` (`koppeling.mjs:103`, `koppeling.mjs:146`); de `bron` is altijd de tekst `notion` (`koppeling.mjs:104`).
 - De keuzelijst van kansen gebruikt `kans-<id>` als waarde (`koppeling.mjs:162`).
+- Het geheim `mcp-agent` is 32 willekeurige bytes als `base64url` (`scripts/sleutel-mcp.mjs:11`); de server houdt er alleen de hash van bij (`server.mjs:418`).
 - Tijden in `drive.mjs` en `geheimen.mjs` zijn milliseconden; `expires_in` van Google is in seconden (`drive.mjs:73`).

@@ -13,7 +13,7 @@
   - Afzender bekend: een eerder gesprek, het eigen domein, eerder door ons gemaild, of hetzelfde domein als een eerdere mail of offerte (niet bij algemene maildomeinen); het eigen adres als afzender is nooit bekend (`mail/acties.mjs:223-227`, `mail/acties.mjs:290-291`).
   - Team: todo met deadline de volgende maandag plus een teamticket; factuur: todo Finance plus het factuurlabel (`mail/acties.mjs:151-154`).
   - Afwijzing alleen met een eigen eerder bericht in het gesprek en een verstuurde of afgewezen offerte waarvan het nummer los in het onderwerp staat (`mail/acties.mjs:168`, `mail/acties.mjs:251-252`, `mail/acties.mjs:292`).
-  - Agenda alleen van een collega; de dag rekent de code uit het bewijs en moet gelijk zijn aan wat het model las, anders een todo (`mail/acties.mjs:169-179`).
+  - Agenda alleen van een collega; de dag rekent de code uit het bewijs en moet gelijk zijn aan wat het model las, anders een todo (`mail/acties.mjs:169-179`). De lezing van de dag met `dagUitZin` en `ankerVan` uit `mail/cc-dagzin.js` staat in MLW-46 (`mail/acties.mjs:14`, `mail/acties.mjs:172-173`).
   - Order alleen uit de regeltabel; een orderbevestiging van een leverancier met `[OF-` hoort bij het dossier; altijd ook het orderlabel; het project in de titel als het zeker is (`mail/acties.mjs:18`, `mail/acties.mjs:156-167`, `mail/acties.mjs:264-272`).
   - Nooit een todo bij een automatische afzender of als hij alleen in Cc staat (`mail/acties.mjs:183-184`).
   - `MAX_PER_DAG` = 10 voor wat buiten DZT Mail schrijft zonder klik; daarbuiten vallen urgent, prijsaanvraag, potlood, planblok, heropen, offertewijziging en offerteconcept (`mail/acties.mjs:87`, `mail/acties.mjs:253-256`, `mail/acties.mjs:313`). Boven het plafond: stand `overgeslagen` met code `plafond` (`mail/acties.mjs:314-317`).
@@ -29,3 +29,4 @@
 |---|---|
 | `actieRonde`, `eenGesprek`, `keurActies`, `tegenhouder` | `mail/acties.mjs:205`, `mail/acties.mjs:285`, `mail/acties.mjs:140`, `mail/acties.mjs:120` |
 | `SOORTEN`, `SLEUTELS`, `WOORDTOETS`, `MAX_PER_DAG` | `mail/acties.mjs:19`, `mail/acties.mjs:86`, `mail/acties.mjs:112`, `mail/acties.mjs:87` |
+| `dagUitZin`, `ankerVan` (MLW-46) | `mail/cc-dagzin.js:972`, `mail/cc-dagzin.js:47` |

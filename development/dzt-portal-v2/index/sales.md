@@ -94,6 +94,7 @@ Module: [offertes](../modules/sales/offertes/offertes.md).
 | [OFF-37](../modules/sales/offertes/functionaliteiten/schillen/off-37-de-sales-schil-op-het-portaal.md) | De Sales-schil op het portaal | aan, alleen voor de eigenaar: elke andere rol krijgt 404 op … |
 | [OFF-38](../modules/sales/offertes/functionaliteiten/schillen/off-38-offertes-in-command.md) | Offertes in Command | aan op `app |
 | [OFF-39](../modules/sales/offertes/functionaliteiten/schillen/off-39-open-offertes-voor-het-kantoor.md) | Open offertes voor het Kantoor | aan |
+| [OFF-40](../modules/sales/offertes/functionaliteiten/importeren/off-40-twee-imports-samenvoegen-tot-versies.md) | Twee imports samenvoegen tot versies (beheerscript) | aan als los script |
 
 ## orders-en-po
 

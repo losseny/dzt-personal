@@ -40,6 +40,7 @@ Meer dan dertig functionaliteiten: ze staan in `functionaliteiten/` in acht groe
 | `kantoor/toets-tips.mjs` | Toets van de tips | 225 |
 | `kantoor/toets-vraag.mjs` | Toets van Vraag DZT van oktober en de zoekhook | 126 |
 | `kantoor/toets-stem.mjs` | Toets van de stem | 70 |
+| `scripts/kantoor-bericht.mjs` | `npm run kantoor:bericht`: een bericht van een medewerker in zijn gesprek zetten (KTM-49) | 18 |
 | `server.mjs` | Aansluiten van de routes (`:603-605`, `:646`, `:977`, `:979`, `:1020`), de lezers (`:633-635`), de taken `kantoor`, `kantoor-opener` en `board-tips` (`:1816`, `:1826-1830`, `:2254-2260`), de opener voor de taak (`:1681-1683`), de stand voor de tips (`:1679`), de leveranciers laden (`:1709`), de agent mag `GET /api/boardtips` (`:380`), `/api/vraag` zonder bon (`:1116`), `boardTips` in `/api/ik` (`:660`) | 2411 (deel) |
 | `app.js` | Het scherm Kantoor (`:9896-10622`), de doorsturing op het portaal (`:111-143`), het menu (`:543`), de kopie op het toestel (`:5088-5138`, `:6519`), de tipskaart (`:3576-3614`, `:4058-4061`), Vraag DZT op Je dag (`:1315`, `:1418-1428`, `:1518`) | 10624 (deel) |
 | `mcp-tools.mjs` | De tool `board_tips` (`:406-414`) | 708 (deel) |
@@ -47,9 +48,9 @@ Meer dan dertig functionaliteiten: ze staan in `functionaliteiten/` in acht groe
 
 Routes, taken en schermen van deze module in gedeelde bestanden: zie de rijen `server.mjs`, `app.js` en `mcp-tools.mjs` hierboven.
 
-Gelezen, helemaal: alle niet-toetsbestanden in de bronnen (`kantoor/routes.mjs`, `kern.mjs`, `motor.mjs`, `bronnen.mjs`, `werkwoord.mjs`, `linear.mjs`, `leads.mjs`, `tips.mjs`, `vraag.mjs`, `zoekvraag.mjs`, `zoekhook.mjs`, `stem.mjs`, `leveranciers.mjs`), van `dzt-voor-het-team.md` alleen de eerste regels (strategie) en de migraties 201, 202, 203, 204, 205, 206, 508, 514, 515, 616, 1016.
+Gelezen, helemaal: alle niet-toetsbestanden in de bronnen (`kantoor/routes.mjs`, `kern.mjs`, `motor.mjs`, `bronnen.mjs`, `werkwoord.mjs`, `linear.mjs`, `leads.mjs`, `tips.mjs`, `vraag.mjs`, `zoekvraag.mjs`, `zoekhook.mjs`, `stem.mjs`, `leveranciers.mjs`), van `dzt-voor-het-team.md` alleen de eerste regels (strategie) en de migraties 201, 202, 203, 204, 205, 206, 508, 514, 515, 616, 1016; `scripts/kantoor-bericht.mjs` (21 december 2026).
 
-Gelezen, deels: `server.mjs` (370-389, 596-660, 977-979, 1020, 1116, 1134-1141, 1676-1690, 1709, 1716, 1805-1830, 2250-2260 en de regels die op `kantoor` zoeken oplevert); `app.js` (110-143, 368, 380-395, 543, 3576-3614, 4056-4062, 5088-5096, 5135-5139, 5170, 6508-6520, 9896-9990 (koppen), 10340-10622 en de regels die op `api/kantoor`, `boardtips` en `api/vraag` zoeken oplevert); `mcp-tools.mjs` (400-415); `achtergrond.mjs` (36-41, 60); `hulp.mjs` (44-61); `push.mjs` (16); `werk/lezers.mjs` (17, 107-108); `producten.mjs` (10, 413, 440); `scripts/kantoor.mjs` (1-57), `scripts/kantoor-bericht.mjs` en `scripts/kantoor-leads.mjs` (kop); de migraties 207, 301, 504, 507, 509, 510, 606, 1065, 1091, 1344 op de regels over deze module; `docs/module-kantoor-opdracht.md` (1-37, 55-73, 89, 134-138); `CLAUDE.md` (765-874, 903-918, 1003-1007, 1960-1964); de toetsbestanden op de kopregels van de blokken.
+Gelezen, deels: `server.mjs` (370-389, 596-660, 977-979, 1020, 1116, 1134-1141, 1676-1690, 1709, 1716, 1805-1830, 2250-2260 en de regels die op `kantoor` zoeken oplevert); `app.js` (110-143, 368, 380-395, 543, 3576-3614, 4056-4062, 5088-5096, 5135-5139, 5170, 6508-6520, 9896-9990 (koppen), 10340-10622 en de regels die op `api/kantoor`, `boardtips` en `api/vraag` zoeken oplevert); `mcp-tools.mjs` (400-415); `achtergrond.mjs` (36-41, 60); `hulp.mjs` (44-61); `push.mjs` (16); `werk/lezers.mjs` (17, 107-108); `producten.mjs` (10, 413, 440); `db.mjs` (1-40) en `package.json` (74-76) voor KTM-49; `scripts/kantoor.mjs` (1-57), `scripts/kantoor-leads.mjs` (kop); de migraties 207, 301, 504, 507, 509, 510, 606, 1065, 1091, 1344 op de regels over deze module; `docs/module-kantoor-opdracht.md` (1-37, 55-73, 89, 134-138); `CLAUDE.md` (765-874, 903-918, 1003-1007, 1960-1964); de toetsbestanden op de kopregels van de blokken.
 
 Niet gelezen: de bestanden van Kantoor-hulp in `kantoor/`; `vandaag/`, `dag/`, `ketens/`, `opvolgen/`, `mail/` behalve de genoemde regels; `kantoor-kennis/` (buiten de repo); de plannen in `plannen/` waar de code naar verwijst (buiten de repo).
 
@@ -101,6 +102,7 @@ Welke rechten een rol in productie heeft, is `[onbekend]` (zie [inventaris/recht
 | KTM-18 | De Board | flag `kantoor.motor` (false) | [ktm-18-de-board.md](functionaliteiten/gesprek/ktm-18-de-board.md) |
 | KTM-19 | Daglimiet en teller | aan | [ktm-19-daglimiet-en-teller.md](functionaliteiten/gesprek/ktm-19-daglimiet-en-teller.md) |
 | KTM-20 | Zoek uit | flag `kantoor.motor` (false) | [ktm-20-zoek-uit.md](functionaliteiten/gesprek/ktm-20-zoek-uit.md) |
+| KTM-49 | Een bericht van buiten in het gesprek van een medewerker | aan (script) | [ktm-49-een-bericht-van-buiten-in-het-gesprek-van-een-medewerker.md](functionaliteiten/gesprek/ktm-49-een-bericht-van-buiten-in-het-gesprek-van-een-medewerker.md) |
 
 ### Chief als assistent (`functionaliteiten/chief/`)
 
@@ -188,3 +190,5 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | `scripts/kantoor-bericht.mjs` | `uitrol-en-bewaking` | 0 | 1 |
 | `scripts/kantoor-leads.mjs` | `uitrol-en-bewaking` | 2 | 1 |
 | `scripts/kantoor.mjs` | `uitrol-en-bewaking` | 1 | 1 |
+
+`scripts/kantoor-bericht.mjs`: Beschreven op 21 december 2026 in KTM-49.

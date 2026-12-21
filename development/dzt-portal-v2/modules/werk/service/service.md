@@ -13,9 +13,9 @@ Service is het ticketsysteem van DZT: tickets en dev-items in de tabel `werkitem
 
 ## Afbakening en bestanden
 
-Erbij: de routes in `werk/routes.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs` en `werk/troubleshoot.mjs`; de rondes in `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/push.mjs`, `werk/stagepool.mjs` en `werk/terugkerend.mjs`; de lezers voor andere modules (`werk/lezers.mjs`, `werk/signalen.mjs`); de taaktemplates (`klus/`) en de triagezeef van Linear (`triage/`); van `werk/scherm.js` de schermen Mijn werk, Tickets, het ticketdetail, Zoeken, Wie doet wat, het Dev-bord, Cijfers en Beheer; van `app.js` de Linear-triage en het blok Nieuwe klus.
+Erbij: de routes in `werk/routes.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs` en `werk/troubleshoot.mjs`; de rondes in `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/push.mjs`, `werk/stagepool.mjs` en `werk/terugkerend.mjs`; de lezers voor andere modules (`werk/lezers.mjs`, `werk/signalen.mjs`); de taaktemplates (`klus/`) en de triagezeef van Linear (`triage/`); sinds 21 december 2026 ook Vraag update en de overdracht van werk (`werk/overleg.mjs`), de droogloop van de intake (`scripts/intake-droogloop.mjs`) en het beheerscript van de triagezeef (`scripts/triage.mjs`); van `werk/scherm.js` de schermen Mijn werk, Tickets, het ticketdetail, Zoeken, Wie doet wat, het Dev-bord, Cijfers en Beheer; van `app.js` de Linear-triage en het blok Nieuwe klus.
 
-Niet erbij (zie [koppelingen](koppelingen.md)): projecten, projecttaken, de overdracht en Vraag update (`werk/overleg.mjs`, module projecten); het raamwerk van de Werk-schil, offline en de servicewerker (module werk-scherm); de projectdocumentatie (module project-documenten); de klantkaart; Mijn DZT; de securitybot; Vraag DZT; het seizoen; de uren zelf; de Team-MCP; het script `scripts/werk.mjs` (module uitrol-en-bewaking).
+Niet erbij (zie [koppelingen](koppelingen.md)): projecten en projecttaken (module projecten); het raamwerk van de Werk-schil, offline en de servicewerker (module werk-scherm); de projectdocumentatie (module project-documenten); de klantkaart; Mijn DZT; de securitybot; Vraag DZT; het seizoen; de uren zelf; de Team-MCP; het script `scripts/werk.mjs` (module uitrol-en-bewaking).
 
 | Bestand | Rol | Aantal regels |
 |---|---|---|
@@ -35,11 +35,14 @@ Niet erbij (zie [koppelingen](koppelingen.md)): projecten, projecttaken, de over
 | `werk/terugkerend.mjs` | De ronde van terugkerende tickets | 50 |
 | `werk/push.mjs` | Push bij een ticket op je naam | 58 |
 | `werk/foto.mjs` | Foto's bij een opmerking | 36 |
+| `werk/overleg.mjs` | Vraag update en de overdracht van werk: routes, voorvertoning en de ronde (SVC-61 tot en met SVC-64) | 274 |
 | `werk/partner.mjs` | De rol partner (alleen `isPartnerRol` wordt hier gebruikt) | 18 |
 | `werk/dubbel.mjs` | Projecten en klanten samenvoegen (geen Service) | 116 |
 | `werk/OVERSTAP.md` | De overstap van Linear naar het portaal | 88 |
 | `werk/werk.webmanifest` | Manifest van de Werk-schil met `share_target` | 21 |
 | `klus/templates.mjs` | Nieuwe klus uit een taaktemplate | 115 |
+| `scripts/intake-droogloop.mjs` | De droogloop van de intake over de Linear-intake (SVC-65) | 108 |
+| `scripts/triage.mjs` | Het beheerscript van de triagezeef: schakelaars, stand en droogloop (SVC-60) | 36 |
 | `triage/routes.mjs`, `triage/ronde.mjs`, `triage/triagezeef.mjs`, `triage/bulkmail.mjs` | De triagezeef van Linear-team Service | 16, 119, 195, 232 |
 | `werk/scherm.js` | Schermen van Service en het Dev-bord | 5067 (deel) |
 | `server.mjs` | Host `service.` en `projecten.`, `WERK_PAD`, `STAGIAIR_ROUTES`, de route-aanroepen, het slot op Linear, zeven achtergrondtaken | 2411 (deel) |
@@ -48,13 +51,13 @@ Niet erbij (zie [koppelingen](koppelingen.md)): projecten, projecttaken, de over
 | Migraties | `505`, `1020`, `1045`, `1080`, `1091`, `1099`, `1120`, `1121`, `1122`, `1126`, `1127`, `1128`, `1135`, `1137`, `1140`, `1168`, `1169`, `1170`, `1186`, `1222`, `1289`, `1298`, `1319`, `1336`, `1357`, `1370`, `1390`, `1431`, `1456`, `1510` | zie [gegevens.md](gegevens.md) |
 | Toetsen | `werk/toets*.mjs` (14 bestanden uit de opdracht), `klus/toets.mjs`, `triage/toets.mjs` | zie [toetsen.md](toetsen.md) |
 
-Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:80`, `server.mjs:93`, `server.mjs:96-97`, `server.mjs:106`, `server.mjs:112`, `server.mjs:131-135`, `server.mjs:145`, `server.mjs:152` (imports); `server.mjs:243-252` (hosts en `WERK_PAD`); `server.mjs:327-331` (`STAGIAIR_ROUTES`); `server.mjs:585-587` (lezers); `server.mjs:1040`, `server.mjs:1047`, `server.mjs:1049`, `server.mjs:1053` (routes); `server.mjs:1220-1223` (`STATISCH`); `server.mjs:1337-1339`, `server.mjs:1584`, `server.mjs:1597-1602` (host en manifest); `server.mjs:1715-1716` (slot); `server.mjs:2059`, `server.mjs:2084`, `server.mjs:2136`, `server.mjs:2147`, `server.mjs:2160`, `server.mjs:2167`, `server.mjs:2203` (achtergrondtaken); `app.js:3135`, `app.js:8541-8554`, `app.js:8972-8990`.
+Routes, taken en schermen van deze module in gedeelde bestanden: `server.mjs:80`, `server.mjs:93`, `server.mjs:133`, `server.mjs:96-97`, `server.mjs:106`, `server.mjs:112`, `server.mjs:131-135`, `server.mjs:145`, `server.mjs:152` (imports); `server.mjs:243-252` (hosts en `WERK_PAD`); `server.mjs:327-331`, `server.mjs:337` (`STAGIAIR_ROUTES`); `server.mjs:585-587` (lezers); `server.mjs:1040`, `server.mjs:1047`, `server.mjs:1049`, `server.mjs:1053` (routes); `server.mjs:1220-1223` (`STATISCH`); `server.mjs:1337-1339`, `server.mjs:1584`, `server.mjs:1597-1602` (host en manifest); `server.mjs:1715-1716` (slot); `server.mjs:2059`, `server.mjs:2084`, `server.mjs:2136`, `server.mjs:2147`, `server.mjs:2155`, `server.mjs:2160`, `server.mjs:2167`, `server.mjs:2203` (achtergrondtaken); `app.js:3135`, `app.js:8541-8554`, `app.js:8972-8990`.
 
-Gelezen, helemaal: `werk/routes.mjs`, `werk/kern.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/escalatie-schakelaar.mjs`, `werk/troubleshoot.mjs`, `werk/uitleg.mjs`, `werk/aanvulling.mjs`, `werk/dubbel.mjs`, `werk/foto.mjs`, `werk/lezers.mjs`, `werk/partner.mjs`, `werk/push.mjs`, `werk/signalen.mjs`, `werk/stagepool.mjs`, `werk/terugkerend.mjs`, `werk/OVERSTAP.md`, `werk/werk.webmanifest`, `klus/templates.mjs`, `klus/toets.mjs`, `triage/routes.mjs`, `triage/ronde.mjs`; de migraties 505, 1020, 1045, 1091, 1099, 1120, 1121, 1122, 1126, 1127, 1128, 1135, 1137, 1140, 1170, 1186, 1289, 1298, 1336, 1357, 1370, 1390, 1431, 1510.
+Gelezen, helemaal: `werk/routes.mjs`, `werk/kern.mjs`, `werk/spiegel.mjs`, `werk/support.mjs`, `werk/storing.mjs`, `werk/escalatie.mjs`, `werk/escalatie-schakelaar.mjs`, `werk/troubleshoot.mjs`, `werk/uitleg.mjs`, `werk/aanvulling.mjs`, `werk/dubbel.mjs`, `werk/foto.mjs`, `werk/lezers.mjs`, `werk/partner.mjs`, `werk/push.mjs`, `werk/signalen.mjs`, `werk/stagepool.mjs`, `werk/terugkerend.mjs`, `werk/OVERSTAP.md`, `werk/werk.webmanifest`, `klus/templates.mjs`, `klus/toets.mjs`, `triage/routes.mjs`, `triage/ronde.mjs`; op 21 december 2026 ook `werk/overleg.mjs`, `scripts/intake-droogloop.mjs`, `scripts/triage.mjs` en de migratie 1168; de migraties 505, 1020, 1045, 1091, 1099, 1120, 1121, 1122, 1126, 1127, 1128, 1135, 1137, 1140, 1170, 1186, 1289, 1298, 1336, 1357, 1370, 1390, 1431, 1510.
 
-Gelezen, deels: `triage/triagezeef.mjs` (1-60, 76-195) en `triage/bulkmail.mjs` (1-60, 100-115, 170-232); `werk/scherm.js` (279-688, 997-1700, 3219-3411, 4772-4946, 4947-5067); `server.mjs` (240-260, 327-350, 1110-1125, 1334-1345, 1550-1605, 2055-2210 en de regels die `grep` op `werk/`, `triage/` en `klus/` gaf); `app.js` (3125-3140, 8530-8555, 8965-8995); `CLAUDE.md` (753-764, 1922-1936, 2450-2600, 2782-2851, 3559-3588, 3650-3669); `docs/werk-fase1-dennie.md` (1-60); de migraties 1080 (38-47), 1086 (1-18), 1168 (1-20), 1169, 1222, 1319, 1344 (31), 1456; van de toetsbestanden alleen de kopregels; `package.json` (de toetsregels); `urenmcp/mcp.mjs` en de imports uit `werk/` in andere modules (alleen met `grep`).
+Gelezen, deels: `triage/triagezeef.mjs` (1-60, 76-195) en `triage/bulkmail.mjs` (1-60, 100-115, 170-232); `werk/scherm.js` (279-688, 997-1700, 3219-3411, 4772-4946, 4947-5067); `server.mjs` (240-260, 327-350, 1110-1125, 1334-1345, 1550-1605, 2055-2210 en de regels die `grep` op `werk/`, `triage/` en `klus/` gaf); `app.js` (3125-3140, 8530-8555, 8965-8995); `CLAUDE.md` (753-764, 1922-1936, 2450-2600, 2782-2851, 3559-3588, 3650-3669); `docs/werk-fase1-dennie.md` (1-60, 158-170); op 21 december 2026: `werk/scherm.js` (416-420, 1244-1253, 3316-3331, 3404-3470), `werk/toets-service.mjs` (1-6, 214-218, 262-266 en `grep` op de routes), `server.mjs` (2143-2162, 1694), `CLAUDE.md` (2548-2558, 2800-2825), `klanten/routes.mjs` (174-190), `portaal/portaal.js` (1-6, 138-145), `docs/intake-droogloop-19dec.md` (1-25); de migraties 1080 (38-47), 1086 (1-18), 1169, 1222, 1319, 1344 (31), 1456; van de toetsbestanden alleen de kopregels; `package.json` (de toetsregels); `urenmcp/mcp.mjs` en de imports uit `werk/` in andere modules (alleen met `grep`).
 
-Niet gelezen: `werk/overleg.mjs`, `werk/projecten.mjs`, `werk/projecttaken.mjs` en de andere bestanden van Projecten en project-documenten (andere modules); `mail/gmail/index.mjs` (`supportConcept`), `gmail.mjs` (`bouwBericht`), `push.mjs` (`stuurPush`, `stilUur`), `privacyfilter.mjs`, `kantoor/zoekvraag.mjs`, `kantoor/linear.mjs`, `licentie/licentie.mjs` (`careMeldingUit`), `learning/kennis.mjs`, `zoek/zoek.mjs` (alleen als koppeling genoemd); `scripts/werk.mjs` buiten de lijst van opdrachten; de toetsbestanden regel voor regel; de plannen in `plannen/` waar de code naar verwijst (die staan buiten de repo).
+Niet gelezen: `werk/projecten.mjs`, `werk/projecttaken.mjs` en de andere bestanden van Projecten en project-documenten (andere modules); `mail/gmail/index.mjs` (`supportConcept`), `gmail.mjs` (`bouwBericht`), `push.mjs` (`stuurPush`, `stilUur`), `privacyfilter.mjs`, `kantoor/zoekvraag.mjs`, `kantoor/linear.mjs`, `licentie/licentie.mjs` (`careMeldingUit`), `learning/kennis.mjs`, `zoek/zoek.mjs` (alleen als koppeling genoemd); `scripts/werk.mjs` buiten de lijst van opdrachten; de toetsbestanden regel voor regel; de plannen in `plannen/` waar de code naar verwijst (die staan buiten de repo).
 
 ## Wie mag wat
 
@@ -63,9 +66,9 @@ De rij rol per recht komt uit de migraties. Welke rechten een rol in productie h
 | Rol of recht | Wat mag hij | Vindplaats |
 |---|---|---|
 | Vlag `werk` uit | Service bestaat voor niemand: elke route geeft 404, ook voor wie de rechten heeft | `werk/routes.mjs:116-118` |
-| `werk.gebruiken` (admin, manager, medewerker, techlead) | Alle tickets en dev-items zien en na de overstap schrijven: aanpassen, toewijzen, opmerkingen, nieuwe tickets, bulk, oppakken, stagepool, storingen, Overig op support, de intake bekijken, Wie doet wat, het Dev-bord, het rooster lezen | `werk/routes.mjs:116-119`, `werk/routes.mjs:188-232`, `werk/routes.mjs:295`, `werk/routes.mjs:686`, `werk/support.mjs:330`, `werk/support.mjs:359`, `werk/storing.mjs:285`, `werk/escalatie.mjs:214`; rollen: `migraties/1020-werk.sql:132`, `migraties/1560-techlead-rechten.sql:30` |
-| `werk.eigen` (stagiair) | Alleen de items op zijn eigen naam; een ander item geeft 404. Status, volgende stap, opvolgdatum en beoogde oplossing van zijn eigen item; opmerking, klantcontact, sluiten en heropenen, uren en timer, troubleshoot; een pooltaak niet zelf dichtzetten | `werk/routes.mjs:130`, `werk/routes.mjs:144`, `werk/routes.mjs:172-187`, `werk/routes.mjs:177`, `server.mjs:331`; rol: `migraties/1020-werk.sql:133` |
-| `werk.beheren` (admin, manager, techlead) | Labels beheren, terugkerende tickets beheren, alle cijfers, een ticket naar Dev en terug zetten | `werk/routes.mjs:216`, `werk/routes.mjs:651`, `werk/routes.mjs:710`, `werk/routes.mjs:738`; rollen: `migraties/1120-werk-labels.sql:20`, `migraties/1560-techlead-rechten.sql:29` |
+| `werk.gebruiken` (admin, manager, medewerker, techlead) | Alle tickets en dev-items zien en na de overstap schrijven: aanpassen, toewijzen, opmerkingen, nieuwe tickets, bulk, oppakken, stagepool, storingen, Overig op support, de intake bekijken, Wie doet wat, het Dev-bord, het rooster lezen; een update vragen en een gevraagde update geven op werk van een ander (`werk/overleg.mjs:159`, `werk/overleg.mjs:206`) | `werk/routes.mjs:116-119`, `werk/routes.mjs:188-232`, `werk/routes.mjs:295`, `werk/routes.mjs:686`, `werk/support.mjs:330`, `werk/support.mjs:359`, `werk/storing.mjs:285`, `werk/escalatie.mjs:214`; rollen: `migraties/1020-werk.sql:132`, `migraties/1560-techlead-rechten.sql:30` |
+| `werk.eigen` (stagiair) | Alleen de items op zijn eigen naam; een ander item geeft 404. Status, volgende stap, opvolgdatum en beoogde oplossing van zijn eigen item; opmerking, klantcontact, sluiten en heropenen, uren en timer, troubleshoot; een gevraagde update geven op werk op zijn naam (`werk/overleg.mjs:206`); een pooltaak niet zelf dichtzetten | `werk/routes.mjs:130`, `werk/routes.mjs:144`, `werk/routes.mjs:172-187`, `werk/routes.mjs:177`, `server.mjs:331`; rol: `migraties/1020-werk.sql:133` |
+| `werk.beheren` (admin, manager, techlead) | Labels beheren, terugkerende tickets beheren, alle cijfers, een ticket naar Dev en terug zetten, de overdracht van werk | `werk/overleg.mjs:137`, `werk/overleg.mjs:226`, `werk/routes.mjs:216`, `werk/routes.mjs:651`, `werk/routes.mjs:710`, `werk/routes.mjs:738`; rollen: `migraties/1120-werk-labels.sql:20`, `migraties/1560-techlead-rechten.sql:29` |
 | De eigenaar (`cc.eigenaar` met e-mail gelijk aan `EIGENAAR`) | Nieuwe klus, de Linear-triage, Troubleshoot als de stand `eigenaar` is | `klus/templates.mjs:70`, `triage/routes.mjs:8`, `werk/troubleshoot.mjs:146` |
 | `cc.eigenaar` of de rol techlead | Het rooster van de supportdienst zetten; nooit het agent-account | `werk/escalatie.mjs:206`, `werk/escalatie.mjs:239` |
 | `factuur.lezen` | Het lopende Care-contract met verbruik in het ticketdetail | `werk/routes.mjs:341-347` |
@@ -78,7 +81,7 @@ De rij rol per recht komt uit de migraties. Welke rechten een rol in productie h
 
 ## Functionaliteiten
 
-Eén bestand per functionaliteit, in submappen van `functionaliteiten/` per onderdeel: `tickets/` (Mijn werk en tickets), `hulp-bij-een-ticket/` (kennis en AI), `supportmail/`, `storingen/`, `escalatie/`, `overzicht/` (teamoverzicht en signalen), `stagepool/`, `dev/` en `linear/` (de spiegel, de overstap en de triagezeef).
+Eén bestand per functionaliteit, in submappen van `functionaliteiten/` per onderdeel: `tickets/` (Mijn werk en tickets), `hulp-bij-een-ticket/` (kennis en AI), `supportmail/`, `storingen/`, `escalatie/`, `overzicht/` (teamoverzicht en signalen), `stagepool/`, `dev/`, `linear/` (de spiegel, de overstap en de triagezeef) en `overleg/` (Vraag update en de overdracht van werk, sinds 21 december 2026).
 
 | Code | Functionaliteit | Stand in v1 | Bestand |
 |---|---|---|---|
@@ -141,7 +144,12 @@ Eén bestand per functionaliteit, in submappen van `functionaliteiten/` per onde
 | SVC-57 | De brug voor supportmail | achter `werk.brug` (true) en `werk.schrijver`; stopt met `werk.intake` | [svc-57-de-brug-voor-supportmail.md](functionaliteiten/linear/svc-57-de-brug-voor-supportmail.md) |
 | SVC-58 | Vergelijken met Linear | handmatig (script) | [svc-58-vergelijken-met-linear.md](functionaliteiten/linear/svc-58-vergelijken-met-linear.md) |
 | SVC-59 | Lezers na de overstap | volgt `werk.schrijver` | [svc-59-lezers-na-de-overstap.md](functionaliteiten/linear/svc-59-lezers-na-de-overstap.md) |
-| SVC-60 | De triagezeef van Linear | achter `cc.triage` (false) en `cc.triage.live` (false); scherm verborgen na de overstap | [svc-60-de-triagezeef-van-linear.md](functionaliteiten/linear/svc-60-de-triagezeef-van-linear.md) |
+| SVC-60 | De triagezeef van Linear | achter `cc.triage` (false) en `cc.triage.live` (false); scherm verborgen na de overstap; beheerscript handmatig | [svc-60-de-triagezeef-van-linear.md](functionaliteiten/linear/svc-60-de-triagezeef-van-linear.md) |
+| SVC-61 | Een update vragen (Vraag update) | achter `werk` en `werk.schrijver` | [svc-61-een-update-vragen.md](functionaliteiten/overleg/svc-61-een-update-vragen.md) |
+| SVC-62 | Een gevraagde update geven | lezen achter `werk`; antwoorden ook achter `werk.schrijver` | [svc-62-een-gevraagde-update-geven.md](functionaliteiten/overleg/svc-62-een-gevraagde-update-geven.md) |
+| SVC-63 | Een overdracht van werk plannen en bijstellen | lezen achter `werk`; schrijven ook achter `werk.schrijver` | [svc-63-een-overdracht-van-werk-plannen-en-bijstellen.md](functionaliteiten/overleg/svc-63-een-overdracht-van-werk-plannen-en-bijstellen.md) |
+| SVC-64 | Een overdracht uitvoeren (de ronde) | achter `werk.schrijver` (false) en `werk.overdracht` (true) | [svc-64-een-overdracht-uitvoeren.md](functionaliteiten/overleg/svc-64-een-overdracht-uitvoeren.md) |
+| SVC-65 | Droogloop van de intake | handmatig (script) | [svc-65-droogloop-van-de-intake.md](functionaliteiten/supportmail/svc-65-droogloop-van-de-intake.md) |
 
 De beginwaarden van de flags komen uit de migraties; de stand in productie is `[onbekend]` (zie [open-vragen.md](open-vragen.md)).
 
@@ -176,6 +184,10 @@ Besluit Losseny, 21 december 2026 (*"verdeel scripts per bestand en voer de 11 v
 | `scripts/triage.mjs` | `uitrol-en-bewaking` | 0 | 1 |
 | `scripts/werk.mjs` | `uitrol-en-bewaking` | 2 | 1 |
 | `werk/overleg.mjs` | `projecten` | 0 | 4 |
+
+- `scripts/intake-droogloop.mjs`: Beschreven op 21 december 2026 in SVC-65.
+- `scripts/triage.mjs`: Beschreven op 21 december 2026 in SVC-60.
+- `werk/overleg.mjs`: Beschreven op 21 december 2026 in SVC-61, SVC-62, SVC-63 en SVC-64.
 
 **Weggegaan:**
 

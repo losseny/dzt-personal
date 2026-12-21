@@ -6,8 +6,11 @@
 - **Stand in v1:** schaduw: `cc.push.vertrek` begint `false`, `cc.push.vertrek-meten` begint `true` (`migraties/513-push-vertrek.sql:23-26`); in de schaduw wordt gemeten en `schaduw` vastgelegd, nooit gestuurd (`meldingen/bundel.mjs:120-122`, `meldingen/bundel.mjs:157`).
 - **Wie:** de toestellen van de eigenaar.
 - **Schermen:** de pushmelding; een tik opent het startscherm (`meldingen/bundel.mjs:162-165`).
-- **Routes, functie of taak:** stap 0 van elke bundelronde (`meldingen/bundel.mjs:179-181`); `vertrekStap` (`meldingen/bundel.mjs:125`); `vertrek.doel` en `vertrek.meet` (`dag/routes.mjs:382-422`); `vertrekTekst`, `vertrekTijd`, `druk`, `VERTREK` (`dag/kern.mjs:183`, `dag/kern.mjs:273-281`).
+- **Routes, functie of taak:** stap 0 van elke bundelronde (`meldingen/bundel.mjs:179-181`); `vertrekStap` (`meldingen/bundel.mjs:125`); `vertrek.doel` en `vertrek.meet` (`dag/routes.mjs:382-422`); `vertrekTekst`, `vertrekTijd`, `druk`, `VERTREK` (`dag/kern.mjs:183`, `dag/kern.mjs:273-281`). De stand zet de eigenaar op de server met `npm run meldingen -- vertrek aan|schaduw|uit` (`scripts/meldingen.mjs:9`, `scripts/meldingen.mjs:20`, `scripts/meldingen.mjs:27`); de functie `overstap` (`scripts/meldingen.mjs:53-61`); de stand lezen: VND-59.
 - **Regels:**
+  - Het script zet twee sleutels: `aan` zet `cc.push.vertrek` aan en `cc.push.vertrek-meten` aan; `schaduw` zet `cc.push.vertrek` uit en `cc.push.vertrek-meten` aan; `uit` zet beide uit (`scripts/meldingen.mjs:18`, `scripts/meldingen.mjs:58-59`).
+  - `vertrek aan` weigert zonder actief toestel (een rij in `push_toestel` zonder `verlopen`): er verandert niets en het script eindigt met code 1 (`scripts/meldingen.mjs:54-57`).
+  - Volgens het commentaar staat het oude CC sinds 18 november 2026 uit en is het op 20 november 2026 gearchiveerd, zodat er geen tweede afzender meer eerst uit hoeft (`scripts/meldingen.mjs:50-51`); het script raakt het oude CC niet `[gecontroleerd]`.
   - Beide flags uit: niets, ook geen Routes-vraag (`meldingen/bundel.mjs:126`).
   - Eerste meting vanaf drie uur vóór het begin, of een half uur vóór een vroeger reisblok; geen tweede poging bij `geen_route` (`meldingen/bundel.mjs:128-137`).
   - Live meting één keer, 20 minuten plus reistijd plus marge vóór het begin; druk = minstens 10 minuten eerder weg (`meldingen/bundel.mjs:141-149`, `dag/kern.mjs:183`).
@@ -27,3 +30,4 @@
 |---|---|
 | `vertrekStap` | `meldingen/bundel.mjs:113-168` |
 | `vertrek.doel`, `vertrek.meet` | `dag/routes.mjs:382-422` |
+| `overstap` (script) | `scripts/meldingen.mjs:49-61` |

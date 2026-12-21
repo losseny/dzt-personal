@@ -8,7 +8,8 @@
 
 | Module | Wat | Vindplaats |
 |---|---|---|
-| `server` | `Fout`, `audit`, `eis`, `mag`, `tekst`, datum- en e-mailkeuring (`hulp.mjs`); het aansluiten van de routes, de sloten en `STATISCH` | `sales.mjs:19`, `producten.mjs:9`, `server.mjs:923-945` |
+| `server` | `Fout`, `audit`, `eis`, `mag`, `tekst`, datum- en e-mailkeuring (`hulp.mjs`); het aansluiten van de routes, de sloten en `STATISCH`; `audit` en `openDb` (`db.mjs`) in het beheerscript van OFF-40 | `sales.mjs:19`, `producten.mjs:9`, `server.mjs:923-945`, `scripts/offerte-versie-samenvoegen.mjs:5-6` |
+| `toetsen-en-poorten` | De SQL-poort keurt de SQL van het beheerscript van OFF-40; `htmlIs` en `htmlZet` staan in de nulmeting | `sql-poort.json:209-212` |
 | `facturen` | `geld.mjs` (centen, btw, tekst); `BTW_BP` uit `facturen.mjs`; het scherm Factuur en `POST /api/facturen` achter de knop Factuur maken | `sales.mjs:20`, `termijnen.mjs:11-12`, `sales/schermen.js:915-919` |
 | `kansen` | De tabel `deal` voor de kans van een offerte; `kans-<id>` als waarde | `sales.mjs:396-412`, `sales.mjs:728` |
 | `geheimen-en-koppelingen` | `GET /api/notiondeals` (de keuzelijst van kansen) en `normaliseer` uit `koppeling.mjs` | `koppeling.mjs:160`, `sales.mjs:27`, `sales/schermen.js:296` |
