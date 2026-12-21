@@ -3,7 +3,7 @@
 
 Gebruik (vanuit de hoofdmap van dzt-personal):
 
-    python3 -I development/dzt-portal-v2/scripts/controle.py <pad naar dzt-portal op het meetpunt>
+    python3 -I development/dzt-portal-v2/v1/scripts/controle.py <pad naar dzt-portal op het meetpunt>
 
 Leest alleen in de repo van het portaal. Schrijft controle/controle.md met de uitkomst en een bestand per soort bevinding:
 

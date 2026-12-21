@@ -3,7 +3,7 @@
 
 Gebruik (vanuit de hoofdmap van dzt-personal):
 
-    python3 -I development/dzt-portal-v2/scripts/index.py
+    python3 -I development/dzt-portal-v2/v1/scripts/index.py
 
 Leest alleen in modules/. Schrijft index/index.md (een regel per module) en per domein index/<domein>.md (een regel per
 functionaliteit: code, naam, stand in v1 en het bestand). De naam komt uit de kop van het bestand (`# CODE-NN naam`), de stand uit de

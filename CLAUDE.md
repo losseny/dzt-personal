@@ -54,7 +54,7 @@ moeten goed georganiseerd worden. Dit moet sowieso een standaard regel zijn in d
   over gaat.
 - Organiseer de bestanden in mappen en de mappen zelf ook: bij veel bestanden van dezelfde soort een submap per soort of groep.
 - Elke map heeft één hoofdbestand met de naam van de map, met de stand en een lijst van wat er in de map staat.
-- Dit geldt ook voor wat een script of een agent schrijft. Voorbeeld: `development/dzt-portal-v2/modules/` (een map per domein,
+- Dit geldt ook voor wat een script of een agent schrijft. Voorbeeld: `development/dzt-portal-v2/v1/modules/` (een map per domein,
   daarin een map per module, daarin een bestand per functionaliteit).
 
 Een nieuwe klant krijgt een map met een korte naam in kleine letters (`my-sherpa`, `tata-steel`). Is het onduidelijk waar

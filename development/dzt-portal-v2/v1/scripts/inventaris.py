@@ -3,11 +3,11 @@
 
 Gebruik (vanuit de hoofdmap van dzt-personal):
 
-    python3 -I development/dzt-portal-v2/scripts/inventaris.py ~/Projects/dzt-portal 32aa05d1
+    python3 -I development/dzt-portal-v2/v1/scripts/inventaris.py ~/Projects/dzt-portal 32aa05d1
 
 Het script leest alleen. Het weigert als de repo niet op de opgegeven commit staat of als er
 gewijzigde bestanden zijn, zodat de uitkomst altijd bij één commit hoort. De uitvoer komt in
-development/dzt-portal-v2/inventaris/. Alles is tellen en zoeken op vaste patronen: wat een
+development/dzt-portal-v2/v1/inventaris/. Alles is tellen en zoeken op vaste patronen: wat een
 patroon mist, staat er niet in. De patronen staan per lijst in de kop van het bestand.
 """
 import json

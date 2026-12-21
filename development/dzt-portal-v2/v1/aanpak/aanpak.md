@@ -48,10 +48,10 @@ git -C /tmp/dzt-portal-32aa05d1 checkout --detach 32aa05d1be32374df3f91e1d0c1ff2
 Daarna, vanuit de hoofdmap van dzt-personal:
 
 ```bash
-python3 -I development/dzt-portal-v2/scripts/inventaris.py /tmp/dzt-portal-32aa05d1 32aa05d1
-python3 -I development/dzt-portal-v2/scripts/indeling.py /tmp/dzt-portal-32aa05d1
-python3 -I development/dzt-portal-v2/scripts/controle.py /tmp/dzt-portal-32aa05d1
-python3 -I development/dzt-portal-v2/scripts/index.py
+python3 -I development/dzt-portal-v2/v1/scripts/inventaris.py /tmp/dzt-portal-32aa05d1 32aa05d1
+python3 -I development/dzt-portal-v2/v1/scripts/indeling.py /tmp/dzt-portal-32aa05d1
+python3 -I development/dzt-portal-v2/v1/scripts/controle.py /tmp/dzt-portal-32aa05d1
+python3 -I development/dzt-portal-v2/v1/scripts/index.py
 ```
 
 De scripts lezen alleen in de repo van het portaal. Het derde controleert de modules en het vierde maakt de index. Het eerste weigert op een andere commit of met gewijzigde bestanden. Het

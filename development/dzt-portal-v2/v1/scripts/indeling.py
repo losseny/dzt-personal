@@ -3,7 +3,7 @@
 
 Gebruik (vanuit de hoofdmap van dzt-personal):
 
-    python3 -I development/dzt-portal-v2/scripts/indeling.py <pad naar dzt-portal op het meetpunt>
+    python3 -I development/dzt-portal-v2/v1/scripts/indeling.py <pad naar dzt-portal op het meetpunt>
 
 Schrijft aanpak/indeling.md, modules/modules.md en per domein modules/<domein>/<domein>.md. Controleert dat elke map en elk
 bestand van de repo bij precies één module hoort en meldt wat niet of dubbel is toegewezen. Met --json als tweede argument

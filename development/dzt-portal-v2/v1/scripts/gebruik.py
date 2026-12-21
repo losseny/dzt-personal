@@ -3,8 +3,8 @@
 
 Gebruik (vanuit de hoofdmap van dzt-personal):
 
-    python3 -I development/dzt-portal-v2/scripts/gebruik.py <pad naar dzt-portal op het meetpunt> <bestand> [<bestand> ...]
-    python3 -I development/dzt-portal-v2/scripts/gebruik.py <pad> --scripts
+    python3 -I development/dzt-portal-v2/v1/scripts/gebruik.py <pad naar dzt-portal op het meetpunt> <bestand> [<bestand> ...]
+    python3 -I development/dzt-portal-v2/v1/scripts/gebruik.py <pad> --scripts
 
 Leest alleen. Per bestand: de module waar het nu staat, welke bestanden het gebruiken (met hun module) en welke bestanden het zelf
 gebruikt (met hun module). Met --scripts gebeurt dat voor elk bestand in scripts/.

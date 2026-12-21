@@ -1,0 +1,8 @@
+{
+  "naam": "<naam van het project, zoals de map van de repo>",
+  "branch": "<branch van het meetpunt>",
+  "commit": "<de volledige commit van het meetpunt>",
+  "datum": "<datum van de commit, voluit: 20 december 2026>",
+  "indeling_status": "voorstel (Claude, <datum>), nog niet besloten door Losseny",
+  "taken_overslaan": []
+}
