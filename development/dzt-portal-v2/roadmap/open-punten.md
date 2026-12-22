@@ -16,7 +16,7 @@ verwijzing naar het bestand waar de vraag thuishoort. Het antwoord komt in dat b
 | 2 | De regel in de `CLAUDE.md` van v1 om wijzigingen bij te houden: is de tekst goed en komt hij erin? | [overgang-regel-voor-v1.md](overgang-regel-voor-v1.md) |
 | 3 | Bevriest een module in v1 zodra v2 hem overneemt? | [overgang.md](overgang.md), open vraag 2 |
 | 4 | De open vragen per module over de bedoeling van v1 | `open-vragen.md` in elke module van [../v1/modules/modules.md](../v1/modules/modules.md) |
-| 17 | Hoe wordt losse support zonder contract nu gefactureerd en tegen welk tarief? | [opbouw/entiteiten/uren-zonder-project.md](opbouw/entiteiten/uren-zonder-project.md) |
+| 19 | Hoe wordt losse support zonder contract nu gefactureerd en tegen welk tarief? | [opbouw/entiteiten/uren-zonder-project.md](opbouw/entiteiten/uren-zonder-project.md) |
 
 ## Te beslissen door Losseny
 
