@@ -1,6 +1,6 @@
 # Opbouw: de documentatie in de repository
 
-> **Status:** gebouwd op de branch `worktree-docs` van `~/Projects/dzt-portal-v2` (commit `b56f24e`); nog niet samengevoegd met `main`
+> **Status:** gebouwd op de branch `worktree-docs` van `~/Projects/dzt-portal-v2` (commit `6b7ca55`); nog niet samengevoegd met `main`
 > **Bijgewerkt tot:** 22 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md).
@@ -14,6 +14,7 @@ deel voor `infrastructure`, ingericht zoals de documentatie van Logidon Odoo.
 |---|---|
 | Taal | *"docs zelf wil ik in het nederlands"* |
 | Geen verwijzing naar dzt-personal | *"nee dzt personal is voor mij. Als iemand anders er aan gaat werken heeft die mijn dzt personal niet."* De documentatie moet dus op zichzelf staan, ook de beslissingen |
+| Indeling | *"ik wil ze georganiseesr hebben in een bepaald structuur en geen losse bestanden, gewoon hoe we dzt personal hebben gedaan"*: een map per onderwerp, een hoofdbestand met de naam van de map en een bestand per functionaliteit |
 | Niet de hele roadmap | *"ik wil niet dat je gelijk alle milestones en roadmap erin gooit. begin eerst met de 2 belangrijke groepen"*; daarna *"voeg er nog 2 bij toe, ik wil 4 in totaal voor in het begin"* |
 
 Claude koos Klanten en Projecten (milestone 2, akkoord van Losseny) en daarna Uren en Tickets, omdat die de volgende twee milestones zijn.
