@@ -1,0 +1,70 @@
+# Opbouw: de entiteiten van v2
+
+> **Status:** besloten als eerste versie (Losseny, 22 december 2026: *"oke akkoord"*); opgesteld door Claude. Wat onder "Open vragen" staat is nog open.
+
+**Hoort bij:** [../opbouw.md](../opbouw.md) en [../database.md](../database.md).
+
+**Waarom dit bestand bestaat:** een module hangt in v2 aan een entiteit. Hoe de entiteiten zijn verdeeld bepaalt dus of services en controllers kort blijven.
+
+## Wat Losseny heeft gezegd (22 december 2026)
+
+| Onderwerp | Woorden van Losseny |
+|---|---|
+| Module en entiteit | *"er komt niet zomaar een service module alleen entitieten krijgen modules"*; mail, wachtrijen en externe API's komen in `infrastructure` |
+| Volle service | Als een service te vol wordt *"betekent voor een groot deel dat we niet goed hebben nagedacht over de database schema"* |
+| Module in een module | *"de parent child modules weet ik nog niet zeker of ik die wil houden. die laten we open voor nu"* |
+| Volgende stap bij een ticket | *"eerdere stappen ook kunnen zien"*: dus een eigen entiteit `FollowUp` |
+| Locatie van een klant | *"ja"* op de vraag of er klanten met meerdere locaties zijn, waarbij je per locatie de projecten, tickets en apparaten wilt zien: dus een eigen entiteit `CustomerLocation` |
+| Meer locaties | *"klanten kunnen meerdere locaties hebben"*: het gaat om de klant, niet om één project over meer locaties |
+| Wachten | *"ja"* op de vraag of je achteraf wilt terugzien hoe lang en waarop een taak of ticket heeft gewacht: dus eigen entiteiten `TicketWait` en `ProjectTaskWait` |
+| Waar een uur bij hoort | *"akkoord"*: een uur heeft altijd een klant, met daarbij een project of een ticket. Onderzoek: [uren-zonder-project.md](uren-zonder-project.md) |
+| Dev-items | *"akkoord"*: een dev-item wordt een gewone projecttaak, met de status Review erbij; geen eigen entiteit `DevItem` |
+
+## Wanneer een tabel wordt gesplitst
+
+1. Er is een kolom `soort` en de code doet per soort iets anders.
+2. Een groep kolommen hoort bij elkaar en is voor veel rijen leeg.
+3. Een deel heeft een eigen begin, einde of status.
+4. Er kunnen er meer van zijn, of de geschiedenis moet te zien zijn.
+
+Wordt een service toch te vol, dan in deze volgorde: de tabel splitsen, verplaatsen naar `infrastructure`, pas daarna een tweede service in dezelfde module.
+
+Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eigen module.
+
+## De groepen
+
+| Groep | Bestand |
+|---|---|
+| Klanten | [klanten.md](klanten.md) |
+| Projecten | [projecten.md](projecten.md) |
+| Uren | [uren.md](uren.md) |
+| Tickets | [tickets.md](tickets.md) |
+
+Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
+
+Gebruikers, facturen en de andere domeinen staan hier nog niet in.
+
+## Entiteiten die meer groepen delen
+
+| Entiteit | Wat erin staat | In v1 |
+|---|---|---|
+| `Attachment` | een bestand bij een bericht, opmerking of document; het opslaan zelf zit in `infrastructure` | `werkbijlage`, `opmerking_foto` |
+| `Handover` | werk dat van de ene collega naar anderen gaat, vanaf een dag | `werk_overdracht` met `_keuze` en `_regel` |
+| `UpdateRequest` | een vraag aan een collega hoe het met een ticket of taak staat, met het antwoord | `werk_updatevraag` |
+
+## Wat uit de tabellen verdwijnt
+
+De kolommen van Harvest, Linear en Notion (`harvest_id`, `linear_*`, `notion_*`) komen niet terug op de entiteiten: die koppelingen vervallen ([../../afbakening/afbakening.md](../../afbakening/afbakening.md), vraag 3). De oude nummers blijven vindbaar in één tabel `ExternalReference`: welk systeem, welk oud nummer, welk record in v2.
+
+## Open vragen
+
+| # | Vraag | Voorstel |
+|---|---|---|
+| 1 | ~~Wordt een locatie van een klant een eigen entiteit, los van een project?~~ | Besloten op 22 december 2026: ja. Voorstel: een project verwijst naar één locatie. Zie [klanten.md](klanten.md) |
+| 2 | ~~Moet je terugzien hoe lang en waarop een ticket of taak heeft gewacht?~~ | Besloten op 22 december 2026: ja |
+| 3 | Een databaseschema per groep of per module? Besloten is per domein, de code dwingt nu per module af | Per groep |
+| 4 | Een module in een module, of alles naast elkaar? | Open gelaten door Losseny |
+
+## Bron
+
+De kolommen zijn gelezen uit de migraties van v1 op commit `32aa05d1`: `CREATE TABLE` met daarna elke `ADD COLUMN`. De betekenis komt uit het commentaar in die migraties en uit `v1/modules/`. De gegevens zelf zijn niet bekeken, dus hoe vaak een kolom gevuld is, is `[onbekend]`.
