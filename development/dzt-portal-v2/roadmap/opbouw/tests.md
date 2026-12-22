@@ -1,6 +1,6 @@
 # Opbouw: de structuur van de tests
 
-> **Status:** gebouwd op de branch `worktree-teststructuur` van `~/Projects/dzt-portal-v2` (commit `647047c`) en van `~/Projects/templates/nestjs-api` (commit `f50232d`); nog niet samengevoegd met `main`
+> **Status:** gebouwd; staat in `main` van `~/Projects/dzt-portal-v2` (commit `647047c`) en van `~/Projects/templates/nestjs-api` (commit `f50232d`), samengevoegd op 22 december 2026 na akkoord van Losseny: *"merge hem maar"*
 > **Bijgewerkt tot:** 22 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md).

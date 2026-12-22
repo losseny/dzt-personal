@@ -1,6 +1,6 @@
 # Opbouw: de documentatie in de repository
 
-> **Status:** gebouwd op de branch `worktree-docs` van `~/Projects/dzt-portal-v2` (commit `6b7ca55`); nog niet samengevoegd met `main`
+> **Status:** gebouwd; staat in `main` van `~/Projects/dzt-portal-v2` (commit `6b7ca55`), samengevoegd op 22 december 2026 na akkoord van Losseny: *"merge hem maar"*
 > **Bijgewerkt tot:** 22 december 2026
 
 **Hoort bij:** [opbouw.md](opbouw.md).
