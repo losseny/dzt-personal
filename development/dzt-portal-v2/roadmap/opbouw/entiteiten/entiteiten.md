@@ -53,6 +53,8 @@ Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eig
 | Producten | [producten.md](producten.md) |
 | Inkoop | [inkoop.md](inkoop.md) |
 | Geld | [geld.md](geld.md) |
+| Mail | [mail.md](mail.md) |
+| Chat en contact | [chat.md](chat.md) |
 
 Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
 
