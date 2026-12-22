@@ -1,6 +1,6 @@
 # Bestanden: RemoteDocument
 
-> **Status:** besloten en gebouwd op een branch (Losseny, 22 december 2026); nog niet samengevoegd met `main`
+> **Status:** besloten en gebouwd; samengevoegd met `main` op 22 december 2026 na akkoord van Losseny: *"merge maar"*
 
 **Hoort bij:** [entiteiten.md](entiteiten.md).
 
@@ -44,7 +44,7 @@ Voorstel van Claude, uit de tabellen van v1:
 
 ## Waar het staat
 
-| Project | Branch | Commit |
+| Project | Branch, samengevoegd met `main` | Commit |
 |---|---|---|
 | `~/Projects/dzt-portal-v2` | `remote-document`, bovenop `worktree-module-groups` | `97bdfc6` |
 | `~/Projects/templates/nestjs-api` | `worktree-remote-document` | `706a885` |
