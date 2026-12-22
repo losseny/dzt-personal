@@ -19,6 +19,7 @@
 | Wachten | *"ja"* op de vraag of je achteraf wilt terugzien hoe lang en waarop een taak of ticket heeft gewacht: dus eigen entiteiten `TicketWait` en `ProjectTaskWait` |
 | Waar een uur bij hoort | *"akkoord"*: een uur heeft altijd een klant, met daarbij een project of een ticket. Onderzoek: [uren-zonder-project.md](uren-zonder-project.md) |
 | Dev-items | *"akkoord"*: een dev-item wordt een gewone projecttaak, met de status Review erbij; geen eigen entiteit `DevItem` |
+| Indeling | *"B is goed"*: een map en een databaseschema per groep; daarna *"met keuze b wil ik nu ook geen paren child module meer"*: alle modules staan naast elkaar binnen hun groep |
 
 ## Wanneer een tabel wordt gesplitst
 
@@ -62,8 +63,8 @@ De kolommen van Harvest, Linear en Notion (`harvest_id`, `linear_*`, `notion_*`)
 |---|---|---|
 | 1 | ~~Wordt een locatie van een klant een eigen entiteit, los van een project?~~ | Besloten op 22 december 2026: ja. Voorstel: een project verwijst naar één locatie. Zie [klanten.md](klanten.md) |
 | 2 | ~~Moet je terugzien hoe lang en waarop een ticket of taak heeft gewacht?~~ | Besloten op 22 december 2026: ja |
-| 3 | Een databaseschema per groep of per module? Besloten is per domein, de code dwingt nu per module af | Per groep |
-| 4 | Een module in een module, of alles naast elkaar? | Open gelaten door Losseny |
+| 3 | ~~Een databaseschema per groep of per module?~~ | Besloten op 22 december 2026: per groep |
+| 4 | ~~Een module in een module, of alles naast elkaar?~~ | Besloten op 22 december 2026: naast elkaar, in een map per groep |
 
 ## Bron
 
