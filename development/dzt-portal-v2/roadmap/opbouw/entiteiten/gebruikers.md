@@ -24,6 +24,7 @@ Besloten door Losseny op 22 december 2026: *"in plaats van notes wil ik dat je u
 
 | Onderdeel | Hoe |
 |---|---|
+| Groep | `identity`: de map in de code en het databaseschema, dus `identity.user`. Voorstel van Claude, akkoord van Losseny op 22 december 2026, omdat `users/users` verwarrend was |
 | Velden | `authId`, `email`, `firstName`, `lastName` |
 | `authId` | de koppeling met de inlogdienst (de `sub` uit het token); leeg zolang iemand geen account heeft |
 | Uniek | e-mail en `authId`, alleen onder gebruikers die niet verwijderd zijn |
