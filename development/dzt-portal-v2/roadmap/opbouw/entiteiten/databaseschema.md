@@ -26,6 +26,7 @@ Een zichtbaar nummer, zoals een ticketnummer of factuurnummer, is een eigen kolo
 
 - Binnen een module mag een entiteit rechtstreeks naar een andere verwijzen.
 - Naar een andere module bewaar je alleen het id, zoals `customerId`. De gegevens vraag je aan de service van die module.
+- De database bewaakt ook die verwijzing met een foreign key. Die staat alleen in de migratie, want de code van de modules blijft gescheiden. Nog te bouwen bij de eerste tabel die naar een andere module verwijst: zorgen dat TypeORM de foreign key niet weghaalt als het zelf een migratie maakt.
 - Verwijzingen lopen een kant op. Er zijn geen kringen.
 - Een koppeltabel heeft geen eigen module en hoort bij de entiteit die hem beheert.
 
@@ -46,5 +47,5 @@ Een zichtbaar nummer, zoals een ticketnummer of factuurnummer, is een eigen kolo
 
 ## Nog te bepalen
 
-- **Bewaakt de database verwijzingen tussen modules?** In de code verwijst een entiteit niet naar een andere module, dus is er ook geen foreign key. De database houdt dan niet tegen dat een ticket naar een klant wijst die niet bestaat. Te besluiten voor milestone 2.
+- ~~**Bewaakt de database verwijzingen tussen modules?**~~ Besloten door Losseny op 22 december 2026: ja (*"ik ben het hier mee eens, maar ik wil nu even geen fields toevoegen da doe ik later"*). Zie Verwijzingen.
 - De exacte velden, per milestone.
