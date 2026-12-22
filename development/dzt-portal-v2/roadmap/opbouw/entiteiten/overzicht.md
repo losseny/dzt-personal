@@ -12,8 +12,6 @@ Een verwijzing tussen haakjes mag leeg zijn. `User` is het account en `Employee`
 | `CustomerBilling` | `Customer` |
 | `CustomerLocation` | `Customer` |
 | `Contact` | `Customer`, (`CustomerLocation`) |
-| `CustomerDocument` | `Customer`, (`Project`) |
-| `CustomerDocumentVersion` | `CustomerDocument`, `User` |
 | `ServiceContract` | `Customer`, `CustomerLocation` |
 | `CustomerSignal` | (`Customer`) |
 
@@ -30,7 +28,7 @@ Een verwijzing tussen haakjes mag leeg zijn. `User` is het account en `Employee`
 | `ProjectTaskEscalation` | `ProjectTask`, `User` |
 | `ProjectTaskWait` | `ProjectTask` |
 | `ProjectTemplate` | niets |
-| `ProjectLogEntry` | `Project`, (`ProjectTask`), (`Ticket`), (`CustomerDocument`), (`User`) |
+| `ProjectLogEntry` | `Project`, (`ProjectTask`), (`Ticket`), (`Document`), (`User`) |
 | `ProjectNote` | `Project`, `User` |
 | `ProjectSuggestion` | `Project`, (`ProjectPhase`), (`User`) |
 
@@ -63,8 +61,6 @@ Een verwijzing tussen haakjes mag leeg zijn. `User` is het account en `Employee`
 | `RecurringTicket` | (`Customer`), (`ServiceContract`), (`User`) |
 | `Label` | niets |
 | `DutyRoster` | `User` |
-| `Device` | `CustomerLocation` |
-| `DeviceAlert` | `Device`, (`Ticket`) |
 
 ## Gedeeld
 

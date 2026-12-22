@@ -12,10 +12,10 @@ In v1 heeft `klant` 22 kolommen: de klant zelf, de factuurgegevens, het profiel 
 | `CustomerBilling` | juridische naam, factuuradres, e-mail voor facturen, btw, KvK, valuta, betaaltermijn, betaalschema | kolommen op `klant` | regel 2: hoort bij elkaar en is alleen nodig voor facturen |
 | `CustomerLocation` | naam en adres van een plek van de klant | geen; een project doet nu dienst als locatie | regel 4: een klant kan meer plekken hebben |
 | `Contact` | een persoon bij de klant | `klant_contact` | regel 4 |
-| `CustomerDocument` | rapport of health-check: titel, datum, soort, wie het mag zien | `klant_document` | regel 4 |
-| `CustomerDocumentVersion` | een eerdere versie van een document | `klant_document_versie` | regel 4: geschiedenis |
 | `ServiceContract` | looptijd, bedrag per periode en inbegrepen minuten, voor een locatie van de klant | `care_contract` | regel 3; in v1 hangt het aan een project (voorstel Claude) |
 | `CustomerSignal` | een mogelijke nieuwe klant en wat ermee is besloten | `klant_signaal` | regel 3 |
+
+Documenten van een klant staan in `Document`, zie [oplevering.md](oplevering.md).
 
 ## Nog te bepalen
 

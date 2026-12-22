@@ -20,12 +20,12 @@ In v1 zit dit in `werkitem`, met 44 kolommen. De kolom `soort` kent `ticket`, `t
 | `RecurringTicket` | een ticket dat op een vast ritme wordt gemaakt | `werk_terugkerend` | regel 3 |
 | `TicketEscalation` | elke melding omdat niemand het ticket oppakt | `support_escalatie` | regel 4 |
 | `DutyRoster` | wie er per week verantwoordelijk is en wie vervangt | `support_dienst` | regel 4 |
-| `Device` | een apparaat uit de monitoring | `apparaat` | regel 4 |
-| `DeviceAlert` | een melding van een apparaat | `apparaat_melding` | regel 4 |
 
 De soort `dev` wordt een `ProjectTask` (besloten door Losseny, 22 december 2026). Op die dag stonden er 30 open dev-items in het portaal; bij geen ervan was de repo of de link ingevuld. Het Dev-bord blijft als scherm en toont de taken van softwareprojecten.
 
 De soort `taak` komt niet terug: die kwam uit Linear. Bestaande taken gaan bij het overzetten naar `ProjectTask`.
+
+`Device` en `DeviceAlert` staan in [apparatuur.md](apparatuur.md).
 
 ## Een voorbeeld: supportmail wordt een ticket
 

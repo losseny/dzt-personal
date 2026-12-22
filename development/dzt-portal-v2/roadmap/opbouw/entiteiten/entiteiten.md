@@ -49,6 +49,10 @@ Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eig
 | Personeel | [personeel.md](personeel.md) |
 | Apparatuur | [apparatuur.md](apparatuur.md) |
 | Documenten en oplevering | [oplevering.md](oplevering.md) |
+| Sales | [sales.md](sales.md) |
+| Producten | [producten.md](producten.md) |
+| Inkoop | [inkoop.md](inkoop.md) |
+| Geld | [geld.md](geld.md) |
 
 Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
 
