@@ -55,6 +55,12 @@ Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eig
 | Geld | [geld.md](geld.md) |
 | Mail | [mail.md](mail.md) |
 | Chat en contact | [chat.md](chat.md) |
+| Notities en kennis | [notities.md](notities.md) |
+| Assistent en regels | [assistent.md](assistent.md) |
+| Team en beveiliging | [team.md](team.md) |
+| Leren | [leren.md](leren.md) |
+| Marketing | [marketing.md](marketing.md) |
+| Prive en strategie | [prive-en-strategie.md](prive-en-strategie.md) |
 
 Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
 

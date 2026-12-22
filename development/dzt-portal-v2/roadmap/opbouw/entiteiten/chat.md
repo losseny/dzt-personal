@@ -1,6 +1,6 @@
 # Entiteiten: chat en contact
 
-> **Status:** voorstel van Claude, 22 december 2026; nog niet goedgekeurd
+> **Status:** besloten (Losseny, 22 december 2026); voorstel van Claude
 
 **Hoort bij:** [entiteiten.md](entiteiten.md) en [../../chat.md](../../chat.md).
 
@@ -10,13 +10,12 @@
 | `ChatMember` | wie erin zit en tot waar gelezen | `ChatConversation`, `User` | `chat_lid` |
 | `ChatMessage` | een bericht, ook als antwoord op een ander bericht | `ChatConversation`, `User`, `ChatMessage`? | `chat_bericht` |
 | `ChatReaction` | een reactie op een bericht | `ChatMessage`, `User` | `chat_reactie` |
-| `ScreenShare` | wie zijn scherm deelde, met wie en wanneer | `ChatConversation`, `User` | `scherm_sessie` |
 | `FocusStatus` | of iemand in focus is en tot wanneer | `User` | `teambord_modus` |
 | `SharedMessage` | een bericht dat uit WhatsApp is gedeeld, met het voorstel voor een ticket | `User`, `Ticket`? | `deelbericht` |
-| `PhoneCall` | wie er belde en bij welke klant dat hoort | `Customer`?, `Contact`? | `rinkel_gesprek` |
 
+- **Geen bellen en geen scherm delen.** Losseny, 22 december 2026: *"akkoord maar we gaan geen call of screenshare functionaliteiten in bouwen en chat is iets waar we later nog in detail over gaan maar voor nu is het goed"*. `ScreenShare` (`scherm_sessie`) en `PhoneCall` (`rinkel_gesprek`) uit het voorstel zijn daarom vervallen.
 - Bestanden in de chat zijn een `Attachment`. Een @naam maakt een `Notification`.
-- De sleutels van een telefoon of van Rinkel zijn een `ServiceAccount`, zie [gebruikers.md](gebruikers.md).
+- De sleutel van een telefoon die berichten deelt is een `ServiceAccount`, zie [gebruikers.md](gebruikers.md).
 
 ## Nog te bepalen
 

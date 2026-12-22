@@ -40,3 +40,4 @@ gaan"*. Het gaat dus om alles rond berichten; kanalen zijn niet per se nodig. De
 
 - **21 december 2026** (Losseny noemde de wens; Claude schreef): eerste versie met wat de chat in v1 kan.
 - **21 december 2026** (Losseny antwoordde; Claude schreef): wat Discord-niveau betekent en wie chat.
+- **22 december 2026** (Losseny besloot; Claude schreef): geen bellen en geen scherm delen in v2: *"we gaan geen call of screenshare functionaliteiten in bouwen"*. De indeling in entiteiten is voor nu goed; de chat wordt later in detail besproken. Zie [opbouw/entiteiten/chat.md](opbouw/entiteiten/chat.md).

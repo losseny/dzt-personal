@@ -1,6 +1,6 @@
 # Feature: Scherm delen in een gesprek
 
-> **Status:** gepland
+> **Status:** vervallen (Losseny, 22 december 2026: *"we gaan geen call of screenshare functionaliteiten in bouwen"*)
 > **Milestone:** [Milestone 14: Chat en teambord](../m14-chat.md)
 > **Module in v1:** [Chat en teambord](../../../../v1/modules/mail-en-communicatie/chat-en-teambord/chat-en-teambord.md)
 > **Portaal:** algemeen
@@ -33,4 +33,4 @@ Gesprekken met collega's en groepen (deze module).
 
 ## Open vragen
 
-Hoort scherm delen bij het Discord-niveau dat voor de chat is afgesproken; de uitwerking daarvan volgt later ([de chat](../../../chat.md)).
+Geen: scherm delen komt niet in v2.
