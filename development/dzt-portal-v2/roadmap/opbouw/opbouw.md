@@ -25,6 +25,7 @@ besluiten over de overgang en de drie portalen en de knelpunten van v1.
 | De code template voor de achterkant (NestJS): eerste versie, voorstel | [template-nestjs.md](template-nestjs.md) | |
 | Groepen in de algemene template | [groepen-in-de-template.md](groepen-in-de-template.md) | |
 | Datum en tijd met Luxon | [datum-en-tijd.md](datum-en-tijd.md) | |
+| De indeling van de map `auth` | [indeling-van-auth.md](indeling-van-auth.md) | |
 | De tests: indeling en containers | [tests.md](tests.md) | |
 | De documentatie in de repository van v2 | [documentatie-in-de-repo.md](documentatie-in-de-repo.md) | |
 | De koppeling voor agents en Neryx | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) | 2 |
