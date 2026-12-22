@@ -16,6 +16,8 @@
 | Volgende stap bij een ticket | *"eerdere stappen ook kunnen zien"*: dus een eigen entiteit `FollowUp` |
 | Locatie van een klant | *"ja"* op de vraag of er klanten met meerdere locaties zijn, waarbij je per locatie de projecten, tickets en apparaten wilt zien: dus een eigen entiteit `CustomerLocation` |
 | Meer locaties | *"klanten kunnen meerdere locaties hebben"*: het gaat om de klant, niet om één project over meer locaties |
+| Locatie van een project | *"akkoord"* op het voorstel van Claude dat een project altijd één locatie heeft; een taak krijgt geen eigen locatie, die volgt uit het project |
+| Wachten in twee entiteiten | *"akkoord"* op het voorstel van Claude om `TicketWait` en `ProjectTaskWait` apart te houden |
 | Wachten | *"ja"* op de vraag of je achteraf wilt terugzien hoe lang en waarop een taak of ticket heeft gewacht: dus eigen entiteiten `TicketWait` en `ProjectTaskWait` |
 | Waar een uur bij hoort | *"akkoord"*: een uur heeft altijd een klant, met daarbij een project of een ticket. Onderzoek: [uren-zonder-project.md](uren-zonder-project.md) |
 | Dev-items | *"akkoord"*: een dev-item wordt een gewone projecttaak, met de status Review erbij; geen eigen entiteit `DevItem` |

@@ -63,7 +63,7 @@ Map en databaseschema: `projects`. Uitleg per entiteit: [projecten.md](projecten
 
 | Entiteit | Verwijst naar |
 |---|---|
-| `Project` | `Customer`, (`CustomerLocation`), (`User`) |
+| `Project` | `Customer`, `CustomerLocation`, (`User`) |
 | `ProjectBilling` | `Project` |
 | `ProjectHold` | `Project` |
 | `ProjectPhase` | `Project` |
@@ -79,7 +79,7 @@ Map en databaseschema: `projects`. Uitleg per entiteit: [projecten.md](projecten
 ```mermaid
 flowchart LR
   Project --> Customer
-  Project -.-> CustomerLocation
+  Project --> CustomerLocation
   Project -.-> User
   ProjectBilling --> Project
   ProjectHold --> Project

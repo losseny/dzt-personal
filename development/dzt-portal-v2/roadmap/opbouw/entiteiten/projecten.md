@@ -8,7 +8,7 @@ In v1 heeft `project` 24 kolommen en `projectstap` (de projecttaak) 39. Bij de t
 
 | Entiteit | Wat erin staat | Verwijst naar | In v1 | Waarom apart |
 |---|---|---|---|---|
-| `Project` | naam, code, soort, klant, locatie, leider, uitvoerder, streefdatum, uitvoerdatum, afgerond op | `Customer`, (`CustomerLocation`), (`User`) | `project` | |
+| `Project` | naam, code, soort, klant, locatie, leider, uitvoerder, streefdatum, uitvoerdatum, afgerond op | `Customer`, `CustomerLocation`, (`User`) | `project` | |
 | `ProjectBilling` | facturatiemodel, reisbudget, prijs van een reisuur, opslag op reiskosten | `Project` | kolommen op `project` | regel 2: geldafspraken horen bij elkaar |
 | `ProjectHold` | wanneer het project stil lag, waarom en tot wanneer | `Project` | `on_hold`, `on_hold_reden` | regel 3 en 4: eigen begin en einde |
 | `ProjectAlias` | een andere naam waaraan een mail wordt herkend, zoals een werfnummer | koppelt twee entiteiten | `project.alias` | regel 4; geen eigen module |
@@ -27,6 +27,6 @@ In v1 heeft `project` 24 kolommen en `projectstap` (de projecttaak) 39. Bij de t
 ## Nog te bepalen
 
 - **Template.** Een template bevat fases en taken. Hoe die regels worden opgeslagen is nog niet uitgewerkt.
-- **Locatie.** Voorstel: een project verwijst naar één locatie van de klant. Een taak krijgt geen eigen locatie, die volgt uit het project.
+- **Locatie.** Besloten (Losseny, 22 december 2026: *"akkoord"*): een project heeft altijd één locatie van de klant. Een taak krijgt geen eigen locatie, die volgt uit het project.
 - `project_log` heeft een kolom `soort` met acht waarden. Of een besluit of risico meer nodig heeft dan een tekst en een datum is niet bekeken. Zo ja, dan wordt dat een eigen entiteit.
 - Inkoop: `orderstatus` staat in v1 op zowel taak als ticket. Voorstel: die gaat naar de order bij Inkoop, die verwijst naar de taak of het ticket.
