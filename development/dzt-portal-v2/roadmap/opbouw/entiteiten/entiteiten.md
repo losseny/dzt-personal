@@ -20,6 +20,8 @@
 | Waar een uur bij hoort | *"akkoord"*: een uur heeft altijd een klant, met daarbij een project of een ticket. Onderzoek: [uren-zonder-project.md](uren-zonder-project.md) |
 | Dev-items | *"akkoord"*: een dev-item wordt een gewone projecttaak, met de status Review erbij; geen eigen entiteit `DevItem` |
 | Indeling | *"B is goed"*: een map en een databaseschema per groep; daarna *"met keuze b wil ik nu ook geen paren child module meer"*: alle modules staan naast elkaar binnen hun groep |
+| Rollen | *"meerdere rollen"* per persoon, zonder losse uitzonderingen per persoon: zie [gebruikers.md](gebruikers.md) |
+| Wie uren maakt | *"ja uren worden gemaakt door een employee toch??"*: uren, week, timer en kosttarief horen bij een `Employee`, niet bij een `User`. Na de vraag of `User` beter is: *"oke is goed"* op het advies om `Employee` te houden |
 
 ## Wanneer een tabel wordt gesplitst
 
@@ -36,14 +38,21 @@ Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eig
 
 | Groep | Bestand |
 |---|---|
+| Gebruikers | [gebruikers.md](gebruikers.md) |
 | Klanten | [klanten.md](klanten.md) |
 | Projecten | [projecten.md](projecten.md) |
 | Uren | [uren.md](uren.md) |
 | Tickets | [tickets.md](tickets.md) |
+| Facturen | [facturen.md](facturen.md) |
+| Meldingen en instellingen | [meldingen-en-instellingen.md](meldingen-en-instellingen.md) |
+| Reizen en kosten | [reizen-en-kosten.md](reizen-en-kosten.md) |
+| Personeel | [personeel.md](personeel.md) |
+| Apparatuur | [apparatuur.md](apparatuur.md) |
+| Documenten en oplevering | [oplevering.md](oplevering.md) |
 
 Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
 
-Gebruikers, facturen en de andere domeinen staan hier nog niet in.
+De andere domeinen staan hier nog niet in.
 
 ## Entiteiten die meer groepen delen
 

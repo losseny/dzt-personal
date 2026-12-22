@@ -17,6 +17,10 @@
 | `SalesRate` | wat een project per uur betaalt, of een klant bij losse support, vanaf een datum | `tarief`, soort `verkoop` | regel 1: hangt aan een project, een kosttarief aan een medewerker |
 | `TimeSuggestion` | een voorstel uit de agenda, met het antwoord | `uur_assistent` | regel 3 |
 
+## Van wie en door wie
+
+Het uur, de week, de timer, het kosttarief en het voorstel horen bij een `Employee` (zie [personeel.md](personeel.md)). Wie een week beoordeelt of een uur corrigeert is een `User`. In v1 schrijft een externe partner geen uren (`migraties/1139-partner.sql`), dus ieder die uren schrijft kan een `Employee` zijn, ook een stagiair of freelancer.
+
 ## Nog te bepalen
 
 - **Uren zonder project.** Onderzocht in [uren-zonder-project.md](uren-zonder-project.md). Besloten (Losseny, 22 december 2026): een klant is verplicht, met daarbij een project of een ticket.

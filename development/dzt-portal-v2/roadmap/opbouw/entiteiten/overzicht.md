@@ -2,7 +2,7 @@
 
 > **Status:** besloten als eerste versie (Losseny, 22 december 2026: *"oke akkoord"*); opgesteld door Claude. Wat onder "Nog uit te werken" staat is nog open.
 
-Een verwijzing tussen haakjes mag leeg zijn. `User` is de medewerker; die staat niet in deze vier groepen.
+Een verwijzing tussen haakjes mag leeg zijn. `User` is het account en `Employee` de medewerker; die staan in [gebruikers.md](gebruikers.md) en [personeel.md](personeel.md).
 
 ## Klanten
 
@@ -38,15 +38,15 @@ Een verwijzing tussen haakjes mag leeg zijn. `User` is de medewerker; die staat 
 
 | Entiteit | Verwijst naar |
 |---|---|
-| `TimeEntry` | `User`, `Customer`, `Activity`, (`Project`), (`ProjectTask`), (`Ticket`) |
+| `TimeEntry` | `Employee`, `Customer`, `Activity`, (`Project`), (`ProjectTask`), (`Ticket`) |
 | `TimeEntryCorrection` | `TimeEntry`, `User` |
-| `Timesheet` | `User` |
+| `Timesheet` | `Employee` |
 | `TimesheetReview` | `Timesheet`, `User` |
-| `Timer` | `User`, `Customer`, `Activity`, (`Project`), (`ProjectTask`), (`Ticket`) |
+| `Timer` | `Employee`, `Customer`, `Activity`, (`Project`), (`ProjectTask`), (`Ticket`) |
 | `Activity` | niets |
-| `CostRate` | `User` |
+| `CostRate` | `Employee` |
 | `SalesRate` | (`Project`), (`Customer`), (`Activity`) |
-| `TimeSuggestion` | `User`, (`TimeEntry`) |
+| `TimeSuggestion` | `Employee`, (`TimeEntry`) |
 
 ## Tickets
 
