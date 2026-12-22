@@ -13,7 +13,7 @@
 |---|---|
 | Indeling | dezelfde mappen als de code: `unit`, `architecture`, `e2e` en `support` (voorstel Claude, akkoord) |
 | Containers | één keer starten, met per testbestand een eigen lege database: *"dit is sowieso een must"* |
-| Template | krijgt dezelfde structuur, zonder groepen: *"ja"* |
+| Template | krijgt dezelfde structuur, ~~zonder groepen~~: *"ja"*. Sinds later op 22 december 2026 met groepen, zie [groepen-in-de-template.md](groepen-in-de-template.md) |
 
 ## Hoe het is ingevuld (Claude)
 
