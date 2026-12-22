@@ -28,6 +28,7 @@ besluiten over de overgang en de drie portalen en de knelpunten van v1.
 | De indeling van de map `auth` | [indeling-van-auth.md](indeling-van-auth.md) | |
 | De tests: indeling en containers | [tests.md](tests.md) | |
 | De documentatie in de repository van v2 | [documentatie-in-de-repo.md](documentatie-in-de-repo.md) | |
+| De regels voor agents en het bijhouden van de documentatie | [regels-voor-agents.md](regels-voor-agents.md) | |
 | De koppeling voor agents en Neryx | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) | 2 |
 
 ## De techniek
