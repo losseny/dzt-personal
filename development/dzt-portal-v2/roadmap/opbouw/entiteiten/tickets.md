@@ -6,20 +6,20 @@
 
 In v1 zit dit in `werkitem`, met 44 kolommen. De kolom `soort` kent `ticket`, `taak` en `dev`. Er zitten dus drie dingen in één tabel.
 
-| Entiteit | Wat erin staat | In v1 | Waarom apart |
-|---|---|---|---|
-| `Ticket` | nummer, titel, omschrijving, status, prioriteit, deadline, klant, project, eigenaar, bron, beoogde oplossing | `werkitem`, soort `ticket` | |
-| `FollowUp` | de volgende stap, wanneer en of die gedaan is | `volgende_stap`, `opvolg_op` | regel 4: besloten door Losseny |
-| `TicketWait` | waarop het ticket wacht, van wanneer tot wanneer | `wacht_op` | regel 3 en 4: besloten door Losseny |
-| `PoolItem` | een ticket in de stagepool: wie zette het erin, niveau, wanneer klaar | zes kolommen `pool_*` | regel 2 en 3 |
-| `TicketMessage` | contact met de klant: mail in, mail uit, bericht in het portaal | `werkbericht` | regel 4 |
-| `TicketNote` | een notitie van een collega, nooit zichtbaar voor de klant | `werkbericht`, soort `notitie` | regel 1: zo kan een interne notitie niet per ongeluk naar de klant |
-| `TicketEvent` | wat er is gewijzigd, door wie en wanneer | `werkbericht`, soort `gebeurtenis` | regel 1: maakt het systeem, niemand schrijft of wijzigt hem |
-| `TicketRelation` | blokkeert, hoort bij, dubbel van | `werkrelatie` | koppeling; geen eigen module |
-| `Label` | de lijst met labels | `werklabel` | regel 4 |
-| `RecurringTicket` | een ticket dat op een vast ritme wordt gemaakt | `werk_terugkerend` | regel 3 |
-| `TicketEscalation` | elke melding omdat niemand het ticket oppakt | `support_escalatie` | regel 4 |
-| `DutyRoster` | wie er per week verantwoordelijk is en wie vervangt | `support_dienst` | regel 4 |
+| Entiteit | Wat erin staat | Verwijst naar | In v1 | Waarom apart |
+|---|---|---|---|---|
+| `Ticket` | nummer, titel, omschrijving, status, prioriteit, deadline, klant, project, eigenaar, bron, beoogde oplossing | (`Customer`), (`CustomerLocation`), (`Project`), (`User`) | `werkitem`, soort `ticket` | |
+| `FollowUp` | de volgende stap, wanneer en of die gedaan is | `Ticket`, `User` | `volgende_stap`, `opvolg_op` | regel 4: besloten door Losseny |
+| `TicketWait` | waarop het ticket wacht, van wanneer tot wanneer | `Ticket` | `wacht_op` | regel 3 en 4: besloten door Losseny |
+| `PoolItem` | een ticket in de stagepool: wie zette het erin, niveau, wanneer klaar | `Ticket`, `User` | zes kolommen `pool_*` | regel 2 en 3 |
+| `TicketMessage` | contact met de klant: mail in, mail uit, bericht in het portaal | `Ticket`, (`User`), (`MailMessage`) | `werkbericht` | regel 4 |
+| `TicketNote` | een notitie van een collega, nooit zichtbaar voor de klant | `Ticket`, `User` | `werkbericht`, soort `notitie` | regel 1: zo kan een interne notitie niet per ongeluk naar de klant |
+| `TicketEvent` | wat er is gewijzigd, door wie en wanneer | `Ticket`, (`User`) | `werkbericht`, soort `gebeurtenis` | regel 1: maakt het systeem, niemand schrijft of wijzigt hem |
+| `TicketRelation` | blokkeert, hoort bij, dubbel van | koppelt twee entiteiten | `werkrelatie` | koppeling; geen eigen module |
+| `Label` | de lijst met labels | niets | `werklabel` | regel 4 |
+| `RecurringTicket` | een ticket dat op een vast ritme wordt gemaakt | (`Customer`), (`ServiceContract`), (`User`) | `werk_terugkerend` | regel 3 |
+| `TicketEscalation` | elke melding omdat niemand het ticket oppakt | `Ticket`, (`User`) | `support_escalatie` | regel 4 |
+| `DutyRoster` | wie er per week verantwoordelijk is en wie vervangt | `User` | `support_dienst` | regel 4 |
 
 De soort `dev` wordt een `ProjectTask` (besloten door Losseny, 22 december 2026). Op die dag stonden er 30 open dev-items in het portaal; bij geen ervan was de repo of de link ingevuld. Het Dev-bord blijft als scherm en toont de taken van softwareprojecten.
 

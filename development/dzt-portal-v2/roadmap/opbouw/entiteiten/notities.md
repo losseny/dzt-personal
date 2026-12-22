@@ -19,4 +19,4 @@
 
 - Een `Todo` is van een persoon. Werk voor een klant is een `Ticket` of een `ProjectTask`.
 - De twee stromen `stem_notitie` en `idee_opname` worden een entiteit: beide zijn een opname die een notitie wordt.
-- Bestanden en beelden bij een artikel zijn een `Attachment`.
+- Bestanden en beelden bij een artikel zijn een `RemoteDocument`.

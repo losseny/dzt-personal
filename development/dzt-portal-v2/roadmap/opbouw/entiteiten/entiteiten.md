@@ -21,6 +21,8 @@
 | Dev-items | *"akkoord"*: een dev-item wordt een gewone projecttaak, met de status Review erbij; geen eigen entiteit `DevItem` |
 | Indeling | *"B is goed"*: een map en een databaseschema per groep; daarna *"met keuze b wil ik nu ook geen paren child module meer"*: alle modules staan naast elkaar binnen hun groep |
 | Rollen | *"meerdere rollen"* per persoon, zonder losse uitzonderingen per persoon: zie [gebruikers.md](gebruikers.md) |
+| Bestanden | *"ik denk remote-docuemnt"* in plaats van `Attachment`, in de template en het portaal; en *"nee de aws hoeft alleen local voor nu"*. Zie [bestanden.md](bestanden.md) |
+| Waar het schema staat | *"de schema die we hebben gedaan wil ik voor nu alleen uitgebreid in dzt personal vast gelegd hebben"*: dus nog geen tabellen in code |
 | Wie uren maakt | *"ja uren worden gemaakt door een employee toch??"*: uren, week, timer en kosttarief horen bij een `Employee`, niet bij een `User`. Na de vraag of `User` beter is: *"oke is goed"* op het advies om `Employee` te houden |
 
 ## Wanneer een tabel wordt gesplitst
@@ -62,13 +64,13 @@ Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eig
 | Marketing | [marketing.md](marketing.md) |
 | Prive en strategie | [prive-en-strategie.md](prive-en-strategie.md) |
 
-Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
+Alle entiteiten met hun verwijzingen en een diagram per groep: [overzicht.md](overzicht.md). De afspraken voor de tabellen: [databaseschema.md](databaseschema.md).
 
 ## Entiteiten die meer groepen delen
 
 | Entiteit | Wat erin staat | In v1 |
 |---|---|---|
-| `Attachment` | een bestand bij een bericht, opmerking of document; het opslaan zelf zit in `infrastructure` | `werkbijlage`, `opmerking_foto` |
+| `RemoteDocument` | een opgeslagen bestand: naam, type, grootte; zie [bestanden.md](bestanden.md) | `werkbijlage`, `opmerking_foto` |
 | `Handover` | werk dat van de ene collega naar anderen gaat, vanaf een dag | `werk_overdracht` met `_keuze` en `_regel` |
 | `UpdateRequest` | een vraag aan een collega hoe het met een ticket of taak staat, met het antwoord | `werk_updatevraag` |
 

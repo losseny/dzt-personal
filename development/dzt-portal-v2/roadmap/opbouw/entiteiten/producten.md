@@ -12,4 +12,4 @@
 | `PriceRule` | hoe een verkoopprijs wordt berekend: opslag, korting of vast | | `prijsregel` |
 | `PriceRuleChange` | de eerdere waarden van een prijsregel | `PriceRule`, `User` | `prijsregel_historie` |
 
-De foto en het gegevensblad van een product zijn een `Attachment`.
+De foto en het gegevensblad van een product zijn een `RemoteDocument`.

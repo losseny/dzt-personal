@@ -6,16 +6,16 @@
 
 In v1 heeft `factuur` 34 kolommen: de factuur zelf, de PDF, de betaling en de overdracht naar Exact.
 
-| Entiteit | Wat erin staat | In v1 | Waarom apart |
-|---|---|---|---|
-| `Invoice` | klant, project, nummer, datum, vervaldatum, btw, status, bij een creditnota de factuur die hij crediteert | `factuur` | |
-| `InvoiceLine` | omschrijving, aantal, prijs, bedrag en waar de regel vandaan komt: een uur, rit, bon of contract | `factuur_regel` | regel 4 |
-| `InvoiceDocument` | de PDF zoals hij is uitgegeven, met de gegevens van dat moment | `pdf`, `pdf_sha256`, `snapshot` | regel 2: leeg zolang het een concept is en daarna onveranderlijk |
-| `InvoicePayment` | bedrag, datum en wie het heeft gezet | `betaald_*` | regel 4: zo kan een klant ook in delen betalen |
-| `InvoiceDelivery` | elke keer dat de factuur per mail is klaargezet of verstuurd | `factuur_mail` | regel 3 en 4 |
-| `AccountingExport` | wat wanneer naar Exact is gegaan en met welke uitkomst | `factuur_exact`, `overdracht_*`, `exact_verzending` | regel 3; ook inkoopfacturen gaan naar Exact |
-| `PaymentTerm` | een termijn: percentage en omschrijving, bij een klant of offerte | `betaalschema` (JSON) | regel 4 |
-| `HarvestInvoice` | de oude facturen uit Harvest, alleen lezen | `harvest_factuur` | regel 1: andere bron, niet te wijzigen |
+| Entiteit | Wat erin staat | Verwijst naar | In v1 | Waarom apart |
+|---|---|---|---|---|
+| `Invoice` | klant, project, nummer, datum, vervaldatum, btw, status, bij een creditnota de factuur die hij crediteert | `Customer`, (`Project`), (`Order`), (`Invoice`) | `factuur` | |
+| `InvoiceLine` | omschrijving, aantal, prijs, bedrag en waar de regel vandaan komt: een uur, rit, bon of contract | `Invoice`, (`TimeEntry`), (`Ride`), (`Expense`), (`ServiceContract`) | `factuur_regel` | regel 4 |
+| `InvoiceDocument` | de PDF zoals hij is uitgegeven, met de gegevens van dat moment | `Invoice` | `pdf`, `pdf_sha256`, `snapshot` | regel 2: leeg zolang het een concept is en daarna onveranderlijk |
+| `InvoicePayment` | bedrag, datum en wie het heeft gezet | `Invoice`, (`User`) | `betaald_*` | regel 4: zo kan een klant ook in delen betalen |
+| `InvoiceDelivery` | elke keer dat de factuur per mail is klaargezet of verstuurd | `Invoice`, (`User`) | `factuur_mail` | regel 3 en 4 |
+| `AccountingExport` | wat wanneer naar Exact is gegaan en met welke uitkomst | (`Invoice`), (`PurchaseInvoice`) | `factuur_exact`, `overdracht_*`, `exact_verzending` | regel 3; ook inkoopfacturen gaan naar Exact |
+| `PaymentTerm` | een termijn: percentage en omschrijving, bij een klant of offerte | (`Customer`), (`Quote`) | `betaalschema` (JSON) | regel 4 |
+| `HarvestInvoice` | de oude facturen uit Harvest, alleen lezen | (`Customer`) | `harvest_factuur` | regel 1: andere bron, niet te wijzigen |
 
 De teller voor de nummers is een kleine tabel zonder eigen module.
 

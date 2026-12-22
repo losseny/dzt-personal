@@ -15,7 +15,7 @@
 | `PhoneCall` | welke klant er belde, zonder het nummer te bewaren | `Customer`, `Contact`? | `rinkel_gesprek` |
 
 - **Geen bellen en geen scherm delen.** Losseny, 22 december 2026: *"akkoord maar we gaan geen call of screenshare functionaliteiten in bouwen en chat is iets waar we later nog in detail over gaan maar voor nu is het goed"*. `ScreenShare` (`scherm_sessie`) is daarom vervallen. De melding wie er belt blijft wel: *"die mag blijven"*. Dat is geen bellen vanuit het portaal.
-- Bestanden in de chat zijn een `Attachment`. Een @naam maakt een `Notification`.
+- Bestanden in de chat zijn een `RemoteDocument`. Een @naam maakt een `Notification`.
 - De sleutels van een telefoon die berichten deelt en van Rinkel zijn een `ServiceAccount`, zie [gebruikers.md](gebruikers.md).
 
 ## Nog te bepalen

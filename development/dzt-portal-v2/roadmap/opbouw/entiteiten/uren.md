@@ -4,18 +4,18 @@
 
 **Hoort bij:** [entiteiten.md](entiteiten.md), met de regels voor splitsen.
 
-| Entiteit | Wat erin staat | In v1 | Waarom apart |
-|---|---|---|---|
-| `TimeEntry` | wie, klant, project of ticket, eventueel de projecttaak, soort werk, datum, minuten, notitie, factureerbaar of niet | `uur`, `werk_uur`, `projectstap_uur` | |
-| `TimeEntryCorrection` | een correctie op een goedgekeurd uur: minuten erbij of eraf, met de reden | `uur.correctie_van` | regel 1: v1 heeft er andere regels voor in dezelfde tabel; alleen een correctie mag negatief zijn |
-| `Timesheet` | een week van een medewerker en de stand ervan | `uur_week` | regel 3 |
-| `TimesheetReview` | elke keer indienen, terugsturen of goedkeuren, door wie en waarom | kolommen op `uur_week` | regel 4: v1 heeft per week één rij en bewaart dus alleen de laatste keer |
-| `Timer` | de lopende timer van een medewerker | `timer` | regel 3 |
-| `Activity` | het soort werk, zoals installatie of reistijd | `taak` | regel 4 |
-| `ProjectActivity` | welk soort werk bij welk project mag | `project_taak` | koppeling; geen eigen module |
-| `CostRate` | wat een medewerker per uur kost, vanaf een datum | `tarief`, soort `kost` | regel 1 |
-| `SalesRate` | wat een project per uur betaalt, of een klant bij losse support, vanaf een datum | `tarief`, soort `verkoop` | regel 1: hangt aan een project, een kosttarief aan een medewerker |
-| `TimeSuggestion` | een voorstel uit de agenda, met het antwoord | `uur_assistent` | regel 3 |
+| Entiteit | Wat erin staat | Verwijst naar | In v1 | Waarom apart |
+|---|---|---|---|---|
+| `TimeEntry` | wie, klant, project of ticket, eventueel de projecttaak, soort werk, datum, minuten, notitie, factureerbaar of niet | `Employee`, `Customer`, `Activity`, (`Project`), (`ProjectTask`), (`Ticket`) | `uur`, `werk_uur`, `projectstap_uur` | |
+| `TimeEntryCorrection` | een correctie op een goedgekeurd uur: minuten erbij of eraf, met de reden | `TimeEntry`, `User` | `uur.correctie_van` | regel 1: v1 heeft er andere regels voor in dezelfde tabel; alleen een correctie mag negatief zijn |
+| `Timesheet` | een week van een medewerker en de stand ervan | `Employee` | `uur_week` | regel 3 |
+| `TimesheetReview` | elke keer indienen, terugsturen of goedkeuren, door wie en waarom | `Timesheet`, `User` | kolommen op `uur_week` | regel 4: v1 heeft per week één rij en bewaart dus alleen de laatste keer |
+| `Timer` | de lopende timer van een medewerker | `Employee`, `Customer`, `Activity`, (`Project`), (`ProjectTask`), (`Ticket`) | `timer` | regel 3 |
+| `Activity` | het soort werk, zoals installatie of reistijd | niets | `taak` | regel 4 |
+| `ProjectActivity` | welk soort werk bij welk project mag | koppelt twee entiteiten | `project_taak` | koppeling; geen eigen module |
+| `CostRate` | wat een medewerker per uur kost, vanaf een datum | `Employee` | `tarief`, soort `kost` | regel 1 |
+| `SalesRate` | wat een project per uur betaalt, of een klant bij losse support, vanaf een datum | (`Project`), (`Customer`), (`Activity`) | `tarief`, soort `verkoop` | regel 1: hangt aan een project, een kosttarief aan een medewerker |
+| `TimeSuggestion` | een voorstel uit de agenda, met het antwoord | `Employee`, (`TimeEntry`) | `uur_assistent` | regel 3 |
 
 ## Van wie en door wie
 

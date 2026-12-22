@@ -4,12 +4,12 @@
 
 **Hoort bij:** [entiteiten.md](entiteiten.md), met de regels voor splitsen.
 
-| Entiteit | Wat erin staat | In v1 | Waarom apart |
-|---|---|---|---|
-| `User` | naam, e-mail, actief, koppeling met de inlogdienst | `gebruiker` | |
-| `UserRole` | welke rol iemand heeft | `gebruiker.rol` | besloten: iemand kan meer rollen hebben |
-| `CustomerUser` | een contactpersoon die inlogt in Mijn DZT | `klant_toegang`, `klant_login` | een klant krijgt zo nooit rechten van een collega |
-| `ServiceAccount` | een agent of een Neryx-box, met een eigen rol | `neryx_box`, `mcp_limiet` | regel 1: geen mens, andere manier van inloggen |
+| Entiteit | Wat erin staat | Verwijst naar | In v1 | Waarom apart |
+|---|---|---|---|---|
+| `User` | naam, e-mail, actief, koppeling met de inlogdienst | niets | `gebruiker` | |
+| `UserRole` | welke rol iemand heeft | `User` | `gebruiker.rol` | besloten: iemand kan meer rollen hebben |
+| `CustomerUser` | een contactpersoon die inlogt in Mijn DZT | `User`, `Contact` | `klant_toegang`, `klant_login` | een klant krijgt zo nooit rechten van een collega |
+| `ServiceAccount` | een agent of een Neryx-box, met een eigen rol | (`CustomerLocation`) | `neryx_box`, `mcp_limiet` | regel 1: geen mens, andere manier van inloggen |
 
 `Employee` staat bij [personeel.md](personeel.md): een partner heeft een account, maar geen dienstverband.
 
