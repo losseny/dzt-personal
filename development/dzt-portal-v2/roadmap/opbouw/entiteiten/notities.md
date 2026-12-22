@@ -1,6 +1,6 @@
 # Entiteiten: notities en kennis
 
-> **Status:** voorstel van Claude, 22 december 2026; nog niet goedgekeurd
+> **Status:** besloten (Losseny, 22 december 2026: *"akkoord"*); voorstel van Claude
 
 **Hoort bij:** [entiteiten.md](entiteiten.md), met de regels voor splitsen.
 

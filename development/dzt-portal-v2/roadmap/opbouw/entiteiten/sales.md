@@ -28,7 +28,7 @@ In v1 heeft `offerte` 55 kolommen (29 bij het maken en 26 later), met de regels 
 | `SalesFact` | een feit voor de acquisitie, met de bron | | `acquisitie_feit` |
 | `CaseStudy` | een voorbeeldproject en of het gebruikt mag worden | `Customer`? | `acquisitie_bewijs` |
 
-- Bij een akkoord ontstaat een `Order`. Het project, de facturen en de inkoop verwijzen daarnaar in plaats van naar de offerte.
+- Bij een akkoord ontstaat een `Order`. Facturen en inkoop verwijzen daarnaar in plaats van naar de offerte. De order verwijst zelf naar het project, zodat een project meer orders kan hebben, bijvoorbeeld bij meerwerk.
 - Codes en toestellen bij een link (`offerte_link_code`, `offerte_link_toestel`) horen bij het inloggen van de klant.
 
 ## Nog te bepalen

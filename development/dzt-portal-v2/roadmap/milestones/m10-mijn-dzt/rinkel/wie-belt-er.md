@@ -43,6 +43,6 @@ Klanten (contactpersonen met telefoonnummer); de inbox (Zoeken en inbox).
 
 ## Open vragen
 
-- Losseny, 22 december 2026: *"we gaan geen call of screenshare functionaliteiten in bouwen"*. Geldt dat ook voor deze melding? Nog te beantwoorden.
+- Losseny, 22 december 2026: *"we gaan geen call of screenshare functionaliteiten in bouwen"*. Op de vraag of deze melding ook weg moet: *"die mag blijven"* (dezelfde dag). De feature gaat dus mee.
 
 Geen.

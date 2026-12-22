@@ -64,8 +64,6 @@ Een tabel die alleen twee dingen koppelt (zoals ticket en label) krijgt geen eig
 
 Alle entiteiten met hun verwijzingen bij elkaar: [overzicht.md](overzicht.md).
 
-De andere domeinen staan hier nog niet in.
-
 ## Entiteiten die meer groepen delen
 
 | Entiteit | Wat erin staat | In v1 |
