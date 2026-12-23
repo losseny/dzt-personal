@@ -1,6 +1,6 @@
 # Opbouw: logging
 
-> **Status:** besloten en gebouwd op de branch `worktree-logging` van `~/Projects/dzt-portal-v2` en van `~/Projects/templates/nestjs-api`; nog niet samengevoegd
+> **Status:** gebouwd; staat in `main` van `~/Projects/dzt-portal-v2` (commit `83c08d5`) en van `~/Projects/templates/nestjs-api` (commit `1fdf5ac`), samengevoegd op 24 december 2026 na akkoord van Losseny: *"doe maar"*
 > **Bijgewerkt tot:** 24 december 2026
 
 **Stand:** elk verzoek komt in het log, met een nummer dat ook in het antwoord bij een fout staat. Open: waar de logs te bekijken zijn en hoe
