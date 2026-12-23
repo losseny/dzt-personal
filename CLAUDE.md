@@ -178,6 +178,7 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 | `uren-van-de-dag` | "Log vandaag", "log: gebeld met Dennie", "maak mijn uren": Claude houdt per dag een log bij, groepeert wat bij elkaar hoort en zet het na akkoord in het portaal |
 | `schrijf-mail` | Een mail, antwoord of WhatsApp-bericht namens Losseny opstellen of verbeteren, in zijn eigen stijl (niet AI-achtig); met voorbeelden van zijn eigen mails |
 | `code-ontleden` | "Ontleed de code van <project>", "breng alle functionaliteiten in kaart": een codebase per module en per functionaliteit beschrijven met vindplaatsen, zonder oordeel; voorbeeld `development/dzt-portal-v2/v1/` |
+| `onderzoeken` | "Laten we dit eerst onderzoeken", "zoek uit wat nog onbekend is", "zijn er alternatieven": een keuze uitzoeken voordat er besloten wordt, van probleem en genummerde punten via bronnen en bespreking per punt naar een proef of besluit; voorbeeld `intern/kluis/` |
 | `plan-van-aanpak` | "Tijd voor een plan van aanpak", "maak een roadmap voor <project>": samen met Losseny van doel en eisen via overgang, afbakening en techniek naar milestones en features; na het ontleden met `code-ontleden`; voorbeeld `development/dzt-portal-v2/roadmap/` |
 
 ## Logboek
@@ -201,3 +202,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **21 december 2026** (besluit Losseny: *"eerst wil ik een skill hebben deze ontledening proces dat we hebben gedaan"*; Claude schreef): skill `code-ontleden`; in `development/dzt-portal-v2/` de mappen `v1/` (de ontleding) en `roadmap/` (het plan van aanpak voor v2).
 - **21 december 2026** (besluit Losseny: *"de manier hoe we de pva/roadmap maken wordt een skill zodat we hetzelfde kunne doen voor neryx"*; Claude schreef): skill `plan-van-aanpak`.
 - **23 december 2026** (Losseny: *"Had je al een skill gemaakt van de manier hoe we de mails bespreken??"*; Claude schreef): skill `mails-bespreken`.
+- **23 december 2026** (Losseny: *"ik wil de manier hoe we hebben onderzocht als skill vastleggen"*; Claude schreef): skill `onderzoeken`, op basis van het onderzoek naar de kluis.
