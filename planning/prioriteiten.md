@@ -161,7 +161,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 56 | **PRO-1486** Oude klantdocumentatie naar de nieuwe Drive-mappen | | Niets gevonden | ja |
 | 57 | **PRO-1277** HVC: security-training | 31 mrt 2027 | Tender winnen | nee |
 | 76 | **Eigen opzet delen**: Markdown, Obsidian en de skills voor mail en uren (stand-up 18 dec) | | Niets | ja |
-| 82 | **Jakub**: reageren op de afspraken van 22 december als er iets mist; tickets op In Review samen met Jona nalopen ([mail](../intern/stage/jakub/mail/2026-12-22-afspraken-meeting-tickets-afronden-jona.md)) | | Niets | ja |
+| 82 | **Jakub**: afspraken bevestigd op 23 dec 2026 ([concept](../intern/stage/jakub/concept-antwoord-afspraken-tickets.md)): tickets op In Review en samen nalopen met Jona; elke dag aan het eind van de dag het dagverslag en de stageverslagen naar Losseny; na elke fase een kort controlemoment. Losseny leest de verslagen | doorlopend | Niets | ja |
 
 ## Wacht op een ander
 
@@ -205,3 +205,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (besluit Losseny: *"dat fixen we gewoon zo snel mogelijk"*): nr 83, afscherming in de Neryx-koppeling.
 - **23 december 2026** (Losseny: *"stuur maar"*): nr 79, antwoord aan Jona over KNHS verstuurd.
 - **23 december 2026** (Losseny: *"akkoord"*): nr 81, antwoord aan Jona over RustDesk verstuurd, met stappenplan.
+- **23 december 2026** (Losseny: *"akkoord"*): nr 82, antwoord over de afspraken met Jakub verstuurd.

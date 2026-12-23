@@ -70,6 +70,8 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   belofte die niet letterlijk van Losseny komt, en elke zin die concreter kan. Zo wordt de mail scherper, concreter en meer van hem. (Losseny,
   23 december 2026: *"Voortaan altijd dit soort feedback vragen doe om de mail meer aan te scherpen en concreter te maken en meer mij eigen te
   maken."*)
+- **Geen aanspreeknaam voor een losse zin in een opsomming** als de mail al aan die persoon gericht is. (Correctie 23 december 2026, mail aan
+  Jona en Jakub: *"\"jakub,\"kan je eruit halen"*.)
 - **Ontvangers en cc zoals in de draad.** Bij een antwoord niemand toevoegen die niet al in de draad staat, tenzij Losseny dat zegt. Staat iemand niet
   in de cc, spreek die dan ook niet aan in de tekst. (Correctie 23 december 2026: *"als de originele mail thread dennie niet in de cc heeft dan
   hoef je het ook niet toe te voegen"*.)
@@ -178,3 +180,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **23 december 2026** (correcties Losseny bij het antwoord aan Mahir over Evos): ontvangers zoals in de draad; geen termijn beloven die Losseny niet noemde.
 - **23 december 2026** (Losseny): na elk concept de lijst "Wat ik voor je heb ingevuld" om de mail aan te scherpen.
 - **23 december 2026** (Losseny): schrijven als techlead (zelf onderzoek, taken verdelen); vervangt de regel "werk voor een ander als voorstel" en verzacht "geen werk vragen".
+- **23 december 2026** (correctie Losseny bij de mail aan Jona en Jakub): geen aanspreeknaam voor een zin in een opsomming.
