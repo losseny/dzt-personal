@@ -11,7 +11,7 @@
   `server/services/ai_analysis/runner.py` en `server/services/neryx/pseudonymise.py` (AI-analyse, triage, configuratiecontrole, upgradeplannen).
 - **Besluiten van Losseny (23 december 2026):** één mail aan Mahir met Jona in cc; *"zeg erbij dat je dat niet hoeft te delen met evos, dat fixen we
   gewoon zo snel mogelijk"*; de kanttekeningen bij het rapport kloppen; het Claude-account van Jona is zakelijk.
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 1, 23 december 2026, als concept in Gmail (concept-id `r-8605971431165733000`, in de draad `1a2a2235c36d7d07`), niet verstuurd
 
 ## De mail
 
@@ -26,4 +26,4 @@ Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Versie 1** (23 december 2026): *"1. akkoord 2. akkord 3. is niet nodig toch?? 4. oke"*. Tekst ongewijzigd; de zin "Er gaat nu dus niets naar Anthropic" hoeft niet apart rechtgezet, de eerste alinea doet dat al.
