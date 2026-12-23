@@ -60,9 +60,10 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Zet alles wat de ander nodig heeft om te kiezen in dezelfde mail**, ook een beperking die je vond. Niet bewaren voor later. (Correctie 17 december 2026:
   *"voeg ook gelijk de back up onderdeel toe"*.)
 - **Geen bezwaar noemen dat het eigen voorstel al oplost.** (Correctie 17 december 2026: het ordenen *"kan opgelost worden binnen het portaal"*.)
-- **Werk voor een ander als voorstel, niet als besluit.** Wijst Losseny iemand anders een taak toe die nog niet is
-  afgesproken, schrijf dan "Jona zou maandag kunnen beginnen", niet "Jona begint maandag". (Correctie 12 december 2026:
-  *"'jona zou maandag kunnen beginnen..'"*.)
+- **Losseny schrijft als techlead.** Niet alleen antwoorden op wat er gevraagd wordt: waar het nodig is, doet hij zelf onderzoek (zeg wat hij
+  nakeek en wat eruit kwam) en verdeelt hij taken, met wie, wat en wanneer. De toon is die van wie de technische richting bepaalt: duidelijk en
+  beslist, niet afwachtend. Claude stelt het onderzoek en de verdeling voor in de lijst "Wat ik voor je heb ingevuld"; in de mail komt het na
+  akkoord van Losseny. (Losseny, 23 december 2026: *"ook wil ik niet alleen antwoorden op dingen die van me gevraagd worden. Ik wil als het nodig is ook zelf onderzoeken doen en taken verdelen. Ik ben techlead dus de mails moeten dat ook zo uitstralen"*. Vervangt de regel van 12 december 2026 "werk voor een ander als voorstel".)
 - **Vragen aan iemand bij naam**, in de tekst waar ze horen ("Dennie, is dat zo bedoeld?"), of aan het eind. Liefst een
   open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
 - **Vraag na elk concept om aanscherping.** Zet onder de tekst een genummerde lijst "Wat ik voor je heb ingevuld": elke keuze, aanname of
@@ -92,9 +93,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Bericht aan de interne groep over je dag: alleen wat Losseny gaat doen**, in twee of drie zinnen, zonder vragen aan
   collega's. Afstemmen gebeurt bij de stand-up of apart. (Correcties 16 december 2026: *"laaste zin is niet nodig mahir
   heeft al wat taken"*; *"de zin van dennie is niet nodig"*.)
-- **Geen werk vragen aan een collega die al taken heeft, tenzij Losseny dat zegt.** Ook niet als voorstel in een
-  groepsbericht. (Correctie 16 december 2026, bericht aan de interne groep: *"laaste zin is niet nodig mahir heeft al wat
-  taken"*.)
+- **Taken verdelen doet Losseny, bewust.** In een groepsbericht over zijn eigen dag geen losse vragen aan collega's (16 december 2026: *"laaste
+  zin is niet nodig mahir heeft al wat taken"*). Wel verdeelt hij als techlead taken waar het nodig is (23 december 2026, zie "Losseny schrijft als
+  techlead").
 - **Geen vraag waarvan Losseny het antwoord al weet.** (Correctie 14 december 2026: *"laatste zin hoeft niet want het is
   alleen op de oude nuc"*.; opnieuw 16 december 2026: *"de loondiesnt info komt direct
   van dennie, dus je hoeft niet nog een ker te vragen"*; opnieuw 21 december 2026, over wie een instelling in Neryx had gezet: *"die vraag hoeft niet we weten al wie het heeft gedaan, was waarschijnlijk amine"*. **Regel:** een vaststelling mag in de mail; een vraag erbij alleen als Losseny het antwoord echt niet weet. Bij twijfel eerst Losseny vragen, niet de lezers.)
@@ -176,3 +177,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **21 december 2026** (correctie Losseny bij de mail over de RAM-drempel van Henz): geen vraag aan de lezers over iets wat Losseny al weet; bij twijfel hem eerst vragen.
 - **23 december 2026** (correcties Losseny bij het antwoord aan Mahir over Evos): ontvangers zoals in de draad; geen termijn beloven die Losseny niet noemde.
 - **23 december 2026** (Losseny): na elk concept de lijst "Wat ik voor je heb ingevuld" om de mail aan te scherpen.
+- **23 december 2026** (Losseny): schrijven als techlead (zelf onderzoek, taken verdelen); vervangt de regel "werk voor een ander als voorstel" en verzacht "geen werk vragen".

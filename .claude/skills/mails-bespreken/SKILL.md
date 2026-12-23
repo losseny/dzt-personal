@@ -23,23 +23,28 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
 2. **Zoek de feiten op** voordat je opties geeft: de code (bij eigen software), het portaal (`werk_lezen`, `mijn_werk`), eerdere mails en de dossiers
    in dzt-personal. Zeg wat je nakeek en wat je vond, met [gecontroleerd] of [onbekend]. Geen schattingen. Een oplossing uit een eerdere versie is
    geen bewijs dat het werkt.
-3. **Bespreek per punt.** Zet de vragen uit de mail genummerd onder elkaar, met per punt wat je vond en een voorstel. Laat Losseny kiezen. Blijft een
+3. **Kijk verder dan de vraag.** Losseny is techlead: stel ook voor wat hij zelf moet onderzoeken en welke taken hij verdeelt (wie, wat, wanneer),
+   als dat nodig is. (*"ook wil ik niet alleen antwoorden op dingen die van me gevraagd worden. Ik wil als het nodig is ook zelf onderzoeken doen en taken verdelen. Ik ben techlead dus de mails moeten dat ook zo uitstralen"*.)
+4. **Bespreek per punt.** Zet de vragen uit de mail genummerd onder elkaar, met per punt wat je vond en een voorstel. Laat Losseny kiezen. Blijft een
    punt oppervlakkig, ga dan een laag dieper voordat je schrijft (17 december 2026: *"nog best oppervlakkig... een laagje dieper"*). Bij een vraag
    als "wat houdt het in?" eerst uitleggen, dan pas verder.
-4. **Bepaal de uitkomst** (zie `mails-ophalen`): reageren, taak voor later of geen actie. Wat Losseny tussen ons wil houden (*"Dit is ons en niet in
+5. **Bepaal de uitkomst** (zie `mails-ophalen`): reageren, taak voor later of geen actie. Wat Losseny tussen ons wil houden (*"Dit is ons en niet in
    de mail"*) wordt een taak in dzt-personal, niet een zin in de mail. Een taak voor later: in `planning/prioriteiten.md` (skill `prioriteiten`), met
    wat er eerst nodig is.
-5. **Concept schrijven** met skill `schrijf-mail`, pas als de punten besproken zijn. Als bestand in dzt-personal naast de vastgelegde mail, met de kop
+6. **Concept schrijven** met skill `schrijf-mail`, pas als de punten besproken zijn. Als bestand in dzt-personal naast de vastgelegde mail, met de kop
    (versie, aan wie, thread-id, de opmerkingen van Losseny per versie letterlijk). Laat de tekst zien als gewone tekst, met daaronder altijd een
    genummerde lijst "Wat ik voor je heb ingevuld": keuzes, aannames, beloftes en zinnen die concreter kunnen (Losseny, 23 december 2026:
    *"Voortaan altijd dit soort feedback vragen doe om de mail meer aan te scherpen en concreter te maken en meer mij eigen te maken"*).
-6. **Verbeteren.** Elke opmerking over toon of opbouw komt als regel in `schrijf-mail`, met datum en de woorden van Losseny. Nieuwe versie, opnieuw
+7. **Verbeteren.** Elke opmerking over toon of opbouw komt als regel in `schrijf-mail`, met datum en de woorden van Losseny. Nieuwe versie, opnieuw
    laten zien.
-7. **In Gmail zetten** als concept (`create_draft`, met `replyToMessageId` bij een antwoord) na akkoord op de tekst. **Versturen alleen na een
+8. **Vlak voor het versturen de mail opnieuw ophalen** (inbox en de draad): misschien is er al een antwoord of nieuwe informatie over deze mail.
+   Is er iets nieuws, vertel het en pas het concept aan voordat je verstuurt. (Losseny, 23 december 2026: *"extra regel altijd mail ophalen voordat
+   je verstuurd, want misschien is het al een antwoord of meer info op de huidige mail die we aan het versturen zijn"*.)
+   **In Gmail zetten** als concept (`create_draft`, met `replyToMessageId` bij een antwoord) na akkoord op de tekst. **Versturen alleen na een
    uitdrukkelijk "ja verstuur"** of gelijke woorden van Losseny voor deze mail. Akkoord op een vorige mail geldt niet voor de volgende.
-8. **Vastleggen:** het verstuurde antwoord in hetzelfde bestand als de mail of in het concept-bestand (stand: verstuurd, tijd), de taken die eruit
+9. **Vastleggen:** het verstuurde antwoord in hetzelfde bestand als de mail of in het concept-bestand (stand: verstuurd, tijd), de taken die eruit
    komen, en de uitkomst in het mailoverzicht. Daarna de controles uit `CLAUDE.md` en een commit.
-9. **Door naar de volgende mail.** Noem welke het is en waarom die nu komt.
+10. **Door naar de volgende mail.** Noem welke het is en waarom die nu komt.
 
 ## Regels
 
@@ -50,3 +55,4 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
 ## Logboek
 
 - **23 december 2026** (Losseny vroeg; Claude schreef): eerste versie.
+- **23 december 2026** (Losseny): stap 3 (verder kijken dan de vraag, als techlead) en stap 8 (vlak voor het versturen de mail opnieuw ophalen).
