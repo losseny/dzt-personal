@@ -19,6 +19,10 @@ lang ze blijven.
 Bij die vraag hoorden vier afspraken (voorstel Claude): alleen het id en geen naam of e-mailadres; een korte, vaste bewaartermijn; alleen wie
 het systeem beheert kan bij het log; het log dient om fouten en beveiligingsproblemen op te lossen en niet om te kijken wat iemand op een dag deed.
 
+**Na het bouwen**, op de vraag wat het antwoord is als een verzoek fout gaat: *"ik wil ook status in de error response hebben"*. Gebouwd op de
+branches `worktree-status-in-fout` (`~/Projects/dzt-portal-v2`) en `worktree-status-in-error` (`~/Projects/templates/nestjs-api`), nog niet
+samengevoegd. Het antwoord is `{ status, code, message, details, requestId }`. Ook in de template: keuze van Claude.
+
 ## De negen punten (voorstel Claude, akkoord Losseny, 24 december 2026)
 
 1. Per verzoek: route, status, duur en id van de gebruiker. Geen IP-adres, invoer of zoektekst. De health-route niet.
@@ -55,9 +59,14 @@ het systeem beheert kan bij het log; het log dient om fouten en beveiligingsprob
 ## Nog te bepalen
 
 - Waar de logs te bekijken zijn en hoe lang ze blijven. Dat hangt af van waar v2 gaat draaien ([../open-punten.md](../open-punten.md)).
-- Meldingen bij fouten. Voorstel Claude: bij de [wachter](../milestones/m01-fundament/uitrol-en-bewaking/wachter.md).
+- Een melding als een verzoek fout gaat. Gevraagd door Losseny, 24 december 2026: *"ik wil kijken als er iets mis gaat dat het dan ergens gemeld
+  wordt"*, en daarna: *"naja kunnen we later naar kijken"*. Voorstel Claude, niet besloten: alleen bij status 500 en hoger, één melding per
+  soort fout, in een lijst met een mail bij een nieuwe fout. ~~Voorstel Claude: bij de
+  [wachter](../milestones/m01-fundament/uitrol-en-bewaking/wachter.md)~~ (24 december 2026, Claude: vervangen, want de wachter kijkt of het
+  portaal bereikbaar is en niet naar losse verzoeken).
 
 ## Logboek
 
+- **24 december 2026** (Losseny vroeg; Claude bouwde en schreef): `status` in het antwoord bij een fout; meldingen zijn voor later.
 - **24 december 2026** (akkoord Losseny; Claude bouwde en schreef): de negen punten in het portaal en de template.
 - **24 december 2026** (Losseny besloot over de verzoeken; Claude zocht uit en schreef): eerste versie.
