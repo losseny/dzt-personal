@@ -5,7 +5,7 @@
 - **Reageert op:** [de doorgestuurde handleiding van 23 december 2026, 14:21](mail/2026-12-23-mini-handleiding-neryx-vanuit-claude-jona.md), thread-id `1a2a310ba19e4998`
 - **Besluit van Losseny (23 december 2026):** lijn c: *"c is goed"* (bij klanten alleen na akkoord van Losseny per keer, tot de afscherming erin zit);
   *"c moest toch bij die vorige mail?"*
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** **niet versturen** (besluit Losseny, 23 december 2026: *"nee hoeft niet"*). Lijn c was een voorstel van Claude; niemand had erom gevraagd. Het advies uit de handleiding van Jona blijft: geen wachtwoorden opvragen via de koppeling.
 
 ## De mail
 
@@ -18,4 +18,4 @@ Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- 23 december 2026: *"wacht van welke mail is deze een antwoord??"*, *"maar is een specifieke vraag gesteld of iets waardoor ik c heb gekozen??"*, *"nee hoeft niet"*.
