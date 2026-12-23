@@ -81,6 +81,8 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Geen prijzen of bedragen in een mail die Losseny niet mag bepalen** (prijzen en offertes zijn van Dennie), tenzij ze al eerder in de draad
   stonden en ze nodig zijn. (Correctie 23 december 2026: *"als het al niet eerder in zat dan hoeft het er niet bij. en dat mag ik ook niet
   bepalen"*.)
+- **Niet meer toezeggen dan er gevraagd is.** Beloof geen werk dat de ander niet vroeg (zoals uitrollen als alleen nalopen gevraagd is); stel het
+  hooguit als open vraag. (Correctie 23 december 2026: *"maar vraagt hij dat ik het moet uitrollen??"*.)
 - **Geen termijn beloven die Losseny niet noemde.** Schrijf "dat ga ik nog oplossen" in plaats van een maand. (Correctie 23 december 2026:
   *"zet dat ga ik nog oplossen in plaats van dat ik het in januari ga oppakken"*.)
 - **Afsluiting:** "Groet,\nLosseny". Geen "Met vriendelijke groet" naar het eigen team; geen handtekening toevoegen.
@@ -190,3 +192,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **23 december 2026** (correctie Losseny bij de mail over NHG): geen bedragen die Losseny niet bepaalt.
 - **23 december 2026** (correcties Losseny bij de mail over NHG): een vraag met korte reden, en die reden uit een bron.
 - **23 december 2026** (correctie Losseny bij de mail aan Mahir over ASWF): techlead niet dominant; keuzes samen.
+- **23 december 2026** (correctie Losseny bij de mail over Notion): niet meer toezeggen dan er gevraagd is.

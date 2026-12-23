@@ -5,7 +5,7 @@
 - **Antwoorden van Losseny (23 december 2026):** *"1. ik nog niet 2. dat zou ik niet weten 3. tot nu geen tools"*; keuze b: na de vakantie samen
   aanpassen en uitrollen (*"akkoord"*).
 - **Bevindingen:** [notion-sleutels-intrekken-bevindingen.md](../../development/dzt-portal/notion-sleutels-intrekken-bevindingen.md)
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
@@ -13,13 +13,13 @@ Hoi Dennie,
 
 Notion gebruik ik zelf niet meer, en ik mis niets in het portaal. Trello, Lucidchart en Cursor gebruik ik ook niet. Linear nog wel, tot de supportmailbox aan het portaal gekoppeld is; daarna kan het weg, na de export.
 
-De code van DZT Uren heb ik nagekeken, in mijn kopie van 20 december. De sleutels kunnen nog niet weg. Naast de ketencode praten nog een paar delen met Notion: offboarding (elk uur), de werk-spiegel die Linear-projecten via Notion aan onze projecten koppelt, een paar to-do-paden (planblok, doorzetten, het dossier) en het script dat een mailbeleid aanzet. Die moeten eerst naar onze eigen database of eruit. De ketens werken nu alleen zonder sleutel als ketens.postgres aanstaat bij de start van de server.
+De code van DZT Uren heb ik nagekeken. De sleutels kunnen nog niet weg. Naast de ketencode praten nog een paar delen met Notion: offboarding (elk uur), de werk-spiegel die Linear-projecten via Notion aan onze projecten koppelt, een paar to-do-paden (planblok, doorzetten, het dossier) en het script dat een mailbeleid aanzet. Die moeten eerst naar onze eigen database of eruit. De ketens werken nu alleen zonder sleutel als de schakelaar die ze uit onze eigen database laat lezen aanstaat bij de start van de server.
 
-Omdat het op jouw pc en onder jouw account draait, en de sleutels jouw besluit zijn, stel ik voor dat we het na je vakantie samen aanpassen en uitrollen. Dan loop ik meteen je handboek voor het uitrollen na. Pas daarna kunnen de sleutels worden ingetrokken.
+Die aanpassingen moeten eerst gedaan en uitgerold zijn, voordat de sleutels kunnen worden ingetrokken. Zullen we na je vakantie samen bekijken hoe we dat aanpakken?
 
 Groet,
 Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Versie 1** (23 december 2026): *"1. liever in gewone woorden 2. nee hoef je niet bij te zetten 3. nee 4. maar vraagt hij dat ik het moet uitrollen??"* Verwerkt in versie 2: gewone woorden, "kopie van 20 december" eruit, geen bijlage, en geen toezegging om uit te rollen (Dennie vroeg alleen om na te lopen); open vraag aan Dennie.
