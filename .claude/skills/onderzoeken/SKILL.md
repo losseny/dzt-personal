@@ -139,4 +139,4 @@ Verplicht, net als bij `schrijf-mail` (Losseny, 23 december 2026: *"zoals met de
 
 - **23 december 2026** (Losseny vroeg; Claude schreef): stap 8, `lessen.md`, de lijst na elke ronde en "Deze skill verbeteren", zoals bij `schrijf-mail`.
 - **23 december 2026** (Losseny vroeg; Claude schreef): eerste versie, uit de chats van 12 december (Bitwarden, OpenBao, Passbolt) en 17 december 2026 (1Password, My DZT,
-  Keeper). Vroeg breed zoeken (stap 3) en het afvinken per punt (stap 5) zijn voorstellen van Claude, uit wat toen misging. Nog niet gebruikt bij een nieuw onderzoek.
+  Keeper). Vroeg breed zoeken (stap 3) en het afvinken per punt (stap 5) zijn voorstellen van Claude, uit wat toen misging; akkoord Losseny, 23 december 2026. Nog niet gebruikt bij een nieuw onderzoek.

@@ -5,7 +5,7 @@ Hoort bij de skill [onderzoeken](SKILL.md): lezen bij stap 1, aanvullen bij stap
 ## De kluis (12 en 17 december 2026)
 
 Teruggekeken door Claude op 23 december 2026, uit de chats. Bestanden: [onderzoek](../../../intern/kluis/onderzoek-1password-punten-dennie.md).
-**Stand van de lessen:** voorstel Claude, nog te bevestigen door Losseny. De uitkomst is nog open: de proef is op 23 december 2026 niet vastgelegd als gedaan.
+**Stand van de lessen:** voorstel Claude, bevestigd door Losseny op 23 december 2026 (*"akkoord"*). De uitkomst is nog open: de proef is op 23 december 2026 niet vastgelegd als gedaan.
 
 **Ging goed:** beweringen van een forum letterlijk laten nalezen; in de eigen code kijken; fouten meteen verbeteren; na elke ronde vastleggen.
 
