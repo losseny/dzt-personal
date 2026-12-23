@@ -10,7 +10,7 @@
   uptimepercentage per locatie uit rode meldingen); de mails over Linear (Dennie, 19 december 2026), NHG (Windows 11 Pro) en de kluis (17 december 2026).
 - **Besluiten van Losseny (23 december 2026):** punt voor punt besproken; *"nee niet aan passen maar vertellen over de bevindingen en vragen of het
   klopt"*; 1Password klopt nu (*"voor nu hebben we 1passwoord tot we echt overstappen naar bitwarden"*), als vraag b.
-- **Stand:** versie 2, 24 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 24 december 2026, als concept in Gmail (concept-id `r-3333596507227184564`, in de draad `1a278fc56504367a`), niet verstuurd
 
 ## De mail
 
