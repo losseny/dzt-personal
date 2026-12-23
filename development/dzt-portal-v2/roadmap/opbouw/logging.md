@@ -19,9 +19,9 @@ lang ze blijven.
 Bij die vraag hoorden vier afspraken (voorstel Claude): alleen het id en geen naam of e-mailadres; een korte, vaste bewaartermijn; alleen wie
 het systeem beheert kan bij het log; het log dient om fouten en beveiligingsproblemen op te lossen en niet om te kijken wat iemand op een dag deed.
 
-**Na het bouwen**, op de vraag wat het antwoord is als een verzoek fout gaat: *"ik wil ook status in de error response hebben"*. Gebouwd op de
-branches `worktree-status-in-fout` (`~/Projects/dzt-portal-v2`) en `worktree-status-in-error` (`~/Projects/templates/nestjs-api`), nog niet
-samengevoegd. Het antwoord is `{ status, code, message, details, requestId }`. Ook in de template: keuze van Claude.
+**Na het bouwen**, op de vraag wat het antwoord is als een verzoek fout gaat: *"ik wil ook status in de error response hebben"*. Staat in `main`
+van `~/Projects/dzt-portal-v2` (commit `d201eb8`) en van `~/Projects/templates/nestjs-api` (commit `c2a6e2a`), samengevoegd op 24 december 2026
+na akkoord van Losseny: *"merge maar"*. Het antwoord is `{ status, code, message, details, requestId }`. Ook in de template: keuze van Claude.
 
 ## De negen punten (voorstel Claude, akkoord Losseny, 24 december 2026)
 
