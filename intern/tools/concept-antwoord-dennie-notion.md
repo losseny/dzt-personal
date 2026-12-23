@@ -5,7 +5,7 @@
 - **Antwoorden van Losseny (23 december 2026):** *"1. ik nog niet 2. dat zou ik niet weten 3. tot nu geen tools"*; keuze b: na de vakantie samen
   aanpassen en uitrollen (*"akkoord"*).
 - **Bevindingen:** [notion-sleutels-intrekken-bevindingen.md](../../development/dzt-portal/notion-sleutels-intrekken-bevindingen.md)
-- **Stand:** versie 3, 23 december 2026, als concept in Gmail (concept-id `r-3903684124815894878`, in de draad `1a28f89837c83037`), niet verstuurd
+- **Stand:** versie 3, **verstuurd** op 23 december 2026 om 22:58 (Losseny: *"verstuur maar"*), message-id `1a2a4e9789ea1f06`, in de draad `1a28f89837c83037`
 
 ## De mail
 
