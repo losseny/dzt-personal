@@ -50,3 +50,23 @@ Stuur hem een paar data in januari.
 
 Komt Chanel niet vóór 31 december, of loopt er iets anders dan hierboven,
 dan pakken we het na 4 januari samen op.
+
+## Vervolg: Dennie vraagt Jona en Losseny morgen achter de licentie aan te gaan (23 december 2026)
+
+- **Van / aan:** Dennie aan Jona en Losseny; woensdag 23 december 2026, 16:42 (15:42 UTC); message-id `1a2a391879a51e26`, thread-id `1a2a391879a51e26`
+- **Vastgelegd door:** Claude, 23 december 2026, bij het opnieuw ophalen van de mail. **Weggelaten:** de handtekening
+
+Hoi Jona en Losseny,
+
+Willen jullie morgen (donderdag 24 december) achter de licentie van Chanel
+aan gaan? Ik heb nog geen bevestiging van Chanel gezien. Als dit niet vóór
+31 december rond is, kunnen we Care Plus alleen nog voor 3 jaar verlengen.
+
+Bel of mail Barry (barry.moller@circet.nl) of Chanel al heeft gereageerd,
+en vraag Sam (SAAS@milestonesys.com) of de bevestiging bij hem binnen is.
+Is die er, dan kunnen jullie meteen door met de stappen uit mijn mail
+hieronder. Mijn akkoord hebben jullie.
+
+Laten jullie me morgen kort weten wat de stand is?
+
+Dank jullie wel, en fijne feestdagen!

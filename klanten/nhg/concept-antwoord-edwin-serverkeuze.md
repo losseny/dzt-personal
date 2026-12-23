@@ -13,7 +13,7 @@
 - **Niet nagekeken** [onbekend]: of Windows 11 Pro is toegestaan voor de XProtect-editie van NHG (de pagina's van Milestone waren niet uit te
   lezen); of de garantie on-site is; RAID-controller of VROC; rails; of de huidige Archiver de 30 dagen haalt.
 - **Besluiten van Losseny (23 december 2026):** HPE DL20 Gen11 van Dutch IT; de vragen aan Joerie via Edwin; Windows via Jona; *"akkoord"*.
-- **Stand:** versie 3, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 3, 23 december 2026, als concept in Gmail (concept-id `r6723344967293408211`, in de draad `1a2901c5b23c9e5b`), niet verstuurd
 
 ## De mail
 
