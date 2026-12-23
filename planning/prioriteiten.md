@@ -45,7 +45,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 13 | **PRO-1305** Henz: cameratelling klopt niet (117 gemeld, 111 echt) | | De oplossing staat al op branch `fix-archived-camera-count` (26 november): nakijken en samenvoegen. Daar staat 103 actief | ja |
 | 14 | **PRO-1262** HVC: Guardian installeren | 7 jan 2027 | Tender winnen (6 januari) en akkoord van HVC-IT | nee |
 | 62 | **Fleet**: draait Neryx bij IJzer & Schroot Putten, KNHS Ermelo en de Sea Huntress? (overdracht, punt 5) | vóór de kerst | Toegang tot Fleet | ja |
-| 78 | **Evos**: vraag 3 tot en met 6 van het cyberteam over Neryx beantwoorden met Mahir (hosting, back-up, AI-model, risk assessment, minimale rechten) ([mail](../klanten/evos/mail/2026-12-22-vragen-cyberteam-offerte-of-202626.md)) | **23 of 24 dec 2026**; offerte geldig tot 27 dec | Het formulier Cloud Risk Assessment (via Tom Dearie); de echte stand van de AI-analyse (token ingetrokken) | ja |
+| 78 | **Evos**: vraag 3 tot en met 6 van het cyberteam over Neryx beantwoorden met Mahir (hosting, back-up, AI-model, risk assessment, minimale rechten) ([mail](../klanten/evos/mail/2026-12-22-vragen-cyberteam-offerte-of-202626.md)) | **23 of 24 dec 2026**; offerte geldig tot 27 dec | Het formulier Cloud Risk Assessment (via Tom Dearie); de echte stand van de AI-analyse (token ingetrokken) | bezig: antwoord aan Mahir verstuurd op 23 dec 2026 ([concept](../klanten/evos/concept-antwoord-mahir-vragen-cyberteam.md)); open: kleinste Milestone-rol testen met Mahir, de Cloud Risk Assessment invullen als het formulier er is, nakijken of vragen via Neryx vooraf worden vervangen |
 | 79 | **KNHS**: Jona antwoorden of het kennisartikel over de installatie van Neryx klopt; Jona en Mahir nemen SER-920 over ([mail](../klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md)) | | Niets | ja |
 
 ### Ontwikkeling
@@ -199,3 +199,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (besluit Losseny: *"laten we het als taak opslaan in dzt personal. dan pak ik het later op"*): nr 63 uitgewerkt als taak, op later.
 - **23 december 2026** (Losseny: *"haal eerst mijn mails op"*; Claude schreef, voorstel): nr 77 tot en met 82 uit de mail van 21 tot en met 23 december ([overzicht](mail-overzicht/mail-overzicht-2026-12-23.md)).
 - **23 december 2026** (Claude, na opnieuw ophalen): nr 67 vervallen (Boskalis).
+- **23 december 2026** (Losseny: *"verstuurd maar"*): nr 78, antwoord aan Mahir over Evos verstuurd.
