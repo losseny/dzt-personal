@@ -65,6 +65,11 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   *"'jona zou maandag kunnen beginnen..'"*.)
 - **Vragen aan iemand bij naam**, in de tekst waar ze horen ("Dennie, is dat zo bedoeld?"), of aan het eind. Liefst een
   open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
+- **Ontvangers en cc zoals in de draad.** Bij een antwoord niemand toevoegen die niet al in de draad staat, tenzij Losseny dat zegt. Staat iemand niet
+  in de cc, spreek die dan ook niet aan in de tekst. (Correctie 23 december 2026: *"als de originele mail thread dennie niet in de cc heeft dan
+  hoef je het ook niet toe te voegen"*.)
+- **Geen termijn beloven die Losseny niet noemde.** Schrijf "dat ga ik nog oplossen" in plaats van een maand. (Correctie 23 december 2026:
+  *"zet dat ga ik nog oplossen in plaats van dat ik het in januari ga oppakken"*.)
 - **Afsluiting:** "Groet,\nLosseny". Geen "Met vriendelijke groet" naar het eigen team; geen handtekening toevoegen.
 - **Lengte:** zo kort als het kan. Een bevestiging is één of twee zinnen ("Dank, helder. ...").
 - **Veel tekstvoorstellen of lange stukken: in een bijlage, niet in de mail.** De mail zegt wat er anders moet en waarom; de
@@ -164,3 +169,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **16 december 2026** (correctie Losseny bij de mail aan SubVice): lange tekstvoorstellen in een bijlage; niet vragen wat al bevestigd is.
 - **17 december 2026** (feedback Losseny bij het bericht over 1Password en het portaal; *"Verwerk alleen de essenties"*): oplossingen uitleggen, gevolgen in de praktijk, alles voor de keuze in een mail, geen bezwaar dat al is opgelost, eerst bespreken en dan schrijven.
 - **21 december 2026** (correctie Losseny bij de mail over de RAM-drempel van Henz): geen vraag aan de lezers over iets wat Losseny al weet; bij twijfel hem eerst vragen.
+- **23 december 2026** (correcties Losseny bij het antwoord aan Mahir over Evos): ontvangers zoals in de draad; geen termijn beloven die Losseny niet noemde.
