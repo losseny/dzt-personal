@@ -10,7 +10,7 @@
   uptimepercentage per locatie uit rode meldingen); de mails over Linear (Dennie, 19 december 2026), NHG (Windows 11 Pro) en de kluis (17 december 2026).
 - **Besluiten van Losseny (23 december 2026):** punt voor punt besproken; *"nee niet aan passen maar vertellen over de bevindingen en vragen of het
   klopt"*; 1Password klopt nu (*"voor nu hebben we 1passwoord tot we echt overstappen naar bitwarden"*), als vraag b.
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 24 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
@@ -37,11 +37,11 @@ Maandrapport
 In het voorbeeld staat de beschikbaarheid per onderdeel en een tabel met reactie- en oplostijden per prioriteit tegen het contract. Neryx rekent nu één percentage per locatie uit, en in het Care-rapport van het portaal vind ik tickets en storingen, maar geen tijden tegen het contract. Zullen we het voorbeeld laten aansluiten op wat we nu kunnen, of is het de bedoeling dat we dit voor HVC gaan bouwen?
 
 Alle stukken
-Op een paar plekken staat 1Password. Dat klopt nu, maar we gaan waarschijnlijk over naar Bitwarden. Zullen we "de wachtwoordkluis van DZT" schrijven, zodat de stukken dan niet aangepast hoeven te worden?
+Op een paar plekken staat 1Password. Dat klopt nu, maar we gaan waarschijnlijk over naar Bitwarden. Zullen we "de wachtwoordkluis van DZT" schrijven, zodat de stukken dan niet aangepast hoeven te worden? Tenzij het voor HVC belangrijk is om te weten welke kluis we precies gebruiken.
 
 Groet,
 Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Versie 1** (23 december 2026): *"1. goed 2. hoef je er niet per se bij te zetten 3. hoef je niet bij te zetten 4. oke 5. Voeg toe tenzij het belangrijk voor ze is om te weten welke kluis we precies gebruiken"*. Verwerkt in versie 2.
