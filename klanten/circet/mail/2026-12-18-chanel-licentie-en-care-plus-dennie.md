@@ -70,3 +70,15 @@ hieronder. Mijn akkoord hebben jullie.
 Laten jullie me morgen kort weten wat de stand is?
 
 Dank jullie wel, en fijne feestdagen!
+
+## Vervolg: Jona antwoordt op de verdeling (23 december 2026)
+
+- **Van / aan:** Jona aan Losseny, cc Dennie; woensdag 23 december 2026, 18:02 (17:02 UTC); message-id `1a2a3da81852826a`
+- **Reageert op:** de verdeling van Losseny ([concept 1](../concept-chanel-verdeling-en-mail-sam.md)), verstuurd om 17:37
+- **Vastgelegd door:** Claude, 23 december 2026. **Weggelaten:** de handtekening en de citaten
+
+Hi Goedenavond,
+
+Ik heb in mijn vorige mail aan barry hierover gevraagd. Ik zal morgen nog
+een keer apart mailen om dit na te vragen.
+Fijne avond.
