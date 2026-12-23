@@ -7,7 +7,7 @@
   code account"*. Niet nagekeken: of de mail van Amine naar support@ wordt omgeleid (gezegd door Losseny op 21 december 2026) en of een inlogcode voor
   amine@ in Linear verschijnt.
 - **Besluit van Losseny (23 december 2026):** voorzichtig formuleren (*"ja dit i goed"*), niet eerst proberen.
-- **Stand:** versie 3, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 3, 23 december 2026, als concept in Gmail (concept-id `r1172145311110968108`, in de draad `1a2997ddcd9252a2`), niet verstuurd
 
 ## De mail
 
