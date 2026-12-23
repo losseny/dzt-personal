@@ -14,7 +14,7 @@
     (16e generatie) niet apart bevestigd.
 - **Besluiten van Losseny (24 december 2026):** *"eerst die van edwin dan"*; bij versie 1: *"1. goed 2. ja 3. hoeft niet 4. oke"* (bron erbij,
   EET niet herhalen, cc Dennie en Jona).
-- **Stand:** versie 1, 24 december 2026, als concept in Gmail (concept-id `r2523813468828873018`, in de draad `1a2901c5b23c9e5b`), niet verstuurd
+- **Stand:** versie 1, **verstuurd** op 24 december 2026 om 00:45 (Losseny: *"akkoord"*), message-id `1a2a54b6fdada466`, in de draad `1a2901c5b23c9e5b`
 
 ## De mail
 
