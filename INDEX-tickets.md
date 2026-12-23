@@ -188,10 +188,15 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-915 | [knhs](klanten/knhs/knhs.md) |
 | SER-917 | [knhs](klanten/knhs/knhs.md) |
 | SER-919 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md) |
-| SER-920 | [2026-12-13-neryx-al-geinstalleerd-dennie](klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md), [mail-overzicht-2026-12-23](planning/mail-overzicht/mail-overzicht-2026-12-23.md) |
+| SER-920 | [concept-antwoord-jona-installatie-neryx](klanten/knhs/concept-antwoord-jona-installatie-neryx.md), [2026-12-13-neryx-al-geinstalleerd-dennie](klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md), [mail-overzicht-2026-12-23](planning/mail-overzicht/mail-overzicht-2026-12-23.md) |
 | SER-934 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
 | SER-935 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
 | SER-936 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
 | SER-938 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
 | SER-939 | [2026-12-21-eigen-milestone-account-ser-939-jona](intern/opleiding/mail/2026-12-21-eigen-milestone-account-ser-939-jona.md), [mail-overzicht-2026-12-23](planning/mail-overzicht/mail-overzicht-2026-12-23.md) |
+| SER-947 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md) |
+| SER-948 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md), [prioriteiten](planning/prioriteiten.md) |
+| SER-949 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md), [prioriteiten](planning/prioriteiten.md) |
+| SER-950 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md) |
+| SER-961 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md) |
 | SER-1727 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md) |

@@ -48,3 +48,12 @@ De uitkomsten zijn een **voorstel van Claude**.
 ## Logboek
 
 - **23 december 2026** (Losseny vroeg; Claude schreef, de mails vastgelegd met een hulpagent): eerste versie.
+- **23 december 2026, middag** (mails besproken met Losseny, skill `mails-bespreken`): uitkomsten:
+  - Evos: antwoord aan Mahir verstuurd (14:07), aanvulling over de koppeling zonder afscherming verstuurd (15:02); nr 78 en 83.
+  - SSH-sleutels van Amine: antwoord aan Jona verstuurd; sleutel blijft tot het omwisselen op vrijdag 25 december; nr 77.
+  - Supportmail: antwoord aan Jona verstuurd (Triage 27 tot en met 30 december); nr 80.
+  - KNHS: antwoord aan Jona verstuurd (eerst testen op een NUC, verslag als Markdown of pdf); nr 79.
+  - RustDesk: antwoord aan Jona met stappenplan verstuurd; nr 81.
+  - Mini-handleiding van Jona (nieuw, 14:21): geen antwoord (besluit Losseny).
+  - Jakub: afspraken bevestigd, dagverslag naar Losseny; nr 82.
+  - Boskalis (nieuw, 11:38): geen order voor januari; nr 67 vervallen.
