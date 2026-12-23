@@ -7,7 +7,7 @@
   code account"*. Niet nagekeken: of de mail van Amine naar support@ wordt omgeleid (gezegd door Losseny op 21 december 2026) en of een inlogcode voor
   amine@ in Linear verschijnt.
 - **Besluit van Losseny (23 december 2026):** voorzichtig formuleren (*"ja dit i goed"*), niet eerst proberen.
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
@@ -19,11 +19,11 @@ Het token hing aan het account van Amine. Als zijn mail naar support@ wordt omge
 
 De koppeling met je eigen Claude werkt al; Jona heeft er een handleiding voor geschreven. Die vervangt de automatische AI-analyse niet, en ze schermt de gegevens nog niet af. Daar werk ik aan.
 
-Mag ik tijdelijk via amine@ een token maken, of wachten we op een account van DZT? Tot die tijd blijft de AI-analyse uit; de bewaking en de meldingen werken gewoon.
+Ik ga tijdelijk via amine@ een nieuw token maken, tot er een account van DZT is. Lukt dat niet, dan blijft de AI-analyse uit; de bewaking en de meldingen werken gewoon.
 
 Groet,
 Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Versie 1** (23 december 2026): *"je hoeft niet te vragen of ik mag bij die laatste zin. ik ga het doen"*. Verwerkt in versie 2.
