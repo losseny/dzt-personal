@@ -21,6 +21,15 @@ als taak worden opgeslagen voor later"*.
    - over een eigen project (Neryx, portaal, huisstijl, ...): `development/<project>/mail/`; over de WBSO: `wbso/mail/`;
    - anders: `intern/mail/`.
    Een nieuw bericht in een draad die al vastligt, komt in het bestaande bestand als dat kan, anders met een link naar het eerste.
+3b. **Lees elke mail helemaal, ook als je hem alleen vastlegt** (Losseny, 24 december 2026: *"je moet echt beter opletten"*). Per mail nakijken en
+   in het overzicht zetten:
+   - **elke termijn in de tekst of een tabel**, ook "vóór 11 december" bij een stuk in een lijst; is die voorbij, zeg dat met nadruk ("te laat
+     sinds …"). Aanleiding: de stukken van Edwin voor HVC (check vóór 11 december) bleven van 15 tot 23 december liggen;
+   - **elke vraag**, ook in een mail die aan een ander gericht is, als Losseny in cc staat en het zijn werk raakt. Aanleiding: Jona vroeg Barry op
+     21 december al naar de bevestiging van Chanel; Claude zag het niet en liet Losseny Jona vragen om iets wat al gedaan was;
+   - **elke bijlage**: openen, of uitdrukkelijk als taak zetten ("bijlage nog nakijken"). Aanleiding: de kopie van de ingediende WBSO-aanvraag bleef
+     ongeopend.
+   Een mail met een termijn, een vraag of een bijlage is nooit alleen "ter informatie". Voordat je een collega iets vraagt: kijk of hij het al deed.
 4. **Portaal:** staat het gevraagde op naam van Losseny (`mijn_werk`, `werk_zoeken`)? Niet nagekeken: zeg dat.
 5. **Uitkomst per mail:**
    - **reageren:** vraag Losseny wat hij wil zeggen, als dat nog niet bekend is; concept met skill `schrijf-mail`;
@@ -47,3 +56,7 @@ De hele werkwijze staat in skill `mails-bespreken`. Kort:
   wat mijn antwooden zijn"*. Ga er niet van uit dat Losseny de mail al heeft gelezen.
 - Een mail per keer; daarna de volgende.
 - Wat Losseny alleen tussen ons wil houden ("dit is ons"), komt als taak in dzt-personal en niet in de mail.
+
+## Logboek
+
+- **24 december 2026** (Losseny: *"let hier echt veel beter op zoals met die hvc mail dat veel eerder gestuurd moest worden"*): stap 3b, elke mail helemaal lezen (termijnen, vragen, bijlagen).

@@ -83,3 +83,4 @@ Client, Notion, NHG, Boka Spearfish) staan nog niet als taak op jouw naam.
 ## Logboek
 
 - **21 december 2026** (Losseny vroeg; Claude schreef): eerste versie.
+- **24 december 2026** (Losseny: *"thomas had ook een reactie gestuurd heb je die ook en moeten we daar nog wat mee??"*): de mail van Thomas van 18 december stond hier alleen als "ter informatie", maar er hoort werk bij: de ingediende aanvraag (bijlage) nakijken en bewaren (nr 85), de administratie voor 1 januari (nr 36), en het aanbod van Thomas om in januari te helpen.

@@ -41,7 +41,7 @@ De uitkomsten zijn een **voorstel van Claude**.
   [dagverslag](../../intern/stage/jakub/mail/2026-12-22-dagverslag-jakub.md)): Jona beschrijft hoe SER-891 te vroeg op klaar stond; het gesprek was op
   22 december. Jakub stuurt nu een dagverslag.
 - **Harlem, intercom** ([mail](../../klanten/harlem/mail/2026-12-22-front-door-intercom-nigel.md)): bij Jona; jij staat in cc vanwege je dienst in week 53.
-- **Verder** (geen vraag): Jona aan Barry over de datums van Chanel en Louis Vuitton; Jona's antwoorden aan Dennie over on-prem (*"Losseny en ik
+- **Verder** (geen vraag): Jona aan Barry over de datums van Chanel en Louis Vuitton (**verbeterd 24 december 2026**: in die mail vraagt Jona Barry ook al naar de bevestiging van Chanel over het overzetten van de licentie, en om de licenties van Louis Vuitton via TeamViewer te mogen controleren; Barry heeft niet geantwoord); Jona's antwoorden aan Dennie over on-prem (*"Losseny en ik
   zetten onze ideeën en een voorstel met kosten op een rij"*), Mobile Client, Notion, de strategiesessie en het testen van My DZT; eigen
   Milestone-account aangevraagd (SER-939); HVC (schijven, kijkposten); Milestone over het examen; het pand in Roelofarendsveen.
 
@@ -62,3 +62,4 @@ De uitkomsten zijn een **voorstel van Claude**.
   Claude-token (antwoord aan Dennie, tijdelijk token via amine@), Notion (antwoord aan Dennie, aanpassen na de vakantie), Mobile Client (antwoord aan
   Dennie, eerst dieper onderzoek). Strategiesessie: geen mail nodig (punten al op 17 december gestuurd). Stand van zaken van Jona: vervallen.
   Nog open: HVC stukken 10 tot en met 12 (Edwin), coach, het concept over TeamViewer van 15 december.
+- **24 december 2026** (Losseny: *"kijk heel goed in mijn mails jona zegt dat hij barry had gemailed en mij in cc had gezet"*): de mail van Jona aan Barry van 21 december verbeterd; Claude had de vraag over de licentie gemist, waardoor de verdeling van 23 december Jona vroeg om iets wat hij al had gedaan.
