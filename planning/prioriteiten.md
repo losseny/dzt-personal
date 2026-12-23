@@ -110,7 +110,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 36 | **WBSO-urenadministratie** klaar | voor 1 jan 2027 | Kiezen waar de uren en het bewijs komen. Thomas, 18 dec 2026: uren per medewerker per dag, en een projectadministratie (verslagen, notities, testresultaten, code) | ja |
 | 37 | **Strategiesessie** voorbereiden, met Claude | punten naar Dennie vóór 6 jan 2027; sessie 8 jan 2027 | Agenda van Dennie volgt; de top 3 kan al | ja |
 | 38 | **Supportdienst week 53** (28 dec 2026 tot en met 3 jan 2027), vervanger Edwin (rooster in de overdracht van Dennie, 18 dec 2026) | week van 28 dec 2026 | Niets; ruilen alleen na afspraak | ja |
-| 72 | **Notion**: Dennie antwoorden, en in de code van DZT Uren nakijken of er nog iets aan een Notion-sleutel vastzit ([mail](../intern/tools/mail/2026-12-19-notion-en-abonnementen-opzeggen-dennie.md)) | vóór 5 jan 2027 | Niets | ja |
+| 72 | **Notion**: antwoord aan Dennie (concept 23 dec 2026). Na 5 jan 2027 samen met Dennie de code aanpassen, uitrollen volgens zijn handboek en dan de sleutels intrekken ([bevindingen](../development/dzt-portal/notion-sleutels-intrekken-bevindingen.md)); daarbij het handboek `docs/handboek/` nalopen | antwoord voor 5 jan 2027; aanpassen na 5 jan | De pc en het akkoord van Dennie | ja |
 
 ## PRIO 3: overig
 
