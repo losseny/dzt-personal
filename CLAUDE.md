@@ -170,6 +170,7 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 | `weekplanning` | "Maak de planning voor komende week", "zet de weekplanning op"; ook de **dagafsluiting** per dag (wat gedaan, deels, niet gedaan en waarom) |
 | `verwerk-klantbron` | Er komt een mail, ticket of bericht over een klant of klus binnen: "verwerk dit", "ik kreeg dit van Dennie", een ticketsleutel |
 | `mails-ophalen` | "Haal mijn mails binnen": elke mail vastleggen op de juiste plek, en per mail een reactie, een taak of geen actie |
+| `mails-bespreken` | "Laten we een voor een langs de mails gaan": per mail de inhoud vertellen, feiten nakijken, per punt bespreken, concept, pas versturen na "ja verstuur", vastleggen |
 | `wat-staat-open` | "Wat heb ik nog open", "welke taken hadden we voor Jakub": alleen lezen, uit het portaal, de planning, de dossiers en de mail |
 | `prioriteiten` | "Zet mijn taken op prio", "waar kan ik nu aan beginnen": alle taken op volgorde in `planning/prioriteiten.md`, Neryx eerst, met per taak wat er eerst nodig is |
 | `klus-op-afstand` | Een klus bij een klant plannen, stap voor stap uitvoeren, nameten en afronden (update, installatie, verhuizing) |
@@ -199,3 +200,4 @@ niet mee. Op 6 december 2026 gold dat voor `klanten/my-sherpa/bronnen/2026-12-03
 - **20 december 2026** (besluit Losseny: *"Dit moet sowieso een standaard regel zijn in dzt personal"*; Claude schreef): de regel "Geen megabestanden" in §2; `development/dzt-portal-v2/` voor het ontleden van v1 van het portaal.
 - **21 december 2026** (besluit Losseny: *"eerst wil ik een skill hebben deze ontledening proces dat we hebben gedaan"*; Claude schreef): skill `code-ontleden`; in `development/dzt-portal-v2/` de mappen `v1/` (de ontleding) en `roadmap/` (het plan van aanpak voor v2).
 - **21 december 2026** (besluit Losseny: *"de manier hoe we de pva/roadmap maken wordt een skill zodat we hetzelfde kunne doen voor neryx"*; Claude schreef): skill `plan-van-aanpak`.
+- **23 december 2026** (Losseny: *"Had je al een skill gemaakt van de manier hoe we de mails bespreken??"*; Claude schreef): skill `mails-bespreken`.

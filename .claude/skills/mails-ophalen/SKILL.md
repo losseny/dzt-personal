@@ -39,6 +39,9 @@ Niets versturen zonder zijn akkoord.
 
 ## Mails een voor een bespreken
 
+De hele werkwijze staat in skill `mails-bespreken`. Kort:
+
+
 - **Vertel eerst wat er in de mail staat**, daarna pas wat Losseny moet antwoorden of beslissen: van wie, waarom de mail er is, de inhoud per
   onderdeel en wat er gevraagd wordt. Losseny, 17 december 2026: *"Als we mails bespreken wil ik ook weten wat de mail inhoud en niet alleen
   wat mijn antwooden zijn"*. Ga er niet van uit dat Losseny de mail al heeft gelezen.
