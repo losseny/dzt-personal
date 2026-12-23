@@ -30,7 +30,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 5 | **PRO-1457** Houdt een uitgeschakelde gebruiker toegang? Kan een klant een herstart klaarzetten? | | Testopstelling met een klantaccount | nakijken |
 | 6 | **DZT-30** Controle op toegang per klant en de database, 2 kritieke punten | | Eerst nakijken wat al is opgelost; de toegangscontrole is in de code intussen gebouwd | ja |
 | 61 | **Toegang van Amine in Neryx**: met zijn account nagaan waar hij nog bij kon; de verlopen API-key van de agent (stand-up 18 dec, overdracht) | week 52 en 53 | Hangt samen met nr 2; Jona maakt het ticket met subtickets | ja |
-| 77 | **SSH-sleutels van Amine** op Henz, MY Sea Huntress, Harlem en office-desktop: Jona antwoorden (gebruikt iets ze nog, eerst een DZT-sleutel, Tailscale/Headscale dicht?) en samen weghalen, office-desktop eerst ([mail](../intern/beveiliging/mail/2026-12-22-ssh-sleutels-amine-jona.md)) | | nr 2 (VPN) voor de vraag over Headscale; een DZT-sleutel waar alleen die van Amine staat | ja |
+| 77 | **SSH-sleutels van Amine**: antwoord aan Jona verstuurd op 23 dec 2026 ([concept](../intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md)). Besluit Losseny: de sleutel blijft tot het omwisselen (*"zo dringend is het niet"*; de laptop van Amine is bij Losseny). Te doen: (a) Headscale nakijken (SER-949); (b) de DZT-sleutel maken (SER-948, Losseny: *"ik maak hem"*); (c) samen met Jona omwisselen, office-desktop eerst, op beide plekken (administrators_authorized_keys en het gebruikersprofiel) | **vrijdag 25 dec 2026** met Jona | (a) toegang tot de productieserver; (b) een plek in de kluis voor de privésleutel | ja |
 
 ### Klanten
 
@@ -200,3 +200,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (Losseny: *"haal eerst mijn mails op"*; Claude schreef, voorstel): nr 77 tot en met 82 uit de mail van 21 tot en met 23 december ([overzicht](mail-overzicht/mail-overzicht-2026-12-23.md)).
 - **23 december 2026** (Claude, na opnieuw ophalen): nr 67 vervallen (Boskalis).
 - **23 december 2026** (Losseny: *"verstuurd maar"*): nr 78, antwoord aan Mahir over Evos verstuurd.
+- **23 december 2026** (Losseny: *"verstuur maar"*): nr 77, antwoord aan Jona verstuurd; omwisselen vrijdag 25 december met Jona.

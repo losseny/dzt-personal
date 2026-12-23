@@ -4,7 +4,7 @@
 - **Aan / cc:** Jona; cc Dennie, zoals in de draad
 - **Reageert op:** [de mail van Jona van 22 december 2026, 17:54](mail/2026-12-22-ssh-sleutels-amine-jona.md), thread-id `1a29ead64ceafe76`
 - **Hoort bij:** SER-947 en SER-948 (Jona), SER-949 en SER-950 (Losseny), hoofdticket SER-961; nr 2, 61 en 77 in [de prioriteiten](../../planning/prioriteiten.md)
-- **Stand:** versie 4, 23 december 2026, als concept in Gmail (concept-id `r5676402609736777852`, in de draad `1a29ead64ceafe76`), niet verstuurd. Losseny bevestigde: *"ja ik heb de laptop"*
+- **Stand:** versie 4, **verstuurd** op 23 december 2026 om 14:40 (Losseny: *"verstuur maar"*), message-id `1a2a32152ee1ea24`, in de draad `1a29ead64ceafe76`
 - **Besluit van Losseny (23 december 2026):** *"oke stel de mail op"* na de voorstellen van Claude: de sleutel nu weghalen zonder eerst een DZT-sleutel,
   en Headscale eerst zelf nakijken. Het moment met Jona is nog niet gekozen.
 - **Bronnen** [gecontroleerd 23 december 2026]: de code van Neryx: `scripts/install-agent.ps1` regel 210 tot en met 222 (de sleutel in
