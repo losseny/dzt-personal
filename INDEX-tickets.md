@@ -197,6 +197,6 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-947 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md) |
 | SER-948 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md), [prioriteiten](planning/prioriteiten.md) |
 | SER-949 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md), [prioriteiten](planning/prioriteiten.md) |
-| SER-950 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md) |
+| SER-950 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md), [prioriteiten](planning/prioriteiten.md) |
 | SER-961 | [concept-antwoord-jona-ssh-sleutels-amine](intern/beveiliging/concept-antwoord-jona-ssh-sleutels-amine.md) |
 | SER-1727 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md) |
