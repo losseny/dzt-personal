@@ -57,3 +57,8 @@ De uitkomsten zijn een **voorstel van Claude**.
   - Mini-handleiding van Jona (nieuw, 14:21): geen antwoord (besluit Losseny).
   - Jakub: afspraken bevestigd, dagverslag naar Losseny; nr 82.
   - Boskalis (nieuw, 11:38): geen order voor januari; nr 67 vervallen.
+- **23 december 2026, avond** (mails van 18 en 19 december en de nieuwe van 23 december besproken met Losseny): NHG (serverkeuze verstuurd aan Edwin),
+  Chanel (verdeling verstuurd aan Jona; mail aan Sam als concept voor 24 december), ASWF (akkoord aan Mahir, overleg vrijdag 25 december),
+  Claude-token (antwoord aan Dennie, tijdelijk token via amine@), Notion (antwoord aan Dennie, aanpassen na de vakantie), Mobile Client (antwoord aan
+  Dennie, eerst dieper onderzoek). Strategiesessie: geen mail nodig (punten al op 17 december gestuurd). Stand van zaken van Jona: vervallen.
+  Nog open: HVC stukken 10 tot en met 12 (Edwin), coach, het concept over TeamViewer van 15 december.

@@ -108,7 +108,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 34 | **PRO-1368** Bezoek van school voor de stage van Jakub plannen | 18 dec 2026 | Datum van Rick Mussche (Nova College) | ja |
 | 35 | **Uitnodiging** voor 8 januari accepteren | 18 dec 2026 | Niets | ja |
 | 36 | **WBSO-urenadministratie** klaar | voor 1 jan 2027 | Kiezen waar de uren en het bewijs komen. Thomas, 18 dec 2026: uren per medewerker per dag, en een projectadministratie (verslagen, notities, testresultaten, code) | ja |
-| 37 | **Strategiesessie** voorbereiden, met Claude | punten naar Dennie vóór 6 jan 2027; sessie 8 jan 2027 | Agenda van Dennie volgt; de top 3 kan al | ja |
+| 37 | **Strategiesessie** 8 jan 2027: de punten van 17 dec zijn gestuurd. Nog: top 3 portaal en top 3 support voorbereiden (met Claude), en voor 6 jan eventueel een aanvulling met nieuwe punten (AI-analyse en Claude-account, afscherming koppeling, on-prem, Notion) ([voorbereiding](../intern/overleg/2027-01-08-strategiesessie-voorbereiding.md)) | aanvulling voor 6 jan 2027; sessie 8 jan 2027 | Na de vakantie, als het onderzoek naar on-prem en de Mobile Client verder is | ja |
 | 38 | **Supportdienst week 53** (28 dec 2026 tot en met 3 jan 2027), vervanger Edwin (rooster in de overdracht van Dennie, 18 dec 2026) | week van 28 dec 2026 | Niets; ruilen alleen na afspraak | ja |
 | 72 | **Notion**: antwoord aan Dennie (concept 23 dec 2026). Na 5 jan 2027 samen met Dennie de code aanpassen, uitrollen volgens zijn handboek en dan de sleutels intrekken ([bevindingen](../development/dzt-portal/notion-sleutels-intrekken-bevindingen.md)); daarbij het handboek `docs/handboek/` nalopen | antwoord voor 5 jan 2027; aanpassen na 5 jan | De pc en het akkoord van Dennie | ja |
 
@@ -211,3 +211,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (besluit Losseny, verdeling A): nr 66 Chanel, verdeling verstuurd aan Jona; mail aan Sam staat klaar voor 24 december.
 - **23 december 2026** (Losseny): nr 69 bijgewerkt: verdeling ASWF, rapport v0.3 lezen voor vrijdag 25 december.
 - **23 december 2026** (besluit Losseny): nr 84, tijdelijk Claude-token via amine@.
+- **23 december 2026** (besluit Losseny): nr 37 bijgewerkt; de stand van zaken van Jona (21 december) vervalt.
