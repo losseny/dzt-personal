@@ -4,7 +4,7 @@
 - **Aan / cc:** Jona; cc Dennie, zoals in de draad (Jona schreef aan Dennie, Losseny in cc)
 - **Reageert op:** [de mail van Jona van 21 december 2026, 14:56](mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md), message-id `1a298e376a4f191b`, thread-id `1a28fb48952e6e8d`
 - **Besluit van Losseny (23 december 2026):** *"akkoord"* op het voorstel: de Triage overnemen; de mailbox komt later ([taak](taak-supportmailbox.md)).
-- **Stand:** versie 2, 23 december 2026, als concept in Gmail (concept-id `r7860790544761726361`, in de draad `1a28fb48952e6e8d`), niet verstuurd
+- **Stand:** versie 2, **verstuurd** op 23 december 2026 om 15:08 (Losseny: *"akkoord"*), message-id `1a2a33b15a836b4b`, in de draad `1a28fb48952e6e8d`
 
 ## De mail
 
