@@ -6,7 +6,9 @@
   stand, met Jona in cc.
 - **Gegevens uit de mail van Dennie:** SLC M01-C05-242-01-6C43E9, XProtect Professional+ 2024 R2, 42 device licenses; Sam: SAAS@milestonesys.com;
   BusinessCom: Maikel Broecks, bestelling@businesscom.nl; inkoopnummer Chanel/Circet IO260671.
-- **Stand:** beide versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** concept 1 **verstuurd** op 23 december 2026 om 17:37 (message-id `1a2a3c38d39c4263`); concept 2 als concept in Gmail (concept-id
+  `r3588658538103118012`), te versturen op 24 december 2026. Besluit Losseny: *"maak beide concepten en verstuur voor nu concept 1"*. De open punten
+  bij concept 2 (taal, cc, de zin over de vakantie) niet beantwoord; zo gelaten, zonder cc.
 
 ## Concept 1: aan Jona, cc Dennie (in de draad van Dennie van 23 december, `1a2a391879a51e26`)
 
