@@ -5,13 +5,13 @@
 - **Reageert op:** [de mail van Dennie van 19 december 2026](mail/2026-12-19-mobile-client-via-vpn-of-proxy-dennie.md), thread-id `1a28f899d29054d0`
 - **Besluit van Losseny (23 december 2026):** *"ik denk dat we hier wat dieper onderzoek hiervoor moeten doen. dus ik denk dat het wel handig is om een
   antwoord te versturen zodat hij weet dat ik het heb gezien"*
-- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 3, 23 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
 Hoi Dennie,
 
-Ik heb je mail gezien. Dit vraagt nog wat dieper onderzoek voordat ik een keuze kan voorstellen, dus daar ga ik eerst mee aan de slag. Het gesprek met Roy over Henz plan ik daarna met Mahir.
+Dit vraagt nog wat dieper onderzoek voordat ik een keuze kan voorstellen, dus daar ga ik eerst mee aan de slag. Het gesprek met Roy over Henz plan ik daarna met Mahir.
 
 Groet,
 Losseny
@@ -19,3 +19,4 @@ Losseny
 ## Opmerkingen van Losseny
 
 - **Versie 1** (23 december 2026): *"je moet niet letterlijk gaan overnemen wat ik heb gezegd, want dat was de doel van het antwoord. Maak de mail opnieuw"*. Versie 2: korter, alleen het doel (gezien, eerst dieper onderzoek), geen opsomming van wat er onderzocht wordt.
+- **Versie 2** (23 december 2026): *"ik heb je mail gezien hoeft niet, hebben in geen andere mail gebruikt"*. Verwerkt in versie 3.

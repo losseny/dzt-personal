@@ -33,7 +33,7 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   "Hallo Dennie en Jona," (namen voluit) bij een inhoudelijke reactie aan meer mensen, zoals op een voorstel; "Beste
   <naam>," bij een klant of leverancier. Engels: "Hi <naam>," of "Hi!". (Correctie 12 december 2026: *"hey niet gepast
   hier hallo Dennie en jona"*.)
-- **Geen inleidende zin over de mail zelf.** Niet: "Ik heb je mail gelezen en ...", "Hieronder vind je ...", "Ik heb X en Y
+- **Geen inleidende zin over de mail zelf.** Niet: "Ik heb je mail gezien", "Ik heb je mail gelezen en ...", "Hieronder vind je ...", "Ik heb X en Y
   naast elkaar gelegd", "Dank voor je vraag. Ik heb je opzet bekeken ... Mijn antwoord op je vier vragen". Begin met de inhoud. (*"eerste zin is ook overbodig"*)
 - **Direct en persoonlijk:** "Mijn voorkeur is ...", "Ik zou ...", "Het beste is ...", "Dat moet echt duidelijk zijn".
   Losseny zegt wat hij vindt en waarom, in gewone woorden.
@@ -193,3 +193,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **23 december 2026** (correcties Losseny bij de mail over NHG): een vraag met korte reden, en die reden uit een bron.
 - **23 december 2026** (correctie Losseny bij de mail aan Mahir over ASWF): techlead niet dominant; keuzes samen.
 - **23 december 2026** (correctie Losseny bij de mail over Notion): niet meer toezeggen dan er gevraagd is.
+- **23 december 2026** (correctie Losseny: *"ik heb je mail gezien hoeft niet, hebben in geen andere mail gebruikt"*): voorbeeld toegevoegd bij "Geen inleidende zin".
