@@ -1,9 +1,10 @@
 # Opbouw: logging
 
-> **Status:** in bespreking; één punt besloten, er is niets gebouwd
+> **Status:** besloten en gebouwd op de branch `worktree-logging` van `~/Projects/dzt-portal-v2` en van `~/Projects/templates/nestjs-api`; nog niet samengevoegd
 > **Bijgewerkt tot:** 24 december 2026
 
-**Stand:** elk verzoek komt in het log. De andere punten zijn een voorstel van Claude en wachten op Losseny.
+**Stand:** elk verzoek komt in het log, met een nummer dat ook in het antwoord bij een fout staat. Open: waar de logs te bekijken zijn en hoe
+lang ze blijven.
 
 **Waarom dit bestand bestaat:** Losseny, 24 december 2026: *"ik wil logging gaan bespreken nu"*.
 
@@ -11,12 +12,14 @@
 
 | Onderwerp | Besluit |
 |---|---|
+| Een tekst bij elke regel | *"ik wil ook de of een message bij de loghebben"*. Claude las dit als: elke regel krijgt een leesbare tekst en bij een fout de tekst van die fout. Daarop: *"akkoord"* |
+| De negen punten hieronder | *"akkoord"* op het voorstel van Claude |
 | Welke verzoeken | *"elk verzoek loggen"*, op de vraag of elk verzoek met het id van de gebruiker in het log komt of dat id alleen bij fouten en geweigerde verzoeken |
 
 Bij die vraag hoorden vier afspraken (voorstel Claude): alleen het id en geen naam of e-mailadres; een korte, vaste bewaartermijn; alleen wie
 het systeem beheert kan bij het log; het log dient om fouten en beveiligingsproblemen op te lossen en niet om te kijken wat iemand op een dag deed.
 
-## Voorstel van Claude, nog niet besloten
+## De negen punten (voorstel Claude, akkoord Losseny, 24 december 2026)
 
 1. Per verzoek: route, status, duur en id van de gebruiker. Geen IP-adres, invoer of zoektekst. De health-route niet.
 2. Een nummer per verzoek, op elke logregel en in het antwoord bij een fout. Een taak gebruikt zijn eigen nummer.
@@ -24,7 +27,18 @@ het systeem beheert kan bij het log; het log dient om fouten en beveiligingsprob
 4. JSON in productie en leesbare tekst lokaal, naar de standaarduitvoer. De service beheert geen logbestanden.
 5. Geen scherm of regel leest het log.
 6. De logger van NestJS, niet `nestjs-pino`.
-7. De punten 1 tot en met 4 ook in de template.
+7. Een test die controleert dat een e-mailadres uit een databasefout niet in het log komt.
+8. Ook in de template, zonder het deel over taken.
+9. Elke regel heeft een leesbare tekst (`message`), zonder persoonsgegevens.
+
+## Keuzes van Claude tijdens het bouwen (24 december 2026)
+
+- Het nummer heeft 12 tekens, zodat iemand het kan voorlezen. Het zit in het antwoord bij een fout, als `requestId`.
+- Van een fout van NestJS zelf komt alleen de standaardtekst van de status in het log. Bij kapotte JSON herhaalt de fouttekst een stuk van de
+  invoer. `[gecontroleerd]`
+- Bij een adres dat niet bestaat staat het pad in het log, zonder zoektekst.
+- Een health-controle die mislukt komt wel in het log; `OPTIONS` van een browser niet.
+- De tijdelijke stand bij het starten: JSON in productie, niveau `log`, tot de instellingen zijn gecontroleerd.
 
 ## Gevonden door Claude (24 december 2026)
 
@@ -45,4 +59,5 @@ het systeem beheert kan bij het log; het log dient om fouten en beveiligingsprob
 
 ## Logboek
 
+- **24 december 2026** (akkoord Losseny; Claude bouwde en schreef): de negen punten in het portaal en de template.
 - **24 december 2026** (Losseny besloot over de verzoeken; Claude zocht uit en schreef): eerste versie.
