@@ -52,3 +52,18 @@ Bespreek het nog niet met Hans. Zodra er een duidelijk voorstel ligt, neem
 ik het na de vakantie met hem door.
 
 Dank jullie wel!
+
+
+## Vervolg: Jona, 21 december 2026, 14:57 (13:57 UTC) (aan Dennie, cc Losseny en Mahir; bericht `1a298e46b98ae3af`)
+
+- **Wat het is:** Jona meldt dat hij en Mahir het overzicht per klant maken; geen vraag aan Losseny
+- **Gmail:** onderwerp "Re: Mobile Client bij klanten: naar een veiligere toegang via VPN of proxy", thread-id `1a28f899d29054d0`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+Mahir en ik maken het overzicht per klant, met poort en certificaat, en
+zetten het in het portaal bij de klant. We zetten niets om voordat de
+gebruikers weten wat er verandert.

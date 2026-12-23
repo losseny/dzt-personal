@@ -34,3 +34,19 @@ Linear, Trello, Lucidchart of Cursor nog gebruiken. Wat niemand gebruikt,
 zeg ik op.
 
 Een kort antwoord is genoeg, graag voor 5 januari.
+
+
+## Vervolg: Jona, 21 december 2026, 14:58 (13:58 UTC) (aan Dennie, cc Losseny; bericht `1a298e5d9310d174`)
+
+- **Wat het is:** het antwoord van Jona op de vragen over Notion en de andere abonnementen; geen vraag aan Losseny
+- **Gmail:** onderwerp "Re: Kunnen we Notion opzeggen?", thread-id `1a28f89837c83037`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+Notion gebruik ik bijna nooit meer, alleen af en toe als extra controle.
+Linear moet ik nog wel met enige regelmaat checken, omdat de supportmail
+daar binnenkomt. Dat kan ook door de supportmail op mijn eigen apparaten te
+koppelen. Trello, Lucidchart en Cursor gebruik ik niet.

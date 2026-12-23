@@ -57,3 +57,21 @@ Hierbij de logbestanden.
 
 SER-870 staat sinds 17 december 2026 op naam van **Mahir** (daarvoor Jona) [gecontroleerd in het portaal, 17 december 2026]. Geen actie
 voor Losseny. Open bij Mahir: de logs bij de Milestone-case zetten; de update door Arne volgen; de SDI-kijkpost. Let op: geen servicecontract.
+
+## Vervolg: Arne Kooijman, 22 december 2026, 14:51 (13:51 UTC) (aan Mahir, cc Dennie, Jona, Losseny en Daan Kranenburg van HVC; bericht `1a29e0601538c0fa`)
+
+- **Wat het is:** Arne meldt dat hij de Smart Client 2026 R2 ook op de CCTV-kijkpost van de SDI heeft geïnstalleerd
+- **Gmail:** onderwerp "Re: CCTV kijkposten – bevindingen kijkpost weegbrug", thread-id `1a2801fca80c4f50`
+- **Bijlagen:** vijf afbeeldingen (`image.png`) uit de handtekening, niet geopend
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Arne (met logo, telefoonnummer, adres, links en disclaimer van HVC) en het citaat van de mail van Mahir van 16 december 2026 (staat hierboven)
+
+Goedemiddag Mahir,
+
+Ter info ik heb Milestone XProtect Smart Client 2026 R2 ook geïnstalleerd op de CCTV kijkpost van de SDI.
+
+Met vriendelijke groet,
+
+Arne Kooijman
+
+Process Control Engineer

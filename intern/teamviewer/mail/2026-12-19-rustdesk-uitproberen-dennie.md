@@ -38,3 +38,18 @@ hun akkoord. Kies samen welke klant daarvoor het meest geschikt is.
 installeren, instellen en verbinden.
 
 Als het goed werkt, zetten we daarna de klanten een voor een over.
+
+
+## Vervolg: Jona, 21 december 2026, 14:56 (13:56 UTC) (aan Dennie, cc Losseny; bericht `1a298e427851990f`)
+
+- **Wat het is:** Jona test RustDesk samen met Losseny en vraagt Losseny het adres en de publieke sleutel van de server
+- **Gmail:** onderwerp "Re: RustDesk uitproberen, zodat we van TeamViewer af kunnen", thread-id `1a28f890a0b3746f`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven). In de mail staan geen sleutels
+
+Hoi Dennie,
+
+Is goed, ik test dit samen met Losseny. Losseny, stuur jij mij het adres en
+de publieke sleutel? Dan installeer ik de client en testen we eerst
+onderling van buiten kantoor.

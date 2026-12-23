@@ -63,3 +63,37 @@ Het is alweer een week geleden dat we de training gevolgd hebben en ik was benie
 Met vriendelijke groet,
 
 Jacco van Geemert
+
+## Vervolg: Milestone Training (DZT) en Milestone, 21 december 2026
+
+- **Gmail:** onderwerp "Re: Fwd: Extra opdrachten 3 dec 2026 + Presentatie", thread-id `1a23be01147e9c84`
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de waarschuwingsregel over externe mail van Milestone, de interne kenmerkregel van Milestone (`thread::...`) en de citaten van eerdere berichten (staan hierboven en in [de extra opdrachten van 3 december 2026](../../../intern/opleiding/mail/2026-12-03-milestone-extra-opdrachten-en-presentatie.md))
+
+### Milestone Training (milestonetraining@dztechnologies.nl), 21 december 2026, 12:49 (11:49 UTC) (aan milestone@training.com, cc Losseny en Jacco van Geemert; bericht `1a2986fb77e9f2c3`)
+
+- **Bijlagen:** vier afbeeldingen (`image.png`, `image001.png` tot en met `image003.png`), meegekomen met het citaat; niet geopend
+- Wie de mail vanuit de gedeelde mailbox stuurde, staat er niet bij [onbekend]; de vorige berichten uit deze mailbox waren van Dennie
+
+Hey,
+
+Okay are you sending the notification to everyone?
+
+Thank you,
+
+### Milestone (milestone@training.com, Ankit Uniyal), 21 december 2026, 12:55 (11:55 UTC) (aan Milestone Training, cc Jacco van Geemert en Losseny; bericht `1a29874d184c146c`)
+
+- **Bijlagen:** vier afbeeldingen (`image.png`, `image001.png` tot en met `image003.png`), meegekomen met het citaat; niet geopend
+
+Dear Dennie,
+
+Thank you for your response!
+
+Please note that the certification exam becomes available in the learner's account as soon as they complete their training on the portal.
+
+Exam Access: 30 days
+Attempts Allowed: 5/5
+
+Best regards,
+Ankit Uniyal
+Milestone Learner Success Team

@@ -33,3 +33,19 @@ server en in de kluis, daarna herstart ik Neryx en test ik het opnieuw.
 
 Groet,
 Losseny
+
+## Vervolg: antwoord van Dennie, 21 december 2026, 22:00 (21:00 UTC) (aan Losseny, cc Mahir en Jona; bericht `1a29a67ebcd36c70`)
+
+- **Wat het is:** het antwoord van Dennie op de verstuurde mail (thread `1a2997ddcd9252a2`; de verstuurde tekst is gelijk aan versie 2 hierboven, verzonden op 21 december 2026, 17:44, 16:44 UTC)
+- **Gmail:** onderwerp "Re: Neryx: AI-analyse en vragen werken niet sinds 3 december", thread-id `1a2997ddcd9252a2`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Dennie en het citaat van de mail van Losseny (staat hierboven als versie 2)
+
+Hoi,
+
+Inloggen op support@dztechnologies.nl doe je met code / aanmeld link en die
+berichten komen in linear binnen.
+
+Beter zou zijn als je met je eigen claude kan praten met de mcp die
+connected is naar neryx en de portal.

@@ -44,3 +44,17 @@ Google Workspace voor de mail)?
 
 Ik vraag niet om het nu te bouwen. Zet jullie gedachten en een voorstel met
 de kosten op een rij, dan bespreken we het als ik terug ben op 5 januari.
+
+
+## Vervolg: Jona, 21 december 2026, 14:57 (13:57 UTC) (aan Dennie, cc Losseny; bericht `1a298e480020757c`)
+
+- **Wat het is:** Jona zegt toe dat hij en Losseny hun ideeën en een voorstel met kosten op een rij zetten voor de bespreking vanaf 5 januari 2027
+- **Gmail:** onderwerp "Re: Alles on-prem, alleen bereikbaar via VPN met 2FA: denk mee", thread-id `1a28f8968a2086df`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+Losseny en ik zetten onze ideeën en een voorstel met kosten op een rij,
+zodat we het vanaf 5 januari kunnen bespreken.

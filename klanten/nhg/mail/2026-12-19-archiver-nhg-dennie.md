@@ -123,3 +123,44 @@ Met vriendelijke groet,
 
 Cindy Stoker
 Facility Manager
+
+## Vervolg: drie antwoorden op 21 december 2026 (Edwin, Jona, Edwin)
+
+- **Gmail:** onderwerp "Re: Archiver NHG", thread-id `1a2901c5b23c9e5b`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekeningen van Edwin en Jona en in elk antwoord de citaten van de eerdere berichten (staan hierboven)
+
+### Edwin, 21 december 2026, 14:08 (13:08 UTC) (aan Dennie, cc Jona en Losseny; bericht `1a298b86a0eb7ce0`)
+
+Gents,
+
+Acties zijn duidelijk voor mij.
+
+Gedaan: Klant in portal gemaakt (id 608)
+
+Ik ga Cindy zo mailen (met jullie in cc) om aan te geven dat we het in gang
+hebben gezet en dat we graag iets meer weten over de camera's.
+
+Ik zal aan de leveranciers waar ik nog geen antwoord van heb gezien vragen
+of ze het antwoord ook aan mij sturen.
+Ik zou Dell direct laten zitten; we zouden de juiste prijs van Dutch IT
+Supplier moeten krijgen voor de Dell. Zij raden echter de HPE Dl20 Gen 11
+aan vanwege minimale diepte.
+
+Groeten,
+Edwin
+
+### Jona, 21 december 2026, 14:58 (13:58 UTC) (aan Edwin, cc Dennie en Losseny; bericht `1a298e5790dc9f5a`)
+
+Hoi Edwin,
+
+Ik pak de urenraming en de camera's op. De raming kan ik pas maken als
+duidelijk is wat NHG precies wil. Laat je het weten zodra Cindy heeft
+gereageerd?
+
+### Edwin, 21 december 2026, 14:59 (13:59 UTC) (aan Jona, cc Dennie en Losseny; bericht `1a298e633ffd31d4`)
+
+Prima.
+
+Doe ik.

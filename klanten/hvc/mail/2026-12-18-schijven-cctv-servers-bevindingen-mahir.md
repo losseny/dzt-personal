@@ -46,3 +46,56 @@ het gedaan is, dan kijken wij of de server de schijf ziet en regelen wij de
 rest.
 
 Laat maar weten wanneer het uitkomt, of als je vragen hebt.
+
+## Vervolg: Arne en Mahir, 22 en 23 december 2026
+
+- **Gmail:** onderwerp "Re: Schijven CCTV-servers – bevindingen en vervolgstap", thread-id `1a288a0050a2cc7c`
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Arne (met logo, telefoonnummer, adres, links en disclaimer van HVC) en de citaten van eerdere berichten (staan hierboven). De verwijzingen naar ingesloten afbeeldingen (`[cid:...]`) zijn vervangen door `[afbeelding]`. Mahir heeft in zijn antwoord geen handtekening
+
+### Arne Kooijman, 22 december 2026, 11:32 (10:32 UTC) (aan Mahir, cc Dennie, Jona en Losseny; bericht `1a29d500f3b80b5d`)
+
+- **Bijlagen:** acht afbeeldingen (`image.png`): volgens de tekst drie foto's van de schijven, de rest uit de handtekening. Niet geopend
+
+Hi Mahir,
+
+Is dit schijf 9? Dus moet ik tellen van links naar rechts en doortellen per rij.
+[afbeelding]
+
+Of is dit schijf 9? En moet ik tellen van boven naar onder en doortellen per kolom.
+[afbeelding]
+
+Volgens mij zijn deze twee leeg? Kun jij dit zien toevallig?
+[afbeelding]
+
+Wij hebben geen reserveschijf maar ik denk dat ik deze actie in het nieuwe jaar pas ga doen.
+Aangezien dit al even speelt en we geen hinder ondervinden laat ik het even zo tijdens de feestdagen.
+Heb geen zin om de boel omver te schoppen de laatste dagen van het jaar ;-)
+
+Bedankt voor je hulp zo ver en fijne feestdagen.
+
+Met vriendelijke groet,
+
+Arne Kooijman
+
+Process Control Engineer
+
+### Mahir, 23 december 2026, 10:40 (09:40 UTC) (aan Arne, cc Dennie, Jona en Losseny; bericht `1a2a245d38bed18b`)
+
+- **Bijlagen:** acht afbeeldingen (`image.png`), meegekomen met het citaat van Arne. Niet geopend
+
+Hoi Arne,
+
+Goed dat je het even navraagt. Ik denk dat het geen van beide is, maar de
+bovenste schijf in de rechter kolom. Dat wil ik eerst samen met je
+controleren, want als de verkeerde schijf eruit gaat, valt de hele RAID
+weg. Laat dat dus nog even zitten.
+
+Na de feestdagen is prima. Ik kan dan op afstand de lampjes van de goede
+schijven laten knipperen, terwijl je bij de server staat. Zo zien we meteen
+welke eruit moet. Heb je een datum in gedachten? Anders hebben we tegen die
+tijd nog wel even contact.
+
+De twee plekken lijken inderdaad leeg.
+
+Fijne feestdagen!

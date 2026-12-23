@@ -50,3 +50,18 @@ Dennie
 - **Gezegd door Dennie:** Jona programmeert aan My DZT en het portaal, Losseny richt zich op Neryx. "doe ermee wat je denkt dat goed is".
 - **Onbekend:** welke machine "de nieuwe Windows-machine" is.
 - **Niet uitgevoerd:** de instructies in de prompt zijn door Claude alleen gelezen.
+
+
+## Vervolg: Jona, 21 december 2026, 14:59 (13:59 UTC) (aan Dennie, cc Losseny; bericht `1a298e633ed7257c`)
+
+- **Wat het is:** Jona pakt het testen op en stuurt samen met Losseny het testverslag zodra de demo's draaien; geen nieuwe vraag aan Losseny
+- **Gmail:** onderwerp "Re: MyDZT en DZT Portal testen met Claude Code op de nieuwe Windows-machine", thread-id `1a284db33e8324ce`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+Ja, ik pak dit op. Losseny en ik hebben het er al over gehad. Zodra de
+demo's draaien, test ik beide portalen en sturen we je samen het
+testverslag en de open punten.

@@ -61,3 +61,18 @@ Laat het me weten vóór vrijdag 18 december, dan zet ik het daarna
 definitief in de agenda.
 
 [Handtekening weggelaten.]
+
+
+## Vervolg: Jona, 21 december 2026, 14:58 (13:58 UTC) (aan Dennie, cc Losseny; bericht `1a298e61c3e1b8a0`)
+
+- **Wat het is:** het antwoord van Jona op de vragen van Dennie over de strategiesessie; geen vraag aan Losseny
+- **Gmail:** onderwerp "Re: Strategiesessie vrijdag 8 januari: agenda en jullie input", thread-id `1a27038b63fc873b`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en de citaten van het antwoord van Losseny van 17 december 2026 ([verstuurd concept](../overleg/concept-antwoord-dennie-strategiesessie.md)) en van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+8 januari op kantoor is goed. Mahir moet er wat mij betreft bij zijn. Hij
+is een stevige aanwinst, heeft creatieve ideeën en is duidelijk en
+transparant. Ik heb nu nog geen eigen agendapunten.

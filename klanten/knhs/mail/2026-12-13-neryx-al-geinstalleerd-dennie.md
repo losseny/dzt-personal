@@ -25,3 +25,21 @@ Losseny, jij kent de installatie van Neryx het best. Kun jij Jona hierbij
 helpen?
 
 [Handtekening weggelaten.]
+
+
+## Vervolg: Jona, 21 december 2026, 14:57 (13:57 UTC) (aan Dennie, cc Losseny; bericht `1a298e4b28025977`)
+
+- **Wat het is:** Jona meldt dat Neryx er nog niet staat, dat de installatie als SER-920 op naam van Losseny staat en dat hij en Mahir die willen overnemen; hij vraagt Losseny of het kennisartikel (status Ongetest) klopt
+- **Gmail:** onderwerp "Re: KNHS Ermelo: Neryx al geïnstalleerd?", thread-id `1a26ebfd5ede5abf`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+Neryx staat er nog niet. De installatie staat nu als SER-920 op naam van
+Losseny. Mahir en ik willen die samen overnemen.
+
+Losseny, heb jij uit de documentatie kunnen afleiden hoe de installatie in
+zijn werk gaat? Jouw kennisartikel staat nog op Ongetest. Klopt het zo, of
+moeten we nog iets weten voordat we beginnen?

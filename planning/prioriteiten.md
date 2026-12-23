@@ -1,6 +1,6 @@
 # Prioriteiten van Losseny
 
-**Stand:** 21 december 2026 (mail tot 10:07 verwerkt). **Voorstel van Claude**, op basis van de keuzes van Losseny hieronder; de volgorde en het starten zijn nog niet per taak bevestigd.
+**Stand:** 23 december 2026 (mail tot 10:40 verwerkt). **Voorstel van Claude**, op basis van de keuzes van Losseny hieronder; de volgorde en het starten zijn nog niet per taak bevestigd.
 
 **Waarom dit bestand bestaat:** één lijst van alles wat Losseny moet doen, met wat er eerst nodig is. Losseny, 17 december 2026: *"laten we dit in prios opzetten en dan
 een skill voor maken"*. Bijhouden met de skill `prioriteiten`. De dagplanning staat in de weekplanning, niet hier.
@@ -30,6 +30,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 5 | **PRO-1457** Houdt een uitgeschakelde gebruiker toegang? Kan een klant een herstart klaarzetten? | | Testopstelling met een klantaccount | nakijken |
 | 6 | **DZT-30** Controle op toegang per klant en de database, 2 kritieke punten | | Eerst nakijken wat al is opgelost; de toegangscontrole is in de code intussen gebouwd | ja |
 | 61 | **Toegang van Amine in Neryx**: met zijn account nagaan waar hij nog bij kon; de verlopen API-key van de agent (stand-up 18 dec, overdracht) | week 52 en 53 | Hangt samen met nr 2; Jona maakt het ticket met subtickets | ja |
+| 77 | **SSH-sleutels van Amine** op Henz, MY Sea Huntress, Harlem en office-desktop: Jona antwoorden (gebruikt iets ze nog, eerst een DZT-sleutel, Tailscale/Headscale dicht?) en samen weghalen, office-desktop eerst ([mail](../intern/beveiliging/mail/2026-12-22-ssh-sleutels-amine-jona.md)) | | nr 2 (VPN) voor de vraag over Headscale; een DZT-sleutel waar alleen die van Amine staat | ja |
 
 ### Klanten
 
@@ -44,6 +45,8 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 13 | **PRO-1305** Henz: cameratelling klopt niet (117 gemeld, 111 echt) | | De oplossing staat al op branch `fix-archived-camera-count` (26 november): nakijken en samenvoegen. Daar staat 103 actief | ja |
 | 14 | **PRO-1262** HVC: Guardian installeren | 7 jan 2027 | Tender winnen (6 januari) en akkoord van HVC-IT | nee |
 | 62 | **Fleet**: draait Neryx bij IJzer & Schroot Putten, KNHS Ermelo en de Sea Huntress? (overdracht, punt 5) | vóór de kerst | Toegang tot Fleet | ja |
+| 78 | **Evos**: vraag 3 tot en met 6 van het cyberteam over Neryx beantwoorden met Mahir (hosting, back-up, AI-model, risk assessment, minimale rechten) ([mail](../klanten/evos/mail/2026-12-22-vragen-cyberteam-offerte-of-202626.md)) | **23 of 24 dec 2026**; offerte geldig tot 27 dec | Het formulier Cloud Risk Assessment (via Tom Dearie); de echte stand van de AI-analyse (token ingetrokken) | ja |
+| 79 | **KNHS**: Jona antwoorden of het kennisartikel over de installatie van Neryx klopt; Jona en Mahir nemen SER-920 over ([mail](../klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md)) | | Niets | ja |
 
 ### Ontwikkeling
 
@@ -76,6 +79,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 |---|---|---|---|---|
 | 28 | ~~**GitHub-tokens "dzt portaal" en "dzt port"**: zelf gemaakt? Anders verwijderen~~ **klaar**: door Losseny zelf gemaakt (gezegd door Losseny, 18 dec 2026) | 18 dec 2026 | Niets | klaar |
 | 63 | **Supportmailbox** `support-inbox@` maken in Google Workspace (2FA, lid van support@) en koppelen aan het portaal; hoort bij PRO-1506 ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | "zo snel mogelijk" | Beheerrechten in Google Workspace (nakijken); toegang tot 1Password (besluit Losseny, 23 dec 2026); een licentie. Uitgewerkt in [taak](../development/dzt-portal/taak-supportmailbox.md) | later (besluit Losseny, 23 dec 2026) |
+| 80 | **Linear Triage** overnemen van Jona: klantvragen als ticket in het portaal ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | 27 tot en met 30 dec 2026 | Toegang tot Linear | ja |
 | 64 | **TeamViewer 15.84.7** op de eigen DZT-apparaten (dia Losseny in de overdracht) | week 52 | Weten welke apparaten van DZT TeamViewer hebben | ja |
 | 65 | **Alles on-prem**: voorstel met kosten op vijf vragen, met Jona ([mail](../intern/beveiliging/mail/2026-12-19-alles-on-prem-via-vpn-met-2fa-dennie.md)) | bespreken 5 jan 2027 | Hangt samen met nr 49 en 50 | ja |
 
@@ -115,6 +119,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 39 | **SER-907** RustDesk: werkwijze maken en testen | | Een testsysteem | ja |
 | 40 | **UniFi**: uitnodiging DZT Router accepteren | | Niets | ja |
 | 73 | **RustDesk**: client installeren, kennisartikel met adres en publieke sleutel, onderling testen en daarna bij één klant, met Jona; hoort bij nr 39 ([mail](../intern/teamviewer/mail/2026-12-19-rustdesk-uitproberen-dennie.md)) | TeamViewer verlengt in april | Niets: adres en publieke sleutel heeft Losseny | ja |
+| 81 | **RustDesk**: Jona het adres en de publieke sleutel sturen | | Niets | ja |
 
 ### Klanten
 
@@ -155,6 +160,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 56 | **PRO-1486** Oude klantdocumentatie naar de nieuwe Drive-mappen | | Niets gevonden | ja |
 | 57 | **PRO-1277** HVC: security-training | 31 mrt 2027 | Tender winnen | nee |
 | 76 | **Eigen opzet delen**: Markdown, Obsidian en de skills voor mail en uren (stand-up 18 dec) | | Niets | ja |
+| 82 | **Jakub**: reageren op de afspraken van 22 december als er iets mist; tickets op In Review samen met Jona nalopen ([mail](../intern/stage/jakub/mail/2026-12-22-afspraken-meeting-tickets-afronden-jona.md)) | | Niets | ja |
 
 ## Wacht op een ander
 
@@ -191,3 +197,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **20 december 2026** (besluit Losseny): PRO-1456 op klaar in het portaal.
 - **21 december 2026** (Losseny: *"haal mijn mails op"*; Claude schreef, voorstel): nr 61 tot en met 76 uit de overdracht van Dennie en zijn mails van 18 en 19 december; nr 7 naar Mahir; nr 33 klaar; nr 30, 36, 37 en 38 bijgewerkt.
 - **23 december 2026** (besluit Losseny: *"laten we het als taak opslaan in dzt personal. dan pak ik het later op"*): nr 63 uitgewerkt als taak, op later.
+- **23 december 2026** (Losseny: *"haal eerst mijn mails op"*; Claude schreef, voorstel): nr 77 tot en met 82 uit de mail van 21 tot en met 23 december ([overzicht](mail-overzicht/mail-overzicht-2026-12-23.md)).

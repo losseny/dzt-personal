@@ -125,8 +125,9 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-133 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
 | SER-162 | [2026-12-10-poe-reboot-camera-pilot-sea-huntress](development/neryx/mail/2026-12-10-poe-reboot-camera-pilot-sea-huntress.md) |
 | SER-165 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
+| SER-169 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
 | SER-191 | [herkomst](development/dzt-portal-v2/v1/modules/werk/service/herkomst.md) |
-| SER-228 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-228 | [2026-12-22-front-door-intercom-nigel](klanten/harlem/mail/2026-12-22-front-door-intercom-nigel.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | SER-281 | [uren-zonder-project](development/dzt-portal-v2/roadmap/opbouw/entiteiten/uren-zonder-project.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
 | SER-323 | [henz](klanten/henz/henz.md) |
 | SER-339 | [2026-12-04-ser-339-bericht-dennie](klanten/my-sea-huntress/2026-12-04-ser-339-bericht-dennie.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-02-welcome-to-neryx-guardian](klanten/my-sea-huntress/mail/2026-12-02-welcome-to-neryx-guardian.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
@@ -137,6 +138,7 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-763 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
 | SER-783 | [herkomst](development/dzt-portal-v2/v1/modules/werk/service/herkomst.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | SER-792 | [jakub](intern/stage/jakub/jakub.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
+| SER-816 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
 | SER-819 | [jakub](intern/stage/jakub/jakub.md) |
 | SER-824 | [jakub](intern/stage/jakub/jakub.md) |
 | SER-825 | [prioriteiten](planning/prioriteiten.md) |
@@ -171,8 +173,9 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-888 | [knhs](klanten/knhs/knhs.md), [2026-12-13-neryx-al-geinstalleerd-dennie](klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md), [2026-12-16-windows-updates-cameraserver-mahir](klanten/knhs/mail/2026-12-16-windows-updates-cameraserver-mahir.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md), [mail-overzicht-2026-12-17](planning/mail-overzicht/mail-overzicht-2026-12-17.md) |
 | SER-889 | [jakub](intern/stage/jakub/jakub.md) |
 | SER-890 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-891 | [2026-12-21-larsen-warehouse-ser-891-bevindingen](intern/stage/jakub/mail/2026-12-21-larsen-warehouse-ser-891-bevindingen.md), [2026-12-22-afspraken-meeting-tickets-afronden-jona](intern/stage/jakub/mail/2026-12-22-afspraken-meeting-tickets-afronden-jona.md), [mail-overzicht-2026-12-23](planning/mail-overzicht/mail-overzicht-2026-12-23.md) |
 | SER-896 | [henz](klanten/henz/henz.md), [2026-12-21](planning/2026/december/uren/2026-12-21.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
-| SER-897 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
+| SER-897 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md), [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
 | SER-899 | [concept-antwoord-dennie-dotnet-ritme](intern/beveiliging/concept-antwoord-dennie-dotnet-ritme.md) |
 | SER-900 | [planning-week-51](planning/2026/december/planning-week-51.md) |
 | SER-901 | [concept-antwoord-dennie-dotnet-ritme](intern/beveiliging/concept-antwoord-dennie-dotnet-ritme.md), [2026-12-15-dotnet-framework-cve-2026-142748-dennie](intern/beveiliging/mail/2026-12-15-dotnet-framework-cve-2026-142748-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md), [mail-overzicht-2026-12-17](planning/mail-overzicht/mail-overzicht-2026-12-17.md) |
@@ -185,6 +188,10 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-915 | [knhs](klanten/knhs/knhs.md) |
 | SER-917 | [knhs](klanten/knhs/knhs.md) |
 | SER-919 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md) |
-| SER-920 | [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md) |
+| SER-920 | [2026-12-13-neryx-al-geinstalleerd-dennie](klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md), [mail-overzicht-2026-12-23](planning/mail-overzicht/mail-overzicht-2026-12-23.md) |
 | SER-934 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
+| SER-935 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
+| SER-936 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
+| SER-938 | [2026-12-21-stand-van-zaken-wie-doet-wat-jona](intern/overleg/mail/2026-12-21-stand-van-zaken-wie-doet-wat-jona.md) |
+| SER-939 | [2026-12-21-eigen-milestone-account-ser-939-jona](intern/opleiding/mail/2026-12-21-eigen-milestone-account-ser-939-jona.md), [mail-overzicht-2026-12-23](planning/mail-overzicht/mail-overzicht-2026-12-23.md) |
 | SER-1727 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md) |

@@ -51,3 +51,20 @@ Linear en zet echte vragen van klanten als ticket in het portaal. Doe dat
 ook voor wat er sinds 17 december binnenkwam.
 
 Graag zo snel mogelijk stap 1, zodat de proefweek kan beginnen.
+
+
+## Vervolg: Jona, 21 december 2026, 14:56 (13:56 UTC) (aan Dennie, cc Losseny; bericht `1a298e376a4f191b`)
+
+- **Wat het is:** Jona bevestigt dat hij elke werkdag de Triage in Linear naloopt, meldt dat hij er van 27 tot en met 30 december 2026 niet is en vraagt Losseny het die dagen over te nemen en te melden wanneer de mailbox gekoppeld is
+- **Gmail:** onderwerp "Re: Supportmail naar het portaal, zodat we Linear kunnen opzeggen", thread-id `1a28fb48952e6e8d`
+- **Bijlagen:** geen
+- **Vastgelegd door:** Claude, 23 december 2026, bij het ophalen van de mail op verzoek van Losseny (*"haal eerst mijn mails op"*)
+- **Weggelaten:** de handtekening van Jona en het citaat van de mail van Dennie (staat hierboven)
+
+Hoi Dennie,
+
+Ik kijk elke werkdag in de Triage en zet klantvragen als ticket in het
+portaal, ook wat er sinds 17 december binnenkwam. Van 27 t/m 30 december
+ben ik er niet. Losseny, kun jij het die dagen overnemen? Laat ook even
+weten wanneer de mailbox gekoppeld is, dan vergelijk ik de proefweek met
+Linear.
