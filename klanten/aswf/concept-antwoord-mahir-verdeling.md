@@ -9,7 +9,7 @@
 - **Besluiten van Losseny (23 december 2026):** *"1. akkoord 2. akkoord 3. akkoord 4. vrijdag is goed"*: akkoord op de verdeling; Mahirs advies
   nakijken voor het naar Dennie gaat; de keuze tussen de SDK en de route van 11 december na het lezen van rapport v0.3, in het overleg; vrijdag
   samen kijken.
-- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, als concept in Gmail (concept-id `r-1659548808998058496`, in de draad `1a2a3a9b1ece5236`), niet verstuurd
 
 ## De mail
 
