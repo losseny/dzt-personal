@@ -103,3 +103,44 @@ If you have any questions in the meantime, just let me know.
 
 With kind regards,
 Dennie
+
+## Vervolg: Edwin stuurt het antwoord van Boskalis door (23 december 2026)
+
+- **Van / aan:** Edwin Nieuwenhuyse aan Jona, Losseny en Dennie; woensdag 23 december 2026, 11:38 (10:38 UTC); message-id `1a2a27b106bd672f`
+- **Doorgestuurd:** Jeffrey de Bakker (Boskalis) aan Dennie, 22 december 2026, 11:19; Wouter de Bles aan Dennie, Jeffrey en Stephen Hood, cc Edwin,
+  22 december 2026, 15:24. Daaronder de draad vanaf 1 december 2026 (niet overgenomen; de mails van 8 en 11 december staan hierboven of zijn alleen
+  bij Dennie bekend)
+- **Vastgelegd door:** Claude, 23 december 2026, bij het opnieuw ophalen van de mail op verzoek van Losseny (*"haal eerst nog een keer mijn mails op"*)
+- **Weggelaten:** handtekeningen, disclaimers van Boskalis, de oudere draad
+
+### Edwin (letterlijk)
+
+Losseny, Jona,
+
+Ter info: Helaas is de quote nog niet goedgekeurd voor januari. Dus dit
+mogen we hopelijk later doen.
+Aan Dennie om een meeting in te plannen na de vakantie.
+
+### Wouter de Bles, 22 december 2026, 15:24 (letterlijk)
+
+Dear Dennie,
+
+Just tried to call you on this topic.
+
+Unfortunately, we cannot commit to this expenditure in January 2027.
+However, I would still like to have a face-to-face chat with the ETO,
+Jeffrey and yourself. This way, the situation can be assessed even better -
+again, thanks for the clear explanation in the quotation - and I can
+hopefully properly justify the costs involved to execute this job at a
+later stage.
+
+@Bakker, Jeffrey de, please propose another date in January for Dennie his visit. Thanks in advance!
+
+Hope you all happy holidays and see you in the new year!
+
+### Jeffrey de Bakker, 22 december 2026, 11:19 (letterlijk)
+
+Goedemorgen,
+
+4 januari staat niet in mijn agenda voor bezoek aan dit schip, dat zal
+later in januari zijn (moet dat ook nog overleggen met de kapitein)

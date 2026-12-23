@@ -92,7 +92,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 31 | **PRO-1275** HVC: kwaliteitshandboek en de stukken 10 tot en met 12 van Edwin | 6 jan 2027 | De concepten in Drive | ja |
 | 32 | **PRO-1276** HVC: informatiebeveiligingsbeleid | 6 jan 2027 | Het concept in Drive | ja |
 | 66 | **Chanel**: licentie terug naar DZT en Care Plus bestellen, met Jona ([mail](../klanten/circet/mail/2026-12-18-chanel-licentie-en-care-plus-dennie.md)) | **vóór 31 dec 2026** | Bevestiging van Chanel aan Sam (Milestone); navragen bij Barry en Sam als het stil blijft | nakijken |
-| 67 | **Boka Spearfish**: afspreken wie op 4 januari aan boord gaat; navragen bij Wouter op 22 december als er niets is ([mail](../klanten/boskalis/mail/2026-12-19-boka-spearfish-offerte-of-202633-dennie.md)) | 22 dec 2026 en 4 jan 2027 | Afspraak met Edwin en Jona | ja |
+| 67 | ~~**Boka Spearfish**: wie gaat op 4 januari aan boord~~ **vervallen**: Boskalis keurt de offerte niet goed voor januari; Jeffrey kan 4 januari niet; Dennie plant een gesprek na de vakantie (Edwin, 23 dec 2026, [mail](../klanten/boskalis/mail/2026-12-19-boka-spearfish-offerte-of-202633-dennie.md)) | | | weg |
 | 68 | **NHG**: serverkeuze en nagaan of de opslag genoeg marge geeft bij de echte bitrate ([mail](../klanten/nhg/mail/2026-12-19-archiver-nhg-dennie.md)) | Cindy deze week een bericht; besluit in januari | Offertes van de leveranciers (Edwin vraagt ze op); merk, type en bitrate van de camera's (via Jona en Cindy) | nakijken |
 | 69 | **RH Marine**: drie opties voor redundantie zonder dubbele opslag en een korte scope voor de GigE Vision-encoder, met Mahir; nog niet naar de klant | vóór 5 jan 2027 | Afspraak met Mahir | ja |
 | 70 | **MY Treehouse**: nakijken en uitzoeken welke IT-partij hun IT kan oppakken; "Losseny of Mahir" | vóór 5 jan 2027 | Afspreken met Mahir wie het doet; toegang vragen | nakijken |
@@ -198,3 +198,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **21 december 2026** (Losseny: *"haal mijn mails op"*; Claude schreef, voorstel): nr 61 tot en met 76 uit de overdracht van Dennie en zijn mails van 18 en 19 december; nr 7 naar Mahir; nr 33 klaar; nr 30, 36, 37 en 38 bijgewerkt.
 - **23 december 2026** (besluit Losseny: *"laten we het als taak opslaan in dzt personal. dan pak ik het later op"*): nr 63 uitgewerkt als taak, op later.
 - **23 december 2026** (Losseny: *"haal eerst mijn mails op"*; Claude schreef, voorstel): nr 77 tot en met 82 uit de mail van 21 tot en met 23 december ([overzicht](mail-overzicht/mail-overzicht-2026-12-23.md)).
+- **23 december 2026** (Claude, na opnieuw ophalen): nr 67 vervallen (Boskalis).
