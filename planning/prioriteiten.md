@@ -120,7 +120,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 39 | **SER-907** RustDesk: werkwijze maken en testen | | Een testsysteem | ja |
 | 40 | **UniFi**: uitnodiging DZT Router accepteren | | Niets | ja |
 | 73 | **RustDesk**: client installeren, kennisartikel met adres en publieke sleutel, onderling testen en daarna bij één klant, met Jona; hoort bij nr 39 ([mail](../intern/teamviewer/mail/2026-12-19-rustdesk-uitproberen-dennie.md)) | TeamViewer verlengt in april | Niets: adres en publieke sleutel heeft Losseny | ja |
-| 81 | **RustDesk**: Jona het adres en de publieke sleutel sturen | | Niets | ja |
+| 81 | **RustDesk**: de publieke sleutel van de server opzoeken en met het adres naar Jona sturen; daarna het kennisartikel van Jona nakijken, in de eerste week van januari samen testen, het akkoord van een klant vragen; overzetten samen met Mahir ([concept, verstuurd 23 dec 2026](../intern/teamviewer/concept-antwoord-jona-rustdesk.md)) | test eerste week jan 2027 | Weten waar de publieke sleutel staat (Losseny zoekt het uit) | ja |
 
 ### Klanten
 
@@ -204,3 +204,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (Losseny: *"verstuur maar"*): nr 77, antwoord aan Jona verstuurd; omwisselen vrijdag 25 december met Jona.
 - **23 december 2026** (besluit Losseny: *"dat fixen we gewoon zo snel mogelijk"*): nr 83, afscherming in de Neryx-koppeling.
 - **23 december 2026** (Losseny: *"stuur maar"*): nr 79, antwoord aan Jona over KNHS verstuurd.
+- **23 december 2026** (Losseny: *"akkoord"*): nr 81, antwoord aan Jona over RustDesk verstuurd, met stappenplan.

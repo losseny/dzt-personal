@@ -7,7 +7,7 @@
 - **Besluiten van Losseny (23 december 2026):** *"ik moet uitzoeken waar die sleutel"*; *"zet een er ook een kort stappen plan bij over hoe we dat
   gaan aanpakken"*; de verdeling van Claude (Losseny sleutel en nakijken, Jona installeren, kennisartikel en testen, samen de klant kiezen) niet
   tegengesproken.
-- **Stand:** versie 2, 23 december 2026, als concept in Gmail (concept-id `r-3788676514269201478`, in de draad `1a28f890a0b3746f`), niet verstuurd
+- **Stand:** versie 2, **verstuurd** op 23 december 2026 om 15:55 (Losseny: *"akkoord"*), message-id `1a2a3662988023f8`, in de draad `1a28f890a0b3746f`
 
 ## De mail
 
