@@ -47,7 +47,7 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | PRO-1420 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md), [prioriteiten](planning/prioriteiten.md) |
 | PRO-1448 | [jakub](intern/stage/jakub/jakub.md), [prioriteiten](planning/prioriteiten.md) |
 | PRO-1449 | [2026-12-11-logboek-encodertest-mahir](klanten/aswf/mail/2026-12-11-logboek-encodertest-mahir.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md), [prioriteiten](planning/prioriteiten.md) |
-| PRO-1456 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
+| PRO-1456 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md), [planning-week-51](planning/2026/december/planning-week-51.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
 | PRO-1457 | [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md), [planning-week-51](planning/2026/december/planning-week-51.md), [prioriteiten](planning/prioriteiten.md) |
 | PRO-1458 | [taken](development/neryx/taken.md), [planning-week-50](planning/2026/december/planning-week-50.md), [prioriteiten](planning/prioriteiten.md) |
 | PRO-1459 | [taken](development/neryx/taken.md), [jakub](intern/stage/jakub/jakub.md), [planning-week-50](planning/2026/december/planning-week-50.md), [prioriteiten](planning/prioriteiten.md) |
@@ -58,12 +58,64 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | PRO-1491 | [evos](klanten/evos/evos.md) |
 | PRO-1503 | [2027-01-08-strategiesessie-voorbereiding](intern/overleg/2027-01-08-strategiesessie-voorbereiding.md), [2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie](development/dzt-portal/mail/2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md) |
 | PRO-1504 | [2027-01-08-strategiesessie-voorbereiding](intern/overleg/2027-01-08-strategiesessie-voorbereiding.md), [2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie](development/dzt-portal/mail/2026-12-17-mydzt-en-portal-testen-nieuwe-machine-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md) |
-| PRO-1506 | [prioriteiten](planning/prioriteiten.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md) |
+| PRO-1506 | [taak-supportmailbox](development/dzt-portal/taak-supportmailbox.md), [prioriteiten](planning/prioriteiten.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md) |
 | PRO-1508 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
 | PRO-1510 | [prioriteiten](planning/prioriteiten.md) |
 | PRO-1511 | [prioriteiten](planning/prioriteiten.md) |
 | PRO-1512 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
 | PRO-1514 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [prioriteiten](planning/prioriteiten.md) |
+| PRO-1515 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1516 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1517 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1518 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1519 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1520 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1521 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1522 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1523 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1524 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1525 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1526 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1527 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1528 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1529 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1530 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1531 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1532 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1533 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1534 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1535 | [paxton](intern/tools/paxton/paxton.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1536 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1537 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1538 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1539 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1540 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1541 | [paxton](intern/tools/paxton/paxton.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1542 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1543 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1544 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1545 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1546 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1547 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1548 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1549 | [2026-12-18-back-up-naar-r2-inrichten](development/neryx/2026-12-18-back-up-naar-r2-inrichten.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1550 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1551 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1552 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1553 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1554 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1555 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1556 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1557 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1558 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1559 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1560 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1561 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1562 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1563 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1564 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1565 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
+| PRO-1566 | [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
 | SER-6 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | SER-72 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
 | SER-79 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
@@ -75,7 +127,7 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-165 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
 | SER-191 | [herkomst](development/dzt-portal-v2/v1/modules/werk/service/herkomst.md) |
 | SER-228 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
-| SER-281 | [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
+| SER-281 | [uren-zonder-project](development/dzt-portal-v2/roadmap/opbouw/entiteiten/uren-zonder-project.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md) |
 | SER-323 | [henz](klanten/henz/henz.md) |
 | SER-339 | [2026-12-04-ser-339-bericht-dennie](klanten/my-sea-huntress/2026-12-04-ser-339-bericht-dennie.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [2026-12-02-welcome-to-neryx-guardian](klanten/my-sea-huntress/mail/2026-12-02-welcome-to-neryx-guardian.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | SER-356 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
@@ -97,7 +149,7 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-860 | [jakub](intern/stage/jakub/jakub.md), [2026-12-11-neryx-red-office-desktop-7-cameras](development/neryx/mail/2026-12-11-neryx-red-office-desktop-7-cameras.md) |
 | SER-862 | [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
 | SER-863 | [2026-12-04-monitoringmeldingen-wie-pakt-ze-op](intern/werkwijze/mail/2026-12-04-monitoringmeldingen-wie-pakt-ze-op.md), [2026-12-11-voorstel-tickets-sluiten-jona](intern/werkwijze/mail/2026-12-11-voorstel-tickets-sluiten-jona.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md) |
-| SER-864 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [INDEX](INDEX.md), [jakub](intern/stage/jakub/jakub.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md), [planning-week-50](planning/2026/december/planning-week-50.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [planning-week-51](planning/2026/december/planning-week-51.md), [prioriteiten](planning/prioriteiten.md) |
+| SER-864 | [2026-12-03-ser-864-flapping-issues](klanten/henz/2026-12-03-ser-864-flapping-issues.md), [uren-zonder-project](development/dzt-portal-v2/roadmap/opbouw/entiteiten/uren-zonder-project.md), [2026-12-21-claude-token-ingetrokken](development/neryx/2026-12-21-claude-token-ingetrokken.md), [henz](klanten/henz/henz.md), [INDEX](INDEX.md), [jakub](intern/stage/jakub/jakub.md), [2026-12-03-henz-issues-inplannen](klanten/henz/mail/2026-12-03-henz-issues-inplannen.md), [planning-week-50](planning/2026/december/planning-week-50.md), [2026-12-21](planning/2026/december/uren/2026-12-21.md), [mail-overzicht-2026-12-04](planning/mail-overzicht/mail-overzicht-2026-12-04.md), [mail-overzicht-2026-12-21](planning/mail-overzicht/mail-overzicht-2026-12-21.md), [planning-week-51](planning/2026/december/planning-week-51.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md), [prioriteiten](planning/prioriteiten.md) |
 | SER-870 | [teamviewer](intern/teamviewer/teamviewer.md), [2026-12-16-kijkpost-weegbrug-bevindingen-mahir](klanten/hvc/mail/2026-12-16-kijkpost-weegbrug-bevindingen-mahir.md), [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md), [2026-12-07-cctv-kijkposten-dennie](klanten/hvc/mail/2026-12-07-cctv-kijkposten-dennie.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-17](planning/mail-overzicht/mail-overzicht-2026-12-17.md) |
 | SER-871 | [jakub](intern/stage/jakub/jakub.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [teamviewer](intern/teamviewer/teamviewer.md) |
 | SER-872 | [teamviewer](intern/teamviewer/teamviewer.md), [jakub](intern/stage/jakub/jakub.md), [eerste-lijst-7-december](intern/teamviewer/eerste-lijst-7-december.md), [logboek](intern/teamviewer/logboek.md), [2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017](intern/teamviewer/mail/2026-12-07-teamviewer-beveiligingsupdate-tv-2026-1017.md), [2026-12-08-teamviewer-regie-dennie-en-edwin](intern/teamviewer/mail/2026-12-08-teamviewer-regie-dennie-en-edwin.md), [planning-week-51](planning/2026/december/planning-week-51.md) |
@@ -119,6 +171,7 @@ dan de planning. De actuele stand van een ticket staat in het portaal.
 | SER-888 | [knhs](klanten/knhs/knhs.md), [2026-12-13-neryx-al-geinstalleerd-dennie](klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md), [2026-12-16-windows-updates-cameraserver-mahir](klanten/knhs/mail/2026-12-16-windows-updates-cameraserver-mahir.md), [planning-week-51](planning/2026/december/planning-week-51.md), [mail-overzicht-2026-12-15](planning/mail-overzicht/mail-overzicht-2026-12-15.md), [mail-overzicht-2026-12-17](planning/mail-overzicht/mail-overzicht-2026-12-17.md) |
 | SER-889 | [jakub](intern/stage/jakub/jakub.md) |
 | SER-890 | [jakub](intern/stage/jakub/jakub.md) |
+| SER-896 | [henz](klanten/henz/henz.md), [2026-12-21](planning/2026/december/uren/2026-12-21.md), [taken-in-portaal-2026-12-21](planning/2026/december/taken-in-portaal-2026-12-21.md) |
 | SER-897 | [2026-12-19-overdracht-21-december-tot-4-januari-dennie](intern/overleg/mail/2026-12-19-overdracht-21-december-tot-4-januari-dennie.md) |
 | SER-899 | [concept-antwoord-dennie-dotnet-ritme](intern/beveiliging/concept-antwoord-dennie-dotnet-ritme.md) |
 | SER-900 | [planning-week-51](planning/2026/december/planning-week-51.md) |

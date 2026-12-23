@@ -75,7 +75,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
 | 28 | ~~**GitHub-tokens "dzt portaal" en "dzt port"**: zelf gemaakt? Anders verwijderen~~ **klaar**: door Losseny zelf gemaakt (gezegd door Losseny, 18 dec 2026) | 18 dec 2026 | Niets | klaar |
-| 63 | **Supportmailbox** `support-inbox@` maken in Google Workspace (2FA, lid van support@) en koppelen aan het portaal; hoort bij PRO-1506 ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | "zo snel mogelijk" | Een plek voor de inloggegevens: Dennie noemt 1Password, de keuze voor de kluis is nog open | ja |
+| 63 | **Supportmailbox** `support-inbox@` maken in Google Workspace (2FA, lid van support@) en koppelen aan het portaal; hoort bij PRO-1506 ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | "zo snel mogelijk" | Beheerrechten in Google Workspace (nakijken); toegang tot 1Password (besluit Losseny, 23 dec 2026); een licentie. Uitgewerkt in [taak](../development/dzt-portal/taak-supportmailbox.md) | later (besluit Losseny, 23 dec 2026) |
 | 64 | **TeamViewer 15.84.7** op de eigen DZT-apparaten (dia Losseny in de overdracht) | week 52 | Weten welke apparaten van DZT TeamViewer hebben | ja |
 | 65 | **Alles on-prem**: voorstel met kosten op vijf vragen, met Jona ([mail](../intern/beveiliging/mail/2026-12-19-alles-on-prem-via-vpn-met-2fa-dennie.md)) | bespreken 5 jan 2027 | Hangt samen met nr 49 en 50 | ja |
 
@@ -190,3 +190,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **20 december 2026** (Losseny vroeg om een taak): nr 4b PRO-1514 toegevoegd (kluis voor token en herstelsleutel).
 - **20 december 2026** (besluit Losseny): PRO-1456 op klaar in het portaal.
 - **21 december 2026** (Losseny: *"haal mijn mails op"*; Claude schreef, voorstel): nr 61 tot en met 76 uit de overdracht van Dennie en zijn mails van 18 en 19 december; nr 7 naar Mahir; nr 33 klaar; nr 30, 36, 37 en 38 bijgewerkt.
+- **23 december 2026** (besluit Losseny: *"laten we het als taak opslaan in dzt personal. dan pak ik het later op"*): nr 63 uitgewerkt als taak, op later.
