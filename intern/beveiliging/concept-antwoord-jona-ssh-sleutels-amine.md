@@ -35,3 +35,4 @@ Losseny
 
 - **Versie 1** (23 december 2026): *"1. nee laat de sleutel voor nu bij het omwisselen haal ik het weg 2. waarom zouden we die poort dichten 3. akkoord 4. Dit is goed."* Verwerkt in versie 2: de sleutel blijft tot het omwisselen; de zin over poort 22 eruit (Losseny vroeg waarom, zie het gesprek); Headscale eerst nakijken blijft.
 - **Versie 2** (23 december 2026): *"1. akkoord 2. ik kan vrijdag wel. zeg maar dat het goed als hij het samen wilt en niet wat je op de laaste zin hebt 3. ik maak hem 4. ik snap deze niet?"* Verwerkt in versie 3: slotzin "Samen doen is goed", vrijdag, Losseny maakt de DZT-sleutel. Punt 4 uitgelegd in het gesprek. Vrijdag is 25 december (Eerste Kerstdag); nagevraagd bij Losseny.
+- **Versie 3** (23 december 2026): *"1. klopt 2. ja doe ik wel"*: vrijdag 25 december klopt; Losseny maakt de DZT-sleutel zelf. Tekst ongewijzigd.
