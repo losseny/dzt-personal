@@ -94,7 +94,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 32 | **PRO-1276** HVC: informatiebeveiligingsbeleid | 6 jan 2027 | Het concept in Drive | ja |
 | 66 | **Chanel**: licentie terug naar DZT en Care Plus bestellen, met Jona ([mail](../klanten/circet/mail/2026-12-18-chanel-licentie-en-care-plus-dennie.md)) | **vóór 31 dec 2026** | Bevestiging van Chanel aan Sam (Milestone); navragen bij Barry en Sam als het stil blijft | nakijken |
 | 67 | ~~**Boka Spearfish**: wie gaat op 4 januari aan boord~~ **vervallen**: Boskalis keurt de offerte niet goed voor januari; Jeffrey kan 4 januari niet; Dennie plant een gesprek na de vakantie (Edwin, 23 dec 2026, [mail](../klanten/boskalis/mail/2026-12-19-boka-spearfish-offerte-of-202633-dennie.md)) | | | weg |
-| 68 | **NHG**: serverkeuze en nagaan of de opslag genoeg marge geeft bij de echte bitrate ([mail](../klanten/nhg/mail/2026-12-19-archiver-nhg-dennie.md)) | Cindy deze week een bericht; besluit in januari | Offertes van de leveranciers (Edwin vraagt ze op); merk, type en bitrate van de camera's (via Jona en Cindy) | nakijken |
+| 68 | ~~**NHG**: serverkeuze en opslag~~ **verstuurd** aan Edwin op 23 dec 2026 ([concept](../klanten/nhg/concept-antwoord-edwin-serverkeuze.md)): HPE DL20 Gen11 van Dutch IT, 2 x 16 TB ruim genoeg. Open bij Edwin: RAID (VROC of controller), rails, garantie on-site, de 30 dagen bij Cindy; bij Jona: Windows 11 Pro of Windows Server | | De antwoorden van Edwin en Jona | wacht |
 | 69 | **RH Marine**: drie opties voor redundantie zonder dubbele opslag en een korte scope voor de GigE Vision-encoder, met Mahir; nog niet naar de klant | vóór 5 jan 2027 | Afspraak met Mahir | ja |
 | 70 | **MY Treehouse**: nakijken en uitzoeken welke IT-partij hun IT kan oppakken; "Losseny of Mahir" | vóór 5 jan 2027 | Afspreken met Mahir wie het doet; toegang vragen | nakijken |
 | 71 | **Booking.com**: foto van de managementserver naar Dennie; "wie er het eerst is" | vóór 5 jan 2027 | Op kantoor zijn | ja |
@@ -206,3 +206,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (Losseny: *"stuur maar"*): nr 79, antwoord aan Jona over KNHS verstuurd.
 - **23 december 2026** (Losseny: *"akkoord"*): nr 81, antwoord aan Jona over RustDesk verstuurd, met stappenplan.
 - **23 december 2026** (Losseny: *"akkoord"*): nr 82, antwoord over de afspraken met Jakub verstuurd.
+- **23 december 2026** (Losseny: *"versturen maar"*): nr 68, serverkeuze NHG verstuurd.
