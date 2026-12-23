@@ -6,7 +6,7 @@
 - **Bronnen:** het advies uit de stand-up van 23 december 2026 (dagelijks een verslag); het voorstel van Jona van 21 december 2026 (per fase een
   kort controlemoment) in [de mails over Larsen Warehouse](mail/2026-12-21-larsen-warehouse-ser-891-bevindingen.md).
 - **Besluit van Losseny (23 december 2026):** *"akkoord en dagverslag gaat naar mij. (ik ben zijn stage begeleider)"*
-- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, als concept in Gmail (concept-id `r9004301980190289463`, in de draad `1a29e5faa15d4836`), niet verstuurd
 
 ## De mail
 
