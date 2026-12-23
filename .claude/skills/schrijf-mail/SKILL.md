@@ -75,6 +75,8 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Ontvangers en cc zoals in de draad.** Bij een antwoord niemand toevoegen die niet al in de draad staat, tenzij Losseny dat zegt. Staat iemand niet
   in de cc, spreek die dan ook niet aan in de tekst. (Correctie 23 december 2026: *"als de originele mail thread dennie niet in de cc heeft dan
   hoef je het ook niet toe te voegen"*.)
+- **Een vraag aan een ander krijgt een korte reden erbij**, zodat de lezer weet waarom het ertoe doet (23 december 2026: *"moeten hier iet context en
+  uitleg waarom??"*). Die reden moet uit een bron komen; geen eigen aanname als reden (23 december 2026, over de rails: *"waar baseer je dit op??"*).
 - **Geen prijzen of bedragen in een mail die Losseny niet mag bepalen** (prijzen en offertes zijn van Dennie), tenzij ze al eerder in de draad
   stonden en ze nodig zijn. (Correctie 23 december 2026: *"als het al niet eerder in zat dan hoeft het er niet bij. en dat mag ik ook niet
   bepalen"*.)
@@ -185,3 +187,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **23 december 2026** (Losseny): schrijven als techlead (zelf onderzoek, taken verdelen); vervangt de regel "werk voor een ander als voorstel" en verzacht "geen werk vragen".
 - **23 december 2026** (correctie Losseny bij de mail aan Jona en Jakub): geen aanspreeknaam voor een zin in een opsomming.
 - **23 december 2026** (correctie Losseny bij de mail over NHG): geen bedragen die Losseny niet bepaalt.
+- **23 december 2026** (correcties Losseny bij de mail over NHG): een vraag met korte reden, en die reden uit een bron.

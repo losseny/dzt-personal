@@ -13,22 +13,22 @@
 - **Niet nagekeken** [onbekend]: of Windows 11 Pro is toegestaan voor de XProtect-editie van NHG (de pagina's van Milestone waren niet uit te
   lezen); of de garantie on-site is; RAID-controller of VROC; rails; of de huidige Archiver de 30 dagen haalt.
 - **Besluiten van Losseny (23 december 2026):** HPE DL20 Gen11 van Dutch IT; de vragen aan Joerie via Edwin; Windows via Jona; *"akkoord"*.
-- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 3, 23 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
 Hoi Edwin,
 
-De serverkeuze en de opslag liggen bij mij. Mijn keuze is de HPE DL20 Gen11 van Dutch IT Supplier. Hij is 38,2 cm diep en past dus ruim in de kast van 56 cm. Er zitten 2 × 16 TB, 32 GB geheugen, 3 jaar garantie en 3 jaar iLO bij. Met iLO kunnen we de server op afstand aan- en uitzetten en het scherm zien, ook als Windows niet meer opstart. Voor de reactietijden in Care is dat belangrijk. De offerte van EET kan ik niet goed vergelijken, omdat er niet in staat wat er in de Dell R360 zit. Volgens een vergelijkingssite is die ook rond 53,5 cm diep, en dat wordt krap in de kast. Paul van EET kan vanaf januari wel een eigen merk aanbieden, met next business day on-site, voor een lagere prijs. Als dat binnen onze planning past en dezelfde kwaliteit is, is het interessant om daarop te wachten.
+De serverkeuze en de opslag liggen bij mij. Mijn keuze is de HPE DL20 Gen11 van Dutch IT Supplier. Hij is 38,2 cm diep en past dus ruim in de kast van 56 cm. Er zitten 2 × 16 TB, 32 GB geheugen, 3 jaar garantie en 3 jaar iLO bij. Met iLO kunnen we de server op afstand aan- en uitzetten en het scherm zien, ook als Windows niet meer opstart. Voor de reactietijden in Care is dat belangrijk. De offerte van EET kan ik niet goed vergelijken, omdat er niet in staat wat er in de Dell R360 zit. Volgens een vergelijkingssite is die ook rond 53,5 cm diep, en dat wordt krap in de kast. Paul van EET kan vanaf januari wel een eigen merk aanbieden, met next business day on-site, naar verwachting voor een lagere prijs. Als dat binnen onze planning past en dezelfde kwaliteit is, is het interessant om daarop te wachten.
 
 De opslag is ruim genoeg. Met 2 × 16 TB in RAID 1 houden we 16 TB over. Daarmee kunnen 9 camera's 30 dagen continu opnemen tot gemiddeld 5,5 Mbit/s per camera. Dennie rekende met 2,5 Mbit/s; dan is de opslag nog niet voor de helft vol. De huidige Archiver houdt met 5,4 TB 30 dagen vast. Als dat klopt, zitten hun camera's nu onder de 2 Mbit/s.
 
 Wil jij Joerie nog drie dingen vragen?
-- Hoe komen de twee schijven van 16 TB in RAID 1: met de software-RAID op het moederbord (Intel VROC) of met een aparte RAID-controller?
-- Zitten de rails erbij?
-- Is de garantie van 3 jaar on-site?
+- Hoe komen de twee schijven van 16 TB in RAID 1: met de software-RAID op het moederbord (Intel VROC) of met een aparte RAID-controller? In de offerte staat geen controller voor deze schijven, en we willen weten hoe de opnames gespiegeld worden als er een schijf uitvalt.
+- Zitten de rails erbij? Dennie vroeg om een server met rails.
+- Is de garantie van 3 jaar on-site? Dat vroeg Dennie ook. Anders moeten we een kapot onderdeel zelf opsturen of ophalen.
 
-En wil je Cindy vragen of de huidige Archiver de 30 dagen echt haalt?
+En wil je Cindy vragen of de huidige Archiver de 30 dagen echt haalt? Dan weten we zeker dat 16 TB ruim genoeg is.
 
 Jona, wil jij bij de editie van XProtect voor NHG nagaan of die op Windows 11 Pro mag? Zo niet, dan moet er Windows Server op. Joerie noemde daarvoor minimaal een licentie voor 16 cores.
 
@@ -38,3 +38,4 @@ Losseny
 ## Opmerkingen van Losseny
 
 - **Versie 1** (23 december 2026): *"1. akkoord 2. hoe bedoel je?? 3. als het al niet eerder in zat dan hoeft het er niet bij. en dat mag ik ook niet bepalen 4. is het nodig?? 5. je kan het zetten dat het interessant kan zijn om hier op te wachten als het binnen onze deadline past, als het hetzelfde kwaliteit is voor minder waarom niet."* Verwerkt in versie 2: geen bedrag (de prijs bepaalt Dennie), de zin over EET erbij, geen termijn. Punt 2 uitgelegd in het gesprek.
+- **Versie 2** (23 december 2026): *"moeten hier iet context en uitleg waarom??"* bij de vragen aan Joerie en Cindy; daarna *"1. als het klopt dan oke 2. als het klopt dan oke 3. en zonder rails kunnen we hem niet goed in de kast hangen. waar baseer je dit op??"*. Verwerkt in versie 3: per vraag een korte reden; "naar verwachting"; de reden bij de rails weg (aanname van Claude zonder bron).
