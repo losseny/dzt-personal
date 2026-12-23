@@ -3,7 +3,7 @@
 - **Wat het is:** antwoord van Losseny op vraag 3 tot en met 8 van het cyberteam van Evos over offerte OF-202626 (DZT Care met Neryx)
 - **Aan / cc:** Mahir; cc Jona, zoals in de draad van Mahir (Losseny, 23 december 2026: *"als de originele mail thread dennie niet in de cc heeft dan hoef je het ook niet toe te voegen"*)
 - **Reageert op:** [de mail van Mahir van 23 december 2026, 10:02](mail/2026-12-22-vragen-cyberteam-offerte-of-202626.md), thread-id `1a2a2235c36d7d07`, message-id `1a2a2235c36d7d07`
-- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, als concept in Gmail (concept-id `r-3710779906072861147`, in de draad `1a2a2235c36d7d07`), niet verstuurd
 - **Besluiten van Losseny (23 december 2026):** *"akkoord"* op de voorstellen van Claude: vraag 3 een kleinste rol samen testen; vraag 4 de feiten
   plus wat er in januari verbetert, de zwakke plekken alleen voor Mahir; vraag 5 de AI-analyse staat uit en kan voor Evos uit blijven, de
   verwerkersovereenkomst is een besluit van Dennie; vraag 6 het formulier via Mahir opvragen; vraag 8 naar Dennie; één mail aan Mahir.
