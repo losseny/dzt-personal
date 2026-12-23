@@ -47,7 +47,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | 62 | **Fleet**: draait Neryx bij IJzer & Schroot Putten, KNHS Ermelo en de Sea Huntress? (overdracht, punt 5) | vóór de kerst | Toegang tot Fleet | ja |
 | 78 | **Evos**: vraag 3 tot en met 6 van het cyberteam over Neryx beantwoorden met Mahir (hosting, back-up, AI-model, risk assessment, minimale rechten) ([mail](../klanten/evos/mail/2026-12-22-vragen-cyberteam-offerte-of-202626.md)) | **23 of 24 dec 2026**; offerte geldig tot 27 dec | Het formulier Cloud Risk Assessment (via Tom Dearie); de echte stand van de AI-analyse (token ingetrokken) | bezig: antwoord aan Mahir verstuurd op 23 dec 2026 ([concept](../klanten/evos/concept-antwoord-mahir-vragen-cyberteam.md)); open: kleinste Milestone-rol testen met Mahir, de Cloud Risk Assessment invullen als het formulier er is, nakijken of vragen via Neryx vooraf worden vervangen |
 | 83 | **Neryx-koppeling (MCP) afschermen**: de uitvoer van `run_powershell` gaat onafgeschermd naar Claude (testrapport Jona, 23 dec 2026; `server/routers/remote_mcp.py` heeft geen afscherming). Afscherming inbouwen, of minstens wachtwoorden eruit filteren; daarna herhaalt Jona zijn tests. Tot die tijd: geen wachtwoorden opvragen via de koppeling ([concept](../klanten/evos/concept-aanvulling-mahir-koppeling-zonder-afscherming.md)) | "zo snel mogelijk" (Losseny, 23 dec 2026) | Stap 3 van Jona (lezen uit een testbestand) | ja |
-| 79 | **KNHS**: Jona antwoorden of het kennisartikel over de installatie van Neryx klopt; Jona en Mahir nemen SER-920 over ([mail](../klanten/knhs/mail/2026-12-13-neryx-al-geinstalleerd-dennie.md)) | | Niets | ja |
+| 79 | ~~**KNHS**: Jona antwoorden over het kennisartikel~~ **beantwoord** op 23 dec 2026 ([concept](../klanten/knhs/concept-antwoord-jona-installatie-neryx.md)). SER-920 gaat naar Jona en Mahir; zij testen eerst op een NUC op kantoor en sturen het verslag als Markdown of pdf. Losseny: de vingerafdruk van het certificaat vergelijken als Jona hem stuurt; het verslag controleren | | Het verslag van Jona en Mahir | wacht |
 
 ### Ontwikkeling
 
@@ -203,3 +203,4 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 - **23 december 2026** (Losseny: *"verstuurd maar"*): nr 78, antwoord aan Mahir over Evos verstuurd.
 - **23 december 2026** (Losseny: *"verstuur maar"*): nr 77, antwoord aan Jona verstuurd; omwisselen vrijdag 25 december met Jona.
 - **23 december 2026** (besluit Losseny: *"dat fixen we gewoon zo snel mogelijk"*): nr 83, afscherming in de Neryx-koppeling.
+- **23 december 2026** (Losseny: *"stuur maar"*): nr 79, antwoord aan Jona over KNHS verstuurd.

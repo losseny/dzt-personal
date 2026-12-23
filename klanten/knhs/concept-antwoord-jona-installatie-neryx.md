@@ -9,7 +9,7 @@
 - **Verbetering van Claude (23 december 2026):** eerder zei Claude dat het script zonder DZT-sleutel stopt. Dat klopt niet; alleen met `-EnableSsh`.
 - **Besluit van Losseny (23 december 2026):** *"akkoord"* op het voorstel. Rol, aanwezigheid en het overzetten van het ticket staan als vraag in
   de lijst onder het concept.
-- **Stand:** versie 3, 23 december 2026, als concept in Gmail (concept-id `r2147980327473940154`, in de draad `1a26ebfd5ede5abf`), niet verstuurd
+- **Stand:** versie 3, **verstuurd** op 23 december 2026 om 15:32 (Losseny: *"stuur maar"*), message-id `1a2a351545dbc5e6`, in de draad `1a26ebfd5ede5abf`
 
 ## De mail
 
