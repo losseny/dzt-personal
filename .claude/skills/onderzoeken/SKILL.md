@@ -20,6 +20,7 @@ Geen rechte lijn: een antwoord van Losseny in stap 5 stuurt je vaak terug naar s
 
 ### 1. Verzamel wat er al is
 
+- Lees eerst [lessen.md](lessen.md) en zeg welke les voor dit onderzoek telt.
 - De vraag letterlijk: de hele mailthread met de bijlagen, het rapport of voorstel van een collega, het ticket.
 - Eerder onderzoek in dzt-personal (`INDEX.md`). Vul dat aan, begin niet opnieuw.
 - Splits de vraag in **genummerde punten**: elke eis, bewering en vraag van degene die het voorlegt. Die nummers blijven de hele tijd gelijk.
@@ -84,6 +85,26 @@ Vraagt Losseny *"wat vind jij?"*, geef dan een duidelijk voorstel met de reden. 
 Pas schrijven als de punten besproken zijn, met skill `schrijf-mail`. Loop vóór het versturen de punten van stap 1 na: is elke vraag van de ander beantwoord, of staat er
 eerlijk dat het nog open is? Noem ook de minpunten van de optie die Losseny het liefst wil. Versturen alleen na een uitdrukkelijk akkoord.
 
+### 8. Terugkijken: wat kan er beter
+
+Bij **elk** onderzoek, ook als het klein was of nog op een antwoord wacht. Losseny, 23 december 2026: *"bij elke onderzoek kijk wat er beter kan zodat de
+onderzoeken steeds concreter en duidelijker en sterker worden"*.
+
+Loop deze vragen na, met een voorbeeld uit het onderzoek zelf:
+
+- **Concreter:** welk punt bleef vaag of `[onbekend]`? Had een andere vraag, bron of kleine proef dat opgelost?
+- **Duidelijker:** waar vroeg Losseny om uitleg of raakte de draad kwijt? Wat had er eerst uitgelegd moeten worden?
+- **Sterker:** welke bewering bleek fout, te stellig of zwak onderbouwd? Welke optie of vraag kwam te laat?
+- **Vorige lessen:** hielpen ze deze keer? Zo niet, pas ze aan.
+
+Leg Losseny kort voor wat goed ging en wat beter kan, hooguit drie punten, met per punt de regel die je wilt veranderen. Vraag wat Losseny zelf miste. Na akkoord:
+
+- de les in `lessen.md`, met datum, onderzoek en wat er gebeurde;
+- de regel **in de stap waar hij hoort**. Scherp een bestaande regel liever aan dan er een bij te zetten, zodat de skill kort blijft.
+
+Een correctie van Losseny tijdens het onderzoek verwerk je meteen en niet pas aan het eind. Ging er niets mis, schrijf dat dan ook op en verzin geen les. Komt er later een
+antwoord of een uitslag van een proef, kijk dan of het onderzoek klopte en vul de les aan.
+
 ## Vastleggen
 
 Tijdens het onderzoek, na elke ronde en niet pas aan het eind. In `intern/<onderwerp>/` of `development/<project>/`: `onderzoek-<onderwerp>.md`, met de bijlagen in
@@ -106,5 +127,6 @@ Wordt het te lang of gaat het over een ander onderwerp, splits het dan (`CLAUDE.
 
 ## Logboek
 
+- **23 december 2026** (Losseny vroeg; Claude schreef): stap 8 en `lessen.md`.
 - **23 december 2026** (Losseny vroeg; Claude schreef): eerste versie, uit de chats van 12 december (Bitwarden, OpenBao, Passbolt) en 17 december 2026 (1Password, My DZT,
   Keeper). Vroeg breed zoeken (stap 3) en het afvinken per punt (stap 5) zijn voorstellen van Claude, uit wat toen misging. Nog niet gebruikt bij een nieuw onderzoek.
