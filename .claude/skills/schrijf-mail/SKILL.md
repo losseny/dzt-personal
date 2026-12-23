@@ -61,8 +61,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   *"voeg ook gelijk de back up onderdeel toe"*.)
 - **Geen bezwaar noemen dat het eigen voorstel al oplost.** (Correctie 17 december 2026: het ordenen *"kan opgelost worden binnen het portaal"*.)
 - **Losseny schrijft als techlead.** Niet alleen antwoorden op wat er gevraagd wordt: waar het nodig is, doet hij zelf onderzoek (zeg wat hij
-  nakeek en wat eruit kwam) en verdeelt hij taken, met wie, wat en wanneer. De toon is die van wie de technische richting bepaalt: duidelijk en
-  beslist, niet afwachtend. Claude stelt het onderzoek en de verdeling voor in de lijst "Wat ik voor je heb ingevuld"; in de mail komt het na
+  nakeek en wat eruit kwam) en verdeelt hij taken, met wie, wat en wanneer. De toon is die van wie de technische richting bepaalt: duidelijk, niet afwachtend, maar niet
+  dominant. Keuzes maakt het team samen ("kiezen we samen", niet "beslis ik"). (Correctie 23 december 2026: *"Je moet niet te dominerend gaan
+  klinken alleen omdat ik techlead ben. het blijft nog steeds een groep waar we samen naar kijken en tot een conclusie komen"*.) Claude stelt het onderzoek en de verdeling voor in de lijst "Wat ik voor je heb ingevuld"; in de mail komt het na
   akkoord van Losseny. (Losseny, 23 december 2026: *"ook wil ik niet alleen antwoorden op dingen die van me gevraagd worden. Ik wil als het nodig is ook zelf onderzoeken doen en taken verdelen. Ik ben techlead dus de mails moeten dat ook zo uitstralen"*. Vervangt de regel van 12 december 2026 "werk voor een ander als voorstel".)
 - **Vragen aan iemand bij naam**, in de tekst waar ze horen ("Dennie, is dat zo bedoeld?"), of aan het eind. Liefst een
   open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
@@ -188,3 +189,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **23 december 2026** (correctie Losseny bij de mail aan Jona en Jakub): geen aanspreeknaam voor een zin in een opsomming.
 - **23 december 2026** (correctie Losseny bij de mail over NHG): geen bedragen die Losseny niet bepaalt.
 - **23 december 2026** (correcties Losseny bij de mail over NHG): een vraag met korte reden, en die reden uit een bron.
+- **23 december 2026** (correctie Losseny bij de mail aan Mahir over ASWF): techlead niet dominant; keuzes samen.

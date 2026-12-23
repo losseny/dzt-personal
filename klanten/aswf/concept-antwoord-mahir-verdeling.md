@@ -9,7 +9,7 @@
 - **Besluiten van Losseny (23 december 2026):** *"1. akkoord 2. akkoord 3. akkoord 4. vrijdag is goed"*: akkoord op de verdeling; Mahirs advies
   nakijken voor het naar Dennie gaat; de keuze tussen de SDK en de route van 11 december na het lezen van rapport v0.3, in het overleg; vrijdag
   samen kijken.
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
@@ -17,11 +17,11 @@ Hoi Mahir,
 
 De verdeling is goed: jij de redundantie, Jona en ik de scope voor de encoder. Stuur mij je advies voordat het naar Dennie gaat, dan kijk ik het na.
 
-Of we van de SDK uitgaan of van de route van 11 december, beslis ik als ik rapport v0.3 heb gelezen. Dat bespreken we vrijdag samen; vrijdag komt mij goed uit.
+Of we van de SDK uitgaan of van de route van 11 december, kiezen we samen als ik rapport v0.3 heb gelezen. Dat bespreken we vrijdag 25 december; die dag komt mij goed uit.
 
 Groet,
 Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Versie 1** (23 december 2026): *"1. oke 2. hoeft niet 3. kiezen we samen. Je moet niet te dominerend gaan klinken alleen omdat ik techlead ben. het blijft nog steeds een groep waar we samen naar kijken en tot een conclusie komen 4. akoord"*. Verwerkt in versie 2: "vrijdag 25 december", "kiezen we samen".
