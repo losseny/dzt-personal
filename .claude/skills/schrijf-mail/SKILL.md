@@ -65,6 +65,10 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
   *"'jona zou maandag kunnen beginnen..'"*.)
 - **Vragen aan iemand bij naam**, in de tekst waar ze horen ("Dennie, is dat zo bedoeld?"), of aan het eind. Liefst een
   open slot: "Wat vind jij?", "Laat maar weten wat het beste past".
+- **Vraag na elk concept om aanscherping.** Zet onder de tekst een genummerde lijst "Wat ik voor je heb ingevuld": elke keuze, aanname of
+  belofte die niet letterlijk van Losseny komt, en elke zin die concreter kan. Zo wordt de mail scherper, concreter en meer van hem. (Losseny,
+  23 december 2026: *"Voortaan altijd dit soort feedback vragen doe om de mail meer aan te scherpen en concreter te maken en meer mij eigen te
+  maken."*)
 - **Ontvangers en cc zoals in de draad.** Bij een antwoord niemand toevoegen die niet al in de draad staat, tenzij Losseny dat zegt. Staat iemand niet
   in de cc, spreek die dan ook niet aan in de tekst. (Correctie 23 december 2026: *"als de originele mail thread dennie niet in de cc heeft dan
   hoef je het ook niet toe te voegen"*.)
@@ -136,7 +140,8 @@ Deze dingen maken een mail "AI-erig" en horen er niet in:
 3. Concept schrijven in een bestand in dzt-personal (bij de klant of in `intern/<onderwerp>/`), met bovenaan de kop: wat het is, aan
    wie, waarop het reageert (thread-id), stand (versie, niet verstuurd) en de opmerkingen van Losseny per versie,
    letterlijk.
-4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`).
+4. De mailtekst laten zien in het antwoord, als gewone tekst (niet als citaat met `>`), met daaronder de lijst "Wat ik voor je heb ingevuld" (zie
+   "Toon en vorm").
 5. Staan er meerdere concepten klaar, loop ze dan samen na vóór het versturen: kloppen de feiten nog (nieuwe mail?),
    spreken ze elkaar tegen? Zijn de oudere concepten volgens de huidige regels van deze skill geschreven? Een concept
    bijwerken in Gmail met `update_draft` (zelfde concept-id, zelfde thread; het citaat van de vorige mail valt dan weg).
@@ -170,3 +175,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **17 december 2026** (feedback Losseny bij het bericht over 1Password en het portaal; *"Verwerk alleen de essenties"*): oplossingen uitleggen, gevolgen in de praktijk, alles voor de keuze in een mail, geen bezwaar dat al is opgelost, eerst bespreken en dan schrijven.
 - **21 december 2026** (correctie Losseny bij de mail over de RAM-drempel van Henz): geen vraag aan de lezers over iets wat Losseny al weet; bij twijfel hem eerst vragen.
 - **23 december 2026** (correcties Losseny bij het antwoord aan Mahir over Evos): ontvangers zoals in de draad; geen termijn beloven die Losseny niet noemde.
+- **23 december 2026** (Losseny): na elk concept de lijst "Wat ik voor je heb ingevuld" om de mail aan te scherpen.

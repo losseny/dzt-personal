@@ -30,7 +30,9 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
    de mail"*) wordt een taak in dzt-personal, niet een zin in de mail. Een taak voor later: in `planning/prioriteiten.md` (skill `prioriteiten`), met
    wat er eerst nodig is.
 5. **Concept schrijven** met skill `schrijf-mail`, pas als de punten besproken zijn. Als bestand in dzt-personal naast de vastgelegde mail, met de kop
-   (versie, aan wie, thread-id, de opmerkingen van Losseny per versie letterlijk). Laat de tekst zien als gewone tekst.
+   (versie, aan wie, thread-id, de opmerkingen van Losseny per versie letterlijk). Laat de tekst zien als gewone tekst, met daaronder altijd een
+   genummerde lijst "Wat ik voor je heb ingevuld": keuzes, aannames, beloftes en zinnen die concreter kunnen (Losseny, 23 december 2026:
+   *"Voortaan altijd dit soort feedback vragen doe om de mail meer aan te scherpen en concreter te maken en meer mij eigen te maken"*).
 6. **Verbeteren.** Elke opmerking over toon of opbouw komt als regel in `schrijf-mail`, met datum en de woorden van Losseny. Nieuwe versie, opnieuw
    laten zien.
 7. **In Gmail zetten** als concept (`create_draft`, met `replyToMessageId` bij een antwoord) na akkoord op de tekst. **Versturen alleen na een
