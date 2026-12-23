@@ -5,7 +5,7 @@
 - **Reageert op:** [de mail van Dennie van 19 december 2026](mail/2026-12-19-mobile-client-via-vpn-of-proxy-dennie.md), thread-id `1a28f899d29054d0`
 - **Besluit van Losseny (23 december 2026):** *"ik denk dat we hier wat dieper onderzoek hiervoor moeten doen. dus ik denk dat het wel handig is om een
   antwoord te versturen zodat hij weet dat ik het heb gezien"*
-- **Stand:** versie 6, 23 december 2026, concept in Gmail bijgewerkt (concept-id `r5009760660351630495`, in de draad `1a28f899d29054d0`), niet verstuurd
+- **Stand:** versie 6, **verstuurd** op 23 december 2026 om 23:11 (Losseny: *"prachtig"*, *"verturen"*), message-id `1a2a4f54ae72f2a9`, in de draad `1a28f899d29054d0`
 
 ## De mail
 
