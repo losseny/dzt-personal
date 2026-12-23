@@ -80,7 +80,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 |---|---|---|---|---|
 | 28 | ~~**GitHub-tokens "dzt portaal" en "dzt port"**: zelf gemaakt? Anders verwijderen~~ **klaar**: door Losseny zelf gemaakt (gezegd door Losseny, 18 dec 2026) | 18 dec 2026 | Niets | klaar |
 | 63 | **Supportmailbox** `support-inbox@` maken in Google Workspace (2FA, lid van support@) en koppelen aan het portaal; hoort bij PRO-1506 ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | "zo snel mogelijk" | Beheerrechten in Google Workspace (nakijken); toegang tot 1Password (besluit Losseny, 23 dec 2026); een licentie. Uitgewerkt in [taak](../development/dzt-portal/taak-supportmailbox.md) | later (besluit Losseny, 23 dec 2026) |
-| 80 | **Linear Triage** overnemen van Jona: klantvragen als ticket in het portaal ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | 27 tot en met 30 dec 2026 | Toegang tot Linear | ja |
+| 80 | **Linear Triage** overnemen van Jona: klantvragen als ticket in het portaal ([mail](../development/dzt-portal/mail/2026-12-19-supportmail-naar-portaal-linear-opzeggen-dennie.md)) | 27 tot en met 30 dec 2026 | Toegang tot Linear [onbekend] | ja; toegezegd aan Jona (concept 23 dec 2026) |
 | 64 | **TeamViewer 15.84.7** op de eigen DZT-apparaten (dia Losseny in de overdracht) | week 52 | Weten welke apparaten van DZT TeamViewer hebben | ja |
 | 65 | **Alles on-prem**: voorstel met kosten op vijf vragen, met Jona ([mail](../intern/beveiliging/mail/2026-12-19-alles-on-prem-via-vpn-met-2fa-dennie.md)) | bespreken 5 jan 2027 | Hangt samen met nr 49 en 50 | ja |
 
