@@ -150,7 +150,7 @@ Bronnen: portaal (`mijn_werk`, `project_taken`, `werk_lezen`), de code van Neryx
 | Nr | Taak | Wanneer | Eerst nodig | Start |
 |---|---|---|---|---|
 | 52 | **Keeper**: prijs van Secrets Manager opvragen | | Antwoord van Dennie op de mail van 17 december | nee |
-| 75 | **Mobile Client bij klanten**: technische keuze VPN of proxy met MFA, ook of het met Neryx kan; met Mahir Roy Elfering (Previder) bellen over Henz; nog niet met Hans ([mail](../intern/beveiliging/mail/2026-12-19-mobile-client-via-vpn-of-proxy-dennie.md)) | | Afspraak met Mahir; het overzicht per klant maken Mahir en Jona | ja |
+| 75 | **Mobile Client bij klanten**: eerst dieper onderzoek naar de technische keuze (VPN of proxy met MFA; werkt de app van Milestone ermee; wat merkt de gebruiker; kan het via Neryx en Headscale; certificaat), daarna met Mahir Roy Elfering (Previder) bellen over Henz; nog niet met Hans ([mail](../intern/beveiliging/mail/2026-12-19-mobile-client-via-vpn-of-proxy-dennie.md), [antwoord](../intern/beveiliging/concept-antwoord-dennie-mobile-client.md)) | voor 5 jan 2027 (overzicht Jona) | Het overzicht per klant van Mahir en Jona helpt | ja |
 
 ### Organisatie
 
