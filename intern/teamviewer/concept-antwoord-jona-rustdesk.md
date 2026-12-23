@@ -7,7 +7,7 @@
 - **Besluiten van Losseny (23 december 2026):** *"ik moet uitzoeken waar die sleutel"*; *"zet een er ook een kort stappen plan bij over hoe we dat
   gaan aanpakken"*; de verdeling van Claude (Losseny sleutel en nakijken, Jona installeren, kennisartikel en testen, samen de klant kiezen) niet
   tegengesproken.
-- **Stand:** versie 1, 23 december 2026, niet verstuurd, niet in Gmail
+- **Stand:** versie 2, 23 december 2026, niet verstuurd, niet in Gmail
 
 ## De mail
 
@@ -18,13 +18,13 @@ Samen testen is goed. Waar de publieke sleutel van de server staat, zoek ik nog 
 Zo pakken we het aan:
 1. Ik zoek de publieke sleutel op en stuur je die met het adres.
 2. Jij installeert de RustDesk-client op je laptop en stelt hem in op onze server. Schrijf tijdens het installeren meteen het kennisartikel: installeren, instellen en verbinden. Ik kijk het na voordat het in de kennisbank gaat.
-3. We testen samen van buiten kantoor, thuis of via 4G, naar een laptop op kantoor: verbinden, bestanden overzetten, meerdere schermen en of het snel genoeg is.
-4. We kiezen samen één klant waar we nu TeamViewer gebruiken en testen daar, alleen met hun akkoord.
-5. Jij schrijft op wat werkt en wat niet, en vult het kennisartikel aan. Werkt het goed, dan zetten we de klanten een voor een over.
+3. In de eerste week van januari testen we samen van buiten kantoor, thuis of via 4G, naar een laptop op kantoor: verbinden, bestanden overzetten, meerdere schermen en of het snel genoeg is.
+4. We kiezen samen één klant waar we nu TeamViewer gebruiken en testen daar. Ik vraag de klant om akkoord.
+5. Jij schrijft op wat werkt en wat niet, en vult het kennisartikel aan. Werkt het goed, dan zetten we de klanten een voor een over, samen met Mahir.
 
 Groet,
 Losseny
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Versie 1** (23 december 2026): *"1. akkoord 2. akkoord 3. ik vraag de akkoord aan 4. c moest toch bij die vorige mail? 5. Bij het overzetten betrekken we mahir ook bij, want hij is it man"*. Verwerkt in versie 2: eerste week van januari, Losseny vraagt het akkoord, Mahir bij het overzetten. Lijn c komt in het antwoord op de handleiding van Jona.
