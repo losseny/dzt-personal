@@ -84,6 +84,9 @@ Bepaal dit vóór het schrijven; vraag het als het niet duidelijk is:
 - **Geen oplossingen noemen voordat het onderzoek er is.** Gaat Losseny iets uitzoeken, noem dan niet al de mogelijke oplossingen, ook niet als de
   ander ze als voorbeeld gaf; dan leg je je vooraf vast. (Correctie 23 december 2026: *"je geeft al voorstellen en dat is juist niet de bedoeling met
   die 2 oplossingen"*.) Zie ook het geheugen: een knelpunt nooit vooraf vastzetten op één oplossing.
+- **Bij stukken van een ander: bevindingen met een vraag, geen opdracht om aan te passen.** Vertel wat je vond en vraag of het klopt; de ander
+  kent misschien de reden. (Correctie 23 december 2026, stukken van Edwin: *"nee niet aan passen maar vertellen over de bevindingen en vragen of het
+  klopt"*.)
 - **Niet meer toezeggen dan er gevraagd is.** Beloof geen werk dat de ander niet vroeg (zoals uitrollen als alleen nalopen gevraagd is); stel het
   hooguit als open vraag. (Correctie 23 december 2026: *"maar vraagt hij dat ik het moet uitrollen??"*.)
 - **Geen termijn beloven die Losseny niet noemde.** Schrijf "dat ga ik nog oplossen" in plaats van een maand. (Correctie 23 december 2026:
@@ -198,3 +201,4 @@ wat erbij hoort, wat nog uitgezocht moet worden, open vraag.
 - **23 december 2026** (correctie Losseny bij de mail over Notion): niet meer toezeggen dan er gevraagd is.
 - **23 december 2026** (correctie Losseny: *"ik heb je mail gezien hoeft niet, hebben in geen andere mail gebruikt"*): voorbeeld toegevoegd bij "Geen inleidende zin".
 - **23 december 2026** (correctie Losseny bij de mail over de Mobile Client): geen oplossingen noemen voordat het onderzoek er is.
+- **23 december 2026** (correctie Losseny bij de stukken van Edwin): bevindingen met een vraag, geen opdracht.

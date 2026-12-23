@@ -20,7 +20,8 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
 1. **Vertel wat er in de mail staat**, voordat je iets vraagt: van wie, aan wie, wanneer, waarom de mail er is, de inhoud per onderdeel en wat er
    precies gevraagd wordt, met de termijn. Ga er niet van uit dat Losseny de mail gelezen heeft. Losseny, 17 december 2026: *"Als we mails bespreken
    wil ik ook weten wat de mail inhoud en niet alleen wat mijn antwooden zijn"*. Hoort de mail bij een draad, vertel kort wat er eerder gezegd is.
-2. **Zoek de feiten op** voordat je opties geeft: de code (bij eigen software), het portaal (`werk_lezen`, `mijn_werk`), eerdere mails en de dossiers
+2. **Zoek de feiten op** voordat je opties geeft, grondig: lees de hele bron (niet alleen een regel of een bestandsnaam) en de huidige stand (Losseny,
+   23 december 2026: *"wel echt goed onderzoeken voordat je met dingen komt. dat is echt belangrijk"*). Bronnen: de code (bij eigen software), het portaal (`werk_lezen`, `mijn_werk`), eerdere mails en de dossiers
    in dzt-personal. Zeg wat je nakeek en wat je vond, met [gecontroleerd] of [onbekend]. Geen schattingen. Een oplossing uit een eerdere versie is
    geen bewijs dat het werkt.
 3. **Kijk verder dan de vraag.** Losseny is techlead: stel ook voor wat hij zelf moet onderzoeken en welke taken hij verdeelt (wie, wat, wanneer),
@@ -56,3 +57,4 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
 
 - **23 december 2026** (Losseny vroeg; Claude schreef): eerste versie.
 - **23 december 2026** (Losseny): stap 3 (verder kijken dan de vraag, als techlead) en stap 8 (vlak voor het versturen de mail opnieuw ophalen).
+- **23 december 2026** (Losseny): stap 2 aangescherpt: grondig onderzoeken voordat je met iets komt.
