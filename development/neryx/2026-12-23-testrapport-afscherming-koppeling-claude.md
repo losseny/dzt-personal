@@ -1,5 +1,5 @@
 > **Wat het is:** testrapport van 23 december 2026, letterlijk overgenomen; alleen dit blok is toegevoegd
-> **Wie schreef het:** `[onbekend]`; volgens het rapport voerde Claude de tests uit via het Neryx-account van Jona
+> **Wie schreef het:** Jona, volgens nr 83 in [de prioriteiten](../../planning/prioriteiten.md); Claude voerde de tests uit via het Neryx-account van Jona
 > **Waar het vandaan komt:** stond sinds 23 december 2026 los in de hoofdmap; op 24 december 2026 hierheen verplaatst na akkoord van Losseny (*"doe maar"*)
 > **Hoort bij:** de [handleiding van Jona](mail/2026-12-23-mini-handleiding-neryx-vanuit-claude-jona.md) en het [concept-antwoord daarop](concept-antwoord-jona-handleiding-koppeling.md)
 > **Geheimen:** de wachtwoorden in dit rapport zijn verzonnen voor de test
