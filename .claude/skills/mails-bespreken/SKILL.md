@@ -44,7 +44,8 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
    **In Gmail zetten** als concept (`create_draft`, met `replyToMessageId` bij een antwoord) na akkoord op de tekst. **Versturen alleen na een
    uitdrukkelijk "ja verstuur"** of gelijke woorden van Losseny voor deze mail. Akkoord op een vorige mail geldt niet voor de volgende.
 9. **Vastleggen:** het verstuurde antwoord in hetzelfde bestand als de mail of in het concept-bestand (stand: verstuurd, tijd), de taken die eruit
-   komen, en de uitkomst in het mailoverzicht. Daarna de controles uit `CLAUDE.md` en een commit.
+   komen, en de uitkomst in het mailoverzicht. In Gmail: label **Vastgelegd** op de draad en, als er niets meer openstaat, op gelezen
+   (zie `mails-ophalen` stap 7). Daarna de controles uit `CLAUDE.md` en een commit.
 10. **Door naar de volgende mail.** Noem welke het is en waarom die nu komt.
 
 ## Regels
@@ -58,3 +59,4 @@ Eén mail per keer. Volgorde: het dringendste eerst (termijn, iemand wacht), of 
 - **23 december 2026** (Losseny vroeg; Claude schreef): eerste versie.
 - **23 december 2026** (Losseny): stap 3 (verder kijken dan de vraag, als techlead) en stap 8 (vlak voor het versturen de mail opnieuw ophalen).
 - **23 december 2026** (Losseny): stap 2 aangescherpt: grondig onderzoeken voordat je met iets komt.
+- **24 december 2026** (besluit Losseny: *"met label vastgelegd"*): stap 9, label Vastgelegd en op gelezen zetten in Gmail.

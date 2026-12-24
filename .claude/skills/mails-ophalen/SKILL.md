@@ -39,7 +39,13 @@ als taak worden opgeslagen voor later"*.
 6. **Overzicht:** `planning/mail-overzicht/mail-overzicht-JJJJ-MM-DD.md`, met tot welk moment is opgehaald, "Gevraagd aan Losseny",
    "Ter informatie", "Tegenstrijdig of onduidelijk" en een logboek. Voorbeeld:
    `planning/mail-overzicht/mail-overzicht-2026-12-15.md`.
-7. **Controleren en committen** (`CLAUDE.md` §9 en §10).
+7. **Label in Gmail** (besluit Losseny, 24 december 2026: *"met label vastgelegd"*). Staat een draad letterlijk in dzt-personal, zet dan het
+   label **Vastgelegd** erop (`label_thread`, het label heet "Vastgelegd"; label-id op 24 december 2026: `Label_1`). Is de mail ook
+   afgehandeld (beantwoord, of geen actie), zet hem dan op gelezen (`unlabel_thread` met `UNREAD`). Staat er nog iets open (een vraag,
+   een termijn, een bijlage die niet is gelezen): alleen het label, en laat hem ongelezen. Zet nooit een mail terug op ongelezen die
+   Losseny zelf al las. Controleer na afloop met `label:Vastgelegd is:unread` en noem in het antwoord hoeveel er zijn gelabeld en
+   hoeveel er op gelezen zijn gezet.
+8. **Controleren en committen** (`CLAUDE.md` §9 en §10).
 
 ## Antwoord aan Losseny
 
@@ -60,3 +66,4 @@ De hele werkwijze staat in skill `mails-bespreken`. Kort:
 ## Logboek
 
 - **24 december 2026** (Losseny: *"let hier echt veel beter op zoals met die hvc mail dat veel eerder gestuurd moest worden"*): stap 3b, elke mail helemaal lezen (termijnen, vragen, bijlagen).
+- **24 december 2026** (besluit Losseny: *"met label vastgelegd"*, op het voorstel van Claude om afgehandelde mails op gelezen te zetten): stap 7, het label Vastgelegd en op gelezen zetten.
