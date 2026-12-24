@@ -22,13 +22,13 @@ Morgen pakken we het zo op:
 Groet,
 Losseny
 
-## Concept 2: aan Sam (Milestone), nieuwe mail, te versturen op 24 december
+## Concept 2: aan Sam (Milestone), cc Dennie en Jona, nieuwe mail, te versturen op 24 december
 
 Onderwerp: Chanel – SLC M01-C05-242-01-6C43E9: confirmation and transfer to DZ Technologies
 
 Hi Sam,
 
-Dennie is on holiday until 4 January, so I am following up on the Chanel licence (SLC M01-C05-242-01-6C43E9, XProtect Professional+ 2024 R2, 42 device licenses). Chanel was asked through Circet to confirm to you that they want to move the licence to DZ Technologies. Have you received that confirmation? If so, could you assign the SLC to DZ Technologies? We would like to order Care Plus for 12 months before 31 December.
+Dennie is on holiday until 4 January, so Jona and I are following up on the Chanel licence (SLC M01-C05-242-01-6C43E9, XProtect Professional+ 2024 R2, 42 device licenses). Chanel was asked through Circet to confirm to you that they want to move the licence to DZ Technologies. Have you received that confirmation? If so, could you assign the SLC to DZ Technologies? We would like to order Care Plus for 12 months before 31 December.
 
 Kind regards,
 Losseny Diaby
@@ -36,4 +36,4 @@ DZ Technologies
 
 ## Opmerkingen van Losseny
 
-(nog geen)
+- **Concept 2** (24 december 2026): *"1. akkoord 2. ja goed sterker nog ik wil dit doen samen met jona 3. akkoord"*: Engels, cc Dennie en Jona, "Jona and I are following up". Bijgewerkt in Gmail (concept-id `r3588658538103118012`).
