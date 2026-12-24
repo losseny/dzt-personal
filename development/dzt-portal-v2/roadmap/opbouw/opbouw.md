@@ -30,6 +30,7 @@ besluiten over de overgang en de drie portalen en de knelpunten van v1.
 | De documentatie in de repository van v2 | [documentatie-in-de-repo.md](documentatie-in-de-repo.md) | |
 | De regels voor agents en het bijhouden van de documentatie | [regels-voor-agents.md](regels-voor-agents.md) | |
 | Logging | [logging.md](logging.md) | |
+| Jobs die door veel rijen lopen | [door-veel-rijen-lopen.md](door-veel-rijen-lopen.md) | |
 | De koppeling voor agents en Neryx | [koppeling-agents-en-neryx.md](koppeling-agents-en-neryx.md) | 2 |
 
 ## De techniek

@@ -56,6 +56,18 @@ na akkoord van Losseny: *"merge maar"*. Het antwoord is `{ status, code, message
   waarde het e-mailadres in het log (veld `detail`). Met de optie `redact` niet, maar die maskeert geen gewone tekst. `[gecontroleerd]`
 - Of `nestjs-pino` met NestJS 12 werkt: `[onbekend]`.
 
+## Een logger per klasse
+
+Gevraagd door Losseny, 24 december 2026: *"betkent de setuo die we hebben dat we elke keer een nieuwe logger initialisen??"* en *"is er dan geen
+betere manier"*. Claude las die laatste vraag als een vraag over de logger. Uitkomst: het blijft zoals het is.
+
+- `new Logger(Naam.name)` staat één keer per klasse en onthoudt alleen de naam. Het schrijven doet één gedeelde `AppLogger`.
+  `[gecontroleerd]` in de code van NestJS 12.6.3.
+- `AppLogger` wordt bij het starten twee keer gemaakt: eerst een tijdelijke en daarna die met de instellingen.
+- Meegeven via de constructor geeft ook één logger per klasse, met meer code. Eén logger voor alles laat niet meer zien uit welke klasse een
+  regel komt.
+- `JobProcessor` heeft al een logger, dus een nieuwe job krijgt hem vanzelf.
+
 ## Nog te bepalen
 
 - Waar de logs te bekijken zijn en hoe lang ze blijven. Dat hangt af van waar v2 gaat draaien ([../open-punten.md](../open-punten.md)).
@@ -67,6 +79,7 @@ na akkoord van Losseny: *"merge maar"*. Het antwoord is `{ status, code, message
 
 ## Logboek
 
+- **24 december 2026** (Losseny vroeg; Claude zocht uit en schreef): waarom er een logger per klasse is.
 - **24 december 2026** (Losseny vroeg; Claude bouwde en schreef): `status` in het antwoord bij een fout; meldingen zijn voor later.
 - **24 december 2026** (akkoord Losseny; Claude bouwde en schreef): de negen punten in het portaal en de template.
 - **24 december 2026** (Losseny besloot over de verzoeken; Claude zocht uit en schreef): eerste versie.
