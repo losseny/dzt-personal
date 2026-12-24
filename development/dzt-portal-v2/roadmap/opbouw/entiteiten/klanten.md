@@ -19,6 +19,6 @@ Documenten van een klant staan in `Document`, zie [oplevering.md](oplevering.md)
 
 ## Nog te bepalen
 
-- **Locatie.** In v1 leest de klantkaart de projecten van een klant als zijn locaties. Een apparaat heeft zijn locatie als eigen kolom. Besloten: `CustomerLocation`, zodat je per locatie de projecten, tickets en apparaten ziet. Een klant kan meer locaties hebben. Voorstel: een project verwijst naar één locatie; bij een ticket en een contactpersoon mag de locatie leeg zijn; een apparaat staat op één locatie.
+- **Locatie.** In v1 leest de klantkaart de projecten van een klant als zijn locaties. Een apparaat heeft zijn locatie als eigen kolom. Besloten: `CustomerLocation`, zodat je per locatie de projecten, tickets en apparaten ziet. Een klant kan meer locaties hebben. Besloten (Losseny, 22 december 2026: *"akkoord"*): een project heeft altijd één locatie. Voorstel: bij een ticket en een contactpersoon mag de locatie leeg zijn; een apparaat staat op één locatie.
 - **Profiel.** `klant.profiel` en `klant_contact.props` zijn vrije velden in de vorm van Notion. Welke velden echte kolommen worden, moet per veld worden bekeken.
 - **Klantportaal.** `portaal_alleen_offertes` hoort bij Mijn DZT en wordt daar uitgewerkt.

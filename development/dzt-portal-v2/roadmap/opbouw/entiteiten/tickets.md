@@ -35,7 +35,7 @@ De soort `taak` komt niet terug: die kwam uit Linear. Bestaande taken gaan bij h
 
 ## Nog te bepalen
 
-- **Wachten.** `TicketWait` en `ProjectTaskWait` zijn twee entiteiten (voorstel Claude): zo verwijst elke rij naar precies één ding en blijven tickets en projecttaken los van elkaar.
+- **Wachten.** `TicketWait` en `ProjectTaskWait` zijn twee entiteiten. Besloten (Losseny, 22 december 2026: *"akkoord"*, op het voorstel van Claude): zo verwijst elke rij naar precies één ding en blijven tickets en projecttaken los van elkaar.
 - **Contact.** `werkbericht` heeft ook de soort `contact`. Of dat bij `TicketMessage` of `TicketNote` hoort is niet uitgezocht.
 - **Moeilijkheid.** Die gebruikt v1 voor de punten van het seizoen. Voorstel: uitwerken bij Learning en seizoen.
 - **AI bij een ticket.** `werk_uitleg` en `werk_troubleshoot` worden uitgewerkt bij de assistent.

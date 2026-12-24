@@ -12,6 +12,7 @@ Begin hier. Elke map heeft één hoofdbestand met de naam van de map; daarin sta
 | Een leeg dossier, plan of werkinstructie | `_sjablonen/` |
 | Iets over een klant | `klanten/<klant>/` |
 | Mijn taken voor Neryx | [development/neryx/taken.md](development/neryx/taken.md) |
+| De test of de Neryx-koppeling met Claude gegevens afschermt | [testrapport van 23 december 2026](development/neryx/2026-12-23-testrapport-afscherming-koppeling-claude.md) |
 | De WBSO | `wbso/` |
 | Een verslag van een overleg | `intern/overleg/` |
 | De strategiesessie van 8 januari 2027 voorbereiden | [intern/overleg/2027-01-08-strategiesessie-voorbereiding.md](intern/overleg/2027-01-08-strategiesessie-voorbereiding.md) |
